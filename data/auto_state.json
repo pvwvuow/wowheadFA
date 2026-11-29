@@ -1,72 +1,12 @@
 {
  "day": "2026-11-29",
- "published_today": 0,
+ "published_today": 5,
  "held": {},
  "ingest_fails": {},
- "updated_at": "2026-11-29T07:23:04Z",
+ "updated_at": "2026-11-29T09:41:35Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "383693",
-    "ts": "2026-11-28T16:21:26Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 43.1,
-    "attempts": 1
-   },
-   {
-    "id": "383704",
-    "ts": "2026-11-28T16:22:24Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 58.0,
-    "attempts": 1
-   },
-   {
-    "id": "383702",
-    "ts": "2026-11-28T16:22:48Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 23.6,
-    "attempts": 1
-   },
-   {
-    "id": "383698",
-    "ts": "2026-11-28T16:23:48Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 60.5,
-    "attempts": 1
-   },
-   {
-    "id": "383695",
-    "ts": "2026-11-28T16:24:25Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 36.3,
-    "attempts": 1
-   },
-   {
-    "id": "383630",
-    "ts": "2026-11-28T16:25:18Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 53.8,
-    "attempts": 1
-   },
    {
     "id": "383603",
     "ts": "2026-11-28T16:26:17Z",
@@ -4005,6 +3945,66 @@
     "blocks": 0,
     "warns": 0,
     "sec": 39.6,
+    "attempts": 1
+   },
+   {
+    "id": "384000",
+    "ts": "2026-11-29T09:09:47Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 164.7,
+    "attempts": 0
+   },
+   {
+    "id": "383999",
+    "ts": "2026-11-29T09:12:29Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 162.4,
+    "attempts": 0
+   },
+   {
+    "id": "383979",
+    "ts": "2026-11-29T09:22:23Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 593.7,
+    "attempts": 2
+   },
+   {
+    "id": "383997",
+    "ts": "2026-11-29T09:24:39Z",
+    "path": "primary",
+    "result": "skip",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 136.3,
+    "attempts": 1
+   },
+   {
+    "id": "383992",
+    "ts": "2026-11-29T09:33:31Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 532.2,
+    "attempts": 2
+   },
+   {
+    "id": "383990",
+    "ts": "2026-11-29T09:41:35Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 483.6,
     "attempts": 1
    }
   ]

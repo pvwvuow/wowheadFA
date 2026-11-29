@@ -135,12 +135,56 @@
   ],
   "chars": 1770
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383979/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383979/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383979/1.jpg",
+ "article_fa": {
+  "title_fa": "کسب گلد با کول‌داون‌های چندروزه مشاغل در WoW: Forever",
+  "lead_fa": "در بازی WoW: Forever بازیکنان دارای مشاغل Alchemist، Tailor و Leatherworker می‌توانند با استفاده از کول‌داون‌های چندروزه حرفه خود به کسب سود بپردازند.",
+  "body_fa": [
+   "در WoW: Forever سه شغل دارای کول‌داون‌های چندروزه هستند که مواد اولیه معمولی را به آیتم‌هایی بسیار باارزش‌تر و محدودتر تبدیل می‌کنند. این زمان‌های بازیابی بسته به شغل از ۲ تا ۴ روز متغیر است و بازیکنان می‌توانند هر چند روز یک بار تنها با فشردن یک دکمه سود به دست آورند.",
+   {
+    "t": "h",
+    "x": "حرفه Alchemy"
+   },
+   "شغل Alchemy در سطح ۲۷۵ دارای دو تبدیل مختلف است که کول‌داون مشترک دارند و نمی‌توان هر دو را هم‌زمان ساخت:",
+   {
+    "t": "ul",
+    "xs": [
+     "توانایی Transmute: Legionite با کول‌داون ۴۷ ساعته که از یک Heavy Thorium Bar و یک Fel Crystal آیتم Legionite Bar می‌سازد. Recipe: Transmute Legionite از دراپ‌های کمیاب Felguard Sentinel و Mazzogore در Hyjal به دست می‌آید یا می‌توان آن را از Auction House تهیه کرد.",
+     "توانایی Transmute: Arcanite با کول‌داون ۴۷ ساعته که از Thorium Bar و Arcane Crystal آیتم Arcanite Bar می‌سازد. Recipe: Transmute Arcanite را می‌توان از Alchemist Pestlezugg در Gadgetzhan یا از Auction House خرید."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "حرفه Leatherworking"
+   },
+   "شاغلین Leatherworking می‌توانند در سطح ۲۵۰ آیتم Salt Shaker را از یک Engineer یا از طریق Auction House به دست آورند. این آیتم هر ۷۱ ساعت یک بار قابل استفاده است و Deeprock Salt را به Refined Deeprock Salt تبدیل می‌کند.",
+   {
+    "t": "h",
+    "x": "حرفه Tailoring"
+   },
+   "افرادی با شغل Tailoring در سطح ۲۳۰ می‌توانند پترن مربوط به Mooncloth را بیاموزند. این ساخت دارای کول‌داون ۹۵ ساعته است و با استفاده از ۲ عدد Felcloth یک Mooncloth تولید می‌کند. دستور Pattern: Mooncloth را می‌توان از شخص Qia در Everlook یا از طریق Auction House تهیه کرد.",
+   {
+    "t": "note",
+    "x": "قیمت‌ها در هر سرور و جناح متغیر است، اما مواردی نظیر Transmute: Arcanite و Transmute: Legionite حدوداً هر ۲ روز، Salt Shaker هر ۳ روز و Mooncloth هر ۴ روز حاشیه سود به همراه دارند.",
+    "kind": "info"
+   }
+  ],
+  "tags_fa": [
+   "WoW Forever",
+   "کسب گلد",
+   "مشاغل"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-11-29T09:22:23Z"
+ }
 }

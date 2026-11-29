@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T07:25:02Z",
+ "generated": "2026-11-29T09:43:31Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -147,6 +147,191 @@
    ]
   },
   {
+   "id": 384000,
+   "slug": "fixes-for-legacy-points-classes-and-quests-wow-forever-hotfixes-for-no",
+   "title_fa": "هاتفیکس‌های ۲۵ نوامبر سرورهای WoW: Forever منتشر شد",
+   "lead_fa": "بلیزارد در ۲۵ نوامبر ۲۰۲۶ مجموعه‌ای از اصلاحات را برای کلاس‌ها، رویداد Alterac Valley، مهارت Riding و سیستم Legacy اعمال کرد.",
+   "body_fa": [
+    "به‌روزرسانی‌های جدیدی در قالب هاتفیکس برای رفع ایرادات سرورهای World of Warcraft: Forever منتشر شده است که بخش بزرگی از آن به اصلاح تلنت‌های Balance Druid، تغییر رفتار در Alterac Valley و رفع مشکلات مأموریت‌ها اختصاص دارد.",
+    {
+     "t": "h",
+     "x": "تغییرات کلاس‌ها"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "توانایی Hurricane در Druid اکنون ضربهٔ نهایی خود را به‌درستی وارد می‌کند.",
+      "تلنت Improved Wrath به Starlight Wrath تغییر نام یافت و زمان کست Starfire را به میزان 0.1/0.2/0.3/0.4/0.5 ثانیه کاهش می‌دهد.",
+      "تلنت Improved Moonfire به Moon and Stars تغییر نام داده و شانس 50/100% می‌دهد که Starfire با دریافت آسیب زمان کست از دست ندهد.",
+      "تلنت Improved Starfire از ۵ پوینت به ۲ پوینت کاهش یافت و ۸/۱۵٪ شانس با ۱/۲ پوینت اعطا می‌کند؛ تلنت بازیکنانی که ۳ پوینت یا بیشتر داشتند ریست شده است.",
+      "تلنت Eclipse شانس ضربهٔ بحرانی Wrath را به مقدار 7/13/20% در همهٔ حالات افزایش می‌دهد.",
+      "تلنت Moonfury حذف و با Dreamstate جایگزین شد که هنگام کست Innervate روی دیگران، 20/40/60/80/100% مزایای آن را به خود دروید می‌دهد.",
+      "حالت Moonkin Form آسیب Arcane و Nature را ۱۰٪ افزایش می‌دهد.",
+      "باگ آسیب Hurricane و هیل Tranquility با Genesis برطرف شد.",
+      "باگ ۰٪ شانس کریتیکال اتک پایه پت‌های Hunter و Warlock برطرف گردید.",
+      "پرندگان احضارشده در Beast Mastery موسوم به Summoned Hawks به اهداف تعیین‌شده حمله می‌کنند و حدود ۵٪ کسری شانس کریتیکال آن‌ها رفع شد."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "تنظیمات Alterac Valley"
+    },
+    {
+     "t": "quote",
+     "x": "ما متوجه شدیم بازیکنان بدون تصاحب آبجکتیوها سریعاً برای کشتن ژنرال می‌روند؛ بنابراین تغییراتی دادیم تا تمرکز روی اهداف اصلی افزایش یابد و کسب اعتبار و آنر تعادل بهتری پیدا کند.",
+     "by": "توسعه‌دهندگان بلیزارد"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "آیتم‌های مأموریتی غارت‌نشده مثل Storm Crystals دیگر با نامه ارسال نمی‌شوند.",
+      "اعتبار و Honor حاصل از کشتن ژنرال کاهش چشمگیری یافته و به تصاحب برج‌ها، قبرستان‌ها و معادن منتقل شده است.",
+      "آستانهٔ زمانی پاداش طولانی‌شدن مسابقه از ۶۰ دقیقه به ۲۰ دقیقه کاهش یافت.",
+      "میزان Damage و Health موجودات دشمن افزایش یافته و ژنرال‌ها و مارشال‌ها در حضور آبجکتیوهای دشمن با ۴ استک قوی‌تر هستند که ۲۰ دقیقه باقی می‌ماند."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "تغییرات دانجن‌ها، آیتم‌ها و مهارت Riding"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "در Blackfathom Deeps تعامل با Altar of the Deeps پس از ۳ ثانیه امکان‌پذیر می‌شود و در The Temple of Atal'Hakkar مشکل عدم اسپاون Avatar of Hakkar حل شد.",
+      "افسون اسلحهٔ Revelation ضعیف شد و دیگر به ازای هر هدف اسپل‌های منطقه‌ای یا در کل مدت اسپل‌های چنلی پرک نمی‌دهد.",
+      "تلنت Reinforce در سیستم Legacy اکنون اتلاف دوام آیتم را به میزان 8/16/24/32/40% کاهش می‌دهد.",
+      "مهارت Journeyman Riding با تکمیل کوئست‌های کلاسی به Paladin و Warlock داده می‌شود و بازیکنان قبلی می‌توانند از NPCهای مربوطه آن را رایگان بیاموزند.",
+      "مدت Scarlet Illusion در کوئست Scarlet Subterfuge به یک ساعت (قبلاً ۳۰ دقیقه) افزایش یافت و اسپاون Steamsmiths در Searing Gorge سریع‌تر شد."
+     ]
+    }
+   ],
+   "tags_fa": [
+    "هاتفیکس",
+    "WoW Forever",
+    "تغییرات کلاس‌ها",
+    "Alterac Valley"
+   ],
+   "items": [],
+   "title_en": "Fixes for Legacy Points, Classes, and Quests - WoW: Forever Hotfixes for November 25th",
+   "source_url": "https://www.wowhead.com/news=384000",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384000-fixes-for-legacy-points-classes-and-quests-wow-forever-hotfixes-for-no.html",
+   "published_at": "2026-11-25T23:24:22Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384000/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384000/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 383999,
+   "slug": "alterac-valley-reputation-increased-again-in-wow-forever",
+   "title_fa": "افزایش مجدد Reputation میدان نبرد Alterac Valley در WoW: Forever",
+   "lead_fa": "بلیزارد در به‌روزرسانی زندهٔ جدید خود برای WoW: Forever، میزان Reputation دریافتی در Alterac Valley را افزایش داده و زمان لازم برای ثبت مسابقات طولانی را به ۲۰ دقیقه کاهش داده است.",
+   "body_fa": [
+    "با اعمال هاتفیکس‌های جدیدی که اکنون فعال شده‌اند، میزان Reputation دریافتی از شکست دادن Lieutenants و همچنین در اختیار داشتن قبرستان‌ها (graveyards) و معادن (mines) در پایان مسابقات طولانی Alterac Valley در WoW: Forever مجدداً افزایش یافته است.",
+    {
+     "t": "h",
+     "x": "تغییرات زمان مسابقات طولانی"
+    },
+    "علاوه بر افزایش پاداش‌ها، آستانهٔ زمانی لازم برای دریافت Reputation اضافهٔ «مسابقهٔ طولانی» کوتاه شده است:",
+    {
+     "t": "ul",
+     "xs": [
+      "کاهش حداقل زمان مسابقهٔ طولانی به ۲۰ دقیقه",
+      "این زمان در سرورهای Era و پیش از تغییرات امروز، ۶۰ دقیقه تعیین شده بود"
+     ]
+    },
+    {
+     "t": "quote",
+     "x": "هدف کلی از همهٔ این تغییرات این بوده است که مسابقات هدفمندتر و معنادارتر به نظر برسند، ضمن اینکه تلاش شده تا میزان Reputation کسب‌شده در بازهٔ زمانی مشابه داخل بتل‌گراند، حتی در صورت طولانی‌تر شدن زمان مسابقه، تا حد امکان یکسان باقی بماند. با این حال بسته به میزان موفقیت در تخریب برج‌ها و نگه‌داشتن نقاط تصرف‌شده در پایان مسابقه، نوساناتی در این مقدار وجود خواهد داشت.",
+     "by": "Blizzard"
+    },
+    "این اصلاحات در کنار سایر موارد ذکرشده در پست اصلی، بخشی از هاتفیکس‌های رسمی امروز به شمار می‌روند."
+   ],
+   "tags_fa": [
+    "هاتفیکس",
+    "بتل گراند",
+    "PvP",
+    "WoW Forever"
+   ],
+   "items": [],
+   "title_en": "Alterac Valley Reputation Increased Again in WoW: Forever",
+   "source_url": "https://www.wowhead.com/news=383999",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383999-alterac-valley-reputation-increased-again-in-wow-forever.html",
+   "published_at": "2026-11-25T23:11:07Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383999/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383999/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 383979,
+   "slug": "take-advantage-of-profession-cooldowns-for-goldmaking-in-wow-forever",
+   "title_fa": "کسب گلد با کول‌داون‌های چندروزه مشاغل در WoW: Forever",
+   "lead_fa": "در بازی WoW: Forever بازیکنان دارای مشاغل Alchemist، Tailor و Leatherworker می‌توانند با استفاده از کول‌داون‌های چندروزه حرفه خود به کسب سود بپردازند.",
+   "body_fa": [
+    "در WoW: Forever سه شغل دارای کول‌داون‌های چندروزه هستند که مواد اولیه معمولی را به آیتم‌هایی بسیار باارزش‌تر و محدودتر تبدیل می‌کنند. این زمان‌های بازیابی بسته به شغل از ۲ تا ۴ روز متغیر است و بازیکنان می‌توانند هر چند روز یک بار تنها با فشردن یک دکمه سود به دست آورند.",
+    {
+     "t": "h",
+     "x": "حرفه Alchemy"
+    },
+    "شغل Alchemy در سطح ۲۷۵ دارای دو تبدیل مختلف است که کول‌داون مشترک دارند و نمی‌توان هر دو را هم‌زمان ساخت:",
+    {
+     "t": "ul",
+     "xs": [
+      "توانایی Transmute: Legionite با کول‌داون ۴۷ ساعته که از یک Heavy Thorium Bar و یک Fel Crystal آیتم Legionite Bar می‌سازد. Recipe: Transmute Legionite از دراپ‌های کمیاب Felguard Sentinel و Mazzogore در Hyjal به دست می‌آید یا می‌توان آن را از Auction House تهیه کرد.",
+      "توانایی Transmute: Arcanite با کول‌داون ۴۷ ساعته که از Thorium Bar و Arcane Crystal آیتم Arcanite Bar می‌سازد. Recipe: Transmute Arcanite را می‌توان از Alchemist Pestlezugg در Gadgetzhan یا از Auction House خرید."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "حرفه Leatherworking"
+    },
+    "شاغلین Leatherworking می‌توانند در سطح ۲۵۰ آیتم Salt Shaker را از یک Engineer یا از طریق Auction House به دست آورند. این آیتم هر ۷۱ ساعت یک بار قابل استفاده است و Deeprock Salt را به Refined Deeprock Salt تبدیل می‌کند.",
+    {
+     "t": "h",
+     "x": "حرفه Tailoring"
+    },
+    "افرادی با شغل Tailoring در سطح ۲۳۰ می‌توانند پترن مربوط به Mooncloth را بیاموزند. این ساخت دارای کول‌داون ۹۵ ساعته است و با استفاده از ۲ عدد Felcloth یک Mooncloth تولید می‌کند. دستور Pattern: Mooncloth را می‌توان از شخص Qia در Everlook یا از طریق Auction House تهیه کرد.",
+    {
+     "t": "note",
+     "x": "قیمت‌ها در هر سرور و جناح متغیر است، اما مواردی نظیر Transmute: Arcanite و Transmute: Legionite حدوداً هر ۲ روز، Salt Shaker هر ۳ روز و Mooncloth هر ۴ روز حاشیه سود به همراه دارند.",
+     "kind": "info"
+    }
+   ],
+   "tags_fa": [
+    "WoW Forever",
+    "کسب گلد",
+    "مشاغل"
+   ],
+   "items": [],
+   "title_en": "Take Advantage of Profession Cooldowns for Goldmaking in WoW: Forever",
+   "source_url": "https://www.wowhead.com/news=383979",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383979-take-advantage-of-profession-cooldowns-for-goldmaking-in-wow-forever.html",
+   "published_at": "2026-11-25T22:27:09Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383979/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383979/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
    "id": 383995,
    "slug": "december-2026-trading-post-preview-festive-eve-and-brrrgl-pets",
    "title_fa": "پیش‌نمایش Trading Post در دسامبر ۲۰۲۶ همراه با پت‌های جدید",
@@ -201,6 +386,55 @@
    ]
   },
   {
+   "id": 383992,
+   "slug": "balance-druid-talent-changes-now-live-in-wow-forever-10-damage-buff-wh",
+   "title_fa": "تغییرات تلنت‌های Balance Druid در WoW: Forever منتشر شد",
+   "lead_fa": "تغییرات گسترده‌ای برای درخت تلنت Balance Druid در WoW: Forever اعمال شده که شامل ۱۰٪ باف برای Moonkin Form و بازطراحی چندین تلنت است.",
+   "body_fa": [
+    "تغییرات بزرگی برای درخت تلنت Balance Druid در سرورهای WoW: Forever فعال شده است که روند لول‌آپ و جریان استفاده از تلنت‌ها را برای بازیکنان بهبود می‌دهد.",
+    {
+     "t": "h",
+     "x": "جزئیات تغییرات و بازطراحی تلنت‌ها"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "تلنت Improved Wrath به Starlight Wrath تغییر نام یافته و زمان کست Starfire را نیز به‌میزان 0.1/0.2/0.3/0.4/0.5 ثانیه کاهش می‌دهد.",
+      "تلنت Improved Moonfire به Moon and Stars تغییر نام یافته و ۵۰/۱۰۰٪ شانس به Starfire می‌دهد که هنگام آسیب دیدن Druid، زمان کست آن هدر نرود.",
+      "تلنت Improved Starfire از ۵ پوینت به ۲ پوینت کاهش یافته و اکنون با ۱/۲ پوینت، ۸/۱۵٪ شانس اعطا می‌کند. بازیکنانی که ۳ پوینت یا بیشتر در این تلنت داشتند، تمام پوینت‌های تلنتشان ریست خواهد شد.",
+      "تلنت Eclipse اکنون در تمام مواقع، شانس ضربه بحرانی (Critical Strike) اسپل Wrath را به‌میزان ۷/۱۳/۲۰٪ افزایش می‌دهد.",
+      "تلنت Moonfury حذف شده و Dreamstate جایگزین آن شده است. این تلنت هنگام کست Innervate روی هدفی غیر از خود، ۲۰/۴۰/۶۰/۸۰/۱۰۰٪ از مزایای Innervate را به خود Druid می‌دهد.",
+      "فرم Moonkin Form اکنون آسیب Arcane و Nature وارده را هنگام حضور در این فرم به‌میزان ۱۰٪ افزایش می‌دهد."
+     ]
+    },
+    {
+     "t": "note",
+     "x": "این اصلاحات با هدف کاهش نیاز به خرج پوینت‌های زیاد برای کارآمدسازی Starfire، کاهش وابستگی به تلنت Nature's Focus در شاخه Restoration، بهبود چرخش مهارت‌ها و آزاد شدن پوینت‌ها برای دریافت قابلیت‌های Utility انجام شده است.",
+     "kind": "info"
+    }
+   ],
+   "tags_fa": [
+    "تغییرات کلاس‌ها",
+    "Druid",
+    "WoW Forever"
+   ],
+   "items": [],
+   "title_en": "Balance Druid Talent Changes Now Live in WoW: Forever - 10% Damage Buff While in Moonkin Form",
+   "source_url": "https://www.wowhead.com/news=383992",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383992-balance-druid-talent-changes-now-live-in-wow-forever-10-damage-buff-wh.html",
+   "published_at": "2026-11-25T18:33:57Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383992/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383992/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
    "id": 383991,
    "slug": "buy-365-days-of-game-time-for-120-usd-new-limited-time-shop-offer",
    "title_fa": "تخفیف محدود خرید ۳۶۵ روز Game Time برای World of Warcraft",
@@ -250,6 +484,68 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383991/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 383990,
+   "slug": "new-cuddly-seafoam-grrgle-twitch-drop-coming-on-december-1st",
+   "title_fa": "آیتم تزئینی Cuddly Seafoam Grrgle در قالب توییچ دراپ جدید وارکرفت",
+   "lead_fa": "بلیزارد از رویداد جدید Twitch Drop برای دریافت آیتم دکوراسیون خانگی Cuddly Seafoam Grrgle از تاریخ ۱ دسامبر خبر داد.",
+   "body_fa": [
+    "بازیکنان World of Warcraft می‌توانند با تماشای استریم‌های واجد شرایط در پلتفرم Twitch، آیتم تزئینی مسکن یعنی [[item:Cuddly Seafoam Grrgle]] را به دست آورند. این رویداد از تاریخ ۱ دسامبر ساعت 10:00 صبح به وقت PST آغاز می‌شود و تا تاریخ ۲۹ دسامبر ساعت 10:00 صبح به وقت PST ادامه خواهد داشت.",
+    {
+     "t": "h",
+     "x": "نحوه دریافت و شرایط برنامه"
+    },
+    "برای کسب این آیتم تزئینی ویژه قابلیت Housing، کافی است ۴ ساعت از پخش زنده هر کانال واجد شرایط در بخش World of Warcraft را در بازه زمانی تعیین‌شده تماشا کنید. همچنین برای فعال‌سازی دریافت جوایز، اتصال حساب کاربری Twitch و Battle.net ضروری است.",
+    {
+     "t": "ul",
+     "xs": [
+      "تماشای ۴ ساعت محتوای واجد شرایط World of Warcraft در توییچ",
+      "امکان جابه‌جایی میان استریم‌های مختلف بدون از دست رفتن پیشرفت تماشا",
+      "پشتیبانی از مرورگرهای وب در PC یا Mac و اپلیکیشن توییچ در iOS و Android (کنسول‌ها و تلویزیون‌های هوشمند پشتیبانی نمی‌شوند)"
+     ]
+    },
+    {
+     "t": "note",
+     "x": "در صورت قطع ارتباط یا تغییر در اکانت‌ها، اتصال مجدد یک حساب کاربری توییچ جدید شامل ۷ روز کول‌داون خواهد بود. همچنین تحویل پاداش در بازی ممکن است تا ۲۴ ساعت پس از Claim کردن طول بکشد.",
+     "kind": "warn"
+    },
+    {
+     "t": "h",
+     "x": "خرید نسخه‌های بیشتر در بازی"
+    },
+    "بازیکنانی که این پاداش را از طریق Twitch Drop دریافت کرده باشند، می‌توانند برای خرید نسخه‌های اضافی از این آیتم به فروشندگان مشخصی در شهرهای اصلی سر بزنند:",
+    {
+     "t": "ul",
+     "xs": [
+      "شخصیت Dennia Silvertongue در شهر Silvermoon City",
+      "شخصیت Tuuran در پایتخت Stormwind",
+      "شخصیت Gabbi در نزدیکی Trading Post پایتخت Orgrimmar"
+     ]
+    },
+    "استفاده و قرار دادن این آیتم‌های تزئینی وابسته به سیستم Housing است که نیاز به دسترسی به World of Warcraft: Midnight دارد. این رویداد برای بازی‌های World of Warcraft Classic در دسترس نیست و به اشتراک فعال یا گیم‌تایم نیاز دارد."
+   ],
+   "tags_fa": [
+    "توییچ دراپ",
+    "تزئینات خانگی",
+    "تزئینات",
+    "رویداد"
+   ],
+   "items": [],
+   "title_en": "New Cuddly Seafoam Grrgle Twitch Drop Coming on December 1st",
+   "source_url": "https://www.wowhead.com/news=383990",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383990-new-cuddly-seafoam-grrgle-twitch-drop-coming-on-december-1st.html",
+   "published_at": "2026-11-25T18:02:21Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383990/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383990/1.jpg",
      "cap": ""
     }
    ]
@@ -3238,356 +3534,15 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 383873,
-   "slug": "skyborne-don-t-have-reputation-discount-for-mounts-in-wow-forever",
-   "title_fa": "عدم اعمال تخفیف شهرت مانت برای نژاد Skyborne در WoW: Forever",
-   "lead_fa": "بازیکنان نژاد جدید Skyborne در WoW: Forever حتی پس از رسیدن به سطح شهرت Honored نیز از تخفیف ۱۰ درصدی هزینه آموزش سوارکاری محروم هستند.",
-   "body_fa": [
-    "یادگیری مهارت سوارکاری در WoW: Forever یکی از گام‌های مهم بازیکنان است که زمان رفت‌وآمد را به شکل چشمگیری کاهش می‌دهد؛ هرچند این قابلیت نیازمند رسیدن به سطح مشخص و پرداخت هزینه قابل توجهی طلا است.",
-    {
-     "t": "h",
-     "x": "هزینه‌ها و تفاوت مربیان سوارکاری"
-    },
-    "مهارت Journeyman Riding نیازمند لول ۶۰ است. بازیکنان می‌توانند این مهارت را از مربی نژادی خود بیاموزند، در حالی که مربی سایر نژادها تا زمان دستیابی به شهرت Exalted به شما آموزش نمی‌دهد. مربی نژادی معمولاً با رسیدن به شهرت Honored یک تخفیف ۱۰ درصدی ارائه می‌کند که مقدار زیادی طلا ذخیره خواهد کرد؛ اما نژاد جدید Skyborne با مشکل روبه‌رو شده است.",
-    {
-     "t": "h",
-     "x": "محدودیت‌های کسب شهرت برای Skyborne"
-    },
-    "نژاد Skyborne میان دو جناح تقسیم شده است: High Order برای Alliance و Windshapers برای Horde. مشکل اساسی اینجاست که پس از ترک منطقه آغازین Zephras Isle، هیچ کوئست دیگری برای افزایش اعتبار این فکشن‌ها وجود ندارد. صفحات دیتابیس Wowhead نشان می‌دهد که برای هر یک از این جناح‌ها تنها ۷۰ تا ۸۰ کوئست موجود است؛ در حالی که برای مثال Darkspear Trolls بیش از ۱۴۰ منبع شهرت با پاداش‌هایی بیش از دو برابر دارد.",
-    "اکثر بازیکنان سایر نژادها در صورتی که مقداری کوئست انجام داده باشند، تا اواسط لول ۴۰ به سطح Honored با چهار فکشن موجود می‌رسند. در مقابل، تنها راه افزایش شهرت Skyborne انجام مأموریت‌های تکرارشونده تحویل آیتم مانند A Donation of Runecloth نزد Oura Stormspinner است که در ازای ۶۰ عدد Runecloth معادل ۱۵۰ شهرت می‌دهد.",
-    {
-     "t": "h",
-     "x": "کار نکردن تخفیف شهرت"
-    },
-    "حتی در صورت صرف وقت یا خرید پارچه از Auction House و رسیدن به سطح Honored، بازیکنان متوجه شده‌اند این تخفیف اعمال نمی‌شود. یکی از کاربران ردیت تصویری منتشر کرده که نشان می‌دهد با داشتن سطح Honored در فکشن High Order، هزینه Journeyman Riding همچنان ۱٬۰۰۰ طلا باقی مانده است.",
-    {
-     "t": "note",
-     "x": "مربی سوارکاری این نژاد، Genn Fairweather، به هیچ فکشنی وابسته نیست؛ احتمالاً به این دلیل که به هر دو فکشن خدمات می‌دهد، در حالی که مربیانی مثل Binjy Featherwhistle و Velma Warnam به فکشن مشخصی تعلق دارند.",
-     "kind": "warn"
-    },
-    "در حال حاضر بازیکنانی که کاراکتر Skyborne ساخته‌اند، برای تهیه مانت در WoW: Forever نسبت به سایر نژادها طلای بیشتری پرداخت می‌کنند."
-   ],
-   "tags_fa": [
-    "WoW Forever",
-    "نژاد Skyborne",
-    "مانت",
-    "گیم‌پلی"
-   ],
-   "items": [],
-   "title_en": "Skyborne Don't Have Reputation Discount for Mounts in WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=383873",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383873-skyborne-don-t-have-reputation-discount-for-mounts-in-wow-forever.html",
-   "published_at": "2026-11-13T20:40:55Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383873/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383873/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 383870,
-   "slug": "blizzard-taking-down-wow-forever-realms-in-30-minutes-to-fix-urgent-se",
-   "title_fa": "خاموشی اضطراری ریلم‌های WoW: Forever برای رفع کرش سرورها",
-   "lead_fa": "بلیزارد از خاموشی اضطراری سرورهای WoW: Forever ظرف ۳۰ دقیقه برای رفع یک کرش فوری خبر داد.",
-   "body_fa": [
-    "شرکت Blizzard از طریق پیامی درون بازی و همچنین اعلان لانچر Battle.net اعلام کرد که سرورهای WoW: Forever را برای راه‌اندازی مجدد و رفع یک کرش فوری از دسترس خارج می‌کند.",
-    {
-     "t": "quote",
-     "x": "ما یک کرش فوری در سرورها پیدا کرده‌ایم که باید با راه‌اندازی مجدد آن را برطرف کنیم. تمام ریلم‌ها تا ۳۰ دقیقه دیگر خاموش می‌شوند و خیلی زود بازخواهند گشت. از ایجاد وقفه در روز جمعهٔ شما پوزش می‌طلبیم!",
-     "by": "Blizzard"
-    },
-    {
-     "t": "h",
-     "x": "زمان‌بندی خاموشی ریلم‌ها"
-    },
-    "طبق اعلام رسمی، این عملیات نگهداری در روز جمعه ۱۳ نوامبر در ساعت 11:00 AM (PST) آغاز می‌شود و انتظار می‌رود خدمات بازی تقریباً در ساعت 12:00 PM (PST) مجدداً در دسترس قرار گیرد.",
-    {
-     "t": "note",
-     "x": "در طول مدت نگهداری، بازی برای ورود و اجرا در دسترس نخواهد بود.",
-     "kind": "warn"
-    },
-    "خاموش کردن سرورها با چنین اطلاع‌رسانی کوتاهی به‌ندرت توسط Blizzard انجام می‌شود و نشان‌دهندهٔ اضطراری بودن مشکل است. اگر بازیکنان در سیاه‌چاله‌های طولانی حضور داشته باشند، ممکن است فرصت به پایان رساندن آن را پیدا نکنند."
-   ],
-   "tags_fa": [
-    "WoW Forever",
-    "بلیزارد",
-    "نگهداری سرور"
-   ],
-   "items": [],
-   "title_en": "Blizzard Taking Down WoW: Forever Realms in 30 Minutes to Fix Urgent Server Crash",
-   "source_url": "https://www.wowhead.com/news=383870",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383870-blizzard-taking-down-wow-forever-realms-in-30-minutes-to-fix-urgent-se.html",
-   "published_at": "2026-11-13T18:33:36Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383870/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383870/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 383868,
-   "slug": "new-short-story-cost-of-honor-for-wow-forever",
-   "title_fa": "انتشار داستان کوتاه Cost of Honor برای بازی WoW: Forever",
-   "lead_fa": "شرکت Blizzard داستان کوتاه تازه‌ای تحت عنوان Cost of Honor را برای WoW: Forever در دسترس مخاطبان قرار داد.",
-   "body_fa": [
-    "شرکت Blizzard داستان کوتاه جدیدی را با نام Cost of Honor برای WoW: Forever منتشر کرده است. در این داستان، هم‌زمان با خروش طوفان در آسمان، جوانان منطقه Riverglades گرد آتشی جمع می‌شوند تا ماجراهای پشت افسانه‌های تاریخی خود را از زبان Demar Brant بشنوند.",
-    "این شخصیت با بازگویی ماجراهایی از جنگ، فداکاری و تصمیم‌های دشوار نشان می‌دهد که توان واقعی یک قوم صرفاً در کسب پیروزی نیست، بلکه در شجاعت محافظت از یکدیگر نهفته است.",
-    {
-     "t": "h",
-     "x": "عوامل تولید داستان"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "نویسنده: Jonathan Maberry",
-      "راوی صوتی: Peter Jessop در نقش Demar Brant"
-     ]
-    },
-    {
-     "t": "note",
-     "x": "این داستان کوتاه علاوه بر نسخه صوتی، در قالب فایل دانلودی PDF نیز در دسترس قرار گرفته است.",
-     "kind": "info"
-    }
-   ],
-   "tags_fa": [
-    "داستان کوتاه",
-    "بلیزارد",
-    "WoW Forever"
-   ],
-   "items": [],
-   "title_en": "New Short Story “Cost of Honor” for WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=383868",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383868-new-short-story-cost-of-honor-for-wow-forever.html",
-   "published_at": "2026-11-13T18:03:42Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383868/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383868/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 383857,
-   "slug": "might-of-stormwind-world-buff-returns-in-wow-forever",
-   "title_fa": "بازگشت ورلد باف Might of Stormwind به WoW: Forever",
-   "lead_fa": "ورلد باف Might of Stormwind که نخستین‌بار در Season of Discovery معرفی شده بود، اکنون در WoW: Forever برای بازیکنان Alliance بازگشته است.",
-   "body_fa": [
-    "باف Might of Stormwind در ابتدا طی Season of Discovery در دسترس قرار گرفت تا معادلی دقیق و 1:1 برای باف Warchief's Blessing فکشن Horde باشد؛ چرا که پیش از Season of Discovery، تنها فکشن Horde به این ورلد باف با ویژگی‌های Haste و Health دسترسی داشت.",
-    "مشابه روندی که بازیکنان Horde برای دریافت باف خود طی می‌کنند، بازیکنان Alliance نیز باید کوئست End of the Dark Horde را از طریق لوت کردن آیتم Head of Rend Blackhand از باس Warchief Rend Blackhand در دانجن Upper Blackrock Spire به پایان برسانند.",
-    {
-     "t": "note",
-     "x": "ورلد باف‌ها در WoW: Forever صرفاً در دنیای آزاد (open world) و دانجن‌ها قابل دسترسی هستند و در محیط ریدها (raid instances) کارایی ندارند.",
-     "kind": "info"
-    }
-   ],
-   "tags_fa": [
-    "ورلد باف",
-    "Alliance",
-    "WoW Forever"
-   ],
-   "items": [],
-   "title_en": "Might of Stormwind World Buff Returns in WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=383857",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383857-might-of-stormwind-world-buff-returns-in-wow-forever.html",
-   "published_at": "2026-11-13T17:00:00Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383857/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383857/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 383864,
-   "slug": "new-trading-post-items-datamined-on-patch-12-1-7-ptr-old-steelseries-p",
-   "title_fa": "دیتاماین آیتم‌های جدید Trading Post در پچ 12.1.7 PTR",
-   "lead_fa": "در جدیدترین بیلد سرور آزمایشی پچ 12.1.7، آیتم‌های تازه‌ای برای Trading Post دیتاماین شده‌اند که شامل مانت‌های جدید و ست‌های ترنسموگ هستند.",
-   "body_fa": [
-    "دیتاماین‌های اخیر روی پچ 12.1.7 PTR از اضافه شدن آیتم‌های متعدد به Trading Post خبر می‌دهند. در میان این موارد، ۳ مانت جدید به چشم می‌خورد که یکی از آن‌ها [[item:Savage Ebony Battle Turtle]] مربوط به پروموشن شرکت Steelseries در آگوست ۲۰۲۴ است.",
-    {
-     "t": "h",
-     "x": "مانت‌های جدید دیتاماین‌شده"
-    },
-    {
-     "t": "table",
-     "head": [
-      "نام مانت",
-      "هزینه (Trader's Tender)"
-     ],
-     "rows": [
-      [
-       "Goldrinn Shrine Defender",
-       "۶۰۰"
-      ],
-      [
-       "Winterspring Frostsaber",
-       "۶۰۰"
-      ],
-      [
-       "Savage Ebony Battle Turtle",
-       "۵۰۰"
-      ]
-     ]
-    },
-    {
-     "t": "h",
-     "x": "ست‌ها و سلاح‌های Brutal"
-    },
-    "دو اینسمبل جدید با نام‌های [[item:Ensemble: Brutal Iron Armor]] و [[item:Ensemble: Brutal Steel Armor]] هر کدام با قیمت ۷۰۰ عدد Trader's Tender برای ترنسموگ زره در دسترس خواهند بود. علاوه بر این ست‌ها، مجموعه‌ای از تجهیزات و سلاح‌های Brutal شامل موارد زیر هر یک به قیمت ۱۵۰ عدد Trader's Tender فهرست شده‌اند:",
-    {
-     "t": "ul",
-     "xs": [
-      "سلاح‌های Brutal Steel Greataxe و Brutal Iron Greataxe",
-      "تبرهای Brutal Steel Axe و Brutal Iron Axe",
-      "چوب‌دست‌های Brutal Steel Staff و Brutal Iron Staff",
-      "سلاح‌های Brutal Steel Polearm و Brutal Iron Polearm",
-      "سپرهای Brutal Iron Bulwark و Brutal Steel Bulwark",
-      "آیتم‌های پشت Brutal Steel Backpack و Brutal Iron Backpack"
-     ]
-    },
-    {
-     "t": "h",
-     "x": "سایر سلاح‌ها و پوشش‌های ترنسموگ"
-    },
-    "علاوه بر اقلام یادشده، چند سلاح انفرادی شامل Crude Ogre Cleaver و Inevitable Doom و The Temple's Dark Bow نیز وجود دارند که هرکدام با قیمت ۱۲۰ عدد Trader's Tender عرضه می‌شوند.",
-    "قطعات پوششی دیگری با تِم Crimson و موارد دیگر نیز در این فهرست قرار دارند؛ از جمله [[item:Rusty Chainkini]] با قیمت ۱۰۰ تندر، Crimson Gloomcap و Crown of Crimson Springflowers و Gunslinger's Crimson Lid هر یک به قیمت ۵۰ تندر، Bandit's Crimson Highboot به قیمت ۴۰ تندر، Crimson Dunecloth Vest و Crimson Dunecloth Skirt هر یک به قیمت ۳۵ تندر و Crimson Dunecloth Belt با هزینهٔ ۳۰ تندر."
-   ],
-   "tags_fa": [
-    "دیتاماین",
-    "Trading Post",
-    "پچ 12.1.7",
-    "PTR"
-   ],
-   "items": [
-    {
-     "item": {
-      "name": "Other Trading Post Items 12.1.7",
-      "rows": [
-       [
-        "NEW Ensemble",
-        "Brutal Iron Armor Ensemble: Brutal Iron Armor"
-       ],
-       [
-        "دسته",
-        "Transmog Sets"
-       ],
-       [
-        "قیمت",
-        "700 Trader's Tender"
-       ]
-      ],
-      "spec": [],
-      "quality": ""
-     }
-    },
-    {
-     "item": {
-      "name": "NEW Brutal Iron Backpack Brutal Iron Backpack",
-      "rows": [
-       [
-        "دسته",
-        "Transmog"
-       ],
-       [
-        "قیمت",
-        "150 Trader's Tender"
-       ],
-       [
-        "NEW Ensemble",
-        "Brutal Steel Armor Ensemble: Brutal Steel Armor"
-       ],
-       [
-        "دسته",
-        "Transmog Sets"
-       ],
-       [
-        "قیمت",
-        "700 Trader's Tender"
-       ]
-      ],
-      "spec": [],
-      "quality": ""
-     }
-    }
-   ],
-   "title_en": "New Trading Post Items Datamined on Patch 12.1.7 PTR - Old Steelseries Promotion Mount Coming",
-   "source_url": "https://www.wowhead.com/news=383864",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383864-new-trading-post-items-datamined-on-patch-12-1-7-ptr-old-steelseries-p.html",
-   "published_at": "2026-11-13T16:00:35Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383864/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383864/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
-  {
-   "id": 384000,
-   "title_en": "Fixes for Legacy Points, Classes, and Quests - WoW: Forever Hotfixes for November 25th",
-   "url": "https://www.wowhead.com/news=384000",
-   "category": "Forever",
-   "published_at": "2026-11-25T23:24:22Z"
-  },
-  {
-   "id": 383999,
-   "title_en": "Alterac Valley Reputation Increased Again in WoW: Forever",
-   "url": "https://www.wowhead.com/news=383999",
-   "category": "Forever",
-   "published_at": "2026-11-25T23:11:07Z"
-  },
-  {
-   "id": 383979,
-   "title_en": "Take Advantage of Profession Cooldowns for Goldmaking in WoW: Forever",
-   "url": "https://www.wowhead.com/news=383979",
-   "category": "Forever",
-   "published_at": "2026-11-25T22:27:09Z"
-  },
   {
    "id": 383997,
    "title_en": "Alterac Valley Zerg Strat Nerfed in WoW: Forever",
    "url": "https://www.wowhead.com/news=383997",
    "category": "Forever",
    "published_at": "2026-11-25T19:44:07Z"
-  },
-  {
-   "id": 383992,
-   "title_en": "Balance Druid Talent Changes Now Live in WoW: Forever - 10% Damage Buff While in Moonkin Form",
-   "url": "https://www.wowhead.com/news=383992",
-   "category": "Forever",
-   "published_at": "2026-11-25T18:33:57Z"
-  },
-  {
-   "id": 383990,
-   "title_en": "New Cuddly Seafoam Grrgle Twitch Drop Coming on December 1st",
-   "url": "https://www.wowhead.com/news=383990",
-   "category": "Live",
-   "published_at": "2026-11-25T18:02:21Z"
   },
   {
    "id": 383988,
@@ -3826,6 +3781,41 @@
    "url": "https://www.wowhead.com/news=383704",
    "category": "Forever",
    "published_at": "2026-11-03T03:51:28Z"
+  },
+  {
+   "id": 383702,
+   "title_en": "Hunter Class Buffs on WoW: Forever",
+   "url": "https://www.wowhead.com/news=383702",
+   "category": "Forever",
+   "published_at": "2026-11-03T01:33:01Z"
+  },
+  {
+   "id": 383698,
+   "title_en": "Planet Azeroth with Bill Bailey: Plaguelands, Winterspring, and More",
+   "url": "https://www.wowhead.com/news=383698",
+   "category": "Forever",
+   "published_at": "2026-11-03T00:05:25Z"
+  },
+  {
+   "id": 383695,
+   "title_en": "Long Maintenance Planned Ahead of WoW: Forever Launch",
+   "url": "https://www.wowhead.com/news=383695",
+   "category": "Forever",
+   "published_at": "2026-11-02T18:25:59Z"
+  },
+  {
+   "id": 383657,
+   "title_en": "Could the WoW: Forever Podcast be Teasing a Secret New Weapon?",
+   "url": "https://www.wowhead.com/news=383657",
+   "category": "Forever",
+   "published_at": "2026-10-31T18:00:00Z"
+  },
+  {
+   "id": 383648,
+   "title_en": "The WoW: Forever Podcast Episode 6 Now Available - Tech and Community Building",
+   "url": "https://www.wowhead.com/news=383648",
+   "category": "Forever",
+   "published_at": "2026-10-29T16:27:09Z"
   }
  ]
 }

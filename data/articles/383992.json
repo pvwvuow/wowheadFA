@@ -141,7 +141,7 @@
   ],
   "chars": 1569
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383992/1.jpg",
@@ -151,5 +151,42 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383992/1.jpg",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
  "hold_count": 2,
- "hold_at": "2026-11-28T01:04:58Z"
+ "hold_at": "2026-11-28T01:04:58Z",
+ "article_fa": {
+  "title_fa": "تغییرات تلنت‌های Balance Druid در WoW: Forever منتشر شد",
+  "lead_fa": "تغییرات گسترده‌ای برای درخت تلنت Balance Druid در WoW: Forever اعمال شده که شامل ۱۰٪ باف برای Moonkin Form و بازطراحی چندین تلنت است.",
+  "body_fa": [
+   "تغییرات بزرگی برای درخت تلنت Balance Druid در سرورهای WoW: Forever فعال شده است که روند لول‌آپ و جریان استفاده از تلنت‌ها را برای بازیکنان بهبود می‌دهد.",
+   {
+    "t": "h",
+    "x": "جزئیات تغییرات و بازطراحی تلنت‌ها"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "تلنت Improved Wrath به Starlight Wrath تغییر نام یافته و زمان کست Starfire را نیز به‌میزان 0.1/0.2/0.3/0.4/0.5 ثانیه کاهش می‌دهد.",
+     "تلنت Improved Moonfire به Moon and Stars تغییر نام یافته و ۵۰/۱۰۰٪ شانس به Starfire می‌دهد که هنگام آسیب دیدن Druid، زمان کست آن هدر نرود.",
+     "تلنت Improved Starfire از ۵ پوینت به ۲ پوینت کاهش یافته و اکنون با ۱/۲ پوینت، ۸/۱۵٪ شانس اعطا می‌کند. بازیکنانی که ۳ پوینت یا بیشتر در این تلنت داشتند، تمام پوینت‌های تلنتشان ریست خواهد شد.",
+     "تلنت Eclipse اکنون در تمام مواقع، شانس ضربه بحرانی (Critical Strike) اسپل Wrath را به‌میزان ۷/۱۳/۲۰٪ افزایش می‌دهد.",
+     "تلنت Moonfury حذف شده و Dreamstate جایگزین آن شده است. این تلنت هنگام کست Innervate روی هدفی غیر از خود، ۲۰/۴۰/۶۰/۸۰/۱۰۰٪ از مزایای Innervate را به خود Druid می‌دهد.",
+     "فرم Moonkin Form اکنون آسیب Arcane و Nature وارده را هنگام حضور در این فرم به‌میزان ۱۰٪ افزایش می‌دهد."
+    ]
+   },
+   {
+    "t": "note",
+    "x": "این اصلاحات با هدف کاهش نیاز به خرج پوینت‌های زیاد برای کارآمدسازی Starfire، کاهش وابستگی به تلنت Nature's Focus در شاخه Restoration، بهبود چرخش مهارت‌ها و آزاد شدن پوینت‌ها برای دریافت قابلیت‌های Utility انجام شده است.",
+    "kind": "info"
+   }
+  ],
+  "tags_fa": [
+   "تغییرات کلاس‌ها",
+   "Druid",
+   "WoW Forever"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-11-29T09:33:31Z"
+ }
 }
