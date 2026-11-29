@@ -1,0 +1,13 @@
+source: wowfarsi.ir/report
+at: 2026-11-29T07:04:55Z
+
+[Bug] 1.2.2.571-beta WoWFA 1.2.2.571-beta b71091 misses=11 errors=0 ;; aura :: Ca
+
+**Type:** Bug
+
+### Status line
+```
+WoWFA 1.2.2.571-beta b71091 misses=11 errors=0 ;; aura :: Causes 7 Nature damage to attackers. :: BuffFrame<UIParent#2 :: x8 ;; tpl :: Causes 7 Nature damage to attackers. :: Thorns :: x6 ;; aura :: Increases armor by 142 and all attributes by 5. :: BuffFrame<UIParent#2 :: x5 ;; tpl :: Increases the friendly target's armor by 142 and all attributes by 5 for 1 hrs. :: Mark of the Wild :: x4 ;; tpl :: Increases armor by 142 and all attributes by 5. :: Mark of the Wild :: x3 ;; tpl :: Cultivate a nearby herb, growing a duplicate you can harvest without requiring Herbalism skill. Each herb may only be cultivated once. :: Cultivation :: x2 ;; spell :: Cultivation ::  :: x2 ;; sys :: %s has come online. :: system :: x1 ;; spell :: Find Herbs ::  :: x1 ;; tpl :: Increases the friendly target's armor by 142 and all attributes by 5 for 1 hour. :: Mark of the Wild :: x1 ;; tpl :: Nearby herb bushes appear on the minimap.   Only one type of thing can be tracked at a time. :: Find Herbs :: x1 ;; trace :: t=121667 :: aura+ :: 1 Well-Rested ;; trace :: t=121675 :: aura+ :: 1 Mark of the Wild ;; trace :: t=121677 :: aura+ :: 1 Thorns ;; perf :: up=121842s ;; perf :: wrap :: spellbook :: n=30 ms=36 ;; perf :: wrap :: quests :: n=39 ms=15 ;; perf :: wrap :: auras :: n=68 ms=9 ;; perf :: wrap :: tracker :: n=6 ms=3 ;; perf :: wrap :: npc :: n=14 ms=1 ;; perf :: event :: PLAYER_LOGIN :: n=1 ms=12 ;; perf :: event :: QUEST_LOG_UPDATE :: n=4 ms=6 ;; perf :: event :: ADDON_LOADED :: n=6 ms=1 ;; perf :: event :: PLAYER_TARGET_CHANGED :: n=3 ms=0 ;; perf :: event :: PLAYER_ENTERING_WORLD :: n=1 ms=0 ;; perf :: mem :: 23705 KB
+```
+
+_Sent from wowfarsi.ir/report_

@@ -1,0 +1,11 @@
+source: wowfarsi.ir/report
+at: 2026-11-29T12:58:46Z
+
+[Bug] WoWFA 1.2.2.637-beta b71139 misses=2 errors=0 ;; tpl :: Unde
+
+**Type:** Bug
+
+### Description
+WoWFA 1.2.2.637-beta b71139 misses=2 errors=0 ;; tpl :: Underwater breath lasts 300% longer than normal. :: Underwater Breathing :: x1 ;; tpl :: You are fluent in the following languages: / Orcish / Gutterspeak :: Languages :: x1 ;; perf :: up=2125s ;; perf :: wrap :: auras :: n=32 ms=1 ;; perf :: wrap :: tracker :: n=4 ms=0 ;; perf :: wrap :: room_boot :: n=13 ms=0 ;; perf :: wrap :: spellbook :: n=4 ms=0 ;; perf :: wrap :: npc :: n=7 ms=0 ;; perf :: event :: PLAYER_LOGIN :: n=1 ms=10 ;; perf :: event :: ADDON_LOADED :: n=13 ms=1 ;; perf :: event :: QUEST_LOG_UPDATE :: n=2 ms=0 ;; perf :: event :: MODIFIER_STATE_CHANGED :: n=2 ms=0 ;; perf :: event :: PLAYER_ENTERING_WORLD :: n=1 ms=0 ;; perf :: mem :: 17059 KB ;; perf :: data :: names.boss :: n=31 est=3 KB ;; perf :: data :: names.zone :: n=1584 est=197 KB ;; perf :: data :: names.tree :: n=30 est=3 KB ;; perf :: data :: names.class :: n=19 est=2 KB ;; perf :: data :: names.npc :: n=10455 est=1321 KB ;; perf :: data :: names.spell :: n=1358 est=161 KB ;; perf :: data :: quests :: n=5344 est=4120 KB ;; perf :: data :: qobj :: n=8511 est=1541 KB ;; perf :: data :: tpl :: n=2058 est=787 KB ;; perf :: data :: ui :: n=25 est=2 KB ;; perf :: data :: saved: settings and logs :: n=108 est=8 KB ;; perf :: data :: total est=8150 KB ;; perf :: lua heap of the whole game :: 311301 KB
+
+_Sent from wowfarsi.ir/report_

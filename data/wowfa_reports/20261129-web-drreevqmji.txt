@@ -1,0 +1,13 @@
+source: wowfarsi.ir/report
+at: 2026-11-29T07:26:06Z
+
+[Bug] 1.2.2.571-beta WoWFA 1.2.2.571-beta b71139 misses=9 errors=0 ;; tpl :: Inst
+
+**Type:** Bug
+
+### Status line
+```
+WoWFA 1.2.2.571-beta b71139 misses=9 errors=0 ;; tpl :: Instantly removes all Stun effects. :: Will to Survive :: x6 ;; spell :: Will to Survive ::  :: x6 ;; tpl :: Places a Blessing on the friendly target, increasing total stats by 10% for 1 hour.  Players may only have one Blessing on them per Paladin at any one time. :: Blessing of Kings :: x2 ;; tpl :: Places a Blessing on the friendly target, increasing total stats by 10% for 1 hrs.  Players may only have one Blessing on them per Paladin at any one time. :: Blessing of Kings :: x2 ;; tpl :: Dramatically increases stealth detection for 20 sec. :: Perception :: x1 ;; npc :: Enraged Apparition :: objective :: x1 ;; spell :: Perception ::  :: x1 ;; npc :: Tormented Soul :: objective :: x1 ;; tpl :: When activated, this ability grants you an absorb shield equal to 100% of your maximum health for 8 sec. Applies Forbearance for 50 sec. Cannot be cast while Forbearance is active. :: Templar's Bulwark :: x1 ;; trace :: t=45934 :: aura+ :: 4 Devotion Aura ;; perf :: up=46040s ;; perf :: wrap :: spellbook :: n=37 ms=17 ;; perf :: wrap :: tracker :: n=5 ms=1 ;; perf :: wrap :: auras :: n=34 ms=0 ;; perf :: wrap :: npc :: n=2 ms=0 ;; perf :: wrap :: room_boot :: n=11 ms=0 ;; perf :: event :: PLAYER_LOGIN :: n=1 ms=8 ;; perf :: event :: QUEST_LOG_UPDATE :: n=3 ms=2 ;; perf :: event :: ADDON_LOADED :: n=11 ms=1 ;; perf :: event :: CHAT_MSG_ADDON :: n=59 ms=0 ;; perf :: event :: MODIFIER_STATE_CHANGED :: n=6 ms=0 ;; perf :: mem :: 32990 KB
+```
+
+_Sent from wowfarsi.ir/report_
