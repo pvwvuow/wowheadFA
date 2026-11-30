@@ -119,7 +119,7 @@
   ],
   "chars": 1369
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383983/1.png",
@@ -129,5 +129,71 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383983/1.png",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
  "hold_count": 1,
- "hold_at": "2026-11-26T22:45:23Z"
+ "hold_at": "2026-11-26T22:45:23Z",
+ "article_fa": {
+  "title_fa": "افزایش دریافت Ascendant Venomstone از ریج و دانجن‌های Mythic+",
+  "lead_fa": "با ریست هفتگی اخیر، میزان دریافت Ascendant Venomstone از باس‌های Venomous Abyss و کلیدهای سطح بالای Mythic+ افزایش یافته است.",
+  "body_fa": [
+   "با ریست هفتگی، باس‌های Venomous Abyss و Mythic Keystones سطح 12 یا بالاتر اکنون Ascended Venomstones بیشتری دراپ می‌کنند. در Patch 12.1.5، آیتم Ascendant Venomstone از منابع گوناگون در دسترس قرار گرفت و به بازیکنان امکان داد برخی از لوت‌های اندگیم خود را با صرف 10 عدد Venomstone برای هر قطعه ارتقا دهند.",
+   "میزان دراپ Ascendant Venomstone بر اساس درجهٔ سختی محتوا تغییر کرده و از منابع مختلف بیشتر شده است:",
+   {
+    "t": "ul",
+    "xs": [
+     "حالت Heroic: هر باس اکنون ۲ عدد Ascendant Venomstones می‌دهد",
+     "حالت Mythic: هر باس اکنون ۴ عدد Ascendant Venomstones می‌دهد",
+     "کلیدهای 14 تا 17: در هر ران ۲ عدد Ascendant Venomstones می‌دهد",
+     "کلیدهای 18 یا بالاتر: در هر ران ۳ عدد Ascendant Venomstones می‌دهد"
+    ]
+   },
+   {
+    "t": "table",
+    "head": [
+     "نوع محتوا",
+     "تعداد Ascendant Venomstone"
+    ],
+    "rows": [
+     [
+      "Mythic Raid Bosses",
+      "4"
+     ],
+     [
+      "Heroic Raid Bosses",
+      "2"
+     ],
+     [
+      "Mythic Keystone Dungeon (+10)",
+      "1"
+     ],
+     [
+      "Mythic Keystone Dungeon (+14)",
+      "2"
+     ],
+     [
+      "Mythic Keystone Dungeon (+18)",
+      "3"
+     ],
+     [
+      "Delve Bountiful Coffers (Tier 11)",
+      "1"
+     ],
+     [
+      "Nightmare Prey Equipment Caches",
+      "1"
+     ]
+    ]
+   },
+   {
+    "t": "note",
+    "x": "بازیکنان هفتهٔ آینده می‌توانند در مجموع 30 عدد Venomstone از تجربهٔ Talebound به دست آورند.",
+    "kind": "tip"
+   },
+   "Blizzard اشاره کرده است که جزئیات بیشتر درباره این تغییرات در مقاله‌ای در آینده منتشر خواهد شد."
+  ],
+  "tags_fa": []
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-11-29T22:57:40Z"
+ }
 }
