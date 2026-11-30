@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T00:35:42Z",
+ "generated": "2026-11-30T00:37:41Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -546,6 +546,84 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383990/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 383983,
+   "slug": "updated-ascendant-venomstone-drops-increased-from-venomous-abyss-bosse",
+   "title_fa": "افزایش دریافت Ascendant Venomstone از ریج و دانجن‌های Mythic+",
+   "lead_fa": "با ریست هفتگی اخیر، میزان دریافت Ascendant Venomstone از باس‌های Venomous Abyss و کلیدهای سطح بالای Mythic+ افزایش یافته است.",
+   "body_fa": [
+    "با ریست هفتگی، باس‌های Venomous Abyss و Mythic Keystones سطح 12 یا بالاتر اکنون Ascended Venomstones بیشتری دراپ می‌کنند. در Patch 12.1.5، آیتم Ascendant Venomstone از منابع گوناگون در دسترس قرار گرفت و به بازیکنان امکان داد برخی از لوت‌های اندگیم خود را با صرف 10 عدد Venomstone برای هر قطعه ارتقا دهند.",
+    "میزان دراپ Ascendant Venomstone بر اساس درجهٔ سختی محتوا تغییر کرده و از منابع مختلف بیشتر شده است:",
+    {
+     "t": "ul",
+     "xs": [
+      "حالت Heroic: هر باس اکنون ۲ عدد Ascendant Venomstones می‌دهد",
+      "حالت Mythic: هر باس اکنون ۴ عدد Ascendant Venomstones می‌دهد",
+      "کلیدهای 14 تا 17: در هر ران ۲ عدد Ascendant Venomstones می‌دهد",
+      "کلیدهای 18 یا بالاتر: در هر ران ۳ عدد Ascendant Venomstones می‌دهد"
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "نوع محتوا",
+      "تعداد Ascendant Venomstone"
+     ],
+     "rows": [
+      [
+       "Mythic Raid Bosses",
+       "4"
+      ],
+      [
+       "Heroic Raid Bosses",
+       "2"
+      ],
+      [
+       "Mythic Keystone Dungeon (+10)",
+       "1"
+      ],
+      [
+       "Mythic Keystone Dungeon (+14)",
+       "2"
+      ],
+      [
+       "Mythic Keystone Dungeon (+18)",
+       "3"
+      ],
+      [
+       "Delve Bountiful Coffers (Tier 11)",
+       "1"
+      ],
+      [
+       "Nightmare Prey Equipment Caches",
+       "1"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "x": "بازیکنان هفتهٔ آینده می‌توانند در مجموع 30 عدد Venomstone از تجربهٔ Talebound به دست آورند.",
+     "kind": "tip"
+    },
+    "Blizzard اشاره کرده است که جزئیات بیشتر درباره این تغییرات در مقاله‌ای در آینده منتشر خواهد شد."
+   ],
+   "tags_fa": [],
+   "items": [],
+   "title_en": "[UPDATED] Ascendant Venomstone Drops Increased from Venomous Abyss Bosses and +14 or Higher Mythic+ Keystones",
+   "source_url": "https://www.wowhead.com/news=383983",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383983-updated-ascendant-venomstone-drops-increased-from-venomous-abyss-bosse.html",
+   "published_at": "2026-11-24T23:51:40Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383983/1.png",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383983/1.png",
      "cap": ""
     }
    ]
@@ -3481,59 +3559,6 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 383874,
-   "slug": "blizzard-on-encounter-design-in-season-3-reduced-mechanical-penalties",
-   "title_fa": "کاهش مجازات‌های مکانیکی در ریدهای Season 3 توسط Blizzard",
-   "lead_fa": "شرکت Blizzard با انتشار پستی مفصل پیرامون رید The Venomous Abyss، از تغییر فلسفهٔ طراحی انکانترها و کاهش خطاهای مرگبار فردی در Season 3 خبر داد.",
-   "body_fa": [
-    "در پی نارضایتی گستردهٔ ریدرهای Mythic در تایر کنونی، شرکت Blizzard اعلام کرد که در Season 3 از شدت مجازات‌های مکانیکی خواهد کاست و تعداد مکانیک‌هایی را که اشتباه یک بازیکن منجر به وایپ کل گروه می‌شود کاهش می‌دهد. این تصمیم پس از آن اتخاذ شد که گیلدهای سرشناسی مانند Vodka و Northern Sky از ادامهٔ فعالیت انصراف دادند و چهره‌های مطرحی همچون Marsh از گیلد Consequence، Zorthas از گیلد Honesty و Sense از Nurfed به وضعیت ریدینگ Mythic اعتراض کردند.",
-    {
-     "t": "h",
-     "x": "فلسفهٔ تغییرات و تضعیف اخیر The Venomous Abyss"
-    },
-    "تیم توسعه‌دهنده هفتهٔ گذشته نِرف‌های گسترده‌ای را روی رید The Venomous Abyss اعمال کرد تا رویدادهای آسیبی که با یک خطای فردی به مرگ بازیکن یا وایپ گروه ختم می‌شدند تعدیل شوند. هدف این تغییرات ایجاد تناسب بهتر میان خطای بازیکنان و میزان آسیب دریافتی بوده است.",
-    {
-     "t": "quote",
-     "x": "احساس می‌کنیم طراحی ما در طول زمان به بهای کاهش کیفیت تجربهٔ ریدرهای معمولیِ Mythic تغییر کرده است. با پیشروی به سمت Season 3، می‌خواهیم حتی در شروع فصل نیز عمداً از برخی از این مجازات‌های سنگین مکانیکی بکاهیم.",
-     "by": "Blizzard"
-    },
-    "در میان اصلاحات اخیر، میزان Damage توانایی Malice در درجهٔ سختی Mythic به میزان ۴۵٪ و در Normal/Heroic به میزان ۶۳٪ کاهش یافت تا عدم انجام Interrupt به عنوان یک خطای تیمی قابل جبران تلقی شود. همچنین آسیب اولیهٔ Noxious Splash تا ۳۳٪ و بخش آسیب دوره‌ای (DoT) آن تا ۸۴٪ کاهش پیدا کرد.",
-    {
-     "t": "h",
-     "x": "مجازات مکانیکی و تناسب آن با خطای بازیکن"
-    },
-    "طراحان انکانتر مجازات‌ها را برای تثبیت روند گیم‌پلی طراحی می‌کنند؛ گاهی ساده مانند گرفتن سریع اگر توسط تانک، و گاهی پیچیده مانند Heroic Ula’tek که عدم سوک کافی Stone Venom به دریافت Calcified Corpse و احتمالاً وایپ رید منجر می‌شود.",
-    "سازندگان بازی تأکید دارند که تنبیه باید متناسب با جرم باشد. برای نمونه، برخورد یک پرتابهٔ کوچک نباید بازیکنی با Gear مناسب را از ۱۰۰٪ نوار سلامت به قتل برساند، اما نادیده گرفتن کست Eternal Nightfall توسط Malacrass باید به نابودی کل رید بینجامد.",
-    {
-     "t": "note",
-     "x": "رویکرد سازندگان برای آینده این است که تعداد مرگ‌های ناشی از یک اتفاق ناگهانی (Instant Death) کاهش یابد و وایپ‌ها بیشتر به صورت شکست تدریجی و قابل یادگیری برای گروه رخ دهند.",
-     "kind": "info"
-    },
-    "تیم سازنده بازیکنان را دعوت کرده است تا با آغاز Season 3 در Public Test Realm (PTR)، درجه‌های سختی مختلف رید جدید را ارزیابی کرده و بازخوردهای خود را با توسعه‌دهندگان به اشتراک بگذارند."
-   ],
-   "tags_fa": [
-    "رید",
-    "طراحی انکانتر",
-    "Season 3",
-    "Blizzard"
-   ],
-   "items": [],
-   "title_en": "Blizzard on Encounter Design in Season 3 - Reduced Mechanical Penalties",
-   "source_url": "https://www.wowhead.com/news=383874",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383874-blizzard-on-encounter-design-in-season-3-reduced-mechanical-penalties.html",
-   "published_at": "2026-11-13T21:39:59Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383874/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383874/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
@@ -3564,13 +3589,6 @@
    "url": "https://www.wowhead.com/news=383812",
    "category": "Forever",
    "published_at": "2026-11-25T15:00:00Z"
-  },
-  {
-   "id": 383983,
-   "title_en": "[UPDATED] Ascendant Venomstone Drops Increased from Venomous Abyss Bosses and +14 or Higher Mythic+ Keystones",
-   "url": "https://www.wowhead.com/news=383983",
-   "category": "Live",
-   "published_at": "2026-11-24T23:51:40Z"
   },
   {
    "id": 383978,
@@ -3816,6 +3834,13 @@
    "url": "https://www.wowhead.com/news=383648",
    "category": "Forever",
    "published_at": "2026-10-29T16:27:09Z"
+  },
+  {
+   "id": 383630,
+   "title_en": "Planet Azeroth: Episode 1 ft. Bill Bailey",
+   "url": "https://www.wowhead.com/news=383630",
+   "category": "Forever",
+   "published_at": "2026-10-28T16:38:15Z"
   }
  ]
 }
