@@ -1,6 +1,6 @@
 {
  "day": "2026-12-04",
- "published_today": 3,
+ "published_today": 7,
  "held": {
   "384092": {
    "reason": "بازبین پاسخ معتبر نداد: Gemini request failed: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | G5 English token not in source: lightning",
@@ -11,6 +11,11 @@
    "reason": "خطای مدل در بازنویسی: Gemini request failed: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
    "at": "2026-12-04T11:03:26Z",
    "at_ts": 1796382206.875831
+  },
+  "384072": {
+   "reason": "G7 body: plain paragraphs must be >=40 chars",
+   "at": "2026-12-04T13:27:31Z",
+   "at_ts": 1796390851.893453
   }
  },
  "ingest_fails": {
@@ -53,60 +58,10 @@
   "383487": 1,
   "383519": 1
  },
- "updated_at": "2026-12-04T11:20:06Z",
+ "updated_at": "2026-12-04T13:27:31Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "384019",
-    "ts": "2026-12-02T20:39:58Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 29.7,
-    "attempts": 1
-   },
-   {
-    "id": "383263",
-    "ts": "2026-12-02T20:40:29Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 30.5,
-    "attempts": 1
-   },
-   {
-    "id": "383988",
-    "ts": "2026-12-02T20:41:01Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 32.3,
-    "attempts": 0
-   },
-   {
-    "id": "383986",
-    "ts": "2026-12-02T20:41:03Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 2.1,
-    "attempts": 0
-   },
-   {
-    "id": "383812",
-    "ts": "2026-12-02T20:41:37Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 33.2,
-    "attempts": 1
-   },
    {
     "id": "383978",
     "ts": "2026-12-02T20:42:36Z",
@@ -4056,6 +4011,56 @@
     "warns": 0,
     "sec": 504.5,
     "attempts": 1
+   },
+   {
+    "id": "384085",
+    "ts": "2026-12-04T13:03:00Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 648.9,
+    "attempts": 1
+   },
+   {
+    "id": "384084",
+    "ts": "2026-12-04T13:12:40Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 580.1,
+    "attempts": 2
+   },
+   {
+    "id": "384081",
+    "ts": "2026-12-04T13:15:54Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 193.8,
+    "attempts": 1
+   },
+   {
+    "id": "384080",
+    "ts": "2026-12-04T13:18:24Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 150.4,
+    "attempts": 1
+   },
+   {
+    "id": "384072",
+    "ts": "2026-12-04T13:27:31Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 547.2,
+    "attempts": 2
    }
   ]
  }

@@ -69,12 +69,40 @@
   ],
   "chars": 554
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384080/1.png",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384080/1.png"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384080/1.png",
+ "article_fa": {
+  "title_fa": "مانت Primeval Venomwing به عنوان پاداش برترین‌های فصل دوم Midnight مشخص شد",
+  "lead_fa": "در سرور آزمایشی پچ 12.2، مانت اختصاصی بازیکنان برتر سیاه‌چاله‌های Mythic+ برای فصل دوم اکسپنشن Midnight معرفی شد.",
+  "body_fa": [
+   "مانت در نظر گرفته شده برای بازیکنان ردهٔ ۱٪ برتر سیاه‌چاله‌های Mythic+ در Season 2 اکسپنشن Midnight با عنوان [[item:Primeval Venomwing]] مشخص شده است. این پاداش در جریان بررسی‌های سرور آزمایشی Patch 12.2 PTR شناسایی شده است.",
+   {
+    "t": "h",
+    "x": "دستاورد و شرایط دریافت پاداش"
+   },
+   "بازیکنانی که بتوانند در پایان فصل رقابت‌های Mythic+ در میان ۱٪ برتر قرار بگیرند، اچیومنت [[item:Venomous Champion: Midnight Season 2]] از نوع Feat of Strength را به همراه این مانت اختصاصی به دست خواهند آورد.",
+   "مشابه با مانت Umbral Ashes، این مرکب نیز احتمالاً تنها در دسترس ۱٪ برتر بازیکنان Mythic+ خواهد بود و پس از پایان این فصل، راه دیگری برای دریافت آن وجود نخواهد داشت.",
+   {
+    "t": "note",
+    "x": "اگر به دنبال کسب این مانت هستید، شاید زمان آن رسیده باشد که ثبت کلیدهای بالاتر را در سیاه‌چاله‌ها آغاز کنید.",
+    "kind": "tip"
+   }
+  ],
+  "tags_fa": [
+   "Midnight",
+   "مانت",
+   "سیاه‌چاله‌ها"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-04T13:18:24Z"
+ }
 }

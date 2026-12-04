@@ -59,12 +59,55 @@
   ],
   "chars": 533
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384081/1.png",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384081/1.png"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384081/1.png",
+ "article_fa": {
+  "title_fa": "دیتاماین مانت‌های Keystone Master و Keystone Legend فصل ۳ افزونه Midnight",
+  "lead_fa": "اطلاعات مربوط به مانت‌های اختصاصی ریتینگ‌های ۲,۰۰۰ و ۳,۰۰۰ برای فصل سوم حالت Mythic+ در افزونه Midnight استخراج شد.",
+  "body_fa": [
+   "داده‌های جدید نشان می‌دهند که مانت‌های مربوط به دستاوردهای Keystone Master و Keystone Legend برای Midnight Season 3 مشخص شده‌اند. بازیکنان در هر فصل Mythic+ می‌توانند با رسیدن به Rating مشخص، این مانت‌ها را دریافت کنند.",
+   {
+    "t": "h",
+    "x": "مانت‌های فصل ۳ بر اساس ریتینگ"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "ریتینگ ۲,۰۰۰ برای Keystone Master: دریافت مانت Fragment of Midnight",
+     "ریتینگ ۳,۰۰۰ برای Keystone Legend: دریافت مانت Midnight Singularity"
+    ]
+   },
+   {
+    "t": "h",
+    "x": "چرخش دانجن‌های فصل سوم"
+   },
+   "روتیشن دانجن‌های Season 3 پیش‌تر در رویداد Blizzcon رونمایی شده بود. این مجموعه دانجن‌ها شامل موارد زیر است:",
+   {
+    "t": "ul",
+    "xs": [
+     "یک دانجن کاملاً جدید",
+     "دو دانجن از افزونه Midnight",
+     "پنج دانجن قدیمی بازگشتی"
+    ]
+   },
+   "علاوه بر این جزئیات، انیمیشن‌های این مانت‌ها از جمله Mount Special آن‌ها نیز در این داده‌ها به نمایش درآمده است."
+  ],
+  "tags_fa": [
+   "دیتا ماین",
+   "Midnight",
+   "دانجن‌های میتیک پلاس",
+   "مانت"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-04T13:15:54Z"
+ }
 }

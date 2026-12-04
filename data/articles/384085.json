@@ -9,6 +9,7 @@
  "source_mode": "full",
  "qa_facts": {
   "numbers": [
+   "101003",
    "12.2"
   ],
   "entities": [
@@ -153,6 +154,7 @@
    "mount",
    "mounts",
    "mythic",
+   "name",
    "neither",
    "nor",
    "now",
@@ -172,6 +174,7 @@
    "patiently",
    "pinky",
    "player",
+   "post",
    "potential",
    "prefer",
    "prestigious",
@@ -199,6 +202,7 @@
    "resulted",
    "riders",
    "roost",
+   "rows",
    "scales",
    "season",
    "sensitive",
@@ -215,6 +219,7 @@
    "some",
    "song",
    "source",
+   "spec",
    "stand",
    "still",
    "strong",
@@ -237,6 +242,7 @@
    "to",
    "top",
    "touched",
+   "trading",
    "twilight",
    "twist",
    "unbound",
@@ -268,12 +274,96 @@
   ],
   "chars": 2895
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384085/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384085/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384085/1.jpg",
+ "article_fa": {
+  "title_fa": "استخراج مانت‌های جدید در PTR پچ 12.2: از اژدهایان تا المنتال‌های کریستالی",
+  "lead_fa": "داده‌های استخراج‌شده از سرور آزمایشی پچ 12.2 شامل مدل‌های گوناگونی از مانت‌ها نظیر اژدهایان، المنتال‌ها و کرم‌های وُید است.",
+  "body_fa": [
+   "اطلاعات به‌دست‌آمده از نسخه آزمایشی پچ 12.2 جزئیات مانت‌های جدیدی را مشخص کرده است که شامل دسته‌های متنوعی از جمله Crystalline Elementals، کرم‌ها و دریک‌ها می‌شوند.",
+   {
+    "t": "h",
+    "x": "مانت‌های PvP و اچیومنت‌ها"
+   },
+   "بخشی از این مرکب‌ها به فعالیت‌های فصلی و ثبت اچیومنت‌ها اختصاص دارند:",
+   {
+    "t": "ul",
+    "xs": [
+     "مانت Twilight Gladiator's Goredrake متعلق به دسته Player vs. Player است که از طریق اچیومنت Gladiator: Midnight Season 3 با شناسه مدل 119684 به دست می‌آید.",
+     "مانتی با منبع اچیومنت Prey: Agony Mode II که به نوعی voidwyrm مجهز به زره اختصاص دارد.",
+     "مانت Primeval Azerite Golem با شناسه مدل 149744 که از طریق اچیومنت Let Me Solo Him: Astalor's Anguish به دست می‌آید."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "دریک‌ها و المنتال‌های کریستالی"
+   },
+   "در میان فایل‌های استخراج‌شده، مانت‌هایی از جنس المنتال‌ها و دریک‌ها نیز به چشم می‌خورند:",
+   {
+    "t": "ul",
+    "xs": [
+     "مانت Radiant Woundshard با شناسه مدل 139091 که المنتالی کریستالی برای محافظت از Worldsoul توصیف شده است.",
+     "مانت Remade Crystalline Elemental با شناسه مدل 145234 که بازسازی آن قطعه به قطعه انجام گرفته است.",
+     "سازه‌ای کریستالی که با خشم Azeroth نیرو می‌گیرد و منبع دریافت آن لوت از The Mantle Vault Rare Creatures است.",
+     "مانتی که در منطقه Thraegar's Stand (Mythic) از چست Challenger's Cache به دست می‌آید و به Core Drakes در Worldcore مرتبط است."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "سایر مانت‌های استخراج‌شده"
+   },
+   "علاوه بر این موارد، مانت‌های دیگری نیز در داده‌های آزمایشی ثبت شده‌اند:",
+   {
+    "t": "ul",
+    "xs": [
+     "مانت Gold Wilderling که اطلاعات آن با شناسه مدل 101003 و منبع Trading Post ثبت شده است.",
+     "مانت‌هایی به نام‌های Pinky و Waxter با توضیحات و پازل‌های مرتبط به خود.",
+     "دریکی با نام Kyanaxx و دریک‌های دیگر در The Mantle Vault که تحت تأثیر Azerite قرار دارند.",
+     "خفاش‌هایی که در بالای سازنده‌های fractalite لانه می‌سازند و از موجودات نادر The Mantle Vault به دست می‌آیند.",
+     "یک حلزون و یک سازه باستانی با هزینه ۱۰ (Cost: 10)."
+    ]
+   },
+   "این موارد بخشی از مانت‌های استخراج‌شده در سرور آزمایشی پچ 12.2 هستند که به مرور در بازی در دسترس قرار خواهند گرفت."
+  ],
+  "tags_fa": [
+   "PTR",
+   "پچ 12.2",
+   "مانت",
+   "دیتاماین"
+  ]
+ },
+ "items": [
+  {
+   "item": {
+    "name": "Here are the remaining mounts from the Patch 12.2 PTR!",
+    "rows": [
+     [
+      "Description",
+      "The regal wilderlings twist through the sky, free as the unbound magic that sustains their flight."
+     ],
+     [
+      "منبع",
+      "Trading Post"
+     ],
+     [
+      "Model id",
+      "۱۰۱۰۰۳"
+     ]
+    ],
+    "spec": [],
+    "quality": ""
+   }
+  }
+ ],
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-04T13:03:00Z"
+ }
 }
