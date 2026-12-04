@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T18:10:54Z",
+ "generated": "2026-12-04T19:49:27Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -467,6 +467,141 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384080/1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384054,
+   "slug": "season-3-mythic-dungeon-testing-starts-tomorrow",
+   "title_fa": "آغاز تست سیاه‌چاله‌های Mythic+ برای Midnight Season 3",
+   "lead_fa": "تست دانجن‌های Season 3 روی سرورهای آزمایشی از پنج‌شنبه ۳ دسامبر کلید می‌خورد و شامل تغییراتی در دانجن‌های بازگشتی است.",
+   "body_fa": [
+    "شرکت Blizzard اعلام کرده است که دور نخست تست سیاه‌چاله‌های Midnight Season 3 از روز پنج‌شنبه ۳ دسامبر آغاز می‌شود. در این فاز اولیه، سه دانجن بازگشتی در دسترس بازیکنان قرار می‌گیرند تا تنظیمات و تغییرات اعمال‌شده روی آن‌ها مورد سنجش قرار گیرد.",
+    {
+     "t": "h",
+     "x": "دانجن‌های حاضر در دور نخست تست"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "Magisters’ Terrace",
+      "Sanguine Depths",
+      "Uldaman: Legacy of Tyr"
+     ]
+    },
+    "طی این دوره، بازیکنان می‌توانند با مراجعه به Keystone Vendor در شهرهای Stormwind، Orgrimmar یا Silvermoon اقدام به دریافت و شخصی‌سازی کلیدهای Mythic Keystone کنند. همچنین NPC مخصوص Dungeon Teleports در نزدیکی فروشنده قرار دارد تا جابه‌جایی به سیاه‌چاله‌ها را تسهیل کند؛ این NPC در ابتدای هر دانجن روی درجه سختی Mythic نیز حضور دارد تا در صورت لزوم بازیکنان را به پایتخت بازگرداند.",
+    {
+     "t": "note",
+     "x": "آیتم‌های تجهیزشده روی کاراکتر در صورتی که حداقل item level ۲۲۶ داشته باشند، به‌شکل خودکار روی سطح مناسب برای تست دانجن‌ها اسکیل خواهند شد.",
+     "kind": "info"
+    },
+    {
+     "t": "h",
+     "x": "تغییرات و تنظیمات دانجن‌ها"
+    },
+    "توسعه‌دهندگان خلاصه‌ای از تنظیمات اعمال‌شده روی سیاه‌چاله‌های این دور را به اشتراک گذاشته‌اند:",
+    {
+     "t": "h",
+     "x": "تغییرات Magisters’ Terrace"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "تغییر ایونت کتابخانه برای تشویق به حرکت بیشتر در محیط و قرار گرفتن کتاب‌های اضافی برای پیدا کردن در طول مسیر",
+      "ساده‌تر شدن توانایی Void Bomb مربوط به Devouring Tyrants",
+      "بهبود جلوه‌های بصری پیش از کست (precast) برای Polymorph در Arcane Magister و Terror Wave در Void Terror جهت تشخیص بهتر",
+      "به‌روزرسانی مکانیک‌های نبرد باس Degentrius"
+     ]
+    },
+    {
+     "t": "h",
+     "x": "تغییرات Sanguine Depths"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "ساده‌سازی چینش و مجموعه توانایی‌های موجودات غیر باس و کاهش تراکم casterها در برخی بخش‌ها",
+      "تنظیم مجدد نحوه ظاهر شدن (spawning) موجودات به همراه بازنگری در Anima Cages و محل قرارگیری آن‌ها",
+      "تغییر روی تمامی باس‌ها برای وضوح مکانیکی با تمرکز روی توانایی‌های Living Essence در Kryxis the Voracious، توانایی Castigate در Executor Tarvold، توانایی Rite of Supremacy در Grand Proctor Beryllia و توانایی Piercing Blur در General Kaal"
+     ]
+    },
+    {
+     "t": "h",
+     "x": "تغییرات Uldaman: Legacy of Tyr"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "کاهش مدت‌زمان کلی دانجن با غیرفعال کردن رویارویی با Lost Dwarves در درجه‌های سختی Heroic، Mythic و Mythic+",
+      "به‌روزرسانی اسپاون و توانایی‌های موجودات در سراسر دانجن",
+      "تنظیم گیم‌پلی پیرامون Resonating Orbs در باس Sentinel Talondras",
+      "فعال شدن توانایی Purging Flames در باس Emberon بر اساس آستانه‌های مشخصی از میزان سلامت (health thresholds)"
+     ]
+    },
+    "تیم توسعه اعلام کرده است که بازخورد بازیکنان را از این تست‌ها به دقت زیر نظر خواهد داشت و به‌روزرسانی‌های بیشتری را در طول تست‌های PTR منتشر می‌کند."
+   ],
+   "tags_fa": [
+    "تست دانجن",
+    "Mythic+",
+    "PTR",
+    "Midnight"
+   ],
+   "items": [],
+   "title_en": "Season 3 Mythic+ Dungeon Testing Starts Tomorrow",
+   "source_url": "https://www.wowhead.com/news=384054",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384054-season-3-mythic-dungeon-testing-starts-tomorrow.html",
+   "published_at": "2026-12-02T22:26:22Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384054/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384054/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384053,
+   "slug": "lunar-new-year-2027-mount-and-pets-datamined",
+   "title_fa": "داده‌کاوی مانت و پت‌های رویداد Lunar New Year سال ۲۰۲۷",
+   "lead_fa": "مدل‌های مانت و پت مربوط به رویداد Lunar New Year سال ۲۰۲۷ به همراه یک سلاح جدید در سرورهای لایو داده‌کاوی شدند.",
+   "body_fa": [
+    "رویداد Lunar New Year در سال 2027 مصادف با ۶ فوریه و سال بز خواهد بود. بر اساس پیش‌نمایشی که پیش‌تر در بستهٔ 12 Month Subscription ارائه شده بود، بازیکنانی که اشتراک فعال ۱۲ ماهه یا ۶ ماهه (6 Month Subscription) داشته باشند، یک مانت و پت جایزه دریافت خواهند کرد.",
+    {
+     "t": "h",
+     "x": "مدل‌های استخراج‌شده و انیمیشن احضار"
+    },
+    "در سرورهای لایو، مدل‌های رمزگشایی‌شده برای این مانت و پت‌ها مشخص شده‌اند که شامل مانت مربوط به Midnight و پت‌های Midnight و Classic است.",
+    {
+     "t": "ul",
+     "xs": [
+      "مانت بز: Qi Yang, the Gallant Guide",
+      "پت: Kabonk"
+     ]
+    },
+    "انیمیشن احضار این مانت بز نیز داده‌کاوی شده و حاوی یک غافلگیری جالب است؛ هم‌زمان با رونمایی از این موارد، یک سلاح با نام [[item:Lavaborn Great Blade]] نیز رمزگشایی شده که در انیمیشن احضار همین مانت دیده می‌شود."
+   ],
+   "tags_fa": [
+    "داده‌کاوی",
+    "مانت",
+    "پت",
+    "Lunar New Year"
+   ],
+   "items": [],
+   "title_en": "Lunar New Year 2027 Mount and Pets Datamined",
+   "source_url": "https://www.wowhead.com/news=384053",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384053-lunar-new-year-2027-mount-and-pets-datamined.html",
+   "published_at": "2026-12-02T21:51:29Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384053/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384053/1.jpg",
      "cap": ""
     }
    ]
@@ -3389,98 +3524,6 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 383898,
-   "slug": "100-gold-per-hour-farm-nerfed-in-wow-forever",
-   "title_fa": "تضعیف فارم بیش از ۱۰۰ گلد در ساعت در دانجن Blackmaw Hold",
-   "lead_fa": "روش فارم محبوب دانجن Blackmaw Hold که ساعتی بیش از ۱۰۰ گلد برای بازیکنان به همراه داشت، با هاتفیکس جدید بازی متوقف شد.",
-   "body_fa": [
-    "فارم بیش از ۱۰۰ گلد در ساعت در Blackmaw Hold پس از آن‌که برخی بازیکنان صدها و حتی هزاران گلد از آن به دست آوردند، نرف شد. با بالا رفتن لول بازیکنان، راه‌های کسب سریع گلد برای خرید مانت گران‌قیمت Epic، ارتقای Professions و باز کردن Best-in Slot Gear اهمیت پیدا کرده است. بازیکنان اخیراً کوئست هفتگی جدیدی را در Booty Bay پیدا کرده بودند که تا ۱۰۰ Gold پاداش می‌دهد، اما در طول هفتهٔ گذشته روش فارم متریال خام نیز بسیار مورد توجه قرار گرفته بود.",
-    {
-     "t": "h",
-     "x": "جزئیات ران‌های Blackmaw Hold"
-    },
-    "در Blackmaw Hold اتاقی وجود دارد که حدود ۳۰ عدد Blackmaw Devotee در آن قرار گرفته است. این موجودات غیر الیت هستند و فقط اتو اتک می‌زنند، اما غنائم زیادی دراپ می‌کردند. این مکان در بخش‌های جلوتر دانجن واقع شده است، ولی گروه‌ها با سوار شدن بر مانت در محوطهٔ اول و استفاده از سقوط از ارتفاع زیاد برای ریست کردن اگر‌و، ران‌ها را به شکلی کارآمد انجام می‌دادند. کلاس Mage حتی می‌توانست به‌صورت سولو با ایستادن در نقاطی که ماب‌ها مسیر حرکتی به آن نداشتند، آن‌ها را ریست کند. سپس تمام ماب‌ها کشته، لوت شده و پس از ریست دانجن، روند تکرار می‌شد.",
-    {
-     "t": "ul",
-     "xs": [
-      "دراپ حدود ۲۵ تا ۵۰ سیلور پول نقد به ازای هر ماب",
-      "دراپ آیتم‌های فروش به وندور و آیتم‌های سبز",
-      "آیتم [[item:Mote of Unstable Magic]] با ارزش تقریبی ۱۳ سیلور در Auction House به خاطر کوئست Unstable Magic",
-      "آیتم [[item:Blackmaw Pouch]] با ارزش تقریبی ۱ گلد به خاطر کوئست Blackmaw Pouches"
-     ]
-    },
-    "فهرست دراپ‌ها از طریق Wowhead Looter ثبت شده بود، اگرچه با توجه به اینکه بسیاری از بازیکنان هنوز به لول ۵۵ برای ورود به دانجن نرسیده‌اند، احتمالاً ناقص بوده است.",
-    {
-     "t": "note",
-     "x": "طبق هاتفیکس اخیر، این ماب‌ها دیگر هیچ لوتی دراپ نمی‌کنند.",
-     "kind": "warn"
-    },
-    "بعضی از بازیکنان مدعی شده‌اند که با این روش هزاران گلد به دست آورده‌اند و با این تغییرات ممکن است قیمت [[item:Mote of Unstable Magic]] و [[item:Blackmaw Pouch]] در بازار تغییر کند.",
-    "شرکت Blizzard اخیراً در مصاحبه‌ای با But Why Tho? دربارهٔ اقتصاد درون بازی اعلام کرده بود که بیش از هر زمان دیگری به آن توجه دارند و در صورت امکان بازی جوانمردانه را اعمال می‌کنند؛ آن‌ها همچنین تأکید کرده بودند که حتی در روزهای آخر هفته نیز برای رفع فارم‌های ناعادلانه گلد اقدام خواهند کرد."
-   ],
-   "tags_fa": [],
-   "items": [],
-   "title_en": "100+ Gold Per Hour Farm Nerfed in WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=383898",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383898-100-gold-per-hour-farm-nerfed-in-wow-forever.html",
-   "published_at": "2026-11-16T21:04:18Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383898/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383898/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 383895,
-   "slug": "wow-token-price-hits-640k-gold-spike-on-eu-servers",
-   "title_fa": "جهش قیمت WoW Token در سرورهای اروپایی به اوج ۶۴۰ هزار گلد",
-   "lead_fa": "قیمت WoW Token طی روزهای اخیر در هر دو ریجن اروپا و آمریکای شمالی افزایش یافته و در سرورهای EU به رکورد ۶۴۰ هزار گلد رسیده است.",
-   "body_fa": [
-    "در طول چند روز گذشته و به‌ویژه در ساعات اخیر، ارزش [[item:WoW Token]] در هر دو ریجن NA و EU جهش قیمتی چشمگیری را تجربه کرده است. قیمت این توکن در سرورهای اروپایی به اوج بیش از ۶۴۰ هزار گلد رسید که بر اساس اطلاعات وب‌سایت پایش قیمت WoW Token App، جهشی معادل ۱۰۰ هزار گلد نسبت به روز قبل را نشان می‌دهد.",
-    {
-     "t": "h",
-     "x": "دلایل احتمالی افزایش ناگهانی قیمت"
-    },
-    "روند صعودی ارزش توکن هم‌زمان با لانچ WoW: Forever آغاز شده بود، اما در بازهٔ زمانی ۲۴ ساعت گذشته رشد شدیدی ثبت کرد. برخی بازیکنان احتمال می‌دادند که رکود محتوای فعلی در Retail هم‌زمان با آغاز Forever عامل این گرانی باشد؛ هرچند این موضوع ممکن است تا حدی برای روزهای گذشته صدق کند، اما دلیل اصلی جهش امروز احتمالاً اختلال در امکان خرید خود توکن‌ها بوده است.",
-    {
-     "t": "h",
-     "x": "وضعیت سرورهای آمریکای شمالی و توصیه‌ها"
-    },
-    "در سرورهای ریجن NA نیز وضعیت مشابهی دیده شد، هرچند از نظر مقدار عددی گلد به پای سرورهای اروپایی نرسید. بهای هر توکن در ریجن آمریکای شمالی در حال حاضر به حدود ۳۷۵ هزار گلد رسیده است.",
-    {
-     "t": "note",
-     "x": "بازیکنانی که قصد دارند با گلد درون بازی Game Time تهیه کنند، شاید بهتر باشد دست نگه دارند، زیرا با رفع مشکلات فروشگاه قیمت‌ها در حال کاهش است. با این حال، بالا بودن قیمت ممکن است فرصت مناسبی برای کسانی باشد که جهت خرید مواردی مانند مانت جدید ۵ میلیون گلدی، به دنبال دریافت گلد از طریق فروش توکن هستند.",
-     "kind": "tip"
-    }
-   ],
-   "tags_fa": [
-    "WoW Token",
-    "اقتصاد بازی",
-    "Retail",
-    "گلد"
-   ],
-   "items": [],
-   "title_en": "WoW Token Price Hits 640k Gold Spike on EU Servers",
-   "source_url": "https://www.wowhead.com/news=383895",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383895-wow-token-price-hits-640k-gold-spike-on-eu-servers.html",
-   "published_at": "2026-11-16T15:56:34Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383895/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383895/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
@@ -3625,20 +3668,6 @@
    "published_at": "2026-12-03T01:34:07Z"
   },
   {
-   "id": 384054,
-   "title_en": "Season 3 Mythic+ Dungeon Testing Starts Tomorrow",
-   "url": "https://www.wowhead.com/news=384054",
-   "category": "PTR",
-   "published_at": "2026-12-02T22:26:22Z"
-  },
-  {
-   "id": 384053,
-   "title_en": "Lunar New Year 2027 Mount and Pets Datamined",
-   "url": "https://www.wowhead.com/news=384053",
-   "category": "Live",
-   "published_at": "2026-12-02T21:51:29Z"
-  },
-  {
    "id": 384052,
    "title_en": "Blizzard Acknowledges UI Issues with Patch 12.1.7 - Working on a Fix",
    "url": "https://www.wowhead.com/news=384052",
@@ -3763,6 +3792,20 @@
    "url": "https://www.wowhead.com/news=384036",
    "category": "Forever",
    "published_at": "2026-12-01T18:20:52Z"
+  },
+  {
+   "id": 384033,
+   "title_en": "Midnight Season 3 Tier Set Appearances Revealed in Blizzard Video",
+   "url": "https://www.wowhead.com/news=384033",
+   "category": "Live",
+   "published_at": "2026-12-01T18:01:40Z"
+  },
+  {
+   "id": 384032,
+   "title_en": "Patch 12.2 \"Eclipse\" Overview - Worldcore Raid, Legendary Weapon and Mythic+ Dungeons",
+   "url": "https://www.wowhead.com/news=384032",
+   "category": "Live",
+   "published_at": "2026-12-01T17:10:28Z"
   }
  ]
 }

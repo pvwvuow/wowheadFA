@@ -241,12 +241,92 @@
   ],
   "chars": 2760
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384054/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384054/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384054/1.jpg",
+ "article_fa": {
+  "title_fa": "آغاز تست سیاه‌چاله‌های Mythic+ برای Midnight Season 3",
+  "lead_fa": "تست دانجن‌های Season 3 روی سرورهای آزمایشی از پنج‌شنبه ۳ دسامبر کلید می‌خورد و شامل تغییراتی در دانجن‌های بازگشتی است.",
+  "body_fa": [
+   "شرکت Blizzard اعلام کرده است که دور نخست تست سیاه‌چاله‌های Midnight Season 3 از روز پنج‌شنبه ۳ دسامبر آغاز می‌شود. در این فاز اولیه، سه دانجن بازگشتی در دسترس بازیکنان قرار می‌گیرند تا تنظیمات و تغییرات اعمال‌شده روی آن‌ها مورد سنجش قرار گیرد.",
+   {
+    "t": "h",
+    "x": "دانجن‌های حاضر در دور نخست تست"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "Magisters’ Terrace",
+     "Sanguine Depths",
+     "Uldaman: Legacy of Tyr"
+    ]
+   },
+   "طی این دوره، بازیکنان می‌توانند با مراجعه به Keystone Vendor در شهرهای Stormwind، Orgrimmar یا Silvermoon اقدام به دریافت و شخصی‌سازی کلیدهای Mythic Keystone کنند. همچنین NPC مخصوص Dungeon Teleports در نزدیکی فروشنده قرار دارد تا جابه‌جایی به سیاه‌چاله‌ها را تسهیل کند؛ این NPC در ابتدای هر دانجن روی درجه سختی Mythic نیز حضور دارد تا در صورت لزوم بازیکنان را به پایتخت بازگرداند.",
+   {
+    "t": "note",
+    "x": "آیتم‌های تجهیزشده روی کاراکتر در صورتی که حداقل item level ۲۲۶ داشته باشند، به‌شکل خودکار روی سطح مناسب برای تست دانجن‌ها اسکیل خواهند شد.",
+    "kind": "info"
+   },
+   {
+    "t": "h",
+    "x": "تغییرات و تنظیمات دانجن‌ها"
+   },
+   "توسعه‌دهندگان خلاصه‌ای از تنظیمات اعمال‌شده روی سیاه‌چاله‌های این دور را به اشتراک گذاشته‌اند:",
+   {
+    "t": "h",
+    "x": "تغییرات Magisters’ Terrace"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "تغییر ایونت کتابخانه برای تشویق به حرکت بیشتر در محیط و قرار گرفتن کتاب‌های اضافی برای پیدا کردن در طول مسیر",
+     "ساده‌تر شدن توانایی Void Bomb مربوط به Devouring Tyrants",
+     "بهبود جلوه‌های بصری پیش از کست (precast) برای Polymorph در Arcane Magister و Terror Wave در Void Terror جهت تشخیص بهتر",
+     "به‌روزرسانی مکانیک‌های نبرد باس Degentrius"
+    ]
+   },
+   {
+    "t": "h",
+    "x": "تغییرات Sanguine Depths"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "ساده‌سازی چینش و مجموعه توانایی‌های موجودات غیر باس و کاهش تراکم casterها در برخی بخش‌ها",
+     "تنظیم مجدد نحوه ظاهر شدن (spawning) موجودات به همراه بازنگری در Anima Cages و محل قرارگیری آن‌ها",
+     "تغییر روی تمامی باس‌ها برای وضوح مکانیکی با تمرکز روی توانایی‌های Living Essence در Kryxis the Voracious، توانایی Castigate در Executor Tarvold، توانایی Rite of Supremacy در Grand Proctor Beryllia و توانایی Piercing Blur در General Kaal"
+    ]
+   },
+   {
+    "t": "h",
+    "x": "تغییرات Uldaman: Legacy of Tyr"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "کاهش مدت‌زمان کلی دانجن با غیرفعال کردن رویارویی با Lost Dwarves در درجه‌های سختی Heroic، Mythic و Mythic+",
+     "به‌روزرسانی اسپاون و توانایی‌های موجودات در سراسر دانجن",
+     "تنظیم گیم‌پلی پیرامون Resonating Orbs در باس Sentinel Talondras",
+     "فعال شدن توانایی Purging Flames در باس Emberon بر اساس آستانه‌های مشخصی از میزان سلامت (health thresholds)"
+    ]
+   },
+   "تیم توسعه اعلام کرده است که بازخورد بازیکنان را از این تست‌ها به دقت زیر نظر خواهد داشت و به‌روزرسانی‌های بیشتری را در طول تست‌های PTR منتشر می‌کند."
+  ],
+  "tags_fa": [
+   "تست دانجن",
+   "Mythic+",
+   "PTR",
+   "Midnight"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-04T19:41:46Z"
+ }
 }
