@@ -1,7 +1,13 @@
 {
- "day": "2026-12-03",
- "published_today": 0,
- "held": {},
+ "day": "2026-12-04",
+ "published_today": 4,
+ "held": {
+  "384092": {
+   "reason": "G5 English token not in source: lightning",
+   "at": "2026-12-04T11:57:48Z",
+   "at_ts": 1796385468.413222
+  }
+ },
  "ingest_fails": {
   "384045": 1,
   "384044": 1,
@@ -42,60 +48,10 @@
   "383487": 1,
   "383519": 1
  },
- "updated_at": "2026-12-03T18:43:44Z",
+ "updated_at": "2026-12-04T12:27:05Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "384011",
-    "ts": "2026-12-02T20:37:41Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 40.9,
-    "attempts": 1
-   },
-   {
-    "id": "384026",
-    "ts": "2026-12-02T20:38:09Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 28.1,
-    "attempts": 1
-   },
-   {
-    "id": "384014",
-    "ts": "2026-12-02T20:38:33Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 23.6,
-    "attempts": 1
-   },
-   {
-    "id": "384023",
-    "ts": "2026-12-02T20:38:42Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 9.7,
-    "attempts": 1
-   },
-   {
-    "id": "384020",
-    "ts": "2026-12-02T20:39:29Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 46.5,
-    "attempts": 1
-   },
    {
     "id": "384019",
     "ts": "2026-12-02T20:39:58Z",
@@ -4045,6 +4001,56 @@
     "warns": 0,
     "sec": 48.6,
     "attempts": 1
+   },
+   {
+    "id": "384094",
+    "ts": "2026-12-04T11:46:16Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 212.9,
+    "attempts": 1
+   },
+   {
+    "id": "384092",
+    "ts": "2026-12-04T11:57:48Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 692.2,
+    "attempts": 2
+   },
+   {
+    "id": "384093",
+    "ts": "2026-12-04T12:15:43Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 1074.8,
+    "attempts": 2
+   },
+   {
+    "id": "384091",
+    "ts": "2026-12-04T12:18:31Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 168.7,
+    "attempts": 1
+   },
+   {
+    "id": "384088",
+    "ts": "2026-12-04T12:27:05Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 513.5,
+    "attempts": 2
    }
   ]
  }

@@ -177,12 +177,60 @@
   ],
   "chars": 1673
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384091/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384091/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384091/1.jpg",
+ "article_fa": {
+  "title_fa": "هاتفیکس‌های ۳ دسامبر WoW: Forever؛ رفع باگ‌های کلاس‌ها و دانجن Stratholme",
+  "lead_fa": "بلیزارد مجموعه‌ای از هاتفیکس‌های جدید را برای سرورهای WoW: Forever منتشر کرد که شامل اصلاح تلنت Eye for an Eye و حل مشکل درهای Stratholme می‌شود.",
+  "body_fa": [
+   "به‌روزرسانی‌های جدیدی در قالب هاتفیکس برای سرورهای WoW: Forever اعمال شده است که تمرکز اصلی آن‌ها روی برطرف کردن باگ‌های مربوط به تلنت‌های کلاس‌ها، دانجن‌ها و مأموریت‌ها است.",
+   {
+    "t": "h",
+    "x": "تغییرات و رفع اشکالات کلاس‌ها"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "برطرف شدن مشکلی که باعث می‌شد باف‌های Dire Maul Tribute پس از مرگ نیز باقی بمانند.",
+     "Paladin (Retribution): رفع اشکالی که سبب می‌شد تلنت Eye for an Eye به‌جای هدفی که ضربه زده، به تارگت فعلی پالادین آسیب وارد کند.",
+     "Paladin (Retribution): اصلاح باگی که در آن اعمال Heal over Time با ضربه بحرانی (Critical) روی پالادین، باعث فعال شدن Damage تلنت Eye for an Eye می‌شد.",
+     "Paladin (Retribution): رفع مشکلی که با داشتن هم‌زمان تلنت Benediction، تلنت Sanctified Judgements مقدار Mana بیشتری از حد تعیین‌شده برمی‌گرداند.",
+     "Rogue (Assassination): رفع ایرادی که در آن تلنت Relentless Strikes همواره معادل حالت ۵/۵ محاسبه می‌شد.",
+     "Rogue (Subtlety): اصلاح باگی که مانع از ریست شدن کول‌داون توانایی Shank توسط Preparation می‌شد.",
+     "Warlock (Demonology): رفع مشکلی که به دلیل Demonic Aegis، باف‌های Demon Skin و Demon Armor هنگام ورود یا خروج به دانجن‌ها غیرفعال می‌شدند."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "دانجن‌ها، مأموریت‌ها و دنیای بازی"
+   },
+   "در بخش دانجن Stratholme، با کشته شدن یا ریست شدن Baron Rivendare، درگاه خروجی (Portcullis بیرونی) باز می‌شود تا روند خروج تسهیل گردد.",
+   {
+    "t": "ul",
+    "xs": [
+     "Stormwind: یک Stormwind Crier اکنون به بازیکنان اعلام می‌کند که قهرمانان Alliance موفق به کشتن Rend Blackhand شده‌اند، در حالی که Major Mattingly آماده تحویل خبر شکست اژدهای سیاه خاصی می‌شود.",
+     "آیتم‌ها: رفع مشکلی که باعث می‌شد Discombobulator Ray اهداف سوار بر مانت را پیاده نکند.",
+     "رویداد Stranglethorn Fishing Extravaganza: دسته‌های ماهی Tastyfish تا پایان زمان کل ایونت، حتی پس از مشخص شدن برندگان، همچنان ظاهر می‌شوند.",
+     "کوئست‌ها: آیتم آغازگر کوئست A Crumpled-Up Note دیگر در Blackrock Depths به‌اشتباه برای بازیکنان Horde دراپ نخواهد شد."
+    ]
+   }
+  ],
+  "tags_fa": [
+   "هاتفیکس",
+   "WoW Forever",
+   "کلاس‌ها",
+   "پالادین"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-04T12:18:31Z"
+ }
 }
