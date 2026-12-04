@@ -1,8 +1,155 @@
 {
- "generated": "2026-12-04T02:14:52Z",
+ "generated": "2026-12-04T11:21:40Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
+  {
+   "id": 384094,
+   "slug": "new-cantrip-gear-datamined-for-patch-12-2",
+   "title_fa": "استخراج داده‌های تجهیزات جدید Cantrip در پچ 12.2",
+   "lead_fa": "با آغاز سرور آزمایشی پچ 12.2، اطلاعات جدیدی درباره سلاح‌ها و زره‌های قدرتمند دارای افکت Cantrip استخراج شده است.",
+   "body_fa": [
+    "با راه‌اندازی سرور PTR پچ 12.2، تجهیزات جدید و قدرتمند Cantrip شامل سلاح‌ها و زره‌هایی که احتمالاً بازیکنان به دنبال آن‌ها خواهند رفت در داده‌های بازی شناسایی شده‌اند. تقریباً تمام این آیتم‌ها از The Worldcore، یعنی رید پایانی افزونه Midnight، به دست می‌آیند و در این میان مقداری از تجهیزات بخش Mythic+ نیز به چشم می‌خورد.",
+    {
+     "t": "h",
+     "x": "دو آیتم شاخص در میان تجهیزات جدید"
+    },
+    "در بین موارد کشف‌شده، دو آیتم به‌طور خاص جلب توجه می‌کنند: [[item:Signet of Anguish]] و [[item:Echoes of Midnight]]. حلقه Signet تقریباً به‌طور قطع با Astalor و سیستم Prey مرتبط است. از سوی دیگر، آیتم Off-Hand که از Xal'atath دراپ می‌شود، نیمی از یک ست تجهیزات (Item Set) به حساب می‌آید.",
+    "در حال حاضر نیمه دیگر این ست نامشخص است و آیتم ذکرشده در توضیحات آن هنوز از داده‌ها استخراج نشده است. از آنجا که آیتم‌های Off-Hand معمولاً با سلاح‌های Main-Hand جفت می‌شوند و اطلاعات زیادی در دست نیست، این احتمال گمانه‌زنی می‌شود که شاید سلاح Legendary caster dagger مکمل این جفت باشد.",
+    {
+     "t": "note",
+     "x": "این تغییرات فقط مربوط به اولین بیلد سرور آزمایشی پچ 12.2 است و به احتمال بسیار زیاد تا پیش از عرضه رسمی، تجهیزات Cantrip بیشتر یا تغییراتی در این موارد ارائه خواهد شد.",
+     "kind": "info"
+    }
+   ],
+   "tags_fa": [
+    "پچ 12.2",
+    "سرور PTR",
+    "Midnight",
+    "استخراج داده"
+   ],
+   "items": [],
+   "title_en": "New Cantrip Gear Datamined for Patch 12.2",
+   "source_url": "https://www.wowhead.com/news=384094",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384094-new-cantrip-gear-datamined-for-patch-12-2.html",
+   "published_at": "2026-12-04T01:32:41Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384094/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384094/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384091,
+   "slug": "eye-for-an-eye-talent-fix-wow-forever-hotfixes-for-december-3rd",
+   "title_fa": "هاتفیکس‌های ۳ دسامبر WoW: Forever و رفع باگ‌های کلاس‌ها و دانجن‌ها",
+   "lead_fa": "بلیزارد مجموعه‌ای از هاتفیکس‌های جدید را برای WoW: Forever منتشر کرد که شامل اصلاح تلنت Eye for an Eye و حل مشکل باز نشدن دروازه Stratholme می‌شود.",
+   "body_fa": [
+    "بلیزارد در تاریخ ۳ دسامبر هاتفیکس‌های جدیدی را برای WoW: Forever اعمال کرد که بخش‌های مختلفی از بازی از جمله کلاس‌ها، دانجن‌ها و مأموریت‌ها را هدف قرار می‌دهد. یکی از تغییرات عمومی کلاس‌ها، رفع مشکلی است که باعث می‌شد باف‌های Dire Maul Tribute پس از مرگ بازیکن همچنان باقی بمانند.",
+    {
+     "t": "h",
+     "x": "تغییرات و رفع باگ‌های کلاس‌ها"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "Paladin (Retribution): مشکلی که باعث می‌شد تلنت Eye for an Eye به‌جای ضربه‌زننده اصلی، به هدف فعلی پالادین آسیب بزند برطرف شد.",
+      "Paladin (Retribution): رفع باگی که سبب می‌شد با دریافت یک هیل کریتیکال از نوع Heal over Time، تلنت Eye for an Eye فعال شده و آسیب وارد کند.",
+      "Paladin: رفع مشکلی که در صورت داشتن تلنت Benediction، تلنت Sanctified Judgements مقدار مانای بیشتری از حد در نظر گرفته شده بازمی‌گرداند.",
+      "Rogue (Assassination): مشکلی که سبب می‌شد تلنت Relentless Strikes همواره معادل وضعیت ۵/۵ در نظر گرفته شود اصلاح شد.",
+      "Rogue (Subtlety): رفع مشکلی که مانع از ریست شدن کول‌داون توانایی Shank توسط Preparation می‌شد.",
+      "Warlock (Demonology): رفع مشکلی که در آن Demonic Aegis باعث می‌شد هنگام ورود و خروج به دانجن‌ها و اینستنس‌ها، باف‌های Demon Skin و Demon Armor لغو شوند."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "دانجن‌ها، محیط جهان و سایر تغییرات"
+    },
+    "در دانجن Stratholme، اکنون با کشته شدن یا ریست شدن Baron Rivendare، دروازه بیرونی (outer portcullis) باز می‌شود.",
+    {
+     "t": "ul",
+     "xs": [
+      "در شهر Stormwind، یک جارچی (Stormwind Crier) به بازیکنان اعلام می‌کند که قهرمانان بزرگ الاینس موفق به کشتن Rend Blackhand شده‌اند، در حالی که Major Mattingly آماده ارائه اخبار درباره سرنگونی یک اژدهای سیاه خاص می‌شود.",
+      "مشکلی که باعث می‌شد آیتم [[item:Discombobulator Ray]] هدف‌ها را از روی مانت پیاده نکند برطرف شد.",
+      "در رویداد Stranglethorn Fishing Extravaganza، دسته‌های ماهی Tastyfish حتی پس از مشخص شدن تمامی برندگان، تا پایان زمان کل رویداد به اسپاون شدن ادامه می‌دهند.",
+      "آیتم مأموریت A Crumpled-Up Note دیگر در دانجن Blackrock Depths به‌اشتباه برای بازیکنان فرکشن Horde دراپ نخواهد شد."
+     ]
+    }
+   ],
+   "tags_fa": [
+    "هاتفیکس",
+    "WoW Forever",
+    "پالادین",
+    "کلاس‌ها"
+   ],
+   "items": [],
+   "title_en": "Eye for an Eye Talent Fix - WoW: Forever Hotfixes for December 3rd",
+   "source_url": "https://www.wowhead.com/news=384091",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384091-eye-for-an-eye-talent-fix-wow-forever-hotfixes-for-december-3rd.html",
+   "published_at": "2026-12-04T00:10:01Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384091/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384091/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384088,
+   "slug": "dire-maul-tribute-buffs-no-longer-persist-through-death",
+   "title_fa": "باف‌های Dire Maul Tribute دیگر پس از مرگ باقی نمی‌مانند",
+   "lead_fa": "طبق آخرین هاتفیکس‌ها، باف‌های به‌دست‌آمده از دور کامل Dire Maul Tribute پس از مرگ شخصیت بازیکن حذف می‌شوند.",
+   "body_fa": [
+    "در تازه‌ترین تغییرات اعمال‌شده، باف‌های بخش Dire Maul Tribute دیگر بعد از مرگ کاراکتر پابرجا نخواهند ماند.",
+    {
+     "t": "h",
+     "x": "جزئیات ران Dire Maul Tribute و باف‌ها"
+    },
+    "در دانجن Dire Maul: North، به پایان رساندن مسیر Dire Maul Tribute و زنده نگه‌داشتن باس‌های اولیه، لوت ویژه‌ای را در اختیار بازیکنان قرار می‌دهد. این ران گزینه بسیار مناسبی برای کسب Gold به شمار می‌رود و به ازای هر Guard که زنده باقی بماند، بازیکنان یکی از سه باف زیر را دریافت می‌کنند:",
+    {
+     "t": "ul",
+     "xs": [
+      "Slip'kik's Savvy",
+      "Fengus' Ferocity",
+      "Mol'dar's Moxie"
+     ]
+    },
+    "مدت زمان ماندگاری این باف‌ها ۲ ساعت است و در گذشته با مرگ بازیکن از بین نمی‌رفتند.",
+    {
+     "t": "note",
+     "x": "با اعمال هاتفیکس‌های جدید، باف‌های Dire Maul Tribute هنگام مرگ پاک می‌شوند؛ بنابراین برای استفاده از کل زمان ۲ ساعته باید زنده بمانید.",
+     "kind": "warn"
+    }
+   ],
+   "tags_fa": [
+    "هاتفیکس",
+    "Dire Maul"
+   ],
+   "items": [],
+   "title_en": "Dire Maul Tribute Buffs No Longer Persist Through Death",
+   "source_url": "https://www.wowhead.com/news=384088",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384088-dire-maul-tribute-buffs-no-longer-persist-through-death.html",
+   "published_at": "2026-12-03T21:34:53Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384088/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384088/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
   {
    "id": 384025,
    "slug": "wow-forever-nominated-for-players-voice-award-for-the-game-awards",
@@ -3404,182 +3551,9 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 383880,
-   "slug": "dungeon-mobs-grant-zero-experience-if-trivial-to-anyone-in-party-in-wo",
-   "title_fa": "صفر شدن تجربه دانجن‌ها در صورت حضور بازیکن لول‌بالا در WoW: Forever",
-   "lead_fa": "بلیزارد در هاتفیکس‌های تازه اعلام کرد که اگر ماب‌های دانجن برای حتی یک نفر از اعضای گروه بیش از حد لول‌پایین و خاکستری باشد، هیچ‌کس تجربه دریافت نخواهد کرد.",
-   "body_fa": [
-    "در هاتفیکس‌های شب گذشته، Blizzard تغییراتی را روی دانجن‌ها، کوئست‌ها، NPCها، آیتم‌ها و بخش‌های دیگر اعمال کرد. یکی از مهم‌ترین بخش‌های این به‌روزرسانی به نحوه محاسبه Experience دریافتی از کشتن دشمنان در دانجن‌ها مربوط می‌شود.",
-    {
-     "t": "quote",
-     "x": "کشتن دشمنان در دانجن‌ها در صورتی که سطح دشمن برای سطح یک یا چند نفر از اعضای پارتی ناچیز (trivial) باشد، اکنون به تمام اعضای پارتی صفر تجربه اعطا می‌کند.",
-     "by": "Blizzard"
-    },
-    "وقتی سطح یک بازیکن بیش از حد بالا باشد، ماب‌ها برای او به رنگ خاکستری درمی‌آیند و اصطلاحاً «trivial» شمرده می‌شوند. در نسخه WoW: Forever میزان تجربه دانجن‌ها به صورت پایه روی 60% مقادیر اصلی نرف شده است، اما حضور یک بازیکن با سطح بالا در دانجن می‌تواند بخش قابل توجهی از همان تجربه خام حاصل از کشتن ماب‌ها را در کل دانجن کاملاً از بین ببرد.",
-    {
-     "t": "note",
-     "x": "اگر دشمنان برای حتی یک عضو گروه خاکستری باشند، کل پارتی از دریافت تجربه حاصل از کشتن آن ماب محروم می‌شود.",
-     "kind": "warn"
-    },
-    {
-     "t": "h",
-     "x": "تفاوت سطح باس‌ها و ماب‌های معمولی"
-    },
-    "این تغییر محاسبات لول‌آپ را پیچیده‌تر می‌کند، زیرا ماب‌های trash معمولاً دو لول از Bossها پایین‌تر هستند و بسیاری از بازیکنان به دنبال سطح مناسب برای آن‌ها می‌گردند. در برخی دانجن‌ها لول ماب‌های معمولی با پیشروی در دانجن بالا می‌رود؛ بنابراین این احتمال وجود دارد که ماب‌ها در ابتدای دانجن هیچ تجربه‌ای ندهند، اما در بخش‌های جلوتر تجربه بدهند.",
-    "از سوی دیگر، با توجه به اینکه کوئست‌ها بخش عمده تجربه را در دانجن تأمین می‌کنند، ممکن است برخی بازیکنان همچنان ترجیح دهند از همراهی افراد لول‌بالا استفاده کنند تا دانجن سریع‌تر تمام شود و کوئست‌ها با سرعت بیشتری تحویل داده شوند."
-   ],
-   "tags_fa": [
-    "WoW Forever",
-    "هاتفیکس",
-    "دانجن",
-    "لول آپ"
-   ],
-   "items": [],
-   "title_en": "Dungeon Mobs Grant Zero Experience if Trivial to Anyone in Party in WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=383880",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383880-dungeon-mobs-grant-zero-experience-if-trivial-to-anyone-in-party-in-wo.html",
-   "published_at": "2026-11-14T16:16:46Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383880/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383880/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 383861,
-   "slug": "new-dungeon-set-transforms-players-into-an-ogre-in-wow-forever",
-   "title_fa": "تبدیل شدن به Ogre با ست دانجن جدید در WoW: Forever",
-   "lead_fa": "بازیکنان قابلیتی مخفی را در ست جدید دانجن Krol'dok Stronghold کشف کرده‌اند که شخصیت آن‌ها را به یک Ogre تبدیل می‌کند.",
-   "body_fa": [
-    "بازیکنان متوجه اثر جانبی ویژه‌ای در ست زره جدید Krol'dok Battlegear از دانجن Krol'dok Stronghold در WoW: Forever شده‌اند. دانجن Krol'dok Stronghold که یکی از سیاه‌چال‌های جدید این عنوان به شمار می‌رود، ستی تازه برای Protection Warrior و Paladin در نظر گرفته است.",
-    {
-     "t": "h",
-     "x": "نحوه کارکرد و پاداش ست Krol'dok Battlegear"
-    },
-    "تهیه بخش‌های مختلف این ست شرایط متفاوتی دارد؛ برخی قطعات مانند [[item:Krol'dok Warplate Pauldrons]] به صورت BoE عرضه می‌شوند و قطعات دیگری نظیر [[item:Krol'dok Warplate Helmet]] از نوع BoP بوده و از باس‌های داخل دانجن لوت می‌شوند.",
-    "وقتی بازیکنان هر ۵ قطعه را به دست آورند، علاوه بر دریافت تمامی پاداش‌های ست (Set Bonuses)، پس از رسیدن به سقف استک‌ها (Max Stacks) در بونوس ست، به یک Ogre تبدیل می‌شوند.",
-    {
-     "t": "h",
-     "x": "سایر ست‌های دانجن در WoW: Forever"
-    },
-    "بلیزارد در کنار افزودن ست‌های دانجن کاملاً جدید مانند Rotmender's Raiment از Ruins of Lordaeron و Violet Sorcerer's Vestments از City of Dalaran، دست به به‌روزرسانی ست‌های قدیمی Classic مثل Embrace of the Viper در دانجن Wailing Caverns نیز زده است.",
-    "به نظر می‌رسد ست‌های دانجن مخصوص ترازگیری (Leveling) در مقایسه با آنچه در Classic WoW وجود داشت، قدرتمندتر و پرپاداش‌تر شده‌اند و به یکی از ویژگی‌های بسیار محبوب در WoW: Forever بدل گشته‌اند."
-   ],
-   "tags_fa": [
-    "WoW Forever",
-    "دانجن",
-    "ست زره",
-    "آیتم"
-   ],
-   "items": [],
-   "title_en": "New Dungeon Set Transforms Players into an Ogre in WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=383861",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383861-new-dungeon-set-transforms-players-into-an-ogre-in-wow-forever.html",
-   "published_at": "2026-11-14T15:00:00Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383861/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383861/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 383876,
-   "slug": "many-fixes-to-dungeons-quests-enemies-and-classes-wow-forever-hotfixes",
-   "title_fa": "هاتفیکس‌های ۱۳ نوامبر ۲۰۲۶ برای WoW: Forever منتشر شد",
-   "lead_fa": "بلیزارد مجموعه‌ای از هاتفیکس‌های جدید را برای رفع باگ‌های کلاس‌ها، دانجن‌ها، کوئست‌ها و آیتم‌ها در WoW: Forever اعمال کرد.",
-   "body_fa": [
-    "به‌روزرسانی تازهٔ سرورهای WoW: Forever در تاریخ ۱۳ نوامبر ۲۰۲۶ روی سرورها قرار گرفت. این پچ شامل برطرف‌سازی باگ‌های مکانیک Diminishing Returns، تغییراتی در دانجن‌ها و ماب‌ها، اصلاح آمار آیتم‌ها و افزایش تعداد برندگان رویداد ماهی‌گیری است.",
-    {
-     "t": "h",
-     "x": "تغییرات و رفع باگ کلاس‌ها"
-    },
-    "در بخش عمومی کلاس‌ها، باگی که مانع اعمال Diminishing Returns روی Stun موجودات علیه بازیکنان و همچنین Stun بازیکنان علیه موجودات می‌شد برطرف شده است. در رابط کاربری نیز مشکل ریست شدن تنظیمات Action Bar هنگام خروج بازیکنان دارای Secondary Talents رفع شد.",
-    {
-     "t": "ul",
-     "xs": [
-      "کلاس Druid در شاخه Restoration: رفع باگ امکان کست Wild Growth حین حرکت؛ ضریب اسپل هیلینگ Wild Growth از 3.3% به 6.6% افزایش یافت.",
-      "کلاس Mage: اثر Frost Nova اکنون به درستی با دمیج ناشی از Procها و دمیج Blizzard شکسته می‌شود.",
-      "کلاس Paladin: قابلیت Judgement of Command اکنون افکت‌های On-hit را فعال می‌کند و حمله Melee محسوب می‌شود.",
-      "کلاس Priest: پرک The Quick and the Dead از بخش Legacy اکنون هزینه مانای Divine Spirit را به درستی کاهش می‌دهد.",
-      "کلاس Shaman: توتم Windfury Totem اکنون با تمام قابلیت‌های Melee فعال می‌شود، حتی اگر سلاح Main-hand درگیر نباشد.",
-      "کلاس Warlock: رنک یک اسپل Siphon Life دیگر در وضعیت Silenced قابل کست نیست.",
-      "کلاس Warrior: قابلیت Berserker Rage اکنون اثر Sap را پاک می‌کند."
-     ]
-    },
-    {
-     "t": "quote",
-     "x": "سایر Judgementها همچنان حمله Ranged محسوب می‌شوند تا ویژگی خاص Command حفظ شود. در این بازی برخلاف حالت اصلی، همه Sealهای دیگر حمله Ranged به شمار می‌آیند. همچنین ضربات ناشی از سلاح Off-hand در اسپل‌هایی مثل Whirlwind یا Mutilate شانسی برای فعال‌سازی Windfury ندارند، اما ضربه Main-hand همچنان این شانس را دارد.",
-     "by": "Blizzard"
-    },
-    {
-     "t": "h",
-     "x": "تغییرات دانجن‌ها و جهان بازی"
-    },
-    "کشتن ماب‌ها در دانجن در صورتی که لول دشمن نسبت به لول یک یا چند نفر از اعضای گروه Trivial باشد، هیچ Experienceی به هیچ‌کدام از اعضا نمی‌دهد. در The Deadmines خروج Sneed هنگام استن شدن Sneed's Shredder در صفر درصد هلث اصلاح شد. زمان ریسپاون ماب‌های غیرباس در The Drowned City از ۱ ساعت به ۲ ساعت تغییر یافت و شکست Balnazzar در Stratholme برای چالش Legacy با نام Master Spelunker محاسبه می‌شود.",
-    {
-     "t": "ul",
-     "xs": [
-      "کاهش ریسپاون Techbot برای کوئست Save Techbot's Brain! در Gnomeregan",
-      "افزایش سرعت ریسپاون Lesser Rock Elemental در Badlands و ببر، پنتر و رپتور در Stranglethorn Vale",
-      "کاهش نرخ اسپاون و پرخاشگری Quillboar و Venture Co. در منطقه آغازین Mulgore",
-      "حذف لوت از نگهبانان Nethergarde Keep در Blasted Lands و یکسان‌سازی رفتار آن‌ها با سایر گاردها"
-     ]
-    },
-    {
-     "t": "h",
-     "x": "آیتم‌ها و مسابقه ماهی‌گیری"
-    },
-    "توضیحات و رفتار [[item:Gloves of Holy Might]] اصلاح شد و تنها با اسپل‌ها و ابیلیتی‌های آسیب‌رسان فعال می‌شود. نیازمندی Mail برای تبلت [[item:Glimmering Mithril Insignia]] برداشته شد، سلاح [[item:Taran Icebreaker]] به پتک دو‌دست تبدیل شد، تکسچر [[item:Cloak of the Fleshborer]] اضافه گردید و استت آیتم‌های مختلفی نظیر دسته‌های انگشتر Darkspear، آیتم [[item:Everstaring Abomination Eye]]، کلاه [[item:The Bad Hat]] و [[item:The Souvenir Sea Shell]] تصحیح شد.",
-    {
-     "t": "note",
-     "x": "آمار Hit از روی [[item:Blessed Band of Light]] حذف شده و [[item:Channeler's Ring]] به جای Spirit دارای اسپل پاور است. بازیکنان می‌توانند تا زمان بازگشایی ریدها، این دو حلقه را نزد وندور Pix Xizzix با یکدیگر معاوضه کنند؛ این تغییر غیرقابل بازگشت است.",
-     "kind": "info"
-    },
-    "در مسابقه هفتگی Stranglethorn Fishing Extravaganza نیز ظرفیت برندگان به ازای هر رول‌ست به‌طور چشمگیری افزایش یافته است تا بازیکنان بیشتری شانس پیروزی داشته باشند."
-   ],
-   "tags_fa": [
-    "هاتفیکس",
-    "WoW Forever",
-    "کلاس‌ها",
-    "دانجن"
-   ],
-   "items": [],
-   "title_en": "Many Fixes to Dungeons, Quests, Enemies and Classes - WoW: Forever Hotfixes for November 13, 2026",
-   "source_url": "https://www.wowhead.com/news=383876",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383876-many-fixes-to-dungeons-quests-enemies-and-classes-wow-forever-hotfixes.html",
-   "published_at": "2026-11-14T01:59:35Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383876/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383876/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
-  {
-   "id": 384094,
-   "title_en": "New Cantrip Gear Datamined for Patch 12.2",
-   "url": "https://www.wowhead.com/news=384094",
-   "category": "PTR",
-   "published_at": "2026-12-04T01:32:41Z"
-  },
   {
    "id": 384092,
    "title_en": "Tier Set Bonuses Updated for WoW: Forever's First Raid Tier",
@@ -3593,20 +3567,6 @@
    "url": "https://www.wowhead.com/news=384093",
    "category": "Live",
    "published_at": "2026-12-04T00:45:27Z"
-  },
-  {
-   "id": 384091,
-   "title_en": "Eye for an Eye Talent Fix - WoW: Forever Hotfixes for December 3rd",
-   "url": "https://www.wowhead.com/news=384091",
-   "category": "Forever",
-   "published_at": "2026-12-04T00:10:01Z"
-  },
-  {
-   "id": 384088,
-   "title_en": "Dire Maul Tribute Buffs No Longer Persist Through Death",
-   "url": "https://www.wowhead.com/news=384088",
-   "category": "Forever",
-   "published_at": "2026-12-03T21:34:53Z"
   },
   {
    "id": 384085,
@@ -3852,6 +3812,27 @@
    "url": "https://www.wowhead.com/news=384040",
    "category": "Live",
    "published_at": "2026-12-01T23:10:09Z"
+  },
+  {
+   "id": 384039,
+   "title_en": "More Health from Stamina & More Powerful Food - WoW: Forever Hotfixes for December 1st",
+   "url": "https://www.wowhead.com/news=384039",
+   "category": "Forever",
+   "published_at": "2026-12-01T22:03:48Z"
+  },
+  {
+   "id": 384037,
+   "title_en": "Patch 12.2 Worldcore Raid Testing Starts Thursday",
+   "url": "https://www.wowhead.com/news=384037",
+   "category": "PTR",
+   "published_at": "2026-12-01T19:36:08Z"
+  },
+  {
+   "id": 384038,
+   "title_en": "Top-Ranking Mythic+ Achievements Now Earned By Spec in Midnight Season 3",
+   "url": "https://www.wowhead.com/news=384038",
+   "category": "Live",
+   "published_at": "2026-12-01T19:03:14Z"
   }
  ]
 }
