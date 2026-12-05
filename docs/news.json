@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T09:36:22Z",
+ "generated": "2026-12-05T10:38:58Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -1079,6 +1079,424 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384079/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384075,
+   "slug": "mythic-raid-mount-datamined-for-patch-12-2",
+   "title_fa": "دی‌تایماین مانت رید Mythic در پچ 12.2 با باس نهایی Xal'atath",
+   "lead_fa": "با راه‌اندازی سرور PTR پچ 12.2، جزییات مانت پاداش درجه سختی Mythic از باس نهایی اکسپنشن Midnight استخراج شد.",
+   "body_fa": [
+    "سرور آزمایشی یا همان PTR برای پچ 12.2 فعال شده و اطلاعات استخراج‌شده پرده از غنیمت ویژه باس آخر برداشته است. بازیکنان با ورود به این نسخه می‌توانند مشاهده کنند که باس پایانی اکسپنشن Midnight خود شخصیت Xal'atath خواهد بود.",
+    {
+     "t": "h",
+     "x": "مانت Soulfire Pegasus و مشخصات آن"
+    },
+    "شکست دادن این باس در حالت Mythic، مانتی به نام [[item:Soulfire Pegasus]] را در بر دارد که به عنوان هدف نهایی کلکسیونرهای مانت در این اکسپنشن به شمار می‌رود.",
+    {
+     "t": "ul",
+     "xs": [
+      "نام مانت: Soulfire Pegasus",
+      "باس و درجه سختی: Xal'atath در حالت Mythic",
+      "محل دریافت (Drop): رید The Worldcore",
+      "شناسه مدل (Model id): ۱۴۵۲۲۳"
+     ]
+    },
+    {
+     "t": "note",
+     "x": "توضیحات رسمی مانت در فایل‌های بازی: هدیه‌ای از Worldsoul، اعطاشده به پاس مهار فاجعه‌ای قریب‌الوقوع.",
+     "kind": "info"
+    },
+    {
+     "t": "table",
+     "head": [
+      "شاخص خبر",
+      "مقدار در سورس"
+     ],
+     "rows": [
+      [
+       "شناسه خبر (News ID)",
+       "384075"
+      ],
+      [
+       "مدل آیدی مانت",
+       "145223"
+      ],
+      [
+       "پچ نسخه آزمایشی",
+       "12.2"
+      ],
+      [
+       "پچ پیش‌نیاز/جاری در کامنت‌ها",
+       "12.1.7"
+      ],
+      [
+       "تاریخ و زمان ثبت منبع",
+       "2026-12-03"
+      ],
+      [
+       "ساعت انتشار منبع",
+       "12"
+      ],
+      [
+       "روز میلادی ثبت خبر",
+       "03"
+      ],
+      [
+       "تعداد نظرات در هر صفحه سورس",
+       "20"
+      ],
+      [
+       "تیونینگ‌های اخیر در سورس (ساعت)",
+       "14 و 16"
+      ]
+     ]
+    }
+   ],
+   "tags_fa": [
+    "دیتا ماین",
+    "پچ 12.2",
+    "مانت",
+    "Midnight"
+   ],
+   "items": [
+    {
+     "item": {
+      "name": "NEW Soulfire Pegasus",
+      "rows": [
+       [
+        "Description",
+        "A gift from the Worldsoul, granted for stopping imminent catastrophe."
+       ],
+       [
+        "منبع",
+        "Drop: The Worldcore"
+       ],
+       [
+        "مکان",
+        "Xal'atath (Mythic)"
+       ],
+       [
+        "Model id",
+        "۱۴۵۲۲۳"
+       ]
+      ],
+      "spec": [],
+      "quality": ""
+     }
+    }
+   ],
+   "title_en": "Mythic Raid Mount Datamined for Patch 12.2",
+   "source_url": "https://www.wowhead.com/news=384075",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384075-mythic-raid-mount-datamined-for-patch-12-2.html",
+   "published_at": "2026-12-03T18:53:07Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384075/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384075/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384073,
+   "slug": "blizzard-nerfing-healers-in-patch-12-2-instead-of-buffing-health-again",
+   "title_fa": "تغییر رویکرد بلیزارد در پچ 12.2: نرف مستقیم هیلرها به جای افزایش سلامتی",
+   "lead_fa": "بلیزارد در یادداشت‌های توسعه پچ 12.2 روی سرور PTR اعلام کرد که در Season 3 به جای افزایش میزان نوار سلامتی، قدرت هیلرها را مستقیماً کاهش می‌دهد.",
+   "body_fa": [
+    "در یادداشت‌های توسعه سرور آزمایشی پچ 12.2، بلیزارد از تصمیم خود برای نرف هیلرها در Season 3 خبر داد. در طول چند اکسپنشن اخیر، مشکلی تکراری وجود داشت که در آن هیلرها می‌توانستند نوار سلامتی بازیکنان را تنها با یک گلوبال کاملاً پر کنند. این مسئله طراحان را ناچار می‌کرد میزان Damage دریافتی را به حدی بالا ببرند که مکانیک‌ها بازیکنان را به شکل one-shot از بین ببرند.",
+    {
+     "t": "h",
+     "x": "سوابق تغییرات در سیزن‌های گذشته"
+    },
+    "بلیزارد پیش از این برای مقابله با این موضوع، به دفعات میزان سلامت بازیکنان را افزایش داده بود، اما این راهکار مانع از تکرار مجدد مشکل نشد:",
+    {
+     "t": "ul",
+     "xs": [
+      "افزایش ۴۰ درصدی سلامتی در Dragonflight",
+      "افزایش ۲۵ درصدی سلامتی در سیزن دوم Dragonflight",
+      "افزایش ۲۵ درصدی دیگر در سیزن دوم Midnight"
+     ]
+    },
+    {
+     "t": "quote",
+     "x": "ما خروجی کلی هیلینگ تمامی هیلرها را در آغاز فصل جدید کاهش می‌دهیم تا گیم‌پلی هیلینگ بهبود یابد و قدرت اضافه به‌دست‌آمده در طول فصل گذشته تعدیل شود. این رویکرد مشابه افزایش میزان سلامت در فصل‌های قبلی است، اما این بار هیلرها را مستقیماً نرف می‌کنیم چون احساس می‌کنیم شفاف‌تر است و هدفمان را مستقیم‌تر محقق می‌سازد.",
+     "by": "Blizzard — Developers’ notes"
+    },
+    "این اقدام ریشه اصلی مشکل یعنی قدرت بالای کلاس‌های هیلر را هدف می‌گیرد. اجرای چنین تصمیمی نیازمند اعمال نرف روی Damage دشمنان نیز خواهد بود. بسیاری از بازیکنان نسبت به نوسان شدید و پینگ‌پنگی نوارهای سلامتی در تیرهای اخیر معترض بودند و این امیدواری وجود دارد که در کنار تغییرات اعلام‌شده برای رید، وضعیت در پچ 12.2 بسیار بهتر شود."
+   ],
+   "tags_fa": [
+    "پچ 12.2",
+    "هیلر",
+    "PTR",
+    "تغییرات کلاسی"
+   ],
+   "items": [],
+   "title_en": "Blizzard Nerfing Healers in Patch 12.2 Instead of Buffing Health (Again)",
+   "source_url": "https://www.wowhead.com/news=384073",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384073-blizzard-nerfing-healers-in-patch-12-2-instead-of-buffing-health-again.html",
+   "published_at": "2026-12-03T18:41:43Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384073/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384073/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384071,
+   "slug": "past-elite-pvp-gear-coming-to-vendors-in-patch-12-2-new-pvp-journey-tr",
+   "title_fa": "معرفی سیستم PvP Journey و بازگشت ست‌های قدیمی Elite در پچ 12.2",
+   "lead_fa": "سیستم جدید پیشرفت فصلی تحت عنوان PvP Journey در پچ 12.2 به بازیکنان اجازه می‌دهد با انجام فعالیت‌های مختلف به ست‌های Elite فصل‌های گذشته دسترسی پیدا کنند.",
+   "body_fa": [
+    "در آستانه شروع فصل سوم Midnight، سیستم جدیدی با عنوان PvP Journey روی سرور تست عمومی (PTR) قرار گرفته است که تغییرات مهمی را برای دریافت جوایز بخش PvP به همراه دارد. نخستین مسیر این ساختار با نام Twilight Combatant’s Journey معرفی شده است و پیشرفت در آن به صورت Warband-wide در میان تمام شخصیت‌های یک حساب کاربری به اشتراک گذاشته می‌شود.",
+    {
+     "t": "h",
+     "x": "نحوه پیشرفت و ارتقای رنک"
+    },
+    "پیشرفت در این مسیر از طریق دریافت Honor و Conquest حاصل می‌شود و تمامی محتواهای این بخش نظیر بتل‌گراند‌های معمولی، Warmode، محوطه‌های تمرینی، RBG و Arena در این روند موثر هستند. حتی در صورت رسیدن به سقف فصلی Conquest، کسب مقادیر مجاز این ارز همچنان به پیشبرد مسیر کمک خواهد کرد. علاوه بر این، ارتقای این مسیر بلافاصله پس از انتشار به‌روزرسانی پچ 12.2 و پیش از بازگشایی لدر رسمی مسابقات با کسب Honor امکان‌پذیر خواهد بود. روند پیشرفت از طریق بخش Journeys در Adventure Guide، تب PvP یا صحبت با Arovenar در منطقه Falconwing Square واقع در Silvermoon City قابل مشاهده است.",
+    {
+     "t": "h",
+     "x": "توکن‌های Elite و بازگشت ست‌های قدیمی"
+    },
+    "سه توکن دائمی جدید برای دریافت ظاهرهای قدیمی طراحی شده است که مجموعه‌ای شامل ۲٬۷۴۷ ظاهر مختلف از دوران Cataclysm تا پایان فصل دوم Midnight را پوشش می‌دهند:",
+    {
+     "t": "ul",
+     "xs": [
+      "توکن Elite Gladiator’s Crest برای تبادل ست‌های زره (شامل ۳۵۷ ست برای تمام کلاس‌ها)",
+      "توکن Elite Gladiator’s Sigil برای خرید زرادخانه سلاح‌ها (شامل ۲۴ ست)",
+      "توکن Elite Gladiator’s Seal برای خرید Regalia شامل Tabard و شنل‌های معتبر (شامل ۳۹ ست)"
+     ]
+    },
+    "بازیکنان می‌توانند توکن‌های خود را به فروشنده‌ای به نام Soryn در Falconwing Square تحویل دهند. دریافت این توکن‌ها از سه طریق انجام می‌شود: دستیابی به ریتینگ‌های Rival I، Duelist یا Elite در بخش Rated به همراه پیشبرد مسیر Journey سه توکن هدیه آزاد می‌کند؛ رسیدن به رده‌های بالای مسیر دو توکن Crest و Sigil بدون نیاز به ریتینگ اعطا می‌کند؛ و در نهایت پس از رسیدن به رنک 20، تکرار مراحل پاداش‌های بی‌پایانی از جمله توکن‌های اضافی و Vicious Saddle را بدون نیاز به ریتینگ در اختیار بازیکن قرار می‌دهد.",
+    {
+     "t": "h",
+     "x": "جوایز مسیر و فروشندگان"
+    },
+    "این مسیر بیست رنکی شامل آیتم‌های راه‌انداز مثل تابلت تزیینی خانه، اسباب‌بازی Legend’s Pennant، توهم سلاح Twilight، سه مرحله پاداش تا سقف مجموعاً ۱٬۵۰۰ امتیاز Bonus Conquest و مانت جدید Vicious Geode Worm در رنک 20 است. پاداش‌ها از طریق فروشندگان مشخصی در Silvermoon City و پایتخت‌ها تحویل داده می‌شوند:",
+    {
+     "t": "ul",
+     "xs": [
+      "Arovenar (واقع در Falconwing Square): دریافت توبکن‌های آغازین، خرید ظاهرهای بازشده و مانت رنک 20",
+      "Irissa Bloodstar (واقع در Falconwing Square): دریافت پاداش‌های Bonus Conquest و تعویض توکن‌های سلاح با سلاح‌های فصل",
+      "Soryn (واقع در Falconwing Square): تبادل توکن‌های Elite با ظاهرهای قدیمی (با حفظ محدودیت کلاس برای ست‌ها)",
+      "Necrolord Sipe در Stormwind یا Deathguard Netharian در Orgrimmar: دریافت و تبادل Vicious Saddle"
+     ]
+    },
+    {
+     "t": "note",
+     "x": "باف‌های افزایش اعتبار عمومی (مانند Darkmoon Faire) تاثیری بر روند پیشرفت این مسیر ندارند؛ چرا که فقط افزایش Honor و Conquest به پیشرفت بازیکن سرعت می‌بخشد. همچنین ارزهای دریافت شده از جوایز Bonus Conquest داخل مسیر، امتیازی به پیشرفت اضافه نخواهند کرد.",
+     "kind": "info"
+    }
+   ],
+   "tags_fa": [
+    "PvP",
+    "Midnight",
+    "پچ 12.2",
+    "سرور تست PTR"
+   ],
+   "items": [],
+   "title_en": "Past Elite PvP Gear Coming to Vendors in Patch 12.2 - New PvP Journey Track",
+   "source_url": "https://www.wowhead.com/news=384071",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384071-past-elite-pvp-gear-coming-to-vendors-in-patch-12-2-new-pvp-journey-tr.html",
+   "published_at": "2026-12-03T18:19:02Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384071/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384071/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384070,
+   "slug": "midnight-season-3-class-changes-patch-12-2-ptr-development-notes",
+   "title_fa": "تغییرات کلاس‌ها و جزئیات پچ 12.2 در سرور PTR افزونه Midnight",
+   "lead_fa": "یادداشت‌های توسعه پچ 12.2 و فصل سوم Midnight در سرور PTR منتشر شد که شامل محتوای داستانی، سیستم‌های گیم‌پلی، بونوس‌های ست جدید و بازطراحی گسترده کلاس‌ها است.",
+   "body_fa": [
+    "یادداشت‌های توسعه پچ 12.2 سرور PTR در دسترس قرار گرفته و تغییرات گسترده‌ای را برای کلاس‌ها و سیستم‌های بازی به همراه دارد. در این به‌روزرسانی که با عنوان Midnight: Eclipse شناخته می‌شود، نیروهای Azeroth برای رویارویی نهایی با Xal'atath و Devouring Host به اعماق Worldcore هدایت می‌شوند. محتوای جدید و فصل سوم",
+    {
+     "t": "ul",
+     "xs": [
+      "منطقه جدید The Mantle Vault همراه با متحدان جدیدی به نام Thraegar و حیات‌وحش مبتنی بر سنگ و Azerite",
+      "سیاه‌چال جدید Thraegar's Stand با ۳ باس و ورود به چرخه دانجن‌های Mythic+ در فصل سوم",
+      "حمله (Raid) جدید The Worldcore شامل ۸ باس برای نبرد پایانی با Xal'atath",
+      "سلاح افسانه‌ای Midnight's Edge در قالب یک دگر ویژه کسترها از رید Worldcore",
+      "چرخه سیاه‌چال‌های قدیمی و به‌روزرسانی‌شده شامل The Underrot، Iron Docks، Sanguine Depths، The Stonecore و Uldaman: Legacy of Tyr همراه با Magisters' Terrace و Maisara Cavern",
+      "امکان انتخاب کلاس Paladin برای نژادهای Forsaken، Night Elf و Darkspear Troll"
+     ]
+    },
+    "تغییرات کلی درمانگرها و کلاس Druid سازندگان بازی اعلام کرده‌اند که خروجی هیلینگ و جذب آسیب (absorption) همه هیلرها در شروع فصل جدید 15% کاهش می‌یابد (این کاهش در نبردهای PvP اعمال نمی‌شود).",
+    {
+     "t": "quote",
+     "x": "ما خروجی کلی درمان تمامی درمانگرها را در شروع فصل جدید کاهش می‌دهیم تا گیم‌پلی هیلینگ بهبود یابد و قدرت درمانی به‌دست‌آمده در طول فصل قبل جبران شود. این اقدام مشابه افزایش سلامت در فصل‌های گذشته است، اما مستقیماً هیلرها را نرف می‌کنیم زیرا احساس می‌کنیم این روش شفاف‌تر است و هدف ما را مستقیم‌تر محقق می‌سازد.",
+     "by": "Blizzard"
+    },
+    "در درخت تلنت Keeper of the Grove، اسپل جدیدی با نام Dreamsurge جایگزین Starsurge برای Balance و Swiftmend برای Restoration می‌شود. توانایی Starsurge برای درویدهای غیر Balance کول‌دان ۱۲ ثانیه (قبلاً 10 ثانیه) خواهد داشت و آسیب آن 40% افزایش یافته است. در شاخه Feral، آسیب Rake به میزان 5%، آسیب Lunar Inspiration به میزان 10% و سهم Blood Spattered به میزان 10% به ازای هر هدف (قبلاً 8%) ارتقا یافته است. طلسم Infected Wounds باعث می‌شود Rake مقدار هیل دریافتی هدف را 30% به مدت 12 ثانیه (در نبرد PvP معادل 15%) بکاهد. همچنین Cultivation به میزان 15% تقویت شده و روی اهداف زیر 60% سلامت فارغ از رنک اثر می‌کند. توانایی Flash of Clarity درمان Regrowth را 60% (قبلاً 40%) افزایش می‌دهد و شانس Photosynthesis به 4% (قبلاً 8%) می‌رسد، در حالی که هیل نهایی Lifebloom معادل 100% افزایش یافته است. آسیب Wrath معادل 50% بیشتر شده و تلنت Innervate طی ۸ ثانیه مقدار 20% مانا برمی‌گرداند (قبلاً 25%). تلنت جدید Everbloom در رنک ۳ آسیب یا هیلینگ را 60% افزایش می‌دهد و رنک ۲ آن 8% تقویت ارائه می‌کند.",
+    {
+     "t": "h",
+     "x": "تغییرات Evoker، Mage و Monk"
+    },
+    "در کلاس Evoker، اثر Ouroboros اسپل Emerald Blossom را 40% با ۵ استک شارژ می‌کند (قبلاً 30%) و تلنت Tempo Charged مقدار 25% هیل برنز را ارتقا می‌دهد (قبلاً 15%). اسپل Merithra's Blessing پس از بازطراحی 66% افزایش هیلینگ دارد و به صورت پایه به ۲ متحد برخورد می‌کند (قبلاً 4). برای Mage، تغییرات متعددی پس از نسخه 12.1 اعمال شده است؛ استعداد Aether Attunement حذف شد، Arcane Blast معادل 50% دمیج بیشتر دریافت کرده و کول‌دان Arcane Pulse به 10 ثانیه (قبلاً 15 ثانیه) کاهش یافته است. بونوس Intuition برای Arcane Barrage به 15% کاهش یافت (قبلاً 25%). تلنت Arcane Tempo رنک دوم دریافت کرده و 4% به Haste می‌افزاید. همچنین استعداد Resonance دارای رنک دوم با 16% دمیج و Consortium's Bauble دارای رنک دوم با 10% کاهش هزینه مانا و 16% افزایش دمیج شده است. در تلنت Prismatic Bolt رنک ۲، افزایش آسیب Arcane Missiles برابر 5%/10% خواهد بود (قبلاً 15%/30%). در شاخه Sunfury نیز دمیج Meteorite معادل 15% افزایش یافته و اسپل Spellfire Salvo شانس 50% برای تولید استک Arcane Salvo می‌دهد. در کلاس Monk، دمیج Celestial Conduit معادل 125% افزایش یافته، اثربخشی Unity Within به 100% (قبلاً 200%) تغییر یافته و Courage of the White Tiger معادل 20%، Strength of the Black Ox معادل 20% و دمیج و هیلینگ Flight of the Red Crane معادل 100% بیشتر شده است. تلنت Manifestation اثر دمیج و هیل Chi Wave را 400% افزایش می‌دهد (قبلاً 50%). آسیب Flurry Strike در Shado-Pan به میزان 50% و Strike of the Windlord معادل 30% ارتقا یافته است. تلنت Resplendent Mist به میزان 60%/120% درمان را بسته به سلامت هدف بالا می‌برد. تلنت Refreshment اکنون ۳ استک Mana Tea می‌دهد (قبلاً 5 استک) و چنل آن 20% سریع‌تر انجام می‌شود، در حالی که Energizing Brew سرعت چنل را 40% افزایش می‌دهد (قبلاً 50%). دمیج Zenith Stomp در تلنت Tigereye Brew رنک ۳ برای تک‌هدف 80% افزایش یافته است.",
+    {
+     "t": "h",
+     "x": "تغییرات Paladin، Priest و Rogue"
+    },
+    "برای پالاتین، اسپل Word of Glory بازطراحی شده و هدفی را به میزان 20% حداکثر سلامتی هیل می‌کند و روی خود کاراکتر بسته به سلامت ازدست‌رفته تا 200% افزایش می‌یابد. تلنت Blessed Word در شرایط Overheal شیلدی معادل 80% مقدار اضافی ایجاد می‌کند و هزینه مانای Beacon of Virtue به 2% مانای پایه کاهش یافته است (قبلاً 4.5%). در کلاس Priest، کول‌دان تلنت Consistent Form برای Apotheosis و Voidform معادل 30 ثانیه کاهش دارد. اسپل Focused Outburst مانای Prayer of Healing را 30% کاهش می‌دهد (قبلاً 10%). تلنت Empowered Surges شانس 30% دارد و آسیب Mind Flay: Insanity معادل 30% زیاد شده است. آسیب Entropic Rift به میزان 100% ارتقا یافت. در شاخه دیسیپلین، Void Infusion به 45% (قبلاً 75%) رسیده، Evangelism مدت زمان رادیانس را 120% اعمال می‌کند (قبلاً 60%)، اثربخشی Radiance معادل 200% است (قبلاً 150%) و هزینه مانای ۲ کست بعدی را 50% کاهش می‌دهد (قبلاً 40%). هزینه مانای خود Evangelism به 3% افزایش یافته (قبلاً 0.8%). پت Shadowfiend و Voidwraith اکنون 0.1% مانا برمی‌گردانند (قبلاً 0.5%) اما دمیج نزدیک‌زن Shadowfiend به میزان 150% افزایش یافته و مدت آن به ۶ ثانیه (قبلاً 5 ثانیه) رسیده است. اسپل Penance معادل 15% کاهش هزینه مانا و 30% افزایش اثر دارد. مانای Power Word: Shield به میزان 8% افزایش و هیل Power Word: Radiance معادل 100% ارتقا یافته است. برای هولی، تلنت Enlightenment بازیابی مانا را 15% سریع‌تر می‌کند (قبلاً 25%). برای شادو، آسیب Shadow Word: Death معادل 35%، Mind Blast معادل 25% و Void Blast معادل 20% زیاد شده است. در کلاس Rogue، در شاخه Trickster اثر Flawless Form برای فینیشرها به 3% به ازای هر استک کاهش یافته است (قبلاً 4%). تلنت Precise Cuts دمیج اسپل Blade Flurry را در ۴ هدف یا کمتر 20% بالا می‌برد. تلنت Ruthlessness در مصرف ۵ کمبو پوینت یا بیشتر، ۱ پوینت قطعی و 30% شانس برای پوینت دوم می‌دهد. شانس Ace Up Your Sleeve برابر 2%/5% به ازای هر کمبو پوینت است (قبلاً 3%/6%) و ۵ پوینت می‌دهد (قبلاً 4). مدت زمان کلی Blade Flurry به 15 ثانیه تغییر کرده (قبلاً 10 ثانیه) و 26% قدرت اتک دمیج می‌زند (قبلاً 28%). اسپل Blade Rush مقدار ۳۰ انرژی در ۶ ثانیه می‌دهد (قبلاً 25 انرژی در 5 ثانیه). دمیج Killing Spree معادل 20% کاهش یافته و Dispatch معادل 15% و Sinister Strike معادل 10% افزایش دمیج داشته‌اند.",
+    {
+     "t": "h",
+     "x": "تغییرات Shaman، Warlock و Warrior"
+    },
+    "در کلاس Shaman، تلنت Arc Discharge باعث ریست کول‌دان Lava Lash شده و آسیب آن را 75% بالا می‌برد و اسپل Stormstrike را با اثربخشی 100% کست می‌کند. هزینه مانای اسپل‌های Chain Heal، Healing Wave و Riptide معادل 10% کاهش یافته است. در کلاس Warlock، استک‌های Malevolence به ۸ استک تغییر کرده است (قبلاً 6) و Seeds of Their Demise شانس 20% برای Soul Shard دارد. تلنت Shatter Soul آسیب اولیه Haunt را 30% افزایش می‌دهد. اسپل Compounding Horror شانس 10% دارد و با ۵ استک شارژ می‌شود. تلنت Xavius' Gambit آسیب Unstable Affliction را 5% افزایش داده و کست تایم آن را 0.3 ثانیه می‌کاهد، همچنین آسیب Seed of Corruption را 10% افزایش داده و کست تایم آن را 0.8 ثانیه کاهش می‌دهد. اسپل Malefic Grasp پس از پایان دارک‌گلر فعال شده و طی 3.5 ثانیه دمیج وارد می‌کند و باعث می‌شود اثرات پریودیک 30% آسیب بزنند. در کلاس Warrior، مدت زمان Ignore Pain برای شاخه Arms به 5 ثانیه کاهش یافته (قبلاً 12 ثانیه) و از Global Cooldown خارج شده است. سرعت حرکت Ravager معادل 20% و برد تشخیص آن 33% زیاد شده است. برای Protection، آسیب کلی 5% افزایش داشته، Vanguard مقدار استامینا را 45% زیاد می‌کند (قبلاً 40%)، مدت Ignore Pain به 15 ثانیه افزایش یافته (قبلاً 12 ثانیه) و Brutal Vitality مقدار 12% از دمیج را جذب می‌کند (قبلاً 10%). بونوس ست‌های فصل سوم (Class Sets) تمام ست‌های زرهی فصل سوم با انرژی Void ترکیب شده‌اند. برخی از افکت‌های ست‌های این فصل عبارتند از:",
+    {
+     "t": "ul",
+     "xs": [
+      "کلاس Death Knight شاخه Blood: افکت 2-Set با Heart Strike تا 10% برای 15 ثانیه دمیج وارده را از طریق Void Erosion افزایش می‌دهد؛ افکت 4-Set کول‌دان Dancing Rune Weapon را ۲ ثانیه می‌کاهد. شاخه Frost: افکت 2-Set کول‌دان Empower Rune Weapon را 1.0 ثانیه کاهش می‌دهد و Killing Streak مقدار 1.5% استرنت می‌دهد؛ افکت 4-Set اکوی Howling Blast را با اثربخشی 50% می‌زند. شاخه Unholy: افکت 2-Set مدت Soul Reaper را 1.5 ثانیه تا ۹ ثانیه می‌افزاید و افکت 4-Set به ازای هر ثانیه فعال بودن 15% دمیج بیشتر پالس می‌کند.",
+      "کلاس Demon Hunter شاخه Havoc: افکت 2-Set کول‌دان Eye Beam را ۵ ثانیه کاهش داده و دمیج آن را 65% می‌افزاید؛ افکت 4-Set روحی احضار می‌کند که در 1.6 ثانیه آسیب Shadow می‌زند.",
+      "کلاس Druid شاخه Feral: افکت 2-Set پس از مصرف ۲۲۵ انرژی یک استک Void Slash می‌دهد که 100% دمیج بیشتری دارد؛ افکت 4-Set به مدت ۶ ثانیه دمیج بلیت‌ها را 12% به صورت Shadow زیاد می‌کند. شاخه Guardian: افکت 2-Set آسیب Maul/Raze را 20% بالا می‌برد و افکت 4-Set به ازای هر ۴۰ ریج تا ۵ شارد جمع‌آوری می‌کند.",
+      "کلاس Rogue شاخه Assassination: افکت 2-Set دمیج اسپل Shiv را 2000% افزایش می‌دهد؛ افکت 4-Set شانس 6% به ازای هر کمبو پوینت برای ریست کردن Shiv دارد. شاخه Outlaw: افکت 4-Set اتک‌های میلی را 8% به مدت ۶ ثانیه تقویت کرده و شانس 25% برای شلیک دو گلوله می‌دهد. شاخه Subtlety: افکت 2-Set شانس 100% برای کست مجدد Secret Technique با 30% اثربخشی دارد و 4-Set کلونی با 70% اثربخشی می‌سازد.",
+      "کلاس Paladin شاخه Retribution: افکت 2-Set مقدار 10% هِست به مدت 12 ثانیه می‌دهد؛ افکت 4-Set در ۵ ثانیه پایانی شارژ کول‌دان‌های هجومی بالای ۳۰ ثانیه را 200% سریع‌تر می‌کند."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "تغییرات PvP و رابط کاربری"
+    },
+    "سیستم پیشرفت فصلی PvP با ۲۰ رنک و جوایز مشترک در سطح Warband معرفی شده است. در تغییرات مهارتی PvP، تلنت Deep Roots در دروید آستانه تحمل ریشه‌ها را 125% بالا می‌برد (قبلاً 75%) و Master Shapeshifter مقدار 0.5 ثانیه از کول‌دان فرم‌ها می‌کاهد. در Evoker، تلنت Winged Guardian سپری معادل 30% حداکثر خون برای ۵ ثانیه می‌دهد و Obsidian Mettle مدت سایلنس و اینتراپت را 75% می‌کاهد، همچنین هیل دتونیشن اسپل Dream Projection به میزان 678% ارتقا یافته است. در Priest، تلنت جدید Illuminate با کول‌دان ۳ دقیقه تا ۴۰ یارد را روشن کرده و 50% از سرعت فرار دشمنان را برای 12 ثانیه می‌کاهد. همچنین در Auction House امکان جستجوی پیشرفته بر اساس استت‌ها افزوده شده است."
+   ],
+   "tags_fa": [
+    "پچ 12.2",
+    "سرور آزمایشی PTR",
+    "تغییرات کلاس‌ها",
+    "فصل سوم Midnight"
+   ],
+   "items": [],
+   "title_en": "Midnight Season 3 Class Changes - Patch 12.2 PTR Development Notes",
+   "source_url": "https://www.wowhead.com/news=384070",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384070-midnight-season-3-class-changes-patch-12-2-ptr-development-notes.html",
+   "published_at": "2026-12-03T18:16:38Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384070/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384070/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384069,
+   "slug": "midnight-season-3-tier-set-bonuses-revealed",
+   "title_fa": "بونس‌های ست تیر فصل سوم Midnight در سرور PTR رونمایی شد",
+   "lead_fa": "بونس‌های ست کلس‌های فصل سوم Midnight روی سرور آزمایشی قرار گرفتند و زره‌های این فصل با انرژی Void تغییر یافته‌اند.",
+   "body_fa": [
+    "با گسترش نفوذ Xal'atath و نیروهای Devouring Host در آزروت، بونس‌های ست زره‌های تیر در Midnight Season 3 با ماهیت Void آمیخته شده‌اند. اهداف طراحی برای این فصل شامل پیچیده‌تر شدن بونس‌ها نسبت به فصل دوم و کشف فضاهای طراحی تازه از طریق پیوند با قدرت‌های Void عنوان شده است.",
+    {
+     "t": "note",
+     "x": "برای آزمایش این بونس‌ها در سرور PTR می‌توانید به سراغ Setzertauren در نزدیکی فروشندگان فعلی PvP و professions در Orgrimmar و Stormwind City بروید.",
+     "kind": "tip"
+    },
+    {
+     "t": "h",
+     "x": "بونس‌های کلس‌های Death Knight و Demon Hunter"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "کلس Death Knight در اسپک Blood (بونس دو تکه): هنگام فعال بودن Dancing Rune Weapon ضربات Heart Strike افکت Void Erosion می‌گذارند که آسیب دریافتی از شما را ۱٪ افزایش می‌دهد و تا ۱۰٪ به مدت 15 ثانیه استک می‌شود. (چهار تکه): برخورد Death Strike با دست‌کم یک هدف با این افکت، کول‌داون Dancing Rune Weapon را ۲ ثانیه کم می‌کند.",
+      "اسپک Frost (بونس دو تکه): مصرف Killing Machine کول‌داون Empower Rune Weapon را 1.0 ثانیه کاهش می‌دهد و Killing Streak به ازای هر استک 1.5% قدرت Strength می‌دهد. (چهار تکه): مصرف Rime با ۵۰٪ کارایی زنگ صدای Howling Blast پخش می‌کند و ظرفیت استک Killing Machine دو بار افزایش می‌یابد.",
+      "اسپک Unholy (بونس دو تکه): توانایی Scourge Strike مدت زمان Soul Reaper را 1.5 ثانیه تا سقف ۹ ثانیه بالا می‌برد و استک‌های مصرفی Lesser Ghoul اسپل Putrefy را با کارایی 100% کست می‌کنند. (چهار تکه): افکت Soul Reaper به ازای هر ثانیه فعال بودن، 15% آسیب بیشتری به صورت Shadow وارد می‌کند.",
+      "کلس Demon Hunter در اسپک Devourer (بونس دو تکه): نیازمندی Collapsing Star به ۵ سول فرگمنت کمتر کاهش می‌یابد. (چهار تکه): کست Consume باعث فرود بقایای ستاره با ۵۰٪ دمیج و تولید ۱ سول فرگمنت می‌شود.",
+      "اسپک Havoc (بونس دو تکه): کول‌داون Eye Beam به میزان ۵ ثانیه کاهش و دمیج آن ۶۵٪ افزایش می‌یابد. (چهار تکه): احضار روحی که Void Beam را طی 1.6 ثانیه اجرا می‌کند.",
+      "اسپک Vengeance (بونس دو تکه): ایجاد انفجار دوم با دمیج Shadow پس از ۱ ثانیه برای Sigil of Flame و Spirit Bomb. (چهار تکه): افکت Immolation Aura با 100% دمیج معمولی دوباره مشتعل می‌شود و آسیب به اهداف دارای Frailty به میزان ۴٪ بیشتر می‌گردد."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "تغییرات Druid و Evoker"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "کلس Druid در اسپک Balance (بونس دو تکه): شانس برخورد پرتو Voidfire با اهداف مجاور هنگام مصرف Astral Power. (چهار تکه): دمیج Voidfire به میزان ۱۰٪ افزایش می‌یابد، ۵ واحد Astral Power می‌دهد و کول‌داون Eclipse را ۱ ثانیه کم می‌کند.",
+      "اسپک Feral (بونس دو تکه): هر ۲۲۵ انرژی یک شارژ Void Slash می‌دهد که تا ۳ بار جمع می‌شود و ۱۰۰٪ دمیج بیشتر دارد. (چهار تکه): ایجاد شارژ باعث افزایش 12% دمیج Bleedها به صورت Shadow به مدت ۶ ثانیه می‌شود و Tiger's Fury یک شارژ می‌دهد.",
+      "اسپک Guardian (بونس دو تکه): دمیج Maul/Raze و Ravage به میزان 20% افزایش می‌یابد و Mangle دو Rage اضافه می‌دهد. (چهار تکه): با جمع‌آوری ۵ خرده کریستالی حاصل از مصرف هر ۴۰ خشم، مصرف‌کننده بعدی دمیج Shadow پخش می‌کند.",
+      "اسپک Restoration (بونس دو تکه): مصرف Soul of the Forest یک گوی پدید می‌آورد که روی یاران دارای Wild Growth طی ۴ ثانیه هیل می‌دهد. (چهار تکه): هیل این گوی زمان افکت‌های هیل دوره‌ای را 0.5 ثانیه تمدید می‌کند.",
+      "کلس Evoker در اسپک Augmentation (بونس دو تکه): افزایش 100% آسیب Duplicate. (چهار تکه): ارتقای Azure Strike به Void Strike با ۳۰۰٪ آسیب بیشتر.",
+      "اسپک Devastation (بونس دو تکه): اسپل‌های Empowered کست بعدی Living Flame را با 100% دمیج یا هیل بیشتر همراه می‌کنند و 50% از افکت آن به ۴ هدف مجاور اصابت می‌کند. (چهار تکه): تعامل با Rising Fury و تمدید ۳ ثانیه‌ای آن در غیاب Dragonrage.",
+      "اسپک Preservation (بونس دو تکه): اعمال Echo با کارایی ۱۰۰٪ توسط Verdant Embrace و ۳۵٪ هیل بیشتر. (چهار تکه): احضار ۲ کپی که Verdant Embrace را با کارایی 80% اجرا می‌کنند."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "کلس‌های Hunter و Mage و Monk"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "کلس Hunter در Beast Mastery: شانس پر شدن انرژی Void با Barbed Shot، افزایش 30% دمیج Kill Command و کاهش 50% هزینه فکوس و کول‌داون آن در ست ۴ تکه.",
+      "اسپک Marksmanship: تبدیل Aimed Shot به Void Shot با کاهش ۳۰٪ زمان شارژ کول‌داون‌ها به مدت ۴ ثانیه و افزایش 30% آسیب Kill Shot.",
+      "اسپک Survival: افزایش 30% دمیج Boomstick و Takedown و در بخش چهار تکه افزایش 30% دمیج Kill Command همراه با ساطع شدن دمیج Shadow به ۵ هدف با Twilight Rot.",
+      "کلس Mage در Arcane: افزایش ۵ استک برای Arcane Salvo و افزایش ۱۰٪ دمیج اسپل‌های موشکی و پالس؛ ست ۴ تکه به ازای مصرف ماکزیمم شارژها، ۵ شارژ Void Focus می‌دهد با ۲٪ کریتیکال استرایک.",
+      "اسپک Fire: انباشت دمیج Void با نرخ ۶٪ هنگام تیک‌های Ignite و تخلیه آن با Meteor همراه با کاهش ۱۰ ثانیه‌ای کول‌داون Meteor در ست ۴ تکه و دریافت تا ۱۰٪ مستری با شانس 25% پرتاب مجدد.",
+      "اسپک Frost: پرتاب Void Bolt توسط Frozen Orb و در ست ۴ تکه کاهش 15 ثانیه‌ای کول‌داون Frozen Orb همراه با احضار شهاب یخی.",
+      "کلس Monk در Brewmaster: وارد کردن 80% دمیج اضافه توسط Blackout Kick در قالب Void Brand طی ۸ ثانیه و امکان انفجار کامل آن با Tiger Palm.",
+      "اسپک Mistweaver: جذب ضربه توسط Void Cocoon به واسطه Zen Pulse و کاهش ۵ ثانیه‌ای کول‌داون Thunder Focus Tea.",
+      "اسپک Windwalker: ایجاد انفجار تا شعاع ۱۰ یاردی با Rushing Wind Kick با ۱۰۰٪ دمیج اضافه روی هدف اصلی؛ شانس 35% برای فعال‌سازی از طریق Fists of Fury و ۵۰٪ دمیج بیشتر انفجارها."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "کلس‌های Paladin، Priest، Rogue، Shaman، Warlock و Warrior"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "کلس Paladin در Holy: ذخیره 25% هیل و دمیج Holy Shock درون گوی برای انتقال به Word of Glory و کست دو Holy Shock با کارایی 100% روی هدف با Beacon of Virtue.",
+      "اسپک Protection: افزایش ۱۰٪ دمیج Avenger's Shield و حرکت پرتابه Void به دنبال آن با ریست کول‌داون و ۵۰٪ دمیج بیشتر پرتابه بعدی هنگام کسب Vanguard.",
+      "اسپک Retribution: افزایش ۱۰٪ کارایی Greater Judgment با ۱۰٪ Haste به مدت ۱۲ ثانیه؛ در ۵ ثانیه پایانی شتاب شارژ ابیلیتی‌های هجومی با کول‌داون ۳۰ ثانیه یا بیشتر، 200% سریع‌تر می‌شود.",
+      "کلس Priest در Discipline: افزایش دمیج 50% برای Shadow Word: Death و فعال شدن بنوس زیر 35% سلامتی هدف؛ ست ۴ تکه امکان نادیده گرفتن کول‌داون با شانس 100% و احضار Voidwraith را فراهم می‌کند.",
+      "اسپک Holy: ایجاد نوت معلق با Cosmic Ripple و احضار ۵ نوت با Benediction.",
+      "اسپک Shadow: شانس 25% احضار با Mind Blast و کاهش 1.5 ثانیه‌ای کول‌داون آن؛ اعمال دی‌باف با افزایش ۶٪ تمام آسیب‌های وارده به هدف در ست ۴ تکه.",
+      "کلس Rogue در Assassination: افزایش دمیج Shiv به میزان ۲۰۰۰٪ با پرتاب امواج مخروطی و شانس ۶٪ ریست کول‌داون به ازای هر کمبو پوینت با Envenom.",
+      "اسپک Outlaw: شلیک گلوله Void اضافه با Opportunity به سمت تا ۴ هدف؛ افزایش ۸٪ دمیج میلی با شانس 25% برای شلیک دو گلوله به جای یکی.",
+      "اسپک Subtlety: شانس 100% اجرای دوباره Secret Technique با نادیده گرفتن کول‌داون با ۳۰٪ دمیج و ساخت کپی سایه‌ای با کارایی 70% دمیج.",
+      "کلس Shaman در Elemental: جایگزینی Lava Surge با شانس 100% و شهاب‌سنگ‌های حاصله آسیب را ۲٪ به مدت ۶ ثانیه بالا می‌برند."
+     ]
+    }
+   ],
+   "tags_fa": [
+    "سرور آزمایشی",
+    "تیر ست",
+    "کلس ست",
+    "Midnight"
+   ],
+   "items": [],
+   "title_en": "Midnight Season 3 Tier Set Bonuses Revealed",
+   "source_url": "https://www.wowhead.com/news=384069",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384069-midnight-season-3-tier-set-bonuses-revealed.html",
+   "published_at": "2026-12-03T18:11:38Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384069/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384069/1.jpg",
      "cap": ""
     }
    ]
@@ -3311,307 +3729,6 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 383902,
-   "slug": "tame-a-secret-hunter-pet-in-wow-forever",
-   "title_fa": "کشف پت مخفی برای هانترها در WoW: Forever",
-   "lead_fa": "بازیکنان موفق به کشف روش رام‌کردن پت مخفی Ta'shkal در بازی WoW: Forever شدند که ظاهری ویژه دارد و از توانایی حملهٔ سریع بهره می‌برد.",
-   "body_fa": [
-    "یک پت مخفی برای کلاس Hunter در سرورهای WoW: Forever کشف شده است که علاوه بر مهارت‌های قابل‌توجه، ظاهر متفاوتی نیز به همراه دارد. مدل ظاهری این موجود همان مدل گربهٔ غیرقابل‌رام‌شدن Corrupted Cat است که از نسخهٔ Vanilla در بازی حضور داشت. با وجود این‌که بازیکنان در سرورهای Retail از زمان Cataclysm امکان رام‌کردن آن را داشتند، زنجیره‌کوئست آن در نسخهٔ Classic هرگز اجازه رام‌کردن این بچه گربه را نمی‌داد. این شیوهٔ دستیابی توسط یک هانتر لول ۵۹ با نام Zsastrasza کشف و گزارش شده است.",
-    {
-     "t": "h",
-     "x": "مراحل احضار و رام‌کردن Ta'shkal"
-    },
-    "برای دسترسی به این پت، ابتدا باید آیتم Corrupted Cat Figurine را به دست آورید و سپس اقدام به احضار آن در منطقهٔ Mount Hyjal کنید.",
-    {
-     "t": "ol",
-     "xs": [
-      "یافتن آیتم Corrupted Cat Figurine در Fel Pool واقع در مختصات 47.0 75.0 (برخی بازیکنان اشاره کرده‌اند که این مجسمه نقاط اسپاون متعددی دارد، اما همچنان اطراف همان Fel Pool دیده می‌شود).",
-      "کلیک بر روی فانوس Lonely Lantern در مختصات 26.0 65.0 جهت احضار پت.",
-      "رام‌کردن موجود احضارشده با نام Ta'shkal <Escaped Experiment>."
-     ]
-    },
-    {
-     "t": "h",
-     "x": "کاربرد و ویژگی‌های سرعتی پت"
-    },
-    "پیش از کشف Ta'shkal، تنها گزینهٔ بازیکنان برای دستیابی به پت دارای مهارت Faster Attack VII گربهٔ نایاب Broken Tooth در منطقهٔ Badlands بود. اگرچه برای برداشتن مجسمه رقابت میان بازیکنان وجود دارد، اما این روند بسیار آسان‌تر از کمپ‌کردن مداوم برای یک ماب نایاب است.",
-    "ضربات پت‌ها نرمال‌سازی شده است؛ بنابراین هرچه سرعت ضربه بالاتر باشد، دمیج واردشده در هر ضربه کمتر است. قابلیت Faster Attack VII از لحاظ سرعت فنی بهترین به شمار می‌رود، اما برای بازیکنان بخش PvE تفاوت عملکردی محسوسی نسبت به گربه‌ها یا رپتورهای اندکی کندتر نخواهد داشت. با این حال، بازیکنان PvP به دلیل ایجاد pushback بیشتر روی کسترهای حین نبرد، مزیت مناسبی دریافت خواهند کرد.",
-    {
-     "t": "note",
-     "x": "ابزار اختصاصی Wowhead برای پت‌های هانتر امکان فیلتر بر اساس مدل، فمیلی، ابیلیتی، کمیابی و مناطق را فراهم کرده است.",
-     "kind": "info"
-    }
-   ],
-   "tags_fa": [
-    "WoW: Forever",
-    "Hunter",
-    "پت هانتر"
-   ],
-   "items": [],
-   "title_en": "Tame a Secret Hunter Pet in WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=383902",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383902-tame-a-secret-hunter-pet-in-wow-forever.html",
-   "published_at": "2026-11-19T14:00:00Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383902/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383902/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 383924,
-   "slug": "turn-on-in-game-quest-objective-markers-for-easier-navigation-in-wow-f",
-   "title_fa": "فعال‌سازی نشانگرهای درون‌بازی کوئست در WoW: Forever",
-   "lead_fa": "بازیکنان می‌توانند با اجرای یک دستور ساده در چت، سیستم ناوبری درون‌بازی را در WoW: Forever فعال کرده و بدون نیاز به افزونه به انجام کوئست‌ها بپردازند.",
-   "body_fa": [
-    "نشانگرهای درون‌بازی اهداف کوئست در WoW: Forever در دسترس قرار دارند و مسیریابی را بدون نیاز به Addonهای جانبی ساده‌تر می‌کنند. از آنجا که WoW: Forever بر پایه کلاینت Retail ساخته شده، برخی از بهبودهای سیستم کوئستینگ Retail را به همراه دارد.",
-    {
-     "t": "h",
-     "x": "بهبودهای سیستم کوئستینگ"
-    },
-    "این بهبودها مواردی همچون نمایش اهداف و مناطق کوئست روی نقشه و مشخص شدن ماب‌های موردنیاز کوئست را شامل می‌شود. با این حال، یک قابلیت دیگر کلاینت Retail نیز وجود دارد که بازیکنان شخصاً می‌توانند آن را فعال کنند.",
-    {
-     "t": "h",
-     "x": "دستور فعال‌سازی ناوبری درون‌بازی"
-    },
-    "با نوشتن دستور زیر در کادر چت، یک الماس زردرنگ برای کوئست انتخابی مستقیماً در جهان بازی ظاهر می‌شود:",
-    {
-     "t": "note",
-     "x": "دستور فعال‌سازی: /console showInGameNavigation 1",
-     "kind": "tip"
-    },
-    "این الماس زرد، هدف کوئست انتخابی را بدون نیاز به باز کردن نقشه یا استفاده از هیچ افزونه‌ای درون محیط بازی نشان می‌دهد. اگر کوئست آماده تحویل باشد یا نیازمند رفتن به یک موقعیت مکانی مشخص باشد، این سیستم ناوبری محل دقیق آن را مشخص می‌کند.",
-    "این قابلیت به‌ویژه زمانی کاربرد دارد که یک هدف در سطحی بالاتر یا پایین‌تر از موقعیت فعلی قرار گرفته باشد، زیرا اختلاف ارتفاع به‌خوبی روی نقشه‌های دوبعدی نمایش داده نمی‌شود. نشانگر زرد درست در همان نقطه‌ای که باید بروید قرار می‌گیرد."
-   ],
-   "tags_fa": [
-    "WoW Forever",
-    "راهنما",
-    "کلاینت Retail"
-   ],
-   "items": [],
-   "title_en": "Turn On In-Game Quest Objective Markers for Easier Navigation in WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=383924",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383924-turn-on-in-game-quest-objective-markers-for-easier-navigation-in-wow-f.html",
-   "published_at": "2026-11-19T01:25:22Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383924/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383924/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 383920,
-   "slug": "all-mythic-difficulty-achievements-removed-from-talebound-on-patch-12",
-   "title_fa": "حذف اچیومنت‌های درجه سختی Mythic از Talebound در سرور تست 12.1.7",
-   "lead_fa": "در جدیدترین بیلد سرور تست پچ 12.1.7، تمام اچیومنت‌های مربوط به درجه سختی Mythic از Talebound حذف شده و سه تایتل جدید به درجه سختی Heroic منتقل شده‌اند.",
-   "body_fa": [
-    "در به‌روزرسانی اخیر سرور آزمایشی پچ 12.1.7 PTR، دستاوردهای مرتبط با درجه سختی Mythic در محتوای Talebound حذف شده‌اند. هرچند هنوز به شکل قطعی تأیید نشده که این درجه سختی به‌طور کامل از بازی کنار رفته است، اما حذف یکپارچهٔ اچیومنت‌ها احتمالاً نشانه‌ای از حذف کامل درجه سختی Mythic است.",
-    {
-     "t": "h",
-     "x": "تغییر پاداش‌ها و تایتل‌های جدید"
-    },
-    {
-     "t": "table",
-     "head": [
-      "کلاس",
-      "درجه سختی",
-      "پاداش دریافتی"
-     ],
-     "rows": [
-      [
-       "Inquisitor",
-       "Heroic",
-       "20 Bound SilverTitle: of the Sacred Flame"
-      ],
-      [
-       "Slayer",
-       "Heroic",
-       "20 Bound SilverTitle: Monster Hunter"
-      ],
-      [
-       "Witch",
-       "Heroic",
-       "20 Bound SilverTitle: of the Crooked Path"
-      ]
-     ]
-    },
-    {
-     "t": "h",
-     "x": "فهرست اچیومنت‌های حذف‌شدهٔ Mythic"
-    },
-    "تمام اچیومنت‌های زیر که پیش از این برای به پایان رساندن بخش‌های گوناگون در درجه سختی Mythic تعریف شده بودند، از بازی حذف شده‌اند:",
-    {
-     "t": "ul",
-     "xs": [
-      "اتمام هر داستانی از Talebound روی درجه سختی Mythic با پاداش Traveling Raven: Cache of Mythic Treasures",
-      "اتمام هر چهار داستان و سپس شکست the Final Confrontation روی درجه سختی Mythic",
-      "اتمام the Final Confrontation در Talebound با کلاس‌های Slayer و Witch و Inquisitor روی درجه سختی Mythic با پاداش Traveling Raven: Cache of Mythic Treasures",
-      "شکست باس‌های Tilywth و Mobog و Zzyg'th و Chathoa در Tales of the Storyteller روی درجه سختی Mythic",
-      "شکست Konrad von Sonnesheim و Maernok و Alexandre Dozsenc و Ylska Vilefang و Granny Greenthumb روی درجه سختی Mythic",
-      "اتمام داستان‌های Darkhaven و Greenthistle Wood و Greywake's Expedition و Court of Night روی درجه سختی Mythic",
-      "اتمام the Final Confrontation روی Mythic با کلاس Inquisitor (پاداش سابق: Title: of the Sacred Flame) و کلاس Witch (پاداش سابق: Title: of the Crooked Path) و کلاس Slayer"
-     ]
-    }
-   ],
-   "tags_fa": [
-    "پچ 12.1.7",
-    "Talebound",
-    "PTR",
-    "اچیومنت"
-   ],
-   "items": [],
-   "title_en": "All Mythic Difficulty Achievements Removed from Talebound on Patch 12.1.7 PTR",
-   "source_url": "https://www.wowhead.com/news=383920",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383920-all-mythic-difficulty-achievements-removed-from-talebound-on-patch-12.html",
-   "published_at": "2026-11-19T00:09:30Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383920/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383920/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 383919,
-   "slug": "weekly-gold-quest-requires-blackrock-spire-and-blackrock-depths-in-wow",
-   "title_fa": "کوئست هفتگی گلد در WoW: Forever نیازمند پاکسازی سیاهچاله‌های Blackrock است",
-   "lead_fa": "بازیکنان لول ۶۰ در این هفته برای اتمام کوئست هفتگی گلد باید به دو دانجن Blackrock Spire و Blackrock Depths بروند.",
-   "body_fa": [
-    "شخصیت‌ها پس از رسیدن به لول ۶۰ می‌توانند یک کوئست Weekly را از Booty Bay دریافت کنند. در حالی که طی دو هفتهٔ گذشته بازیکنان ملزم به انجام Dire Maul بودند، کوئست این هفته In Demand - Blackrock Legal Records نام دارد و مستلزم به پایان رساندن Blackrock Spire و Blackrock Depths است.",
-    {
-     "t": "h",
-     "x": "آیتم‌های مورد نیاز کوئست"
-    },
-    "برای تحویل این کوئست به Pix Xizzix در منطقهٔ Booty Bay، باید سه آیتم زیر از باس‌های مشخص به دست آیند:",
-    {
-     "t": "ul",
-     "xs": [
-      "آیتم Nefarion's Remit از General Drakkisath در Blackrock Spire",
-      "آیتم Overseer's License از Overlord Wyrmthalak در Blackrock Spire",
-      "آیتم Bronzebeard Wedding Contract از Emperor Thaurissan در Blackrock Depths"
-     ]
-    },
-    {
-     "t": "h",
-     "x": "پاداش‌ها و محتویات کیف"
-    },
-    "تکمیل این مأموریت همانند هفتهٔ قبل به شما یک [[item:Undermine Satchel]] می‌دهد که می‌تواند تا ۱۰۰ گلد و مقداری متریال اضافه داشته باشد. همچنین داده‌های افزونهٔ Wowhead Looter نشان می‌دهد که این کیف دراپ‌های تأییدشدهٔ بسیار بیشتری از متریال‌های ساخت‌وساز را شامل می‌شود.",
-    {
-     "t": "table",
-     "head": [
-      "آیتم باارزش",
-      "قیمت فروش"
-     ],
-     "rows": [
-      [
-       "Gold Nugget",
-       "10g"
-      ],
-      [
-       "Huge Quartz Gem",
-       "20g"
-      ],
-      [
-       "Silver Necklace",
-       "40g"
-      ],
-      [
-       "Gold Ring",
-       "100g"
-      ]
-     ]
-    }
-   ],
-   "tags_fa": [
-    "کوئست هفتگی",
-    "WoW Forever",
-    "فارم گلد"
-   ],
-   "items": [],
-   "title_en": "Weekly Gold Quest Requires Blackrock Spire and Blackrock Depths in WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=383919",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383919-weekly-gold-quest-requires-blackrock-spire-and-blackrock-depths-in-wow.html",
-   "published_at": "2026-11-18T19:52:08Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383919/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383919/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 383917,
-   "slug": "auction-house-minimum-deposit-reduced-to-1-copper-in-wow-forever",
-   "title_fa": "کاهش حداقل هزینه ودیعه در Auction House به ۱ مس در نسخه Forever",
-   "lead_fa": "با ریست هفتگی اخیر، حداقل ودیعه لازم برای ثبت آیتم‌ها در Auction House به ۱ Copper کاهش پیدا کرد.",
-   "body_fa": [
-    "پس از گذشت نزدیک به دو هفته از عرضه و بیش از یک هفته پس از اعلام Blizzard مبنی بر تغییر سیستم ودیعه، سرانجام با ریست هفتگی حداقل هزینه ثبت آیتم در Auction House به ۱ Copper بازگشت.",
-    "پیش از این تغییر، بازیکنان موظف بودند برای ثبت هر آیتم حداقل ودیعه‌ای معادل ۱ Silver پرداخت کنند که اکنون این الزام برداشته شده است.",
-    {
-     "t": "h",
-     "x": "فرمول جدید ودیعه در حراجی‌های فکشن"
-    },
-    "در Auction House وابسته به هر فکشن، هزینه ودیعه اکنون کاملاً از فرمول زمانی مشخصی پیروی می‌کند:",
-    {
-     "t": "table",
-     "head": [
-      "مدت زمان",
-      "هزینه ودیعه"
-     ],
-     "rows": [
-      [
-       "24 Hours",
-       "60% of Vendor Price"
-      ]
-     ]
-    },
-    {
-     "t": "note",
-     "x": "این تغییر به‌ویژه برای متریال‌های ارزان‌قیمت در لول‌های اولیه بسیار مناسب است، زیرا مانع از پرداخت ودیعه‌ای بیشتر از ارزش واقعی آیتم می‌شود.",
-     "kind": "tip"
-    }
-   ],
-   "tags_fa": [
-    "Auction House",
-    "Forever",
-    "اقتصاد",
-    "تغییرات بازی"
-   ],
-   "items": [],
-   "title_en": "Auction House Minimum Deposit Reduced to 1 Copper in WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=383917",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383917-auction-house-minimum-deposit-reduced-to-1-copper-in-wow-forever.html",
-   "published_at": "2026-11-18T16:32:27Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383917/1.png",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383917/1.png",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
@@ -3684,41 +3801,6 @@
    "url": "https://www.wowhead.com/news=384074",
    "category": "Forever",
    "published_at": "2026-12-03T18:55:41Z"
-  },
-  {
-   "id": 384075,
-   "title_en": "Mythic Raid Mount Datamined for Patch 12.2",
-   "url": "https://www.wowhead.com/news=384075",
-   "category": "PTR",
-   "published_at": "2026-12-03T18:53:07Z"
-  },
-  {
-   "id": 384073,
-   "title_en": "Blizzard Nerfing Healers in Patch 12.2 Instead of Buffing Health (Again)",
-   "url": "https://www.wowhead.com/news=384073",
-   "category": "PTR",
-   "published_at": "2026-12-03T18:41:43Z"
-  },
-  {
-   "id": 384071,
-   "title_en": "Past Elite PvP Gear Coming to Vendors in Patch 12.2 - New PvP Journey Track",
-   "url": "https://www.wowhead.com/news=384071",
-   "category": "PTR",
-   "published_at": "2026-12-03T18:19:02Z"
-  },
-  {
-   "id": 384070,
-   "title_en": "Midnight Season 3 Class Changes - Patch 12.2 PTR Development Notes",
-   "url": "https://www.wowhead.com/news=384070",
-   "category": "PTR",
-   "published_at": "2026-12-03T18:16:38Z"
-  },
-  {
-   "id": 384069,
-   "title_en": "Midnight Season 3 Tier Set Bonuses Revealed",
-   "url": "https://www.wowhead.com/news=384069",
-   "category": "PTR",
-   "published_at": "2026-12-03T18:11:38Z"
   },
   {
    "id": 384068,
@@ -3894,6 +3976,41 @@
    "url": "https://www.wowhead.com/news=384031",
    "category": "Live",
    "published_at": "2026-12-01T17:04:19Z"
+  },
+  {
+   "id": 384013,
+   "title_en": "Patch 12.1.7 Guide Compendium: Every Guide You’ll Need",
+   "url": "https://www.wowhead.com/news=384013",
+   "category": "Live",
+   "published_at": "2026-12-01T17:00:00Z"
+  },
+  {
+   "id": 384030,
+   "title_en": "Same Weekly Max-Level Gold Quest as Last Week in WoW: Forever",
+   "url": "https://www.wowhead.com/news=384030",
+   "category": "Forever",
+   "published_at": "2026-12-01T16:59:18Z"
+  },
+  {
+   "id": 384028,
+   "title_en": "Get Two New Pets in December 2026 Trading Post",
+   "url": "https://www.wowhead.com/news=384028",
+   "category": "Live",
+   "published_at": "2026-12-01T15:55:54Z"
+  },
+  {
+   "id": 384011,
+   "title_en": "All Known Biomes in WoW: Forever - Where to Find Them, How to Gear For Them",
+   "url": "https://www.wowhead.com/news=384011",
+   "category": "Forever",
+   "published_at": "2026-12-01T15:00:00Z"
+  },
+  {
+   "id": 384026,
+   "title_en": "Ion Hazzikostas is Taking Over as Executive Producer of WoW",
+   "url": "https://www.wowhead.com/news=384026",
+   "category": "WoW",
+   "published_at": "2026-11-30T21:18:18Z"
   }
  ]
 }
