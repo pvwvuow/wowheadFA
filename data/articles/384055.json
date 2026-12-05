@@ -284,95 +284,104 @@
  ],
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384055/1.jpg",
  "article_fa": {
-  "title_fa": "معرفی دانجن Alcaz Prison در بازی WoW: Forever",
-  "lead_fa": "دانجن جدید Alcaz Prison برای بازیکنان سطح ۴۸ تا ۵۳ در منطقهٔ Dustwallow Marsh در دسترس قرار گرفته است و خط داستانی پادشاه استورم‌ویند را دنبال می‌کند.",
+  "title_fa": "معرفی دانجن Alcaz Prison در سرور WoW: Forever، کوئست‌ها و باس‌ها",
+  "lead_fa": "دانجن جدید Alcaz Prison برای بازیکنان سطح ۴۸ تا ۵۳ در Dustwallow Marsh فعال شده است و ادامه ماجرای گم‌شدن پادشاه Stormwind را دنبال می‌کند.",
   "body_fa": [
-   "دانجن Alcaz Prison یک سیاه‌چال جدید برای محدودهٔ لول 48 تا 53 در بازی WoW: Forever است که در Dustwallow Marsh واقع شده است. این سیاه‌چال از نظر ساختار کوتاه بوده و شباهت زیادی به Stormwind Stockades دارد، با این تفاوت که درگیری‌های داخلی فراوانی میان Naga محلی، Defias Brotherhood و نیروهای Alliance و Horde در آن جریان دارد. بازیکنان در جریان این ماجراجویی، خط داستانی ناتمام The Missing Diplomat را پیگیری کرده و سرنوشت King of Stormwind را کشف خواهند کرد.",
+   "دانجن Alcaz Prison یک سیاه‌چال ویژه سطح ۴۸ تا ۵۳ واقع در Dustwallow Marsh است. این محیط کوتاه‌تر شباهت زیادی به Stormwind Stockades دارد، اما با درگیری‌های داخلی میان Nagaهای محلی، Defias Brotherhood و نیروهای Alliance و Horde همراه است. ماجرای خط داستانی ناتمام The Missing Diplomat و سرنوشت پادشاه Stormwind در این دانجن ادامه پیدا می‌کند.",
    {
     "t": "h",
-    "x": "کوئست‌های دانجن و نحوهٔ آغاز آن‌ها"
+    "x": "کوئست‌های دانجن و نحوه دریافت آن‌ها"
    },
-   "در مجموع ۴ کوئست با پیش‌نیازهای بسیار اندک برای فکشن‌های Alliance و Horde در نظر گرفته شده است. بازیکنان الاینس بار دیگر با Sully McCleary، یکی از اعضای SI:7 دیدار خواهند کرد.",
+   "در مجموع ۴ کوئست با پیش‌نیازهای اندک برای هر دو جناح Alliance و Horde در دسترس است. بازیکنان Alliance مجدداً با Sully McCleary از اعضای SI:7 ملاقات می‌کنند.",
    {
     "t": "table",
     "head": [
      "نام کوئست",
-     "لول",
-     "محل شروع و مختصات"
+     "سطح",
+     "جناح و محل شروع"
     ],
     "rows": [
      [
       "The Dragon's Journal",
       "46",
-      "Alterac Mountains, Dalaran - Archmage Lan'dalock /way 15.6 73.6"
+      "مستقل - Alterac Mountains, Dalaran نزد Archmage Lan'dalock در مختصات 15.6 73.6"
      ],
      [
-      "A Bit of Wet Work",
+      "A Bit of Wet Work (منجر به Somber News)",
       "48",
-      "Dustwallow Marsh, Theramore Graveyard - Sully McCleary /way 63.4 42.4"
+      "Alliance - با پیش‌نیاز Our Man in Theramore از Master Mathias Shaw؛ شروع از Sully McCleary در 63.4 42.4 قبرستان Theramore"
      ],
      [
       "The Secret Prison",
       "48",
-      "Dustwallow Marsh, Theramore Graveyard - Sully McCleary /way 63.4 42.4"
+      "Alliance - با پیش‌نیاز Our Man in Theramore؛ شروع از Sully McCleary در مختصات 63.4 42.4"
      ],
      [
-      "No Orc Left Behind",
+      "No Orc Left Behind (منجر به The Honor of the Kor'kron)",
       "48",
-      "Dustwallow Marsh, Alcaz Island - Sergeant Ulka /way 33.4 38"
+      "Horde - با پیش‌نیاز The Missing Kor'kron از Eitrigg در مختصات 34.6 38.6 شهر Orgrimmar؛ شروع از Sergeant Ulka در مختصات 33.4 38 واقع در Alcaz Island"
      ],
      [
       "A Little Payback",
       "48",
-      "Dustwallow Marsh, Alcaz Island - Sergeant Ulka /way 33.4 38"
+      "Horde - با همان پیش‌نیاز از Eitrigg؛ شروع از Sergeant Ulka در مختصات 33.4 38"
      ],
      [
       "Blood Red Bandanas",
       "48",
-      "Dustwallow Marsh, Alcaz Island - Sergeant Ulka /way 33.4 38"
+      "Horde - با همان پیش‌نیاز از Eitrigg؛ شروع از Sergeant Ulka در مختصات 33.4 38"
      ],
      [
       "The Man in the Iron Chains",
       "48",
-      "In Dungeon - Mason Connery"
+      "داخل دانجن - Mason Connery پس از کشتن آخرین باس"
      ]
     ]
    },
    {
     "t": "note",
-    "x": "کوئست The Man in the Iron Chains تنها در صورتی ظاهر می‌شود که باس The Questioner هنوز زنده باشد. همچنین کوئست‌های Sergeant Ulka با پیش‌نیاز The Missing Kor'kron از Eitrigg در Orgrimmar با مختصات /way 34.6 38.6 شروع می‌شوند. کوئست‌های Sully McCleary نیز با Our Man in Theramore از Master Mathias Shaw در Old Town شهر Stormwind City آغاز می‌گردند. کوئست A Bit of Wet Work به Somber News و کوئست No Orc Left Behind به The Honor of the Kor'kron ختم می‌شود. پاداش کوئست‌ها شامل شیلد Fatebound Buckler از کوئست Shaw Needs To Know و کلاه لدر Bloodsplattered Bandana از کوئست Blood Red Bandanas است.",
-    "kind": "info"
+    "x": "کوئست The Man in the Iron Chains تنها در صورتی ظاهر می‌شود که باس The Questioner هنوز زنده باشد. پیش از دریافت این ماموریت، باس را از بین نبرید.",
+    "kind": "warn"
    },
    {
     "t": "h",
-    "x": "باس‌های Alcaz Prison"
+    "x": "جوایز شاخص کوئست‌ها"
    },
-   "این دانجن در مجموع دارای ۵ باس با مکانیزم‌های متفاوت است:",
+   "از جمله پاداش‌های ماموریت‌های این دانجن می‌توان به دو قطعه تجهیزات زیر اشاره کرد:",
    {
     "t": "ul",
     "xs": [
-     "باس Tidemistress Ca'zass: یک میج از نژاد Naga که همراه با دو Strashaz Enchantresses مبارزه می‌کند و اسپل‌های Frost Nova، Frostbolt Volley و Blizzard را کست خواهد کرد.",
-     "باس Overseer Wrex: هنگام شروع مبارزه تمامی زندانیان زنده در سه اتاق را فرا می‌خواند و با اسپل Mortal Strike آسیب سنگینی به تانک وارد می‌کند.",
-     "باس The Questioner: یک رویارویی سادهٔ سبک tank and spank است؛ اما نباید قبل از دریافت کوئست The Man in the Iron Chains کشته شود.",
-     "باس Katerina the Cleaner: یک روگ سریع با همراهی دو Alcaz Chaplains که از دو ابلیت مرگبار Grievous Garrote و Deadly Poison استفاده می‌کند.",
-     "باس Zarla Ober: یک باس دو فازی با دمیج فایر سنگین؛ فاز اول در قالب Human بوده و در فاز دوم چهرهٔ واقعی او یعنی Blazeroar از Black Dragonflight نمایان می‌شود."
+     "شیلد [[item:Fatebound Buckler]] از کوئست Shaw Needs To Know",
+     "کلاه‌خود لدر [[item:Bloodsplattered Bandana]] از کوئست Blood Red Bandanas"
     ]
    },
    {
     "t": "h",
-    "x": "دشمنان معمولی سیاه‌چال"
+    "x": "باس‌ها و ترش‌های Alcaz Prison"
    },
-   "تراکم ترش‌ها در این دانجن بسیار بالا بوده و شرایطی مشابه با Stormwind Stockades دارد. ماب‌ها به صورت تکی خطر زیادی ندارند، اما تجمع آن‌ها در دسته‌های گروهی می‌تواند مرگبار باشد و بازیکنان رنج 48 تا 53 را به چالش بکشد."
+   "دانجن Alcaz Prison در مجموع دارای پنج باس است:",
+   {
+    "t": "ul",
+    "xs": [
+     "Tidemistress Ca'zass: میج نژاد Naga به همراه دو Strashaz Enchantresses که اسپل‌های Frost Nova، Frostbolt Volley و Blizzard را کست می‌کند.",
+     "Overseer Wrex: هنگام درگیری، تمامی زندانیان زنده در سه بخش را احضار می‌کند و با Mortal Strike آسیب سنگینی به تانک می‌زند.",
+     "The Questioner: مبارزه‌ای ساده از نوع Tank and Spank؛ نباید پیش از برداشتن کوئست The Man in the Iron Chains کشته شود.",
+     "Katerina the Cleaner: به همراه دو Alcaz Chaplains؛ روگی با اتک‌های سریع و دو قابلیت مرگبار Grievous Garrote و Deadly Poison.",
+     "Zarla Ober: مبارزه‌ای دو مرحله‌ای با آسیب شدید Fire؛ فاز نخست فرم Human و فاز دوم با آشکار شدن هویت اصلی او به عنوان Blazeroar از Black Dragonflight."
+    ]
+   },
+   "ترش‌های این دانجن از نظر تراکم شباهت زیادی به Stormwind Stockades دارند؛ این ماب‌ها به صورت تکی تهدید بزرگی نیستند، اما در صورت پول دسته‌جمعی می‌توانند بسیار مرگبار باشند."
   ],
   "tags_fa": [
-   "دانجن",
+   "دانجن جدید",
+   "راهنمای دانجن",
    "WoW Forever",
-   "راهنما"
+   "Dustwallow Marsh"
   ]
  },
  "generator": {
   "model": "gemini-flash-latest",
   "via": "auto-gemini",
-  "written_at": "2026-12-05T13:42:48Z"
+  "written_at": "2026-12-05T14:16:00Z"
  }
 }
