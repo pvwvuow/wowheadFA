@@ -81,7 +81,7 @@
   ],
   "chars": 631
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384099/1.jpg",
@@ -91,5 +91,40 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384099/1.jpg",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
  "hold_count": 1,
- "hold_at": "2026-12-05T06:04:57Z"
+ "hold_at": "2026-12-05T06:04:57Z",
+ "article_fa": {
+  "title_fa": "کلاس Hunter در هاتفیکس‌های جدید WoW: Forever تضعیف شد",
+  "lead_fa": "در پی اعلام بازیکنان مبنی بر قدرت بیش از حد Hunter به‌ویژه در بخش PvP، چندین تغییر و تضعیف برای این کلاس روی سرورهای لایو WoW: Forever اعمال شد.",
+  "body_fa": [
+   "با اعمال هاتفیکس‌های جدید روی سرورهای لایو، کلاس Hunter تضعیف شده است. بسیاری از بازیکنان پیش از این اشاره کرده بودند که این کلاس در WoW: Forever، به‌خصوص در بخش PvP، بیش از اندازه قدرتمند احساس می‌شده است.",
+   {
+    "t": "h",
+    "x": "فهرست تغییرات و نرف‌های کلاس Hunter"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "باف دانج Lone Wolf به ۱۵٪ کاهش یافت (قبلاً ۲۰٪ بود).",
+     "میزان Damage توانایی Arcane Shot به ۱۹۶ کاهش پیدا کرد (قبلاً ۲۸۰ بود).",
+     "مقدار Attack Power در Hunter's Mark در بالاترین رنک به ۹۰ کاهش یافت (قبلاً ۱۴۳ بود).",
+     "میزان Damage توانایی Summon Hawk به ۸۱ (قبلاً ۱۰۸) و ضریب Attack Power آن در بالاترین رنک به 0.04 (قبلاً 0.05) کاهش یافت.",
+     "مقدار Attack Power در Trueshot Aura به ۹۰ کاهش پیدا کرد (قبلاً ۱۰۰ بود).",
+     "توانایی Volley اکنون دارای ۳۰ ثانیه Cooldown است.",
+     "توانایی Strider Kick اکنون کول‌دان مشترکی با Aimed Shot و Multi-Shot دارد."
+    ]
+   },
+   "این تغییرات تضعیفی در قالب هاتفیکس‌های اخیر روی سرورهای لایو به اجرا درآمده‌اند."
+  ],
+  "tags_fa": [
+   "هاتفیکس",
+   "کلاس Hunter",
+   "WoW Forever",
+   "نرف"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-05T09:33:17Z"
+ }
 }

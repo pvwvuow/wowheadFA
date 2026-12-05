@@ -118,7 +118,7 @@
   ],
   "chars": 921
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384112/1.jpg",
@@ -128,5 +128,60 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384112/1.jpg",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 401 UNAUTHENTICATED: The bound service account is deleted or disabled. The service account bound to the API key must be active.)",
  "hold_count": 1,
- "hold_at": "2026-12-05T05:59:28Z"
+ "hold_at": "2026-12-05T05:59:28Z",
+ "article_fa": {
+  "title_fa": "رفع مشکل حمله ناخواسته Omnium Folio و هاتفیکس‌های ۴ دسامبر",
+  "lead_fa": "بلیزارد در قالب هاتفیکس‌های جدید، مشکل هدف‌گیری ناخواسته دشمنان توسط Omnium Folio، ریست شدن برخی Reputationها و باگ تنظیمات رابط کاربری را برطرف کرد.",
+  "body_fa": [
+   "در تازه‌ترین به‌روزرسانی‌های سرور لایو، بلیزارد مجموعه‌ای از هاتفیکس‌ها را در تاریخ ۴ دسامبر 2026 اعمال کرده است که بخش‌های متعددی از بازی را پوشش می‌دهد.",
+   {
+    "t": "h",
+    "x": "آیتم‌ها و مسکن"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "دکور [[item:Winter Veil Pine Tree]] اکنون به کاتالوگ Housing قابل اضافه شدن است.",
+     "مشکلی که در آن Runeهای [[item:Omnium Folio]] در صورت Immune شدن هدف اصلی به هر دلیلی، یک موجود خارج از Combat را هدف می‌گرفتند برطرف شد."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "کوئست‌ها و اعتبارات"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "مشکل دیده شدن Turalyon در جریان خط داستانی The Coreway Advance در شرایطی که شخصیت بازیکن در کمپین The War Within در حال پیشرفت بود رفع شد.",
+     "مشکل قطع شدن صحنه‌های مربوط به Tyr یا Brinthe در کوئست‌های Access Granted و Family Road Trip برطرف گردید.",
+     "ایرادی که در آن برخی Reputationها هنگام انجام محتوای قدیمی‌تر ریست می‌شدند حل شد."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "رابط کاربری و دسترسی‌پذیری"
+   },
+   "یک مشکل فنی که می‌توانست باعث از دست رفتن Macroها، تنظیمات رابط کاربری (UI) یا Keybindها شود برطرف شده است.",
+   {
+    "t": "quote",
+    "x": "ما همچنان در حال بررسی این موضوع هستیم که آیا تنظیمات ازدست‌رفته قبلی قابل بازیابی هستند یا خیر.",
+    "by": "Blizzard"
+   },
+   {
+    "t": "note",
+    "x": "توسعه‌دهندگان همچنان مشغول بررسی امکان بازگردانی تنظیمات از دست رفته بازیکنان هستند.",
+    "kind": "info"
+   }
+  ],
+  "tags_fa": [
+   "هاتفیکس",
+   "Midnight",
+   "Housing"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-05T09:31:36Z"
+ }
 }
