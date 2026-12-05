@@ -1,12 +1,7 @@
 {
  "day": "2026-12-05",
- "published_today": 19,
+ "published_today": 20,
  "held": {
-  "384069": {
-   "reason": "G4 numbers from source missing in article: 15 | G5 English token not in source: npc | G5 English token not in source: hot",
-   "at": "2026-12-05T11:13:40Z",
-   "at_ts": 1796469220.900606
-  },
   "384106": {
    "reason": "G1 Persian ratio 33% < 45% | G3 long English run: The Winged Horror projects an orb of Void towards its target. Upon col... | G3 long English run: Physical damage and detonating any munitions that player is holding. T...",
    "at": "2026-12-05T12:20:12Z",
@@ -21,10 +16,29 @@
    "reason": "G5 English token not in source: lightning",
    "at": "2026-12-05T13:34:11Z",
    "at_ts": 1796477651.823877
+  },
+  "384052": {
+   "reason": "جمله پایانی مبنی بر اینکه «تیم توسعه اعلام کرده است که روند رفع این ایراد را اولویت‌بندی کرده و بازیکنان به زودی می‌توانند بدون خطر بازنشانی تنظیمات وارد بازی شوند» ادعای اضافه‌ای است و در منبع وجود ندارد. | هشدار: 1",
+   "at": "2026-12-05T15:23:02Z",
+   "at_ts": 1796484182.424566
+  },
+  "384049": {
+   "reason": "جمله «هم‌اکنون نگاه‌ها به سمت آزمون‌های پچ 12.2 و به‌روزرسانی‌های روز بعد با فاصله‌های زمانی ۱۱ (11) و ۱۸ (18) ساعت بعد دوخته شده است تا درصد پایداری به 100 برسد» ادعایی ساختگی بر اساس اطلاعات متفرقه سایدبار و کامنت‌ها است و در متن خبر وجود ندارد.",
+   "at": "2026-12-05T15:27:42Z",
+   "at_ts": 1796484462.018691
+  },
+  "383976": {
+   "reason": "G4 numbers from source missing in article: 000, 02, 1.60.1, 100, 12, 13, 15, 19",
+   "at": "2026-12-05T15:32:58Z",
+   "at_ts": 1796484778.869673
+  },
+  "384048": {
+   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 401 UNAUTHENTICATED: The bound service account is deleted or disabled. The service account bound to the API key must be active.)",
+   "at": "2026-12-05T15:35:09Z",
+   "at_ts": 1796484909.784909
   }
  },
  "ingest_fails": {
-  "384045": 1,
   "384044": 1,
   "384040": 1,
   "384020": 1,
@@ -61,74 +75,12 @@
   "383543": 1,
   "383541": 1,
   "383487": 1,
-  "383519": 1,
-  "384049": 1,
-  "384048": 1
+  "383519": 1
  },
- "updated_at": "2026-12-05T13:48:17Z",
+ "updated_at": "2026-12-05T15:39:27Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "383907",
-    "ts": "2026-12-02T22:09:21Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 47.0,
-    "attempts": 1
-   },
-   {
-    "id": "383903",
-    "ts": "2026-12-02T22:09:39Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 17.7,
-    "attempts": 1
-   },
-   {
-    "id": "383824",
-    "ts": "2026-12-02T22:10:26Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 47.3,
-    "attempts": 1
-   },
-   {
-    "id": "383741",
-    "ts": "2026-12-02T22:11:20Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 54.2,
-    "attempts": 1
-   },
-   {
-    "id": "383725",
-    "ts": "2026-12-02T22:12:14Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 53.6,
-    "attempts": 1
-   },
-   {
-    "id": "383735",
-    "ts": "2026-12-02T22:13:09Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 55.5,
-    "attempts": 1
-   },
    {
     "id": "383720",
     "ts": "2026-12-02T22:13:45Z",
@@ -4068,6 +4020,66 @@
     "warns": 0,
     "sec": 155.2,
     "attempts": 1
+   },
+   {
+    "id": "384052",
+    "ts": "2026-12-05T15:23:02Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 1,
+    "sec": 460.6,
+    "attempts": 2
+   },
+   {
+    "id": "384049",
+    "ts": "2026-12-05T15:27:42Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 279.6,
+    "attempts": 2
+   },
+   {
+    "id": "383976",
+    "ts": "2026-12-05T15:32:58Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 316.8,
+    "attempts": 2
+   },
+   {
+    "id": "384048",
+    "ts": "2026-12-05T15:35:09Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 130.9,
+    "attempts": 2
+   },
+   {
+    "id": "384046",
+    "ts": "2026-12-05T15:36:04Z",
+    "path": "primary",
+    "result": "skip",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 54.7,
+    "attempts": 1
+   },
+   {
+    "id": "384045",
+    "ts": "2026-12-05T15:39:27Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 202.6,
+    "attempts": 2
    }
   ]
  }
