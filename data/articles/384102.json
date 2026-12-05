@@ -191,55 +191,55 @@
   ]
  },
  "article_fa": {
-  "title_fa": "کشف تایتل‌های جدید در PTR پچ 12.2 با تمرکز بر تخصص‌های مختلف Mythic+",
-  "lead_fa": "دیتاماین پچ 12.2 نشان‌دهندهٔ مجموعه‌ای از تایتل‌های تازه برای هر یک از کلاس‌ها و تخصص‌ها در محتوای فصل ۳ است.",
+  "title_fa": "کشف تایتل‌های جدید در PTR پچ 12.2 با تمرکز بر تخصص‌های مختلف در Mythic+",
+  "lead_fa": "داده‌کاوی‌های اولیه در سرور آزمایشی پچ 12.2 از تایتل‌های تازه‌ای پرده برداشته که به نظر می‌رسد به دستاورد ۵ درصد برتر Mythic+ در Season 3 مرتبط باشند.",
   "body_fa": [
-   "در بررسی داده‌های جدید سرور آزمایشی پچ 12.2 PTR، عناوین متعددی کشف شده‌اند که به نظر می‌رسد به اچیومنت ۵٪ برتر Mythic+ در Season 3 مربوط باشند؛ سیستمی که پاداش آن بر اساس جمعیت هر تخصص سنجیده می‌شود.",
+   "داده‌های استخراج‌شده از نسخه آزمایشی پچ 12.2 نشان می‌دهد که عناوین و تایتل‌های تازه‌ای به بازی اضافه شده است. بخش بزرگی از این تایتل‌ها برای هر تخصص یا همان spec طراحی شده‌اند و گمانه‌زنی‌ها حاکی از آن است که این پاداش‌ها احتمالاً به اچیومنت ۵ درصد برتر Mythic+ در سیزن ۳ ارتباط دارند، جایی که محاسبه رتبه‌بندی بر اساس جمعیت هر تخصص انجام می‌شود.",
    {
     "t": "h",
-    "x": "تایتل‌های ویژه هر تخصص برای Season 3"
+    "x": "عناوین ۳۹ گانه مخصوص تخصص‌ها"
    },
-   "در مجموع ۳۹ عنوان جدید با پیشوند مشترک Devouring استخراج شده که هر کدام نمایانگر یک تخصص مشخص هستند. بر اساس داده‌های موجود، این پاداش‌ها احتمالاً برای رتبه‌های بالای هر کلاس در نظر گرفته شده‌اند:",
+   "در میان این فایل‌ها تعداد ۳۹ عنوان جدید با پیشوند مشترک Devouring دیده می‌شود که هر یک از آن‌ها به یک کلاس و تخصص مشخص پیوند خورده است:",
    {
     "t": "ul",
     "xs": [
-     "عناوین مرگ و تاریکی نظیر %s, the Devouring Pestilence و %s, the Devouring Revenant و %s, the Devouring Dominator",
-     "عناوین جادویی و عنصری شامل %s, the Devouring Cryomancer و %s, the Devouring Pyromancer و %s, the Devouring Arcanist",
-     "عناوین رزمی و فیزیکی مانند %s, the Devouring Executioner و %s, the Devouring Berserker و %s, the Devouring Bulwark",
-     "عناوین نبرد و سایه از جمله %s, the Devouring Shadowblade و %s, the Devouring Assassin و %s, the Devouring Brigand",
-     "عناوین طبیعت و زمان شامل %s, the Devouring Chronomancer و %s, the Devouring Grovetender و %s, the Devouring Eclipse"
+     "تایتل‌های برگرفته از تم‌های عنصری و جادویی شامل Devouring Pyromancer، Devouring Arcanist، Devouring Cryomancer، Devouring Elementalist و Devouring Tempest",
+     "عناوین مرتبط با نیروهای تاریکی، نور و مرگ نظیر Devouring Void، Devouring Light، Devouring Darkness، Devouring Twilight، Devouring Pestilence، Devouring Revenant و Devouring Winter",
+     "القاب تداخلی با نبرد و سلاح‌ها از جمله Devouring Berserker، Devouring Executioner، Devouring Bulwark، Devouring Bastion و Devouring Crusader",
+     "عناوین مربوط به رده‌های دیگر مانند Devouring Chronomancer، Devouring Grovetender، Devouring Predator، Devouring Sharpshooter، Devouring Huntsman و Devouring Stampede",
+     "نام‌های شاخص دیگر همچون Devouring Chaos، Devouring Dominator، Devouring Warden، Devouring Destroyer، Devouring Dreamer، Devouring Ox، Devouring Tiger، Devouring Crane، Devouring Radiance، Devouring Shadowblade، Devouring Assassin، Devouring Brigand، Devouring Tyrant، Devouring Hellfire، Devouring Defiler و Devouring Spiritwalker"
+    ]
+   },
+   {
+    "t": "h",
+    "x": "سایر عناوین استخراج‌شده در سرور آزمایشی"
+   },
+   "علاوه بر تایتل‌های تخصصی فوق، مجموعه‌ای از عناوین متفرقه نیز در داده‌های PTR پچ 12.2 شناسایی شده است که به نظر می‌رسد جوایزی مرتبط با محتواهای گوناگون شامل Raid، بخش Prey، رقابت‌های PvP و سایر بخش‌های بازی باشند:",
+   {
+    "t": "ul",
+    "xs": [
+     "عناوین رقابتی و دستاوردی نظیر the Devouring Hero، Preytorian و the Devouring Huntress",
+     "جوایز مرتبط با بخش PvP از قبیل Twilight Gladiator، Twilight Legend، Twilight Warlord و Twilight Marshal",
+     "عناوین داستانی و رید مانند Savior of the Worldcore، Famed Slayer of Xal'atath و Champion of Astalor",
+     "سایر القاب متفرقه شامل High Examiner، the Radiant، the Anguished، Anguish Incarnate و همچنین دو عنوان Scream Queen و Scream King"
     ]
    },
    {
     "t": "note",
-    "x": "این عناوین ۳۹ گانه هر تخصص را به‌صورت تفکیک‌شده پوشش می‌دهند تا محاسبه برترین بازیکنان هر شاخه عادلانه‌تر باشد.",
+    "x": "این موارد برگرفته از داده‌کاوی نسخه آزمایشی هستند و جزئیات دقیق نحوه دریافت آن‌ها هم‌زمان با به‌روزرسانی‌های آتی مشخص‌تر خواهد شد.",
     "kind": "info"
-   },
-   {
-    "t": "h",
-    "x": "سایر عناوین استخراج‌شده از پچ 12.2"
-   },
-   "علاوه بر پاداش‌های رقابتی متصل به هر کلاس، عناوین دیگری نیز در فایل‌های بازی ثبت شده‌اند که جوایز بخش‌های مختلفی همچون Prey، رید، PvP و سیاه‌چاله‌ها به شمار می‌روند:",
-   {
-    "t": "ul",
-    "xs": [
-     "عناوین عمومی محتوای فصلی: <Character Name> the Devouring و <Character Name> the Devouring Hero",
-     "عناوین رتبه‌بندی PvP شامل Twilight Gladiator %s و Twilight Legend %s و Twilight Marshal %s",
-     "عناوین باس‌ها و رید مانند %s, Famed Slayer of Xal'atath و %s, Savior of the Worldcore",
-     "پاداش‌های متفرقه از جمله Preytorian %s و Scream Queen %s و Scream King %s"
-    ]
-   },
-   "این تغییرات نشان‌دهندهٔ تنوع پاداش‌های ظاهری برای فعالیت‌های رقابتی و محتوای آینده در پچ 12.2 است."
+   }
   ],
   "tags_fa": [
-   "دیتاماین",
+   "پچ 12.2",
+   "داده کاوی",
    "PTR",
-   "تایتل‌ها"
+   "تایتل"
   ]
  },
  "generator": {
   "model": "gemini-flash-latest",
   "via": "auto-gemini",
-  "written_at": "2026-12-05T11:48:57Z"
+  "written_at": "2026-12-05T12:28:11Z"
  }
 }
