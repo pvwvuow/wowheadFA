@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T16:06:05Z",
+ "generated": "2026-12-05T16:08:08Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -2113,47 +2113,6 @@
    ]
   },
   {
-   "id": 384052,
-   "slug": "blizzard-acknowledges-ui-issues-with-patch-12-1-7-working-on-a-fix",
-   "title_fa": "تأیید مشکلات رابط کاربری در پچ 12.1.7 توسط Blizzard و تلاش برای رفع آن",
-   "lead_fa": "بلیزارد بروز اختلالات مربوط به رابط کاربری در پچ 12.1.7 را تأیید کرده و اعلام کرد در حال کار روی برطرف کردن آن است.",
-   "body_fa": [
-    "با انتشار پچ 12.1.7، برخی از بازیکنان پس از ورود به بازی متوجه شدند که رابط کاربری (UI) آن‌ها به طور کامل ریست شده و ماکروهایشان حذف گردیده است؛ موضوعی که در گزارش‌های اولیه امروز نیز به آن اشاره شده بود.",
-    {
-     "t": "quote",
-     "x": "از تمام گزارش‌های دقیق شما سپاسگزاریم. ما فعالانه در حال بررسی این مشکل هستیم و به محض آماده شدن راه‌حل، اطلاعات تکمیلی را ارائه خواهیم داد.",
-     "by": "Blizzard"
-    },
-    {
-     "t": "note",
-     "x": "تا زمان برطرف شدن این مشکل، حتماً از فایل‌های مربوط به Addonهای خود نسخه پشتیبان (بک‌آپ) تهیه کنید تا در صورت بروز اختلال در UI، داده‌هایتان حفظ شود.",
-     "kind": "warn"
-    },
-    "تیم توسعه در حال حاضر روی راه‌حل نهایی کار می‌کند و به محض آماده‌سازی به‌روزرسانی برای رفع این باگ، جزئیات بیشتری منتشر خواهد شد."
-   ],
-   "tags_fa": [
-    "پچ 12.1.7",
-    "رابط کاربری",
-    "بلیزارد",
-    "مشکلات فنی"
-   ],
-   "items": [],
-   "title_en": "Blizzard Acknowledges UI Issues with Patch 12.1.7 - Working on a Fix",
-   "source_url": "https://www.wowhead.com/news=384052",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384052-blizzard-acknowledges-ui-issues-with-patch-12-1-7-working-on-a-fix.html",
-   "published_at": "2026-12-02T18:58:40Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384052/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384052/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
    "id": 384024,
    "slug": "every-reward-you-can-earn-from-talebound",
    "title_fa": "جوایز و اچیومنت‌های رویداد Talebound در پچ 12.1.7",
@@ -2269,6 +2228,62 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384018/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384045,
+   "slug": "death-knights-unable-to-use-runeforge-after-patch-12-1-7-blizzard-work",
+   "title_fa": "مشکل کار نکردن Runeforge برای Death Knightها در پچ 12.1.7 و پاسخ Blizzard",
+   "lead_fa": "به‌دنبال انتشار پچ 12.1.7 در ۱ دسامبر 2026، قابلیت Runeforge برای Death Knightها از کار افتاده است و Blizzard اعلام کرده روی رفع این ایراد کار می‌کند.",
+   "body_fa": [
+    "پس از عرضهٔ پچ 12.1.7 برای بازی World of Warcraft، بازیکنان کلاس Death Knight متوجه شدند که امکان استفاده از ابزار محوری Runeforge را ندارند. شرکت Blizzard رسماً اعلام کرده که از بروز این ایراد آگاه است و تلاش برای رفع آن جریان دارد.",
+    {
+     "t": "quote",
+     "x": "درود بر Death Knightها! ما از مشکل پیش‌آمده برای Runeforge مطلع هستیم و روی برطرف کردن آن کار می‌کنیم.",
+     "by": "Blizzard — World of Warcraft Retail Content Manager"
+    },
+    {
+     "t": "note",
+     "x": "این باگ مستقیماً قابلیت Runeforge را تحت تأثیر قرار داده و تیم توسعه در حال بررسی و آماده‌سازی راه‌حل است.",
+     "kind": "warn"
+    },
+    {
+     "t": "h",
+     "x": "اخبار و سرخط‌های مرتبط"
+    },
+    "هم‌زمان با انتشار گزارش مربوط به پچ 12.1.7 (با شناسهٔ 384045)، سرخط اخبار مختلفی در ساعات اخیر مخابره شده است:",
+    {
+     "t": "ul",
+     "xs": [
+      "گزارش‌های هاتفیکس در فاصلهٔ 12 و 13 ساعت پیش برای ریجن‌های eu و us",
+      "اطلاعات به‌دست‌آمده از سرور آزمایشی پچ 12.2 نظیر عناوین جدید استخراج‌شده در 16 ساعت قبل",
+      "بررسی Trinketهای جدید ریدهای فصل سوم پچ 12.2 در 18 ساعت پیش",
+      "تغییرات کلس‌ها پیش از آغاز رید در 19 ساعت قبل",
+      "نرف‌های کلاس Hunter در هاتفیکس‌ها حدود 20 ساعت پیش",
+      "مرور هفتگی پادکست و آزمون پچ 12.2 در 21 ساعت گذشته"
+     ]
+    }
+   ],
+   "tags_fa": [
+    "هاتفیکس",
+    "Midnight",
+    "پچ 12.1.7",
+    "Death Knight"
+   ],
+   "items": [],
+   "title_en": "Death Knights Unable to Use Runeforge After Patch 12.1.7 - Blizzard Working on Fix",
+   "source_url": "https://www.wowhead.com/news=384045",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384045-death-knights-unable-to-use-runeforge-after-patch-12-1-7-blizzard-work.html",
+   "published_at": "2026-12-02T03:30:11Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384045/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384045/1.jpg",
      "cap": ""
     }
    ]
@@ -3703,6 +3718,13 @@
    "published_at": "2026-12-03T17:06:00Z"
   },
   {
+   "id": 384052,
+   "title_en": "Blizzard Acknowledges UI Issues with Patch 12.1.7 - Working on a Fix",
+   "url": "https://www.wowhead.com/news=384052",
+   "category": "Live",
+   "published_at": "2026-12-02T18:58:40Z"
+  },
+  {
    "id": 384050,
    "title_en": "\"The Walker on the Ice\" - New Blizzard Video Highlighting December Trading Post",
    "url": "https://www.wowhead.com/news=384050",
@@ -3736,13 +3758,6 @@
    "url": "https://www.wowhead.com/news=384046",
    "category": "Live",
    "published_at": "2026-12-02T04:33:04Z"
-  },
-  {
-   "id": 384045,
-   "title_en": "Death Knights Unable to Use Runeforge After Patch 12.1.7 - Blizzard Working on Fix",
-   "url": "https://www.wowhead.com/news=384045",
-   "category": "Live",
-   "published_at": "2026-12-02T03:30:11Z"
   },
   {
    "id": 384044,
