@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T11:57:28Z",
+ "generated": "2026-12-05T13:04:50Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -489,6 +489,60 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384099/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384096,
+   "slug": "mage-and-warlock-nerfs-in-latest-patch-12-2-ptr-class-tuning",
+   "title_fa": "تضعیف Mage و Warlock در جدیدترین تغییرات تعادل کلاس‌ها روی PTR پچ 12.2",
+   "lead_fa": "بلیزارد با انتشار هات‌فیکسی روی سرور PTR پچ 12.2، تغییراتی را برای برطرف کردن عملکرد بیش از حد انتظار برخی کلاس‌ها اعمال کرد.",
+   "body_fa": [
+    "سازندگان پیش از آزمون‌های Raid، اصلاحاتی را برای کلاس‌ها روی سرور آزمایشی پچ 12.2 فعال کرده‌اند تا موارد غیرعادی شناسایی‌شده در تست‌های اخیر را تعدیل کنند.",
+    {
+     "t": "quote",
+     "x": "ما امروز صبح پیش از تست‌های Raid امروز، چند تنظیم کلاسی را از طریق هات‌فیکس روی محیط PTR اعمال می‌کنیم. هدف این تغییرات برطرف کردن موارد غیرعادی است که طی تست Raid دیروز شناسایی شدند. از بازخوردها و تلاش‌های شما در تست سپاسگزاریم!",
+     "by": "Blizzard"
+    },
+    {
+     "t": "h",
+     "x": "جزئیات تغییرات کلاس‌ها"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "کلاس Hunter در تخصص BeastMastery: اصلاح مشکلی در Midnight Season 3 4-Set Bonus که طی آن افکت Void Nova به جای فعال شدن فقط در زمان اثر Void Claws، با هر بار زدن Kill Command اجرا می‌شد.",
+      "کلاس Mage در تخصص Frost: آسیب Comet احضارشده توسط Midnight Season 3 4-Set Bonus به میزان 50% کاهش یافت و همچنین دفعات احضار آن کمتر شد.",
+      "کلاس Warlock در تخصص Affliction و هیرو تلنت Hellcaller: میزان آسیب Blackened Soul معادل 35% کاهش یافت.",
+      "کلاس Warlock در تخصص Affliction و هیرو تلنت Hellcaller: میزان آسیب Dark Harvest به میزان 40% کاهش یافت.",
+      "کلاس Warlock در تخصص Affliction: آسیب Unstable Affliction معادل 25% کاهش پیدا کرد."
+     ]
+    },
+    {
+     "t": "quote",
+     "x": "ما بازدهی فراتر از حد انتظار Affliction را تعدیل می‌کنیم تا میزان آسیب آن به دیگر تخصص‌های Damage نزدیک‌تر شود. عملکرد آن را زیر نظر خواهیم داشت و در صورت نیاز تنظیمات بیشتری انجام می‌دهیم.",
+     "by": "Blizzard"
+    }
+   ],
+   "tags_fa": [
+    "پچ 12.2",
+    "سرور PTR",
+    "کلاس‌های وارکرفت",
+    "هات‌فیکس"
+   ],
+   "items": [],
+   "title_en": "Mage and Warlock Nerfs in Latest Patch 12.2 PTR Class Tuning",
+   "source_url": "https://www.wowhead.com/news=384096",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384096-mage-and-warlock-nerfs-in-latest-patch-12-2-ptr-class-tuning.html",
+   "published_at": "2026-12-04T18:02:59Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384096/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384096/1.jpg",
      "cap": ""
     }
    ]
@@ -1409,6 +1463,64 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384070/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384069,
+   "slug": "midnight-season-3-tier-set-bonuses-revealed",
+   "title_fa": "بونس‌های ست تیر فصل ۳ اکسپنشن Midnight مشخص شدند",
+   "lead_fa": "جزئیات بونس‌های دو تکه و چهار تکه ست‌های کلاسی فصل ۳ اکسپنشن Midnight در قلمروی آزمایشی PTR مشخص شد.",
+   "body_fa": [
+    "با گسترش نفوذ Void در Azeroth به دست Xal'atath و Devouring Host، زره‌های کلاسی بازیکنان در فصل ۳ به انرژی تاریک این نیرو آلوده شده‌اند. طبق اعلام طراحان، هدف از این ست‌ها خلق افکت‌های پیچیده‌تر در مقایسه با فصل ۲ و کاوش در فضاهای تازه با بهره‌گیری از Void است.",
+    {
+     "t": "note",
+     "x": "برای تست این بونس‌ها در PTR، می‌توانید به Setzertauren در نزدیکی وندورهای فعلی PvP و مشاغل در Orgrimmar و Stormwind City مراجعه کنید.",
+     "kind": "tip"
+    },
+    {
+     "t": "h",
+     "x": "تغییرات ست‌های کلاسی تانک و هیلر"
+    },
+    "در کلاس Death Knight برای спеک Blood، ضربه با Heart Strike در زمان فعال بودن Dancing Rune Weapon افکت Void Erosion ایجاد می‌کند که آسیب را ۱٪ تا سقف 10% برای 15 ثانیه افزایش می‌دهد، و بکارگیری Death Strike کول‌داون Dancing Rune Weapon را ۲ ثانیه کاهش می‌دهد. در спеک Restoration کلس Druid، استفاده از Soul of the Forest سبب ساخت Void Orb روی Wild Growth می‌شود و هیل آن مدت اثر هات‌های شما را 0.5 ثانیه افزایش می‌دهد.",
+    "برای Paladin با спеک Holy، گوی ایجادشده ۲۵٪ از آسیب یا درمان Holy Shock را ذخیره می‌کند و Beacon of Virtue دو بار Holy Shock با قدرت 100% روی هدف اصلی می‌زند. همچنین در спеک Restoration کلس Shaman، استفاده از توتم‌ها سبب احضار Shadow Conduit Totem شده که تا میزان 100% هیل انجام‌شده را انباشته و با Nature's Swiftness میان حداکثر ۵ یار پخش می‌کند.",
+    "در تخصص Preservation کلس Evoker، توانایی Verdant Embrace به میزان ۳۵٪ درمان بیشتر دارد و ۲ کپی با بازدهی 80% احضار می‌کند. همچنین Mistweaver کلس Monk با کاهش ۵ ثانیه‌ای کول‌داون Thunder Focus Tea و تشکیل حباب جاذب با Zen Pulse مواجه است.",
+    {
+     "t": "h",
+     "x": "بونس‌های کلس‌های DPS"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "در спеک Frost کلس Death Knight مصرف Killing Machine کول‌داون Empower Rune Weapon را 1.0 ثانیه کاهش می‌دهد و Killing Streak به ازای هر استک 1.5% قدرت می‌دهد؛ برای Unholy نیز Soul Reaper با Scourge Strike تا ۱.۵ ثانیه (حداکثر ۹ ثانیه) تمدید شده و هر ثانیه ۱۵٪ آسیب بیشتری به شکل پالس می‌زند.",
+      "برای спеک Havoc کلس Demon Hunter کول‌داون Eye Beam پنج ثانیه کم و آسیب آن ۶۵٪ زیاد می‌شود؛ روح احضارشده یک Void Beam در مدت 1.6 ثانیه اجرا می‌کند.",
+      "در کلس Druid، спеک Feral به ازای مصرف هر ۲۲۵ انرژی یک شارژ Void Slash می‌گیرد و بونسی ۴ تکه با ۱۲٪ آسیب اضافه به شکل Shadow برای Bleedها به مدت ۶ ثانیه فعال می‌شود.",
+      "در کلس Rogue، توانایی Shiv در спеک Assassination تا ۲۰۰۰٪ آسیب بیشتری می‌زند؛ برای Outlaw شلیک‌های تیر Void تا ۸٪ آسیب سلاح را بالا می‌برد و Subtlety نسخه کپی با توان ۷۰٪ احضار می‌کند.",
+      "در کلاس Warlock، برای спеک Affliction اثر Dark Harvest بیست درصد سریع‌تر و با ۲۰٪ قدرت بیشتر اجرا شده و کپی Darkglare با کارایی 50% ظاهر می‌شود؛ در Destruction آسیب Soul Fire پانزده درصد (15%) بالا رفته و نیمی از آن به شکل Shadow آسیب می‌زند.",
+      "در спеک Retribution کلس Paladin، توانایی Greater Judgment تا ۱۰٪ ارتقا یافته و در پنج ثانیه پایانی فاسد شدن، بازیابی ابیلیتی‌های بالای ۳۰ ثانیه ۲۰۰٪ سریع‌تر می‌شود.",
+      "برای спеک Balance کلس Druid، توان Voidfire به میزان ۱۰٪ قوی‌تر شده و ۵ پوینت Astral Power می‌سازد، در حالی که спеک Shadow کلس Priest شانس ۲۵٪ برای ساخت روح‌های Void و کاهش 1.5 ثانیه‌ای کول‌داون Mind Blast دریافت می‌کند."
+     ]
+    },
+    "توسعه‌دهندگان از بازیکنان درخواست کرده‌اند تا تأثیرات نامطلوب در چرخش اسکیل‌ها، تجمع بی‌رویه منابع یا استفاده مکرر از یک توانایی را در کنار باگ‌ها گزارش دهند."
+   ],
+   "tags_fa": [
+    "تیر ست",
+    "PTR",
+    "Midnight"
+   ],
+   "items": [],
+   "title_en": "Midnight Season 3 Tier Set Bonuses Revealed",
+   "source_url": "https://www.wowhead.com/news=384069",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384069-midnight-season-3-tier-set-bonuses-revealed.html",
+   "published_at": "2026-12-03T18:11:38Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384069/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384069/1.jpg",
      "cap": ""
     }
    ]
@@ -3502,97 +3614,6 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 383935,
-   "slug": "motes-of-unstable-magic-now-soulbound-in-wow-forever-gold-strategy-ner",
-   "title_fa": "آیتم Mote of Unstable Magic در WoW: Forever به Soulbound تبدیل شد",
-   "lead_fa": "با Soulbound شدن Mote of Unstable Magic، امکان فروش آن در Auction House از بین رفت و یکی از روش‌های کسب Gold با محدودیت مواجه شد.",
-   "body_fa": [
-    "آیتم Motes of Unstable Magic از حدود ظهر به وقت Pacific به Soulbound تبدیل شده است و بازیکنان سطح بالا دیگر نمی‌توانند آن را در Auction House به فروش برسانند.",
-    {
-     "t": "h",
-     "x": "نحوه دریافت و کوئست‌های مرتبط"
-    },
-    "با رسیدن به لول 48، بازیکنان می‌توانند کوئست Unstable Magic in Dalaran یا Unstable Magic at the Skywatcher Plateau را دریافت کنند. این کوئست به بازیکنان یک Elemental Attractor می‌دهد که استفاده از آن بف Magical Awareness را اعمال می‌کند. این بف گاهی هنگام شکست دادن جادوگران یا باس‌ها یک Mote of Unstable Magic پاداش می‌دهد.",
-    "پس از اتمام کوئست اولیه، یک کوئست تکرارشونده مانند More Unstable Magic به بازیکنان اجازه می‌دهد با تحویل دادن 10 عدد Mote، اعتبار Reputation به دست آورند.",
-    {
-     "t": "h",
-     "x": "تأثیر تغییرات بر درآمد بازیکنان"
-    },
-    "این کوئست پس از رسیدن به رتبه Honored دیگر در دسترس نیست، اما بازیکنان پیش از این می‌توانستند به جمع‌آوری دراپ‌ها ادامه دهند و با فروش Motes در Auction House گلد زیادی به دست آورند. با اعمال این تغییر، این جریان درآمد قطع شده است.",
-    {
-     "t": "note",
-     "x": "بازیکنان اکنون باید تمام Moteهای مورد نیاز خود را شخصاً فارم کنند و آیتم‌های اضافی پس از رتبه Honored تنها به قیمت مشخصی به فروشندگان درون بازی فروخته می‌شوند.",
-     "kind": "warn"
-    },
-    "اگرچه دلیل دقیق این تصمیم رسماً اعلام نشده است، یک احتمال مطرح‌شده به فارم منطقه Blackmaw Hold مربوط می‌شود؛ جایی که Devotees تعداد زیادی Mote of Unstable Magic دراپ می‌کردند و حجم بالایی از این آیتم وارد اقتصاد بازی می‌شد."
-   ],
-   "tags_fa": [
-    "WoW Forever",
-    "هاتفیکس",
-    "اقتصاد بازی"
-   ],
-   "items": [],
-   "title_en": "Motes of Unstable Magic Now Soulbound in WoW: Forever - Gold Strategy Nerfed",
-   "source_url": "https://www.wowhead.com/news=383935",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383935-motes-of-unstable-magic-now-soulbound-in-wow-forever-gold-strategy-ner.html",
-   "published_at": "2026-11-19T21:23:45Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383935/1.png",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383935/1.png",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 383931,
-   "slug": "blizzard-wants-to-get-rid-of-bis-in-wow-forever",
-   "title_fa": "برنامه‌ریزی بلیزارد برای حذف مفهوم BiS در WoW: Forever",
-   "lead_fa": "توسعه‌دهنده ارشد بازی در پادکست جدید WoW: Forever اعلام کرد که قصد دارد ایده تجهیزات Best in Slot را از بازی کنار بگذارد.",
-   "body_fa": [
-    "مفهوم BiS یا «Best In Slot» از زمان آغاز World of Warcraft بخشی از بازی بوده و بازیکنان همواره تلاش کرده‌اند بهترین آیتم‌های ممکن را برای هر اسلات پیدا کنند تا به اهدافی مانند Hit cap، Expertise Cap و Critical Strike Immunity برسند و هم‌زمان Damage، Health یا Mana خود را به حداکثر برسانند.",
-    "با این حال، Aidan \"Zirene\" Moon، طراح ارشد بازی، در تازه‌ترین قسمت از پادکست WoW: Forever اظهار داشت که به دنبال حذف ایده BiS از این عنوان است.",
-    {
-     "t": "quote",
-     "x": "من اساساً می‌خواهم مفهوم BiS را کنار بگذارم. فکر می‌کنم BiS برای یک بازی ویدئویی که قرار است حول سیستم‌های نقش‌آفرینی بچرخد، چیز خوبی نیست. به همین دلیل سیستم creature subtype و سیستم biome را معرفی کرده‌ام و شرایط در رید متفاوت است... در رید، اگر به بال چپ بروید محیط برفی است و اگر به بال راست بروید محیط تسخیرشده است، بنابراین بخش‌های مختلف رید بایوم‌های متفاوتی خواهند داشت. به همین خاطر فکر می‌کنم اگر در تئوری فهرستی برای BiS می‌سازید، این فهرست باید برای تک‌تک باس‌ها متفاوت باشد و بر اساس نوع موجود و بایوم تعیین شود. روند آیتم‌بندی طوری است که نمی‌خواهم به BiS فکر کنید؛ فقط می‌خواهم به مبارزه‌ای که روبه‌رویتان قرار دارد و نحوه مبارزه با آن فکر کنید.",
-     "by": "Blizzard — Aidan Moon"
-    },
-    {
-     "t": "h",
-     "x": "اهداف طراحی و بهبود مدیریت آیتم‌ها"
-    },
-    "به گفته Zirene، این سبک طراحی هم برای بازیکنانی در نظر گرفته شده که از بهینه‌سازی دقیق و فشرده لذت می‌برند و هم برای کسانی است که صرفاً می‌خواهند وارد بازی شوند و شاید از یک آیتم خاص و کم‌کاربرد که پیش‌تر در طول بازی به دست آورده‌اند در مبارزات مشخصی استفاده کنند.",
-    {
-     "t": "note",
-     "x": "با توجه به اضافه شدن آیتم‌های وابسته به بایوم‌ها و گونه‌های موجودات، سازندگان تأیید کرده‌اند که در آینده کیف‌های بزرگ‌تر و روش‌های بهتری برای جست‌وجو و مرتب‌سازی آیتم‌ها در اختیار بازیکنان قرار خواهد گرفت.",
-     "kind": "info"
-    }
-   ],
-   "tags_fa": [
-    "WoW Forever",
-    "توسعه بازی",
-    "آیتم‌ها"
-   ],
-   "items": [],
-   "title_en": "Blizzard Wants to Get Rid of BiS in WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=383931",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383931-blizzard-wants-to-get-rid-of-bis-in-wow-forever.html",
-   "published_at": "2026-11-19T19:19:21Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383931/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383931/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
@@ -3609,13 +3630,6 @@
    "url": "https://www.wowhead.com/news=384097",
    "category": "WoW",
    "published_at": "2026-12-04T18:21:47Z"
-  },
-  {
-   "id": 384096,
-   "title_en": "Mage and Warlock Nerfs in Latest Patch 12.2 PTR Class Tuning",
-   "url": "https://www.wowhead.com/news=384096",
-   "category": "PTR",
-   "published_at": "2026-12-04T18:02:59Z"
   },
   {
    "id": 384056,
@@ -3651,13 +3665,6 @@
    "url": "https://www.wowhead.com/news=384074",
    "category": "Forever",
    "published_at": "2026-12-03T18:55:41Z"
-  },
-  {
-   "id": 384069,
-   "title_en": "Midnight Season 3 Tier Set Bonuses Revealed",
-   "url": "https://www.wowhead.com/news=384069",
-   "category": "PTR",
-   "published_at": "2026-12-03T18:11:38Z"
   },
   {
    "id": 384064,
@@ -3875,6 +3882,20 @@
    "url": "https://www.wowhead.com/news=384020",
    "category": "Live",
    "published_at": "2026-11-30T18:34:27Z"
+  },
+  {
+   "id": 384019,
+   "title_en": "WoW: Forever PTR Added to Battle.Net Launcher",
+   "url": "https://www.wowhead.com/news=384019",
+   "category": "Forever",
+   "published_at": "2026-11-30T18:18:50Z"
+  },
+  {
+   "id": 383263,
+   "title_en": "Black Friday Sale Goodies: Review of Gear Store Merch for the Holidays",
+   "url": "https://www.wowhead.com/news=383263",
+   "category": "Sponsored",
+   "published_at": "2026-11-30T15:00:00Z"
   }
  ]
 }
