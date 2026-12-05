@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T10:06:39Z",
+ "generated": "2026-12-05T10:08:59Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -62,6 +62,67 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384112/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384110,
+   "slug": "hunter-nerfs-and-blackmaw-hold-purge-change-wow-forever-hotfixes-for-d",
+   "title_fa": "کاهش قدرت Hunter و تغییرات Blackmaw Hold در هاتفیکس‌های ۴ دسامبر",
+   "lead_fa": "بلیزارد در هاتفیکس‌های ۴ دسامبر ۲۰۲۶ از تضعیف تمام اسپک‌های Hunter و اصلاح دانجن Blackmaw Hold خبر داد.",
+   "body_fa": [
+    "شرکت Blizzard مجموعه هاتفیکس‌های جدیدی منتشر کرده است که شامل تضعیف کلاس Hunter و یک تغییر کوچک برای Blackmaw Hold می‌شود.",
+    {
+     "t": "quote",
+     "x": "ما میزان Damage تمام اسپک‌های Hunter را کاهش می‌دهیم. این کار پتانسیل برست آن‌ها را در PvP نیز کاهش خواهد داد.",
+     "by": "Blizzard"
+    },
+    {
+     "t": "h",
+     "x": "تغییرات کلس Hunter"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "قابلیت Strider Kick اکنون زمان Cooldown مشترک با Aimed Shot و Multi-Shot دارد؛ تولتیپ این توانایی‌ها در هاتفیکس‌های بعدی به‌روزرسانی خواهد شد.",
+      "میزان Damage تمامی رنک‌های Arcane Shot تقریباً ۳۰٪ کاهش یافته است.",
+      "تلنت Hunter's Mark در بالاترین رنک اکنون ۹۰ واحد Ranged Attack Power می‌دهد (پیش از این ۱۴۳ واحد بود) و رنک‌های پایین‌تر نیز به همین نسبت کاهش یافته‌اند.",
+      "توانایی Trueshot Aura در بالاترین رنک اکنون ۹۰ واحد Ranged Attack Power اعطا می‌کند (پیش از این ۱۰۰ بود) و رنک‌های پایین‌تر نیز به تناسب کاهش یافته‌اند.",
+      "تلنت Lone Wolf اکنون هنگامی که Hunter پتی ندارد میزان Damage را ۱۵٪ افزایش می‌دهد (پیش از این ۲۰٪ بود).",
+      "قابلیت Volley اکنون ۳۰ ثانیه Cooldown دارد.",
+      "میزان Damage توانایی Summon Hawk تقریباً ۲۵٪ کاهش یافته است."
+     ]
+    },
+    {
+     "t": "quote",
+     "x": "این تغییر برای جبران افزایش ناخواسته آسیب پت لحاظ شده است که بخشی از یک اصلاح قبلی بود.",
+     "by": "Blizzard"
+    },
+    {
+     "t": "h",
+     "x": "سایر بخش‌ها: دانجن و کوئست"
+    },
+    "در دانجن Blackmaw Hold، اسپل Purge متعلق به Elder Bloodmane دیگر نمی‌تواند باف‌های بازیکنان را حذف کند.",
+    "در بخش کوئست‌ها نیز Reginald Windsor در جریان کوئست The Great Masquerade در برابر Sap و سایر اثرات مشابه مصون شده است."
+   ],
+   "tags_fa": [
+    "هاتفیکس",
+    "کلاس Hunter",
+    "دانجن"
+   ],
+   "items": [],
+   "title_en": "Hunter Nerfs and Blackmaw Hold Purge Change - WoW: Forever Hotfixes for December 4th",
+   "source_url": "https://www.wowhead.com/news=384110",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384110-hunter-nerfs-and-blackmaw-hold-purge-change-wow-forever-hotfixes-for-d.html",
+   "published_at": "2026-12-05T02:16:01Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384110/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384110/1.jpg",
      "cap": ""
     }
    ]
@@ -3489,97 +3550,9 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 383914,
-   "slug": "ubrs-damage-and-health-increases-shen-dralas-improvements-wow-forever",
-   "title_fa": "افزایش سختی UBRS و بهبود روند کوئست‌های منطقه Shen'dralas",
-   "lead_fa": "هاتفیکس‌های ۱۷ نوامبر ۲۰۲۶ برای بازی، سلامتی و دمیج دشمنان در Upper Blackrock Spire را افزایش داده و تغییرات مهمی در روند مأموریت‌های Shen'dralas و دانجن‌ها اعمال کرده است.",
-   "body_fa": [
-    "در به‌روزرسانی اخیر، تنظیمات جدیدی برای افزایش سختی Upper Blackrock Spire در نظر گرفته شده و برخی اشکالات ساختاری در مأموریت‌های Shen'dralas برطرف شده است. در این منطقه لوت مأموریت‌ها برای تمام اعضای پارتی به اشتراک گذاشته می‌شود و آخرین مرحله از یک زنجیره‌کوئست اصلی نیز دستخوش تغییر شده است.",
-    {
-     "t": "h",
-     "x": "تغییرات دانجن‌ها و UBRS"
-    },
-    "یک باگ که موجب شده بود سلامت و میزان آسیب دشمنان در Upper Blackrock Spire به شکلی چشمگیر کمتر از حد مجاز باشد اصلاح شد تا این دانجن بار دیگر به سطح سختی مورد انتظار بازگردد.",
-    {
-     "t": "quote",
-     "x": "این تغییر باید سختی UBRS را دوباره با مقداری که مد نظر بود هماهنگ کند و تمام کردن آن بار دیگر به گروهی کامل از بازیکنان کوشا نیاز دارد.",
-     "by": "Blizzard"
-    },
-    {
-     "t": "h",
-     "x": "بهبودهای منطقه Shen'dralas"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "اهداف تعمیر پایلون در کوئست Powering the Pylons میان اعضای نزدیک در پارتی به اشتراک گذاشته می‌شود.",
-      "آیتم Depleted Crystal Heart برای مأموریت Heart of Crystal برای تمام بازیکنان حاضر در پارتی دراپ می‌شود.",
-      "سرعت فرار کاراکتر Rokren در مأموریت اسکورت Going Home کاهش یافته است.",
-      "ماینرها اکنون می‌توانند Spectral Iron Ore را ردگیری کنند و نرخ ریسپاون آن نیز افزایش یافته است.",
-      "میزان اجرای توانایی‌ها توسط Bristleback Skullcrusher و Decrepit Pylon Protector کاهش یافته است.",
-      "توانایی Summon Undead Ravager که توسط نکرومنسرهای گوناگون اجرا می‌شود اکنون قابل متوقف کردن است.",
-      "مأموریت Agamaggan's Blood دیگر جزو مأموریت‌های دانجن نیست و در محوطه الیت بیرون از Razorfen Downs قابل انجام است."
-     ]
-    },
-    {
-     "t": "h",
-     "x": "تغییرات آیتم‌ها، کمپینگ و کلاس‌ها"
-    },
-    "آیتم Cozy Sleeping Bag دیگر به بازیکنان سوار بر مانت اجازه خوابیدن نمی‌دهد، می‌تواند در مکان‌های مشخص مانند تله‌های هانتر قرار گیرد و یک هاله Resting فراهم می‌کند تا حضور درون محدوده اثر آن مشخص باشد.",
-    "باف‌های Might of Stormwind و Warchief’s Blessing اکنون هنگام مرگ لغو می‌شوند و روی غیربازیکنان اعمال نخواهند شد. همچنین در کلاس Shaman باگی که باعث کاهش اشتباه استک‌های Flurry در اثر ضربات توتم Windfury می‌شد برطرف شده است.",
-    "ست Soulforge Armor برای تانک‌های پالادین به جای استت Strength دارای Spell Power شده است تا این کلاس برای وارد کردن آسیب بیشتر به سمت این ویژگی گرایش یابد. همچنین Shadow Priestها امکان به دست گرفتن Night Watchman’s Torch را پیدا کرده‌اند.",
-    {
-     "t": "note",
-     "x": "دو سلاح Whiteout Staff و Crackling Staff اصلاح شده‌اند تا هر دو مشخصات یکسان ۲۵ Stamina و ۲۵ Intellect به همراه ۷۴ Spell Power ناشی از آسیب سلاح داشته باشند.",
-     "kind": "info"
-    },
-    {
-     "t": "h",
-     "x": "محیط، حرفه‌ها و PvP"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "مأموریت‌های The Battle for Alterac Valley اکنون نیازمند لول ۵۸ هستند و باگ سوار شدن بر مانت در اتاق‌های آغازین Warsong Gulch رفع شده است.",
-      "در Blacksmithing مأموریت The Old Ways رسپی Orcish War Leggings را در قالب آیتم اعطا می‌کند و سلاح Bronze Mace به Bind on Equip تغییر یافته است.",
-      "در Wetlands تراکم Fen Creeper برای مأموریت Blisters on the Land افزایش یافته و سنگ‌های مأموریت Step One: Rock با Find Minerals ردگیری می‌شوند.",
-      "اشکال محو شدن لیست ایگنور پس از خروج از بازی و همچنین باگ رابط کاربری Master Swordsmith، Master Axesmith و Master Hammersmith رفع شد."
-     ]
-    }
-   ],
-   "tags_fa": [
-    "هاتفیکس",
-    "دانجن",
-    "پالادین",
-    "تغییرات کوئست"
-   ],
-   "items": [],
-   "title_en": "UBRS Damage and Health Increases & Shen'dralas Improvements - WoW: Forever Hotfixes for November 17, 2026",
-   "source_url": "https://www.wowhead.com/news=383914",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383914-ubrs-damage-and-health-increases-shen-dralas-improvements-wow-forever.html",
-   "published_at": "2026-11-18T03:43:47Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383914/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383914/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
-  {
-   "id": 384110,
-   "title_en": "Hunter Nerfs and Blackmaw Hold Purge Change - WoW: Forever Hotfixes for December 4th",
-   "url": "https://www.wowhead.com/news=384110",
-   "category": "Forever",
-   "published_at": "2026-12-05T02:16:01Z"
-  },
   {
    "id": 384106,
    "title_en": "Patch 12.2 Dungeon Journal for The Worldcore Raid & The Gearhold Lair",
@@ -3852,6 +3825,13 @@
    "url": "https://www.wowhead.com/news=384032",
    "category": "Live",
    "published_at": "2026-12-01T17:10:28Z"
+  },
+  {
+   "id": 384031,
+   "title_en": "Blizzard Introduces New \"Fabled\" Gear with Brand New Stats - Midnight Season 3 Gearing Changes",
+   "url": "https://www.wowhead.com/news=384031",
+   "category": "Live",
+   "published_at": "2026-12-01T17:04:19Z"
   }
  ]
 }
