@@ -110,7 +110,7 @@
   ],
   "chars": 1027
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384072/1.jpg",
@@ -149,5 +149,38 @@
  },
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
  "hold_count": 1,
- "hold_at": "2026-12-04T18:15:19Z"
+ "hold_at": "2026-12-04T18:15:19Z",
+ "article_fa": {
+  "title_fa": "نخستین سلاح Legendary در WoW: Forever یک عصای هیلر خواهد بود",
+  "lead_fa": "شرکت Blizzard در پادکست اخیر WoW: Forever تأیید کرد که سلاح Legendary جدید این عنوان یک Staff مخصوص کلاس‌های Healer است.",
+  "body_fa": [
+   "شرکت Blizzard حدود یک ماه پیش از نخستین سلاح Legendary پروژهٔ WoW: Forever با نام [[item:Taldramir, the Whispering Wood]] رونمایی کرده بود. با وجود اعلام نوع سلاح به عنوان Staff، جزئیات بیشتری دربارهٔ ماهیت آن منتشر نشده بود تا اینکه در پادکست اخیر رسماً تأیید شد که این آیتم یک عصای ویژهٔ Healer است.",
+   {
+    "t": "quote",
+    "x": "این یک Legendary برای کلاس‌های هیلر است.",
+    "by": "Rowan Ryder"
+   },
+   {
+    "t": "h",
+    "x": "فلسفه طراحی و روند دستیابی"
+   },
+   "توسعه‌دهندگان در ادامهٔ این گفتگو به تشریح نگرش خود نسبت به آیتم‌های Legendary پرداختند و توضیح دادند که بازیکنان برای به دست آوردن این سلاح ملزم به انجام مراحل و کارهای فراوانی خواهند بود.",
+   "هدف تیم سازنده این است که ساخت و تکمیل سلاح فقط بر دوش شخص حمل‌کننده نباشد، بلکه کل گروه، گیلد یا کامیونیتی در فرایند ساخت آن مشارکت داشته باشند تا حس واقعی یک آیتم افسانه‌ای القا شود.",
+   {
+    "t": "note",
+    "x": "طبق توضیحات Blizzard، سرمایه‌گذاری تیمی سنگینی برای این آیتم نیاز است تا دستاورد نهایی برای تمام اعضای گروه محسوس باشد و قرار نیست همه بازیکنان به این سلاح دسترسی داشته باشند.",
+    "kind": "info"
+   }
+  ],
+  "tags_fa": [
+   "WoW Forever",
+   "سلاح لجندری",
+   "هیلر"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-05T13:39:27Z"
+ }
 }

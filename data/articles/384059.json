@@ -165,7 +165,7 @@
   ],
   "chars": 1444
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384059/1.jpg",
@@ -175,5 +175,46 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384059/1.jpg",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
  "hold_count": 1,
- "hold_at": "2026-12-04T18:28:04Z"
+ "hold_at": "2026-12-04T18:28:04Z",
+ "article_fa": {
+  "title_fa": "هاتفیکس‌های پچ 12.1.7 برای رفع قطعی ارتباط، آمار تانک‌ها و Runeforge",
+  "lead_fa": "بلیزارد در ۲ دسامبر ۲۰۲۶ مجموعه‌ای از هاتفیکس‌های پچ 12.1.7 را برای رفع مشکلات قطع اتصال، قابلیت‌های کلاس‌ها و مأموریت‌ها منتشر کرد.",
+  "body_fa": [
+   "بلیزارد فهرست جدیدی از هاتفیکس‌ها را برای رفع باگ‌های پچ 12.1.7 منتشر کرده است. این اصلاحات مواردی از بازی شامل World of Warcraft: Midnight، Mists of Pandaria Classic، Season of Discovery، Burning Crusade Classic، WoW Classic Era و Hardcore را پوشش می‌دهند.",
+   "طبق توضیحات ارائه‌شده، برخی از این اصلاحات بلافاصله اعمال شده‌اند و برخی دیگر برای اجرایی شدن به ریست برنامه‌ریزی‌شده سرورها نیاز دارند؛ همچنین برطرف شدن پاره‌ای از ایرادها نیازمند به‌روزرسانی سمت کلاینت خواهد بود.",
+   {
+    "t": "h",
+    "x": "تغییرات کلاس‌ها و مکانیک‌ها"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "رفع مشکلی که مانع از دریافت Parry یا Dodge از طریق آمارها (Stats) توسط بازیکنان می‌شد.",
+     "رفع ایرادی که مانع از استفاده کلاس Death Knight از قابلیت Runeforge می‌شد."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "مأموریت‌ها، Lorewalking و جهان بازی"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "در Lorewalking مأموریت Jaina: Tides of War، مشکلی که مانع تلپورت بازیکنان از Mount Hyjal به Theramore می‌شد برطرف شد.",
+     "در بخش Omnium Folio، مشکل افتادن آیتم Runic Archive Orb در خط داستانی Echoes of the Worldcore برای کاراکترهایی که کوئست‌های مقدماتی Omnium Folio را تمام نکرده بودند رفع شد. بازیکنانی که این مأموریت را دارند، اکنون می‌توانند بخش مقدماتی را تمام کنند یا با کلیک روی Magister's Missive در بالکن خروجی Silvermoon City به سمت Isle of Quel'Danas، از آن رد شوند (Skip).",
+     "رفع مشکلی که در مواردی باعث قطع اتصال (Disconnect) بازیکنان در Silvermoon City و رید Venomous Abyss می‌شد."
+    ]
+   }
+  ],
+  "tags_fa": [
+   "هاتفیکس",
+   "Midnight",
+   "پچ 12.1.7"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-05T13:45:41Z"
+ }
 }

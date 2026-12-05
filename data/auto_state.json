@@ -1,12 +1,7 @@
 {
  "day": "2026-12-05",
- "published_today": 15,
+ "published_today": 19,
  "held": {
-  "384110": {
-   "reason": "G5 English token not in source: shared",
-   "at": "2026-12-05T09:59:15Z",
-   "at_ts": 1796464755.180601
-  },
   "384069": {
    "reason": "G4 numbers from source missing in article: 15 | G5 English token not in source: npc | G5 English token not in source: hot",
    "at": "2026-12-05T11:13:40Z",
@@ -21,6 +16,11 @@
    "reason": "ادعای شناسه خبر «384098» و اشاره به «سرور آزمایشی» در بخش یادداشت در متن منبع وجود ندارد. | G4 numbers from source missing in article: 04, 10, 1082, 13, 14, 15, 16, 170",
    "at": "2026-12-05T12:30:29Z",
    "at_ts": 1796473829.34725
+  },
+  "384092": {
+   "reason": "G5 English token not in source: lightning",
+   "at": "2026-12-05T13:34:11Z",
+   "at_ts": 1796477651.823877
   }
  },
  "ingest_fails": {
@@ -65,60 +65,10 @@
   "384049": 1,
   "384048": 1
  },
- "updated_at": "2026-12-05T12:32:24Z",
+ "updated_at": "2026-12-05T13:48:17Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "383955",
-    "ts": "2026-12-02T22:05:43Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 49.7,
-    "attempts": 1
-   },
-   {
-    "id": "383959",
-    "ts": "2026-12-02T22:06:40Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 56.2,
-    "attempts": 1
-   },
-   {
-    "id": "383954",
-    "ts": "2026-12-02T22:07:15Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 35.4,
-    "attempts": 1
-   },
-   {
-    "id": "383947",
-    "ts": "2026-12-02T22:07:59Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 43.8,
-    "attempts": 1
-   },
-   {
-    "id": "383940",
-    "ts": "2026-12-02T22:08:34Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 35.2,
-    "attempts": 1
-   },
    {
     "id": "383907",
     "ts": "2026-12-02T22:09:21Z",
@@ -4068,6 +4018,56 @@
     "warns": 0,
     "sec": 47.6,
     "attempts": 0
+   },
+   {
+    "id": "384092",
+    "ts": "2026-12-05T13:34:11Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 237.8,
+    "attempts": 2
+   },
+   {
+    "id": "384072",
+    "ts": "2026-12-05T13:39:27Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 316.1,
+    "attempts": 2
+   },
+   {
+    "id": "384055",
+    "ts": "2026-12-05T13:42:48Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 200.7,
+    "attempts": 2
+   },
+   {
+    "id": "384059",
+    "ts": "2026-12-05T13:45:41Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 173.2,
+    "attempts": 1
+   },
+   {
+    "id": "384057",
+    "ts": "2026-12-05T13:48:17Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 155.2,
+    "attempts": 1
    }
   ]
  }
