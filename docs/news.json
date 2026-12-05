@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T11:18:34Z",
+ "generated": "2026-12-05T11:20:54Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -1173,6 +1173,84 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384071/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384070,
+   "slug": "midnight-season-3-class-changes-patch-12-2-ptr-development-notes",
+   "title_fa": "تغییرات کلاس‌ها و جزئیات پچ 12.2 در سرور PTR افزونه Midnight",
+   "lead_fa": "یادداشت‌های توسعه پچ 12.2 و فصل سوم Midnight در سرور PTR منتشر شد که شامل محتوای داستانی، سیستم‌های گیم‌پلی، بونوس‌های ست جدید و بازطراحی گسترده کلاس‌ها است.",
+   "body_fa": [
+    "یادداشت‌های توسعه پچ 12.2 سرور PTR در دسترس قرار گرفته و تغییرات گسترده‌ای را برای کلاس‌ها و سیستم‌های بازی به همراه دارد. در این به‌روزرسانی که با عنوان Midnight: Eclipse شناخته می‌شود، نیروهای Azeroth برای رویارویی نهایی با Xal'atath و Devouring Host به اعماق Worldcore هدایت می‌شوند. محتوای جدید و فصل سوم",
+    {
+     "t": "ul",
+     "xs": [
+      "منطقه جدید The Mantle Vault همراه با متحدان جدیدی به نام Thraegar و حیات‌وحش مبتنی بر سنگ و Azerite",
+      "سیاه‌چال جدید Thraegar's Stand با ۳ باس و ورود به چرخه دانجن‌های Mythic+ در فصل سوم",
+      "حمله (Raid) جدید The Worldcore شامل ۸ باس برای نبرد پایانی با Xal'atath",
+      "سلاح افسانه‌ای Midnight's Edge در قالب یک دگر ویژه کسترها از رید Worldcore",
+      "چرخه سیاه‌چال‌های قدیمی و به‌روزرسانی‌شده شامل The Underrot، Iron Docks، Sanguine Depths، The Stonecore و Uldaman: Legacy of Tyr همراه با Magisters' Terrace و Maisara Cavern",
+      "امکان انتخاب کلاس Paladin برای نژادهای Forsaken، Night Elf و Darkspear Troll"
+     ]
+    },
+    "تغییرات کلی درمانگرها و کلاس Druid سازندگان بازی اعلام کرده‌اند که خروجی هیلینگ و جذب آسیب (absorption) همه هیلرها در شروع فصل جدید 15% کاهش می‌یابد (این کاهش در نبردهای PvP اعمال نمی‌شود).",
+    {
+     "t": "quote",
+     "x": "ما خروجی کلی درمان تمامی درمانگرها را در شروع فصل جدید کاهش می‌دهیم تا گیم‌پلی هیلینگ بهبود یابد و قدرت درمانی به‌دست‌آمده در طول فصل قبل جبران شود. این اقدام مشابه افزایش سلامت در فصل‌های گذشته است، اما مستقیماً هیلرها را نرف می‌کنیم زیرا احساس می‌کنیم این روش شفاف‌تر است و هدف ما را مستقیم‌تر محقق می‌سازد.",
+     "by": "Blizzard"
+    },
+    "در درخت تلنت Keeper of the Grove، اسپل جدیدی با نام Dreamsurge جایگزین Starsurge برای Balance و Swiftmend برای Restoration می‌شود. توانایی Starsurge برای درویدهای غیر Balance کول‌دان ۱۲ ثانیه (قبلاً 10 ثانیه) خواهد داشت و آسیب آن 40% افزایش یافته است. در شاخه Feral، آسیب Rake به میزان 5%، آسیب Lunar Inspiration به میزان 10% و سهم Blood Spattered به میزان 10% به ازای هر هدف (قبلاً 8%) ارتقا یافته است. طلسم Infected Wounds باعث می‌شود Rake مقدار هیل دریافتی هدف را 30% به مدت 12 ثانیه (در نبرد PvP معادل 15%) بکاهد. همچنین Cultivation به میزان 15% تقویت شده و روی اهداف زیر 60% سلامت فارغ از رنک اثر می‌کند. توانایی Flash of Clarity درمان Regrowth را 60% (قبلاً 40%) افزایش می‌دهد و شانس Photosynthesis به 4% (قبلاً 8%) می‌رسد، در حالی که هیل نهایی Lifebloom معادل 100% افزایش یافته است. آسیب Wrath معادل 50% بیشتر شده و تلنت Innervate طی ۸ ثانیه مقدار 20% مانا برمی‌گرداند (قبلاً 25%). تلنت جدید Everbloom در رنک ۳ آسیب یا هیلینگ را 60% افزایش می‌دهد و رنک ۲ آن 8% تقویت ارائه می‌کند.",
+    {
+     "t": "h",
+     "x": "تغییرات Evoker، Mage و Monk"
+    },
+    "در کلاس Evoker، اثر Ouroboros اسپل Emerald Blossom را 40% با ۵ استک شارژ می‌کند (قبلاً 30%) و تلنت Tempo Charged مقدار 25% هیل برنز را ارتقا می‌دهد (قبلاً 15%). اسپل Merithra's Blessing پس از بازطراحی 66% افزایش هیلینگ دارد و به صورت پایه به ۲ متحد برخورد می‌کند (قبلاً 4). برای Mage، تغییرات متعددی پس از نسخه 12.1 اعمال شده است؛ استعداد Aether Attunement حذف شد، Arcane Blast معادل 50% دمیج بیشتر دریافت کرده و کول‌دان Arcane Pulse به 10 ثانیه (قبلاً 15 ثانیه) کاهش یافته است. بونوس Intuition برای Arcane Barrage به 15% کاهش یافت (قبلاً 25%). تلنت Arcane Tempo رنک دوم دریافت کرده و 4% به Haste می‌افزاید. همچنین استعداد Resonance دارای رنک دوم با 16% دمیج و Consortium's Bauble دارای رنک دوم با 10% کاهش هزینه مانا و 16% افزایش دمیج شده است. در تلنت Prismatic Bolt رنک ۲، افزایش آسیب Arcane Missiles برابر 5%/10% خواهد بود (قبلاً 15%/30%). در شاخه Sunfury نیز دمیج Meteorite معادل 15% افزایش یافته و اسپل Spellfire Salvo شانس 50% برای تولید استک Arcane Salvo می‌دهد. در کلاس Monk، دمیج Celestial Conduit معادل 125% افزایش یافته، اثربخشی Unity Within به 100% (قبلاً 200%) تغییر یافته و Courage of the White Tiger معادل 20%، Strength of the Black Ox معادل 20% و دمیج و هیلینگ Flight of the Red Crane معادل 100% بیشتر شده است. تلنت Manifestation اثر دمیج و هیل Chi Wave را 400% افزایش می‌دهد (قبلاً 50%). آسیب Flurry Strike در Shado-Pan به میزان 50% و Strike of the Windlord معادل 30% ارتقا یافته است. تلنت Resplendent Mist به میزان 60%/120% درمان را بسته به سلامت هدف بالا می‌برد. تلنت Refreshment اکنون ۳ استک Mana Tea می‌دهد (قبلاً 5 استک) و چنل آن 20% سریع‌تر انجام می‌شود، در حالی که Energizing Brew سرعت چنل را 40% افزایش می‌دهد (قبلاً 50%). دمیج Zenith Stomp در تلنت Tigereye Brew رنک ۳ برای تک‌هدف 80% افزایش یافته است.",
+    {
+     "t": "h",
+     "x": "تغییرات Paladin، Priest و Rogue"
+    },
+    "برای پالاتین، اسپل Word of Glory بازطراحی شده و هدفی را به میزان 20% حداکثر سلامتی هیل می‌کند و روی خود کاراکتر بسته به سلامت ازدست‌رفته تا 200% افزایش می‌یابد. تلنت Blessed Word در شرایط Overheal شیلدی معادل 80% مقدار اضافی ایجاد می‌کند و هزینه مانای Beacon of Virtue به 2% مانای پایه کاهش یافته است (قبلاً 4.5%). در کلاس Priest، کول‌دان تلنت Consistent Form برای Apotheosis و Voidform معادل 30 ثانیه کاهش دارد. اسپل Focused Outburst مانای Prayer of Healing را 30% کاهش می‌دهد (قبلاً 10%). تلنت Empowered Surges شانس 30% دارد و آسیب Mind Flay: Insanity معادل 30% زیاد شده است. آسیب Entropic Rift به میزان 100% ارتقا یافت. در شاخه دیسیپلین، Void Infusion به 45% (قبلاً 75%) رسیده، Evangelism مدت زمان رادیانس را 120% اعمال می‌کند (قبلاً 60%)، اثربخشی Radiance معادل 200% است (قبلاً 150%) و هزینه مانای ۲ کست بعدی را 50% کاهش می‌دهد (قبلاً 40%). هزینه مانای خود Evangelism به 3% افزایش یافته (قبلاً 0.8%). پت Shadowfiend و Voidwraith اکنون 0.1% مانا برمی‌گردانند (قبلاً 0.5%) اما دمیج نزدیک‌زن Shadowfiend به میزان 150% افزایش یافته و مدت آن به ۶ ثانیه (قبلاً 5 ثانیه) رسیده است. اسپل Penance معادل 15% کاهش هزینه مانا و 30% افزایش اثر دارد. مانای Power Word: Shield به میزان 8% افزایش و هیل Power Word: Radiance معادل 100% ارتقا یافته است. برای هولی، تلنت Enlightenment بازیابی مانا را 15% سریع‌تر می‌کند (قبلاً 25%). برای شادو، آسیب Shadow Word: Death معادل 35%، Mind Blast معادل 25% و Void Blast معادل 20% زیاد شده است. در کلاس Rogue، در شاخه Trickster اثر Flawless Form برای فینیشرها به 3% به ازای هر استک کاهش یافته است (قبلاً 4%). تلنت Precise Cuts دمیج اسپل Blade Flurry را در ۴ هدف یا کمتر 20% بالا می‌برد. تلنت Ruthlessness در مصرف ۵ کمبو پوینت یا بیشتر، ۱ پوینت قطعی و 30% شانس برای پوینت دوم می‌دهد. شانس Ace Up Your Sleeve برابر 2%/5% به ازای هر کمبو پوینت است (قبلاً 3%/6%) و ۵ پوینت می‌دهد (قبلاً 4). مدت زمان کلی Blade Flurry به 15 ثانیه تغییر کرده (قبلاً 10 ثانیه) و 26% قدرت اتک دمیج می‌زند (قبلاً 28%). اسپل Blade Rush مقدار ۳۰ انرژی در ۶ ثانیه می‌دهد (قبلاً 25 انرژی در 5 ثانیه). دمیج Killing Spree معادل 20% کاهش یافته و Dispatch معادل 15% و Sinister Strike معادل 10% افزایش دمیج داشته‌اند.",
+    {
+     "t": "h",
+     "x": "تغییرات Shaman، Warlock و Warrior"
+    },
+    "در کلاس Shaman، تلنت Arc Discharge باعث ریست کول‌دان Lava Lash شده و آسیب آن را 75% بالا می‌برد و اسپل Stormstrike را با اثربخشی 100% کست می‌کند. هزینه مانای اسپل‌های Chain Heal، Healing Wave و Riptide معادل 10% کاهش یافته است. در کلاس Warlock، استک‌های Malevolence به ۸ استک تغییر کرده است (قبلاً 6) و Seeds of Their Demise شانس 20% برای Soul Shard دارد. تلنت Shatter Soul آسیب اولیه Haunt را 30% افزایش می‌دهد. اسپل Compounding Horror شانس 10% دارد و با ۵ استک شارژ می‌شود. تلنت Xavius' Gambit آسیب Unstable Affliction را 5% افزایش داده و کست تایم آن را 0.3 ثانیه می‌کاهد، همچنین آسیب Seed of Corruption را 10% افزایش داده و کست تایم آن را 0.8 ثانیه کاهش می‌دهد. اسپل Malefic Grasp پس از پایان دارک‌گلر فعال شده و طی 3.5 ثانیه دمیج وارد می‌کند و باعث می‌شود اثرات پریودیک 30% آسیب بزنند. در کلاس Warrior، مدت زمان Ignore Pain برای شاخه Arms به 5 ثانیه کاهش یافته (قبلاً 12 ثانیه) و از Global Cooldown خارج شده است. سرعت حرکت Ravager معادل 20% و برد تشخیص آن 33% زیاد شده است. برای Protection، آسیب کلی 5% افزایش داشته، Vanguard مقدار استامینا را 45% زیاد می‌کند (قبلاً 40%)، مدت Ignore Pain به 15 ثانیه افزایش یافته (قبلاً 12 ثانیه) و Brutal Vitality مقدار 12% از دمیج را جذب می‌کند (قبلاً 10%). بونوس ست‌های فصل سوم (Class Sets) تمام ست‌های زرهی فصل سوم با انرژی Void ترکیب شده‌اند. برخی از افکت‌های ست‌های این فصل عبارتند از:",
+    {
+     "t": "ul",
+     "xs": [
+      "کلاس Death Knight شاخه Blood: افکت 2-Set با Heart Strike تا 10% برای 15 ثانیه دمیج وارده را از طریق Void Erosion افزایش می‌دهد؛ افکت 4-Set کول‌دان Dancing Rune Weapon را ۲ ثانیه می‌کاهد. شاخه Frost: افکت 2-Set کول‌دان Empower Rune Weapon را 1.0 ثانیه کاهش می‌دهد و Killing Streak مقدار 1.5% استرنت می‌دهد؛ افکت 4-Set اکوی Howling Blast را با اثربخشی 50% می‌زند. شاخه Unholy: افکت 2-Set مدت Soul Reaper را 1.5 ثانیه تا ۹ ثانیه می‌افزاید و افکت 4-Set به ازای هر ثانیه فعال بودن 15% دمیج بیشتر پالس می‌کند.",
+      "کلاس Demon Hunter شاخه Havoc: افکت 2-Set کول‌دان Eye Beam را ۵ ثانیه کاهش داده و دمیج آن را 65% می‌افزاید؛ افکت 4-Set روحی احضار می‌کند که در 1.6 ثانیه آسیب Shadow می‌زند.",
+      "کلاس Druid شاخه Feral: افکت 2-Set پس از مصرف ۲۲۵ انرژی یک استک Void Slash می‌دهد که 100% دمیج بیشتری دارد؛ افکت 4-Set به مدت ۶ ثانیه دمیج بلیت‌ها را 12% به صورت Shadow زیاد می‌کند. شاخه Guardian: افکت 2-Set آسیب Maul/Raze را 20% بالا می‌برد و افکت 4-Set به ازای هر ۴۰ ریج تا ۵ شارد جمع‌آوری می‌کند.",
+      "کلاس Rogue شاخه Assassination: افکت 2-Set دمیج اسپل Shiv را 2000% افزایش می‌دهد؛ افکت 4-Set شانس 6% به ازای هر کمبو پوینت برای ریست کردن Shiv دارد. شاخه Outlaw: افکت 4-Set اتک‌های میلی را 8% به مدت ۶ ثانیه تقویت کرده و شانس 25% برای شلیک دو گلوله می‌دهد. شاخه Subtlety: افکت 2-Set شانس 100% برای کست مجدد Secret Technique با 30% اثربخشی دارد و 4-Set کلونی با 70% اثربخشی می‌سازد.",
+      "کلاس Paladin شاخه Retribution: افکت 2-Set مقدار 10% هِست به مدت 12 ثانیه می‌دهد؛ افکت 4-Set در ۵ ثانیه پایانی شارژ کول‌دان‌های هجومی بالای ۳۰ ثانیه را 200% سریع‌تر می‌کند."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "تغییرات PvP و رابط کاربری"
+    },
+    "سیستم پیشرفت فصلی PvP با ۲۰ رنک و جوایز مشترک در سطح Warband معرفی شده است. در تغییرات مهارتی PvP، تلنت Deep Roots در دروید آستانه تحمل ریشه‌ها را 125% بالا می‌برد (قبلاً 75%) و Master Shapeshifter مقدار 0.5 ثانیه از کول‌دان فرم‌ها می‌کاهد. در Evoker، تلنت Winged Guardian سپری معادل 30% حداکثر خون برای ۵ ثانیه می‌دهد و Obsidian Mettle مدت سایلنس و اینتراپت را 75% می‌کاهد، همچنین هیل دتونیشن اسپل Dream Projection به میزان 678% ارتقا یافته است. در Priest، تلنت جدید Illuminate با کول‌دان ۳ دقیقه تا ۴۰ یارد را روشن کرده و 50% از سرعت فرار دشمنان را برای 12 ثانیه می‌کاهد. همچنین در Auction House امکان جستجوی پیشرفته بر اساس استت‌ها افزوده شده است."
+   ],
+   "tags_fa": [
+    "پچ 12.2",
+    "سرور آزمایشی PTR",
+    "تغییرات کلاس‌ها",
+    "فصل سوم Midnight"
+   ],
+   "items": [],
+   "title_en": "Midnight Season 3 Class Changes - Patch 12.2 PTR Development Notes",
+   "source_url": "https://www.wowhead.com/news=384070",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384070-midnight-season-3-class-changes-patch-12-2-ptr-development-notes.html",
+   "published_at": "2026-12-03T18:16:38Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384070/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384070/1.jpg",
      "cap": ""
     }
    ]
@@ -3485,59 +3563,6 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 383902,
-   "slug": "tame-a-secret-hunter-pet-in-wow-forever",
-   "title_fa": "کشف پت مخفی برای هانترها در WoW: Forever",
-   "lead_fa": "بازیکنان موفق به کشف روش رام‌کردن پت مخفی Ta'shkal در بازی WoW: Forever شدند که ظاهری ویژه دارد و از توانایی حملهٔ سریع بهره می‌برد.",
-   "body_fa": [
-    "یک پت مخفی برای کلاس Hunter در سرورهای WoW: Forever کشف شده است که علاوه بر مهارت‌های قابل‌توجه، ظاهر متفاوتی نیز به همراه دارد. مدل ظاهری این موجود همان مدل گربهٔ غیرقابل‌رام‌شدن Corrupted Cat است که از نسخهٔ Vanilla در بازی حضور داشت. با وجود این‌که بازیکنان در سرورهای Retail از زمان Cataclysm امکان رام‌کردن آن را داشتند، زنجیره‌کوئست آن در نسخهٔ Classic هرگز اجازه رام‌کردن این بچه گربه را نمی‌داد. این شیوهٔ دستیابی توسط یک هانتر لول ۵۹ با نام Zsastrasza کشف و گزارش شده است.",
-    {
-     "t": "h",
-     "x": "مراحل احضار و رام‌کردن Ta'shkal"
-    },
-    "برای دسترسی به این پت، ابتدا باید آیتم Corrupted Cat Figurine را به دست آورید و سپس اقدام به احضار آن در منطقهٔ Mount Hyjal کنید.",
-    {
-     "t": "ol",
-     "xs": [
-      "یافتن آیتم Corrupted Cat Figurine در Fel Pool واقع در مختصات 47.0 75.0 (برخی بازیکنان اشاره کرده‌اند که این مجسمه نقاط اسپاون متعددی دارد، اما همچنان اطراف همان Fel Pool دیده می‌شود).",
-      "کلیک بر روی فانوس Lonely Lantern در مختصات 26.0 65.0 جهت احضار پت.",
-      "رام‌کردن موجود احضارشده با نام Ta'shkal <Escaped Experiment>."
-     ]
-    },
-    {
-     "t": "h",
-     "x": "کاربرد و ویژگی‌های سرعتی پت"
-    },
-    "پیش از کشف Ta'shkal، تنها گزینهٔ بازیکنان برای دستیابی به پت دارای مهارت Faster Attack VII گربهٔ نایاب Broken Tooth در منطقهٔ Badlands بود. اگرچه برای برداشتن مجسمه رقابت میان بازیکنان وجود دارد، اما این روند بسیار آسان‌تر از کمپ‌کردن مداوم برای یک ماب نایاب است.",
-    "ضربات پت‌ها نرمال‌سازی شده است؛ بنابراین هرچه سرعت ضربه بالاتر باشد، دمیج واردشده در هر ضربه کمتر است. قابلیت Faster Attack VII از لحاظ سرعت فنی بهترین به شمار می‌رود، اما برای بازیکنان بخش PvE تفاوت عملکردی محسوسی نسبت به گربه‌ها یا رپتورهای اندکی کندتر نخواهد داشت. با این حال، بازیکنان PvP به دلیل ایجاد pushback بیشتر روی کسترهای حین نبرد، مزیت مناسبی دریافت خواهند کرد.",
-    {
-     "t": "note",
-     "x": "ابزار اختصاصی Wowhead برای پت‌های هانتر امکان فیلتر بر اساس مدل، فمیلی، ابیلیتی، کمیابی و مناطق را فراهم کرده است.",
-     "kind": "info"
-    }
-   ],
-   "tags_fa": [
-    "WoW: Forever",
-    "Hunter",
-    "پت هانتر"
-   ],
-   "items": [],
-   "title_en": "Tame a Secret Hunter Pet in WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=383902",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383902-tame-a-secret-hunter-pet-in-wow-forever.html",
-   "published_at": "2026-11-19T14:00:00Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383902/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383902/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
@@ -3610,13 +3635,6 @@
    "url": "https://www.wowhead.com/news=384074",
    "category": "Forever",
    "published_at": "2026-12-03T18:55:41Z"
-  },
-  {
-   "id": 384070,
-   "title_en": "Midnight Season 3 Class Changes - Patch 12.2 PTR Development Notes",
-   "url": "https://www.wowhead.com/news=384070",
-   "category": "PTR",
-   "published_at": "2026-12-03T18:16:38Z"
   },
   {
    "id": 384069,
@@ -3820,6 +3838,13 @@
    "url": "https://www.wowhead.com/news=384011",
    "category": "Forever",
    "published_at": "2026-12-01T15:00:00Z"
+  },
+  {
+   "id": 384026,
+   "title_en": "Ion Hazzikostas is Taking Over as Executive Producer of WoW",
+   "url": "https://www.wowhead.com/news=384026",
+   "category": "WoW",
+   "published_at": "2026-11-30T21:18:18Z"
   }
  ]
 }
