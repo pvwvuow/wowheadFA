@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T03:16:51Z",
+ "generated": "2026-12-05T06:23:24Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -602,6 +602,62 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384053/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384024,
+   "slug": "every-reward-you-can-earn-from-talebound",
+   "title_fa": "جوایز و اچیومنت‌های رویداد Talebound در پچ 12.1.7",
+   "lead_fa": "با ورود حالت Talebound در پچ 12.1.7، بازیکنان می‌توانند با انجام سناریوها و اچیومنت‌های مختلف به ارز Bound Silver و جوایزی نظیر تجهیزات Hero، مانت و اسباب‌بازی دست پیدا کنند.",
+   "body_fa": [
+    "در پچ 12.1.7 رویداد Talebound در دسترس بازیکنان قرار گرفته است که مجموعه‌ای متنوع از پاداش‌ها را به همراه دارد. با پیشروی در داستان‌ها، تکمیل درجه‌های سختی و بازی با کلاس‌های گوناگون، اچیومنت‌های متعددی آزاد می‌شوند که ارز Bound Silver را در اختیارتان قرار می‌دهند.",
+    {
+     "t": "h",
+     "x": "جوایز قابل خرید و فروشنده رویداد"
+    },
+    "به‌دست‌آوردن این دستاوردها امکان خرید آیتم‌های درون‌بازی را برای کاراکترهای افزونه Midnight فراهم می‌کند. پاداش‌هایی مانند تجهیزات مسیر Hero، آیتم‌های Bonus Rolls و همچنین Ascendant Venomstones از جمله این موارد هستند.",
+    {
+     "t": "note",
+     "x": "این پاداش‌ها از طریق فروشنده‌ای به نام Travelling Raven واقع در نزدیکی Trading Post در شهر Silvermoon قابل خریداری هستند.",
+     "kind": "info"
+    },
+    "علاوه بر تجهیزات قدرتی، عناوینی تزئینی، اسباب‌بازی‌ها، صفحه بارگذاری Warband و یک Hearthstone نیز در دسترس است. همچنین مانت پروازی ویژه‌ای با نام Shadowbound Storybook در فروشگاه وجود دارد که نمونه‌ای از Shadowtome را تداعی می‌کند.",
+    {
+     "t": "h",
+     "x": "انواع پاداش‌های ظاهری"
+    },
+    "فروشگاه رویداد شامل اقلام تزئینی متعددی است که دسته‌های زیر را دربرمی‌گیرد:",
+    {
+     "t": "ul",
+     "xs": [
+      "مانت‌هایی نظیر Autumn Dream Jumper، Lost Mare of the Maddening Faire و Enchanted Woodland Wanderer",
+      "پت‌های جنگی از جمله Bewitching Familiar و Slayer's Faithful Tracker",
+      "ست‌های کامل ترنسموگ یا Ensemble برای زره‌ها و کلاه‌های متنوع",
+      "انواع پوسته‌های سلاح، ماسک‌ها و آیتم‌های تزئینی دکوراسیون (Decor)"
+     ]
+    },
+    "مجموعه‌ای از پازل‌ها و نبردهای نهایی در Tales of the Storyteller در سطوح سختی مختلف پیش‌روی بازیکنان است که تکمیل هرکدام سهمی در آزادسازی کلکسیون‌های این حالت دارد."
+   ],
+   "tags_fa": [
+    "پچ 12.1.7",
+    "رویداد Talebound",
+    "جوایز رویداد",
+    "Midnight"
+   ],
+   "items": [],
+   "title_en": "Every Reward You Can Earn from Talebound",
+   "source_url": "https://www.wowhead.com/news=384024",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384024-every-reward-you-can-earn-from-talebound.html",
+   "published_at": "2026-12-02T15:00:00Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384024/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384024/1.jpg",
      "cap": ""
     }
    ]
@@ -3459,94 +3515,6 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 383900,
-   "slug": "more-classes-quest-and-item-changes-wow-forever-hotfixes-for-november",
-   "title_fa": "هاتفیکس‌های ۱۶ نوامبر ۲۰۲۶ برای WoW: Forever",
-   "lead_fa": "بلیزارد مجموعه‌ای از هاتفیکس‌های جدید را برای کلاس‌ها، دانجن‌ها، کوئست‌ها و آیتم‌ها در WoW: Forever منتشر کرد.",
-   "body_fa": [
-    "بلیزارد فهرستی از تغییرات و اصلاحات فنی مربوط به تاریخ ۱۶ نوامبر ۲۰۲۶ را معرفی کرده است که بخش‌های متنوعی از گیم‌پلی از جمله کلاس‌ها، سیاه‌چاله‌ها، آیتم‌ها و کوئست‌ها را در بر می‌گیرد.",
-    {
-     "t": "h",
-     "x": "سیستم Camping"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "آیتم Fishing Rack اکنون برای همه lure فراهم می‌کند.",
-      "شانس دراپ Bloated Fish حاصل از اثر Fishing Rack افزایش یافته و جدول لوت (loot table) آن نیز متناسب با این موضوع تنظیم شده است."
-     ]
-    },
-    {
-     "t": "h",
-     "x": "تغییرات و اصلاحات کلاس‌ها"
-    },
-    "در بخش کلاس‌ها چندین مشکل عملکردی و باگ برطرف شده و تغییراتی در زمینه تعادل اعمال شده است:",
-    {
-     "t": "ul",
-     "xs": [
-      "کلاس Druid: مشکلی که مانع از رفتن رنک‌های مختلف Wild Growth روی کول‌داون می‌شد برطرف شد. همچنین در تخصصی Balance، باگی که در آن تلنت Genesis دمیج bleed حاصل از Pounce را بالا نمی‌برد رفع گردید.",
-      "کلاس Priest: انباشته شدن (stacking) ناخواسته Dark Inspiration در صورت حضور چند Shadow Priest در یک پارتی حل شد. هیل توانایی Vampiric Embrace اکنون بر مبنای ۱۰٪ از Shadow damage وارد شده توسط خود کستر محاسبه می‌شود (پیش‌تر ۲۰٪ بود)، اما کشیش کستر ۱۰۰٪ هیل بیشتر از این افکت دریافت می‌کند.",
-      "کلاس Rogue: رنک‌های Poison دیگر نمی‌توانند از حداکثر رنک فراتر بروند. همچنین مشکلی که در آن استفاده از Shank روی هدفی فاقد کمبو پوینت باعث حذف کمبو پوینت‌ها از اهداف دیگر می‌شد (حتی بدون داشتن تلنت Boot Knife) اصلاح شد.",
-      "کلاس Shaman: حملات Windfury Totem دیگر آرمور را نادیده نمی‌گیرند و کول‌داون داخلی دارند. باگ عدم تولید Rage توسط اتک‌های اضافه این توتم، و همچنین شانس فعال‌سازی اشتباه آن توسط اسکیل‌های Mutilate، Execute، Shield Slam، Shield Bash و ضربات ارتقایافته Holy Strikes برطرف گردید. برای Enhancement نیز استفاده دو کست از Maelstrom Weapon و نیاز اشتباه تلنت Thundering Strikes به تجهیز سلاح جهت ارائه شانس critical strike رفع شد.",
-      "کلاس Warrior: مشکلی که مانع ارائه Legacy of Valor توسط Revered Champion به Warriorهای واجد شرایط می‌شد حل شد. در تخصصی Fury، فعال نشدن Unbridled Wrath و Reckless Swings با Cleave یا Heroic Strike و مصرف اشتباه استک‌های Flurry رفع گردید؛ همچنین وضعیت Reckless Swings در کول‌داون منیجر تنظیم شد."
-     ]
-    },
-    {
-     "t": "quote",
-     "x": "این تغییر هیچ تفاوتی برای بازی انفرادی (solo play) پریست ایجاد نمی‌کند.",
-     "by": "یادداشت سازندگان"
-    },
-    {
-     "t": "h",
-     "x": "دانجن‌ها و PvP"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "در دانجن The Drowned City، باس Captain Dreadrise دیگر در برابر افکت‌های stun مصون نیست و Abyssal Bubble احضار شده توسط او نیز قابلیت block، dodge یا parry ندارد. همچنین ریر Braxton کمتر روی وظایفش متمرکز است و به نبرد واکنش نشان می‌دهد.",
-      "در Sunken Temple، مشکلی که موجب غیرفعال شدن مجسمه‌های مارهای Atal’alarion در Pit of Refuse در صورت فعال‌سازی با ترتیب نادرست می‌شد رفع شد.",
-      "در PvP، مرگ درون Gold Mine در Arathi Basin دیگر شما را به گورستان در Riverglades منتقل نمی‌کند."
-     ]
-    },
-    {
-     "t": "h",
-     "x": "آیتم‌ها و مأموریت‌ها"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "دستور [[item:Formula: Enchant Boots - Speed]] از ریپوتیشن اکنون همان‌طور که در نظر گرفته شده بود bind-on-pickup است.",
-      "آیتم [[item:Outrider's Gloves]] اکنون به درستی کار می‌کند و [[item:The Violet Tragan]] دیگر افکت‌های کنترل جمعیت (CC) را نمی‌شکند.",
-      "نرخ دراپ Blood Red Bandanas بیشتر شد و مشکل اسپاون نشدن Witch Doctor Zum’rah در کوئست The Talisman of Kazdor حل گردید.",
-      "نجات اسیران Scout در Twilight's Shroud برای تمام اعضای پارتی در مأموریت No Soldier Left Behind ثبت می‌شود.",
-      "برای کوئست Screecher Spirits، موجودات Vale Screamers اکنون در خط ساحلی Isle of Dread حضور دارند.",
-      "مأموریت تکرارپذیر Water Pouch Bounty دیگر اکسپرینس نمی‌دهد و مشکل توقف پیشرفت کوئست The Return of the King? در Theramore نیز حل شد."
-     ]
-    }
-   ],
-   "tags_fa": [
-    "هاتفیکس",
-    "WoW Forever",
-    "کلاس‌ها",
-    "تغییرات بازی"
-   ],
-   "items": [],
-   "title_en": "More Classes, Quest, and Item Changes - WoW: Forever Hotfixes for November 16, 2026",
-   "source_url": "https://www.wowhead.com/news=383900",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383900-more-classes-quest-and-item-changes-wow-forever-hotfixes-for-november.html",
-   "published_at": "2026-11-17T02:23:22Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383900/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383900/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
@@ -3789,13 +3757,6 @@
    "published_at": "2026-12-02T15:38:00Z"
   },
   {
-   "id": 384024,
-   "title_en": "Every Reward You Can Earn from Talebound",
-   "url": "https://www.wowhead.com/news=384024",
-   "category": "Live",
-   "published_at": "2026-12-02T15:00:00Z"
-  },
-  {
    "id": 384046,
    "title_en": "Tackle Talebound Tetris With Community Puzzle Solver Website",
    "url": "https://www.wowhead.com/news=384046",
@@ -3829,6 +3790,13 @@
    "url": "https://www.wowhead.com/news=384041",
    "category": "Live",
    "published_at": "2026-12-02T00:26:29Z"
+  },
+  {
+   "id": 384040,
+   "title_en": "Maintenance for Patch 12.1.7 on NA Servers Extended",
+   "url": "https://www.wowhead.com/news=384040",
+   "category": "Live",
+   "published_at": "2026-12-01T23:10:09Z"
   }
  ]
 }
