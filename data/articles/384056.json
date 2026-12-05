@@ -175,6 +175,7 @@
    "mulgore",
    "muln",
    "multiple",
+   "name",
    "named",
    "nara",
    "near",
@@ -221,10 +222,13 @@
    "rewards",
    "ring",
    "rise",
+   "ritualist",
    "ritualists",
    "roar",
    "roots",
+   "rows",
    "ruins",
+   "s",
    "satyr",
    "satyr's",
    "seven",
@@ -239,6 +243,7 @@
    "some",
    "spank",
    "spawn",
+   "spec",
    "spewing",
    "spirit",
    "spirits",
@@ -314,5 +319,60 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384056/1.jpg",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
  "hold_count": 1,
- "hold_at": "2026-12-04T19:16:13Z"
+ "hold_at": "2026-12-04T19:16:13Z",
+ "last_rejected": {
+  "title_fa": "سیاه‌چال جدید Blackmaw Hold در بازی WoW: Forever؛ راهنمای کوئست‌ها و باس‌ها",
+  "lead_fa": "سیاه‌چال Blackmaw Hold برای بازیکنان سطح ۵۵ تا ۶۰ در منطقهٔ Azshara در دسترس قرار گرفته است و مسیرهای متعدد به همراه ۷ باس اصلی دارد.",
+  "body_fa": [
+   "سیاه‌چال جدید Blackmaw Hold برای محدودهٔ لول ۵۵ تا ۶۰ در WoW: Forever طراحی شده است. این سیاه‌چال بسیار بزرگ در منطقهٔ Azshara قرار دارد و بخش‌ها و مسیرهای متعددی را در خود جای داده است. بازیکنان برای باز کردن تمام ماموریت‌های موجود به ارتقای اعتبار نزد Timbermaw Hold نیاز خواهند داشت، چرا که دسترسی به برخی کوئست‌ها مشروط به سطح مشخصی از اعتبار این فرکشن است.",
+   {
+    "t": "h",
+    "x": "کوئست‌ها و مسیر دریافت ماموریت‌ها"
+   },
+   "در مجموع ۷ کوئست برای هر دو جناح Alliance و Horde در دسترس است؛ هر فکشن دو ماموریت اختصاصی دارد و پنج ماموریت بی‌طرف نیز از سوی فرکشن Timbermaw Hold ارائه می‌شود.",
+   {
+    "t": "ul",
+    "xs": [
+     "کوئست Blackmaw Pouches (لول ۵۵) در Azshara نزدیک Ruins of Eldarath از Ekkal در مختصات 42.0 38.8 آغاز می‌شود.",
+     "کوئست Blackmaw Reclamation (لول ۵۵) نیازمند وضعیت Neutral با Timbermaw Hold است و پیش‌نیاز آن The Legashi Threat از Ekkal در مختصات 42.0 38.8 خواهد بود؛ ماموریت نهایی در Azshara از Gatekeeper Rageroar در مختصات 42.4 20.2 دریافت می‌شود.",
+     "کوئست Claws That Rend, Tusks that Gore (لول ۵۵) در Azshara نزدیک Ruins of Eldarath توسط Ogtinc در مختصات 41.4 20.0 ارائه می‌شود.",
+     "کوئست The Twin Bears (لول ۵۵) در Azshara از Lorekeeper Nok در مقر Timbermaw Hold با مختصات 42.0 38.8 در دسترس است.",
+     "کوئست A Lost Memento (لول ۵۵) از کشتن موجودات رندوم داخل دانجن دراپ می‌شود و لوت آن به اشتراک گذاشته نمی‌شود و تنها یک بازیکن می‌تواند آن را بردارد.",
+     "کوئست ویژهٔ Alliance با نام Blackmaw Magic (لول ۵۵) در Dalaran واقع در Alterac Mountains از Archmage Timear در مختصات 15.6 73.6 گرفته می‌شود.",
+     "کوئست ویژهٔ Alliance با نام Get to the Roots of It (لول ۵۵) پیش‌نیازی به نام Beneath Nordrassil دارد که از Commander Truesong در Azshara با مختصات 11.8 78.2 شروع می‌شود؛ ادامهٔ آن در Darnassus واقع در Cenarian Enclave از Mathrengyl Bearwalker در مختصات 35.2 8.6 دریافت می‌گردد.",
+     "کوئست ویژهٔ Horde با نام Blackmaw Magic (لول ۵۵) در Mulgore واقع در Skywatcher Plateau از Muln Earthfury در مختصات 35.2 8.6 آغاز می‌شود.",
+     "کوئست ویژهٔ Horde با نام Get to the Roots of It (لول ۵۵) با ماموریت پیش‌نیاز Beneath Nordrassil از Jediga در Azshara در مختصات 22.4 51.4 آغاز شده و در Thunderbluff واقع در The Elder Rise از Nara Wildmane در مختصات 76.0 30.4 تحویل گرفته می‌شود."
+    ]
+   },
+   {
+    "t": "note",
+    "x": "از جمله جوایز شاخص این ماموریت‌ها می‌توان به انگشترهای Ouroboros Ring و Engraved Band اشاره کرد که به عنوان پاداش کوئست Blackmaw Reclamation اهدا می‌شوند.",
+    "kind": "tip"
+   },
+   {
+    "t": "h",
+    "x": "رویارویی با باس‌ها و خطرات دانجن"
+   },
+   "دانجن Blackmaw Hold دارای ۷ باس اصلی و ۴ باس نادر بالقوه است که به بررسی آنها می‌پردازیم:",
+   {
+    "t": "ul",
+    "xs": [
+     "باس Withermaw: خرسی که توسط جادوی Fel ساتیرها تسخیر شده و با پرتاب Writhing Mass و اعمال ترس از طریق Intimidating Roar با بازیکنان مبارزه می‌کند.",
+     "باس Impaan the Imprisoner: این باس اسپل Shadowbolts را کست کرده و دشمنانی از نوع Imps را احضار می‌کند.",
+     "باس Bonesnout the Unbroken: یک باس بسیار ساده که به لطف Profane Bulwark در برابر آسیب مصون است و بازیکنان ابتدا باید ۴ عدد از Legashi Ritualist را شکست دهند تا این سپر از بین برود.",
+     "باس Unbound Spirit: نبردی دو فازی که طی آن بازیکنان به Elder Bramblesnap کمک می‌کنند تا توتم‌های Profane Totems را از میان بردارد و هم‌زمان با موج‌هایی از Ethereal Beasts مقابله می‌کنند؛ پس از شکستن هر سه ستون، آسیب زدن به خود باس ممکن خواهد شد.",
+     "باس‌های Clawbert و Blackmaw Behemoth: یک رویارویی دو مرحله‌ای که در آن پس از شکست Clawbert، هیولای The Behemoth او را بلعیده و قدرتش را جذب می‌کند؛ شکست هر دو موجود برای اتمام مبارزه الزامی است.",
+     "باس Elder Shaman Bloodmane: این رهبر قبیله مبارزهٔ بسیار آسانی دارد و فقط کافی است در کنار کنترل دو گرگ Feral Spirits، خود باس را از بین ببرید.",
+     "باس نهایی Varrox Bleakhoof: ساتیر قدرتمندی که آسیب سنگین Shadow با توانایی‌های Shadow Bolt Volley و Nightmare Detonation و در نهایت Crimson Wrest به تیم وارد می‌کند."
+    ]
+   },
+   "علاوه بر این، Moontouched Wanderer Mopes و Gortek the Apprentice نیز به عنوان Rare Spawn در بخش‌های مختلف حضور دارند که باس‌هایی بسیار ساده و مشابه ترش‌ماب‌ها هستند. همچنین در میان ترش‌ماب‌ها، بازیکنان باید مراقب Blackmaw Champions باشند که می‌توانند با اسپل Terrifying Roar یک AoE fear بسیار خطرناک ایجاد کنند."
+  ],
+  "tags_fa": [
+   "دانجن",
+   "WoW Forever",
+   "راهنمای دانجن",
+   "Blackmaw Hold"
+  ]
+ }
 }

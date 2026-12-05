@@ -157,12 +157,55 @@
   ],
   "chars": 1465
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384095/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384095/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384095/1.jpg",
+ "article_fa": {
+  "title_fa": "بازگشت لوت Myth 9/6 روی دو باس پایانی درجه سختی Mythic در PTR پچ 12.2",
+  "lead_fa": "در سرور آزمایشی پچ 12.2، لوت Myth 9/6 دوباره ظاهر شده است و از دو باس آخر رید در درجه سختی Mythic به دست می‌آید.",
+  "body_fa": [
+   "در سرور PTR پچ 12.2، لوت Myth 9/6 بازگشته است و از دو باس پایانی حالت Mythic دراپ می‌شود. شرکت Blizzard اخیراً پستی منتشر کرده بود که در آن به تغییرات سیستم ارتقا و کسب آیتم در Season 3 پرداخته شد؛ مواردی مانند تغییرات Bonus Rolls، آیتم‌های Ascendant Mantlestones، سیستم Raid Itemization و Fabled Items مورد بحث قرار گرفت، اما هیچ اشاره‌ای به آیتم‌های Myth 9/6 نشده بود.",
+   "این آیتم‌ها در جامعه بازیکنان موضوعی بحث‌برانگیز بودند، چرا که بسیاری از بازیکنان احساس می‌کردند امکان دستیابی به بهترین آیتم‌ها را ندارند؛ به‌ویژه افرادی که در ریدهای Mythic شرکت نمی‌کردند و قصد داشتند در محتوای Mythic+ پیشروی کنند.",
+   {
+    "t": "h",
+    "x": "سطح آیتم باس‌های پایانی"
+   },
+   "در سرور PTR پچ 12.2، لوت Myth 9/6 از دو باس پایانی درجه سختی Mythic یعنی Echo of Archaedas و Xal'atath به دست می‌آید. در حالی که باقی رید در حالت Mythic آیتم‌هایی بین Myth 1/6 یعنی 363 تا Myth 3/6 یعنی 370 دراپ می‌کنند، دو باس آخر تجهیزاتی با سطح 389 دراپ خواهند کرد.",
+   {
+    "t": "h",
+    "x": "فهرست لوت باس‌های نهایی"
+   },
+   "آیتم‌های دراپ‌شده از این دو باس شامل این موارد هستند:",
+   {
+    "t": "ul",
+    "xs": [
+     "[[item:Ulvenar, the Stellar Locus]] و [[item:Gavel of Titanic Verdicts]] و [[item:Umbra, the Devouring Maw]]",
+     "[[item:Resonating Particle Accelerator]] و [[item:Archaedic Stone Bulwark]] و [[item:Functional Overload Loop]]",
+     "[[item:Shoulderguards of Containment]] و [[item:Warden's Titanplate Grips]] و [[item:Directive Denier's Clasp]]",
+     "[[item:Footwraps of the Ceaseless Eclipse]] و [[item:Cosmic Communicator]] و [[item:Keeper's Forgebeacon]]",
+     "[[item:Overloaded Titancore]] و [[item:Kor'golar, the Celestial Earthshaper]] و [[item:Greatblade of Dark Eternities]]",
+     "[[item:Penumbra, the Cosmic Reaver]] و [[item:Eternity Fracturer's Scepter]] و [[item:Stiletto of Ravening Shadows]]",
+     "[[item:Crown of the Harbinger]] و [[item:Memory-Devouring Lamellar]] و [[item:Shifting Spacetime Cuirass]]",
+     "[[item:Greaves of Voidborn Spite]] و [[item:Band of Scheming Whispers]] و [[item:Harbinger's Eclipsing Onyx]]",
+     "[[item:Prism of the Endless Cosmos]] و [[item:Echoes of Midnight]]"
+    ]
+   }
+  ],
+  "tags_fa": [
+   "پچ 12.2",
+   "لوت Mythic",
+   "تجهیزات رید",
+   "PTR"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-05T08:57:49Z"
+ }
 }

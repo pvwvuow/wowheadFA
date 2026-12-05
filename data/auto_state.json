@@ -1,6 +1,6 @@
 {
  "day": "2026-12-05",
- "published_today": 3,
+ "published_today": 4,
  "held": {
   "384112": {
    "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 401 UNAUTHENTICATED: The bound service account is deleted or disabled. The service account bound to the API key must be active.)",
@@ -36,6 +36,26 @@
    "reason": "قیمت‌های فروش در بازی بر اساس طلا، نقره و مس (Gold, Silver, Copper) هستند اما مقاله به اشتباه ترتیب آن‌ها را «نقره، طلا، مس» ترجمه کرده است (برای مثال Sell Price: 52 67 77 یعنی ۵۲ طلا و ۶۷ نقره و ۷۷ مس، نه ۵۲ نقره و ۶۷ طلا). | G4 numbers from source missing in article: 170 | هشدار: 1",
    "at": "2026-12-05T08:26:25Z",
    "at_ts": 1796459185.864074
+  },
+  "384096": {
+   "reason": "G9 block 4: ul needs xs list (2+)",
+   "at": "2026-12-05T08:54:30Z",
+   "at_ts": 1796460870.239461
+  },
+  "384056": {
+   "reason": "G3 long English run: but has immunity to damage with Profane Bulwark until players kill fou... | G3 long English run: players will assist Elder Bramblesnap in destroying the Profane Totems... | G3 long English run: gaining his powers. Players will complete the encounter when both boss...",
+   "at": "2026-12-05T09:00:16Z",
+   "at_ts": 1796461216.790733
+  },
+  "384092": {
+   "reason": "G5 English token not in source: lightning",
+   "at": "2026-12-05T09:05:08Z",
+   "at_ts": 1796461508.335784
+  },
+  "384072": {
+   "reason": "G7 body: plain paragraphs must be >=40 chars",
+   "at": "2026-12-05T09:07:36Z",
+   "at_ts": 1796461656.654191
   }
  },
  "ingest_fails": {
@@ -81,60 +101,10 @@
   "384049": 1,
   "384048": 1
  },
- "updated_at": "2026-12-05T08:29:38Z",
+ "updated_at": "2026-12-05T09:07:36Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "384031",
-    "ts": "2026-12-02T21:49:03Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 55.5,
-    "attempts": 1
-   },
-   {
-    "id": "384013",
-    "ts": "2026-12-02T21:49:41Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 37.9,
-    "attempts": 1
-   },
-   {
-    "id": "384030",
-    "ts": "2026-12-02T21:50:25Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 44.0,
-    "attempts": 1
-   },
-   {
-    "id": "384028",
-    "ts": "2026-12-02T21:51:09Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 44.1,
-    "attempts": 1
-   },
-   {
-    "id": "384011",
-    "ts": "2026-12-02T21:52:00Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 50.9,
-    "attempts": 1
-   },
    {
     "id": "384026",
     "ts": "2026-12-02T21:52:36Z",
@@ -4084,6 +4054,56 @@
     "warns": 0,
     "sec": 192.2,
     "attempts": 1
+   },
+   {
+    "id": "384096",
+    "ts": "2026-12-05T08:54:30Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 126.6,
+    "attempts": 2
+   },
+   {
+    "id": "384095",
+    "ts": "2026-12-05T08:57:49Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 199.5,
+    "attempts": 1
+   },
+   {
+    "id": "384056",
+    "ts": "2026-12-05T09:00:16Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 4,
+    "warns": 0,
+    "sec": 147.1,
+    "attempts": 2
+   },
+   {
+    "id": "384092",
+    "ts": "2026-12-05T09:05:08Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 291.5,
+    "attempts": 2
+   },
+   {
+    "id": "384072",
+    "ts": "2026-12-05T09:07:36Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 148.3,
+    "attempts": 2
    }
   ]
  }
