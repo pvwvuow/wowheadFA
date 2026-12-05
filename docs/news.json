@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T10:08:59Z",
+ "generated": "2026-12-05T11:18:34Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -1017,6 +1017,242 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384079/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384075,
+   "slug": "mythic-raid-mount-datamined-for-patch-12-2",
+   "title_fa": "کشف مانت رید Mythic در پتچ 12.2 با بررسی داده‌های PTR",
+   "lead_fa": "با آغاز به کار PTR برای پتچ 12.2، اطلاعات مانت درجه سختی Mythic از باس نهایی اکسپنشن Midnight استخراج شده است.",
+   "body_fa": [
+    "سرور تست عمومی (PTR) برای پتچ 12.2 فعال شده و داده‌های تازه‌ای از پاداش‌های رید به دست آمده است. طبق اطلاعات استخراج‌شده، بازیکنان هنگام ورود به سرور مشاهده می‌کنند که باس نهایی اکسپنشن Midnight شخصیت Xal'atath خواهد بود که مانتی اختصاصی را دراپ می‌کند.",
+    {
+     "t": "h",
+     "x": "مانت Soulfire Pegasus"
+    },
+    "مانت [[item:Soulfire Pegasus]] به عنوان پاداش پایانی برای گردآورندگان مانت در این اکسپنشن شناخته می‌شود. در بخش توضیحات این مانت متنی درباره منشأ آن به چشم می‌خورد.",
+    {
+     "t": "quote",
+     "x": "هدیه‌ای از سوی Worldsoul که برای متوقف کردن یک فاجعه حتمی اعطا شده است.",
+     "by": "Blizzard"
+    },
+    "این داده‌ها در گزارش خبری شماره 384075 ثبت شده‌اند که در تاریخ 03 دسامبر 2026 منتشر شده بود. همچنین پیرامون نسخه جاری 12.1.7 و اخبار هم‌زمان با PTR، سرخط‌های دیگری نظیر بالانس کلاس‌ها و تغییرات رید در بازه‌های زمانی 12، 14 و 16 ساعت قبل منتشر شده بود و تعداد 20 نظر ابتدایی بازیکنان نیز نظرات متفاوتی را درباره طراحی این پگاسوس ثبت کرده است."
+   ],
+   "tags_fa": [
+    "پتچ 12.2",
+    "مانت",
+    "دیتاماینینگ",
+    "Midnight"
+   ],
+   "items": [],
+   "title_en": "Mythic Raid Mount Datamined for Patch 12.2",
+   "source_url": "https://www.wowhead.com/news=384075",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384075-mythic-raid-mount-datamined-for-patch-12-2.html",
+   "published_at": "2026-12-03T18:53:07Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384075/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384075/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384073,
+   "slug": "blizzard-nerfing-healers-in-patch-12-2-instead-of-buffing-health-again",
+   "title_fa": "کاهش مستقیم قدرت Healerها در پچ 12.2 به جای افزایش میزان Health",
+   "lead_fa": "بلیزارد در یادداشت‌های توسعه پچ 12.2 سرور PTR اعلام کرد که در Season 3 به جای افزایش میزان Health بازیکنان، قدرت درمان Healerها را مستقیماً کاهش می‌دهد.",
+   "body_fa": [
+    "در یادداشت‌های توسعه اخیر سرور PTR، شرکت Blizzard اعلام کرده است که در Season 3 به جای افزایش دوباره میزان Health، به سمت نرف مستقیم کلاس‌های هیلر خواهد رفت. در چند افزونه اخیر، قدرتمند بودن بیش از حد درمان باعث شده بود بازیکنان تنها با یک گلوبال به طور کامل هیل شوند و برای ایجاد چالش، سازندگان ناچار به افزایش دمیج دریافتی و ایجاد مکانیک‌های مرگبار تک‌ضربه (one-shot) بودند.",
+    {
+     "t": "h",
+     "x": "پیشینه تغییرات و رویکرد جدید"
+    },
+    "تلاش‌های پیشین برای حل این معضل عمدتاً بر افزایش سلامت متمرکز بود؛ از جمله افزایش ۴۰ درصدی در Dragonflight، افزایش 25 درصدی در Dragonflight Season 2 و افزایشی دیگر معادل 25 درصد در Midnight Season 2. با این حال تکرار مکرر این شرایط نشان داد راهکار قبلی کارایی لازم را نداشته و تیم توسعه این بار مسیر متفاوتی را در پیش گرفته است.",
+    {
+     "t": "quote",
+     "x": "ما خروجی کلی درمان تمام هیلرها را در ابتدای سیزن جدید کاهش می‌دهیم تا گیم‌پلی هیلینگ بهبود یابد و قدرت درمانی به دست آمده در طول فصل قبل جبران شود. این اقدام مشابه افزایش سلامت در سیزن‌های گذشته است، اما این بار مستقیماً هیلرها را نرف می‌کنیم زیرا احساس می‌کنیم این روش شفاف‌تر است و مستقیم‌تر ما را به هدفمان می‌رساند.",
+     "by": "Blizzard"
+    },
+    {
+     "t": "note",
+     "x": "این شیوه با هدف رفع ریشه‌ای قدرت هیلرها اعمال شده و باید با کاهش دمیج دشمنان همراه باشد تا از نوسان شدید و پینگ‌پنگی نوارهای سلامت جلوگیری شود.",
+     "kind": "info"
+    },
+    "با توجه به بازخوردهای بازیکنان پیرامون نارضایتی از نوسانات لحظه‌ای خطوط سلامت در تیکه‌های رید اخیر و در کنار تغییرات اعلام‌شده برای رید، انتظار می‌رود وضعیت مبارزات بهبود یابد. جزئیات تغییرات کلاس‌ها برای Season 3 در یادداشت‌های پچ 12.2 سرور آزمایشی منتشر شده است."
+   ],
+   "tags_fa": [
+    "پچ 12.2",
+    "PTR",
+    "هیلرها",
+    "تغییرات کلاس‌ها"
+   ],
+   "items": [],
+   "title_en": "Blizzard Nerfing Healers in Patch 12.2 Instead of Buffing Health (Again)",
+   "source_url": "https://www.wowhead.com/news=384073",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384073-blizzard-nerfing-healers-in-patch-12-2-instead-of-buffing-health-again.html",
+   "published_at": "2026-12-03T18:41:43Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384073/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384073/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384071,
+   "slug": "past-elite-pvp-gear-coming-to-vendors-in-patch-12-2-new-pvp-journey-tr",
+   "title_fa": "بازگشت ست‌های الیت قدیمی PvP در پچ 12.2 با سیستم جدید PvP Journey",
+   "lead_fa": "بلیزارد در پچ 12.2 سیستم پیشرفت فصلی جدیدی به نام PvP Journey معرفی می‌کند که از طریق آن بازیکنان می‌توانند ست‌های الیت قدیمی PvP را به دست آورند.",
+   "body_fa": [
+    "در پچ 12.2 یک مسیر پیشرفت فصلی در سطح Warband با نام PvP Journey به سرور آزمایشی PTR می‌آید. این سیستم به بازیکنان امکان می‌دهد تنها با شرکت در محتواهای مختلف PvP، پاداش‌های فصلی و توکن‌های ویژه ظاهری را برای باز کردن ست‌های الیت قدیمی کسب کنند.",
+    {
+     "t": "h",
+     "x": "نحوه پیشرفت در مسیر Twilight Combatant’s Journey"
+    },
+    "تمام فعالیت‌های بازیکنان از جمله بتل‌گراند‌های معمولی، Warmode، محتوای Training Grounds و بخش‌های رنک‌دار آرنا و RBG باعث پیشروی در این مسیر فصلی می‌شوند. با کسب Honor و Conquest پیشرفت شما ثبت می‌شود و حتی پس از پر شدن سقف هفتگی Conquest، دریافت آن همچنان مسیر را به جلو می‌برد. رقابت‌های ریتد به دلیل اهدای هم‌زمان هر دو واحد، سرعت پیشرفت را به طور محسوسی افزایش می‌دهند.",
+    {
+     "t": "note",
+     "x": "پیشرفت در این مسیر کاملاً در سطح Warband به اشتراک گذاشته می‌شود و از ابتدای عرضه آپدیت محتوایی، حتی قبل از بازگشایی لدر رسمی Midnight Season 3، با کسب Honor قابل ارتقا است.",
+     "kind": "info"
+    },
+    {
+     "t": "h",
+     "x": "توکن‌های الیت و بازگشت ظاهر ست‌های گذشته"
+    },
+    "سه توکن جدید به عنوان بخشی از این سیستم معرفی شده‌اند که امکان خرید ۲٬۷۴۷ ظاهر منحصربه‌فرد از دوران Cataclysm تا Midnight Season 2 را فراهم می‌کنند:",
+    {
+     "t": "ul",
+     "xs": [
+      "توکن Elite Gladiator’s Crest برای تبادل با ست‌های زره Elite PvP Ensembles (بازگشت ۳۵۷ ست برای تمام کلاس‌ها)",
+      "توکن Elite Gladiator’s Sigil برای دریافت Elite PvP Weapon Arsenals (بازگشت ۲۴ ست اسلحه)",
+      "توکن Elite Gladiator’s Seal برای خرید Tabardها و شنل‌های معتبر گذشته (بازگشت ۳۹ ست Regalia)"
+     ]
+    },
+    "برای به دست آوردن این توکن‌ها سه روش وجود دارد: بازیکنانی که به ریتینگ‌های Rival I و Duelist یا Elite در هر براکت ریتد برسند، سه توکن جایزه دریافت می‌کنند. رسیدن به رنک‌های بالای مسیر نیز بدون نیاز به هیچ ریتینگی یک Crest و یک Sigil اهدا می‌کند. همچنین رسیدن به رنک 20 پایان مسیر نیست و با ادامه بازی، پاداش‌های تکرارپذیر برای کسب توکن‌های بیشتر و Vicious Saddle باز می‌شود.",
+    {
+     "t": "h",
+     "x": "ساختار جوایز و فروشندگان"
+    },
+    "طی پیشروی از رنک ۱ تا رنک 20 پاداش‌های متعددی در دسترس قرار می‌گیرد که شامل قطعات ست الیت فصل، اسباب‌بازی Legend’s Pennant، افکت ظاهری اسلحه، مانت Vicious Geode Worm در رنک 20 و تا ۱٬۵۰۰ امتیاز Bonus Conquest می‌شود.",
+    "دریافت این جوایز به صورت خودکار یا پستی نیست و باید از فروشندگان مستقر در Falconwing Square واقع در Silvermoon City تحویل گرفته شوند:",
+    {
+     "t": "ul",
+     "xs": [
+      "فروشنده Arovenar برای دریافت ترینکت آغازین، توکن اسلحه و مانت رنک 20",
+      "فروشنده Irissa Bloodstar برای دریافت جوایز Bonus Conquest و مبادله توکن اسلحه با سلاح‌های فصلی",
+      "فروشنده Soryn برای تحویل توکن‌های الیت و خرید ست‌های قدیمی (ست‌های زره محدود به همان کلاس باقی می‌مانند)",
+      "فروشندگان Necrolord Sipe در Stormwind یا Deathguard Netharian در Orgrimmar برای ثبت Vicious Saddle"
+     ]
+    }
+   ],
+   "tags_fa": [
+    "پچ 12.2",
+    "پی‌وی‌پی",
+    "واربند",
+    "سرور آزمایشی"
+   ],
+   "items": [],
+   "title_en": "Past Elite PvP Gear Coming to Vendors in Patch 12.2 - New PvP Journey Track",
+   "source_url": "https://www.wowhead.com/news=384071",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384071-past-elite-pvp-gear-coming-to-vendors-in-patch-12-2-new-pvp-journey-tr.html",
+   "published_at": "2026-12-03T18:19:02Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384071/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384071/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384068,
+   "slug": "fury-of-the-sunwell-patch-announced-for-tbc-anniversary",
+   "title_fa": "تاریخ انتشار پچ Fury of the Sunwell برای TBC Anniversary اعلام شد",
+   "lead_fa": "شرکت Blizzard تاریخ انتشار پچ بعدی The Burning Crusade Classic Anniversary موسوم به Fury of the Sunwell و جزییات فصل چهارم Arena را مشخص کرد.",
+   "body_fa": [
+    "شرکت Blizzard تاریخ عرضه پچ Fury of the Sunwell را برای TBC Anniversary اعلام کرد. این به‌روزرسانی محتوایی در تاریخ ۱۴ ژانویه ۲۰۲۷ در ساعت 3:00 pm PST و ۲۳:۰۰ GMT به‌صورت جهانی منتشر می‌شود تا بازیکنان در تعطیلات فرصت آماده‌سازی داشته باشند.",
+    {
+     "t": "h",
+     "x": "پیوستن به Shattered Sun Offensive در Isle of Quel'Danas"
+    },
+    "نیروهای متحد Shattrath به Isle of Quel'Danas هجوم برده‌اند تا با Kael'thas و ارتش Burning Legion در Sunwell و مناطق اطراف آن مقابله کنند. بازیکنان می‌توانند با Shattered Sun Offensive اعتبار کسب کرده و در مأموریت‌های روزانه جدید شرکت کنند. پیشروی در این منطقه به تلاش تمام بازیکنان ریلم وابسته است و با تکمیل کوئست‌ها، نیروهای کمکی جدید، فروشندگان خدمات، فروشندگان Badge of Justice ارائه‌دهنده تجهیزات و Gemهای Epic و کوئست‌های روزانه بیشتر در دسترس قرار می‌گیرند.",
+    {
+     "t": "h",
+     "x": "دانجن Magisters' Terrace و رید Sunwell Plateau"
+    },
+    "دانجن جدید پنج‌نفره Magisters' Terrace واقع در Isle of Quel'Danas در Eastern Kingdoms شامل باس‌های Selin Fireheart و Vexallus و Priestess Delrissa و Kael’thas Sunstrider خواهد بود.",
+    "رید Sunwell Plateau نیز با حضور ۶ باس شامل Kalecgos، Brutallus، Felmyst، The Eredar Twins، M'uru و Kil'jaeden در دسترس قرار می‌گیرد. ورود به این رید نیازمند هیچ‌گونه Attunement نیست و تمامی باس‌ها از همان ابتدا در دسترس هستند. بازیکنان همچنین می‌توانند قطعات باقی‌مانده ست Tier 6 را از این رید به دست آورند.",
+    {
+     "t": "h",
+     "x": "آغاز Arena Season 4 و شرایط ریتینگ"
+    },
+    "فصل سوم Arena در تاریخ ۴ ژانویه با ریست‌های هفتگی پایان می‌یابد و پس از نگهداری هفتگی در تاریخ ۱۹ ژانویه، فصل چهارم آغاز خواهد شد. واجدین شرایط در پایان فصل چهارم تایتل Brutal Gladiator و مانت Brutal Netherdrake را دریافت می‌کنند.",
+    {
+     "t": "table",
+     "head": [
+      "آیتم",
+      "ریتینگ شخصی مورد نیاز"
+     ],
+     "rows": [
+      [
+       "Brutal Gladiator Shoulders",
+       "2000"
+      ],
+      [
+       "Brutal Gladiator Weapons",
+       "1700"
+      ],
+      [
+       "Guardian’s Boots",
+       "بدون نیاز به ریتینگ"
+      ],
+      [
+       "Guardian’s Rings",
+       "بدون نیاز به ریتینگ"
+      ],
+      [
+       "Guardian’s Bracers",
+       "بدون نیاز به ریتینگ"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "x": "ریتینگ مشخص‌شده فقط برای خرید آیتم‌ها الزامی است و برای تجهیز کردن (Equip) آن‌ها نیازی به حفظ ریتینگ نخواهد بود. همچنین آیتم‌های فصول قبلی مانند Vengeful Gladiator و Merciless Gladiator و Gladiator و ست‌های شرف Vindicator بدون ریتینگ در دسترس هستند. امتیازات مصرف‌نشده Arena Points در پایان فصل ۳ با نسبت ۱ به ۱۰ به Honor Points تبدیل می‌شوند. ست‌های فصل ۳ نیز با تخفیف و بدون ریتینگ عرضه شده و ست‌های فصل ۲ از طریق فروشندگان Honor در Hall of Legends اورگریمار و Champion’s Hall استورم‌ویند در دسترس قرار خواهند گرفت.",
+     "kind": "info"
+    }
+   ],
+   "tags_fa": [
+    "TBC Anniversary",
+    "Sunwell Plateau",
+    "Arena",
+    "اخبار"
+   ],
+   "items": [],
+   "title_en": "Fury of the Sunwell Patch Announced for TBC Anniversary",
+   "source_url": "https://www.wowhead.com/news=384068",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384068-fury-of-the-sunwell-patch-announced-for-tbc-anniversary.html",
+   "published_at": "2026-12-03T18:07:44Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384068/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384068/1.jpg",
      "cap": ""
     }
    ]
@@ -3302,254 +3538,6 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 383924,
-   "slug": "turn-on-in-game-quest-objective-markers-for-easier-navigation-in-wow-f",
-   "title_fa": "فعال‌سازی نشانگرهای درون‌بازی کوئست در WoW: Forever",
-   "lead_fa": "بازیکنان می‌توانند با اجرای یک دستور ساده در چت، سیستم ناوبری درون‌بازی را در WoW: Forever فعال کرده و بدون نیاز به افزونه به انجام کوئست‌ها بپردازند.",
-   "body_fa": [
-    "نشانگرهای درون‌بازی اهداف کوئست در WoW: Forever در دسترس قرار دارند و مسیریابی را بدون نیاز به Addonهای جانبی ساده‌تر می‌کنند. از آنجا که WoW: Forever بر پایه کلاینت Retail ساخته شده، برخی از بهبودهای سیستم کوئستینگ Retail را به همراه دارد.",
-    {
-     "t": "h",
-     "x": "بهبودهای سیستم کوئستینگ"
-    },
-    "این بهبودها مواردی همچون نمایش اهداف و مناطق کوئست روی نقشه و مشخص شدن ماب‌های موردنیاز کوئست را شامل می‌شود. با این حال، یک قابلیت دیگر کلاینت Retail نیز وجود دارد که بازیکنان شخصاً می‌توانند آن را فعال کنند.",
-    {
-     "t": "h",
-     "x": "دستور فعال‌سازی ناوبری درون‌بازی"
-    },
-    "با نوشتن دستور زیر در کادر چت، یک الماس زردرنگ برای کوئست انتخابی مستقیماً در جهان بازی ظاهر می‌شود:",
-    {
-     "t": "note",
-     "x": "دستور فعال‌سازی: /console showInGameNavigation 1",
-     "kind": "tip"
-    },
-    "این الماس زرد، هدف کوئست انتخابی را بدون نیاز به باز کردن نقشه یا استفاده از هیچ افزونه‌ای درون محیط بازی نشان می‌دهد. اگر کوئست آماده تحویل باشد یا نیازمند رفتن به یک موقعیت مکانی مشخص باشد، این سیستم ناوبری محل دقیق آن را مشخص می‌کند.",
-    "این قابلیت به‌ویژه زمانی کاربرد دارد که یک هدف در سطحی بالاتر یا پایین‌تر از موقعیت فعلی قرار گرفته باشد، زیرا اختلاف ارتفاع به‌خوبی روی نقشه‌های دوبعدی نمایش داده نمی‌شود. نشانگر زرد درست در همان نقطه‌ای که باید بروید قرار می‌گیرد."
-   ],
-   "tags_fa": [
-    "WoW Forever",
-    "راهنما",
-    "کلاینت Retail"
-   ],
-   "items": [],
-   "title_en": "Turn On In-Game Quest Objective Markers for Easier Navigation in WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=383924",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383924-turn-on-in-game-quest-objective-markers-for-easier-navigation-in-wow-f.html",
-   "published_at": "2026-11-19T01:25:22Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383924/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383924/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 383920,
-   "slug": "all-mythic-difficulty-achievements-removed-from-talebound-on-patch-12",
-   "title_fa": "حذف اچیومنت‌های درجه سختی Mythic از Talebound در سرور تست 12.1.7",
-   "lead_fa": "در جدیدترین بیلد سرور تست پچ 12.1.7، تمام اچیومنت‌های مربوط به درجه سختی Mythic از Talebound حذف شده و سه تایتل جدید به درجه سختی Heroic منتقل شده‌اند.",
-   "body_fa": [
-    "در به‌روزرسانی اخیر سرور آزمایشی پچ 12.1.7 PTR، دستاوردهای مرتبط با درجه سختی Mythic در محتوای Talebound حذف شده‌اند. هرچند هنوز به شکل قطعی تأیید نشده که این درجه سختی به‌طور کامل از بازی کنار رفته است، اما حذف یکپارچهٔ اچیومنت‌ها احتمالاً نشانه‌ای از حذف کامل درجه سختی Mythic است.",
-    {
-     "t": "h",
-     "x": "تغییر پاداش‌ها و تایتل‌های جدید"
-    },
-    {
-     "t": "table",
-     "head": [
-      "کلاس",
-      "درجه سختی",
-      "پاداش دریافتی"
-     ],
-     "rows": [
-      [
-       "Inquisitor",
-       "Heroic",
-       "20 Bound SilverTitle: of the Sacred Flame"
-      ],
-      [
-       "Slayer",
-       "Heroic",
-       "20 Bound SilverTitle: Monster Hunter"
-      ],
-      [
-       "Witch",
-       "Heroic",
-       "20 Bound SilverTitle: of the Crooked Path"
-      ]
-     ]
-    },
-    {
-     "t": "h",
-     "x": "فهرست اچیومنت‌های حذف‌شدهٔ Mythic"
-    },
-    "تمام اچیومنت‌های زیر که پیش از این برای به پایان رساندن بخش‌های گوناگون در درجه سختی Mythic تعریف شده بودند، از بازی حذف شده‌اند:",
-    {
-     "t": "ul",
-     "xs": [
-      "اتمام هر داستانی از Talebound روی درجه سختی Mythic با پاداش Traveling Raven: Cache of Mythic Treasures",
-      "اتمام هر چهار داستان و سپس شکست the Final Confrontation روی درجه سختی Mythic",
-      "اتمام the Final Confrontation در Talebound با کلاس‌های Slayer و Witch و Inquisitor روی درجه سختی Mythic با پاداش Traveling Raven: Cache of Mythic Treasures",
-      "شکست باس‌های Tilywth و Mobog و Zzyg'th و Chathoa در Tales of the Storyteller روی درجه سختی Mythic",
-      "شکست Konrad von Sonnesheim و Maernok و Alexandre Dozsenc و Ylska Vilefang و Granny Greenthumb روی درجه سختی Mythic",
-      "اتمام داستان‌های Darkhaven و Greenthistle Wood و Greywake's Expedition و Court of Night روی درجه سختی Mythic",
-      "اتمام the Final Confrontation روی Mythic با کلاس Inquisitor (پاداش سابق: Title: of the Sacred Flame) و کلاس Witch (پاداش سابق: Title: of the Crooked Path) و کلاس Slayer"
-     ]
-    }
-   ],
-   "tags_fa": [
-    "پچ 12.1.7",
-    "Talebound",
-    "PTR",
-    "اچیومنت"
-   ],
-   "items": [],
-   "title_en": "All Mythic Difficulty Achievements Removed from Talebound on Patch 12.1.7 PTR",
-   "source_url": "https://www.wowhead.com/news=383920",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383920-all-mythic-difficulty-achievements-removed-from-talebound-on-patch-12.html",
-   "published_at": "2026-11-19T00:09:30Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383920/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383920/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 383919,
-   "slug": "weekly-gold-quest-requires-blackrock-spire-and-blackrock-depths-in-wow",
-   "title_fa": "کوئست هفتگی گلد در WoW: Forever نیازمند پاکسازی سیاهچاله‌های Blackrock است",
-   "lead_fa": "بازیکنان لول ۶۰ در این هفته برای اتمام کوئست هفتگی گلد باید به دو دانجن Blackrock Spire و Blackrock Depths بروند.",
-   "body_fa": [
-    "شخصیت‌ها پس از رسیدن به لول ۶۰ می‌توانند یک کوئست Weekly را از Booty Bay دریافت کنند. در حالی که طی دو هفتهٔ گذشته بازیکنان ملزم به انجام Dire Maul بودند، کوئست این هفته In Demand - Blackrock Legal Records نام دارد و مستلزم به پایان رساندن Blackrock Spire و Blackrock Depths است.",
-    {
-     "t": "h",
-     "x": "آیتم‌های مورد نیاز کوئست"
-    },
-    "برای تحویل این کوئست به Pix Xizzix در منطقهٔ Booty Bay، باید سه آیتم زیر از باس‌های مشخص به دست آیند:",
-    {
-     "t": "ul",
-     "xs": [
-      "آیتم Nefarion's Remit از General Drakkisath در Blackrock Spire",
-      "آیتم Overseer's License از Overlord Wyrmthalak در Blackrock Spire",
-      "آیتم Bronzebeard Wedding Contract از Emperor Thaurissan در Blackrock Depths"
-     ]
-    },
-    {
-     "t": "h",
-     "x": "پاداش‌ها و محتویات کیف"
-    },
-    "تکمیل این مأموریت همانند هفتهٔ قبل به شما یک [[item:Undermine Satchel]] می‌دهد که می‌تواند تا ۱۰۰ گلد و مقداری متریال اضافه داشته باشد. همچنین داده‌های افزونهٔ Wowhead Looter نشان می‌دهد که این کیف دراپ‌های تأییدشدهٔ بسیار بیشتری از متریال‌های ساخت‌وساز را شامل می‌شود.",
-    {
-     "t": "table",
-     "head": [
-      "آیتم باارزش",
-      "قیمت فروش"
-     ],
-     "rows": [
-      [
-       "Gold Nugget",
-       "10g"
-      ],
-      [
-       "Huge Quartz Gem",
-       "20g"
-      ],
-      [
-       "Silver Necklace",
-       "40g"
-      ],
-      [
-       "Gold Ring",
-       "100g"
-      ]
-     ]
-    }
-   ],
-   "tags_fa": [
-    "کوئست هفتگی",
-    "WoW Forever",
-    "فارم گلد"
-   ],
-   "items": [],
-   "title_en": "Weekly Gold Quest Requires Blackrock Spire and Blackrock Depths in WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=383919",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383919-weekly-gold-quest-requires-blackrock-spire-and-blackrock-depths-in-wow.html",
-   "published_at": "2026-11-18T19:52:08Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383919/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383919/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 383917,
-   "slug": "auction-house-minimum-deposit-reduced-to-1-copper-in-wow-forever",
-   "title_fa": "کاهش حداقل هزینه ودیعه در Auction House به ۱ مس در نسخه Forever",
-   "lead_fa": "با ریست هفتگی اخیر، حداقل ودیعه لازم برای ثبت آیتم‌ها در Auction House به ۱ Copper کاهش پیدا کرد.",
-   "body_fa": [
-    "پس از گذشت نزدیک به دو هفته از عرضه و بیش از یک هفته پس از اعلام Blizzard مبنی بر تغییر سیستم ودیعه، سرانجام با ریست هفتگی حداقل هزینه ثبت آیتم در Auction House به ۱ Copper بازگشت.",
-    "پیش از این تغییر، بازیکنان موظف بودند برای ثبت هر آیتم حداقل ودیعه‌ای معادل ۱ Silver پرداخت کنند که اکنون این الزام برداشته شده است.",
-    {
-     "t": "h",
-     "x": "فرمول جدید ودیعه در حراجی‌های فکشن"
-    },
-    "در Auction House وابسته به هر فکشن، هزینه ودیعه اکنون کاملاً از فرمول زمانی مشخصی پیروی می‌کند:",
-    {
-     "t": "table",
-     "head": [
-      "مدت زمان",
-      "هزینه ودیعه"
-     ],
-     "rows": [
-      [
-       "24 Hours",
-       "60% of Vendor Price"
-      ]
-     ]
-    },
-    {
-     "t": "note",
-     "x": "این تغییر به‌ویژه برای متریال‌های ارزان‌قیمت در لول‌های اولیه بسیار مناسب است، زیرا مانع از پرداخت ودیعه‌ای بیشتر از ارزش واقعی آیتم می‌شود.",
-     "kind": "tip"
-    }
-   ],
-   "tags_fa": [
-    "Auction House",
-    "Forever",
-    "اقتصاد",
-    "تغییرات بازی"
-   ],
-   "items": [],
-   "title_en": "Auction House Minimum Deposit Reduced to 1 Copper in WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=383917",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383917-auction-house-minimum-deposit-reduced-to-1-copper-in-wow-forever.html",
-   "published_at": "2026-11-18T16:32:27Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383917/1.png",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383917/1.png",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
@@ -3624,27 +3612,6 @@
    "published_at": "2026-12-03T18:55:41Z"
   },
   {
-   "id": 384075,
-   "title_en": "Mythic Raid Mount Datamined for Patch 12.2",
-   "url": "https://www.wowhead.com/news=384075",
-   "category": "PTR",
-   "published_at": "2026-12-03T18:53:07Z"
-  },
-  {
-   "id": 384073,
-   "title_en": "Blizzard Nerfing Healers in Patch 12.2 Instead of Buffing Health (Again)",
-   "url": "https://www.wowhead.com/news=384073",
-   "category": "PTR",
-   "published_at": "2026-12-03T18:41:43Z"
-  },
-  {
-   "id": 384071,
-   "title_en": "Past Elite PvP Gear Coming to Vendors in Patch 12.2 - New PvP Journey Track",
-   "url": "https://www.wowhead.com/news=384071",
-   "category": "PTR",
-   "published_at": "2026-12-03T18:19:02Z"
-  },
-  {
    "id": 384070,
    "title_en": "Midnight Season 3 Class Changes - Patch 12.2 PTR Development Notes",
    "url": "https://www.wowhead.com/news=384070",
@@ -3657,13 +3624,6 @@
    "url": "https://www.wowhead.com/news=384069",
    "category": "PTR",
    "published_at": "2026-12-03T18:11:38Z"
-  },
-  {
-   "id": 384068,
-   "title_en": "Fury of the Sunwell Patch Announced for TBC Anniversary",
-   "url": "https://www.wowhead.com/news=384068",
-   "category": "TBC",
-   "published_at": "2026-12-03T18:07:44Z"
   },
   {
    "id": 384066,
@@ -3832,6 +3792,34 @@
    "url": "https://www.wowhead.com/news=384031",
    "category": "Live",
    "published_at": "2026-12-01T17:04:19Z"
+  },
+  {
+   "id": 384013,
+   "title_en": "Patch 12.1.7 Guide Compendium: Every Guide You’ll Need",
+   "url": "https://www.wowhead.com/news=384013",
+   "category": "Live",
+   "published_at": "2026-12-01T17:00:00Z"
+  },
+  {
+   "id": 384030,
+   "title_en": "Same Weekly Max-Level Gold Quest as Last Week in WoW: Forever",
+   "url": "https://www.wowhead.com/news=384030",
+   "category": "Forever",
+   "published_at": "2026-12-01T16:59:18Z"
+  },
+  {
+   "id": 384028,
+   "title_en": "Get Two New Pets in December 2026 Trading Post",
+   "url": "https://www.wowhead.com/news=384028",
+   "category": "Live",
+   "published_at": "2026-12-01T15:55:54Z"
+  },
+  {
+   "id": 384011,
+   "title_en": "All Known Biomes in WoW: Forever - Where to Find Them, How to Gear For Them",
+   "url": "https://www.wowhead.com/news=384011",
+   "category": "Forever",
+   "published_at": "2026-12-01T15:00:00Z"
   }
  ]
 }
