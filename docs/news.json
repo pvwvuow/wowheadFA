@@ -1,8 +1,71 @@
 {
- "generated": "2026-12-05T09:09:50Z",
+ "generated": "2026-12-05T10:06:39Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
+  {
+   "id": 384112,
+   "slug": "omnium-folio-ninja-pulling-fixed-midnight-hotfixes-for-december-4th",
+   "title_fa": "رفع مشکل پول ناخواسته با Omnium Folio در هاتفیکس‌های ۴ دسامبر Midnight",
+   "lead_fa": "بلیزارد در تازه‌ترین هاتفیکس‌های بازی، ایراد هدف‌گیری ناخواسته با Omnium Folio و چند مشکل در کوئست‌ها، رابط کاربری و سیستم‌های دیگر را برطرف کرد.",
+   "body_fa": [
+    "بلیزارد فهرستی از هاتفیکس‌های جدید را به تاریخ ۴ دسامبر 2026 منتشر کرده است که یکی از تغییرات برجستهٔ آن، برطرف شدن مشکل هدف‌گیری ناخواسته دشمنان خارج از مبارزه توسط [[item:Omnium Folio]] است.",
+    {
+     "t": "h",
+     "x": "آیتم‌ها و مسکن (Housing)"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "دکور Winter Veil Pine Tree اکنون می‌تواند به کاتالوگ Housing اضافه شود.",
+      "ایرادی که در آن با ایمیون شدن هدف اصلی به هر دلیل، رون‌های [[item:Omnium Folio]] دشمنانی را هدف می‌گرفتند که خارج از مبارزه بودند، برطرف شد."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "کوئست‌ها و اعتبارات (Reputation)"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "مشکل دیده شدن Turalyon در طول خط داستانی The Coreway Advance در حالتی که شخصیت بازیکن در کمپین The War Within در حال پیشروی بود، اصلاح شد.",
+      "ایراد قطع شدن صحنه‌ها با حضور Tyr یا Brinthe در مأموریت‌های Access Granted و Family Road Trip برطرف گردید.",
+      "مشکلی که باعث می‌شد هنگام ورود به محتواهای قدیمی‌تر برخی Reputationها ریست شوند، رفع شد."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "رابط کاربری و دسترسی‌پذیری"
+    },
+    "در بخش رابط کاربری، ایرادی که می‌توانست منجر به از دست رفتن ماکروها، تنظیمات UI یا کلیدهای میانبر (Keybinds) شود رفع شده است.",
+    {
+     "t": "quote",
+     "x": "ما همچنان در حال بررسی این موضوع هستیم که آیا تنظیماتی که پیش‌تر از دست رفته‌اند قابلیت بازیابی دارند یا خیر.",
+     "by": "تیم توسعه‌دهندگان بلیزارد"
+    }
+   ],
+   "tags_fa": [
+    "هاتفیکس",
+    "Midnight",
+    "رابط کاربری",
+    "Housing"
+   ],
+   "items": [],
+   "title_en": "Omnium Folio Ninja-Pulling Fixed - Midnight Hotfixes for December 4th",
+   "source_url": "https://www.wowhead.com/news=384112",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384112-omnium-folio-ninja-pulling-fixed-midnight-hotfixes-for-december-4th.html",
+   "published_at": "2026-12-05T02:51:39Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384112/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384112/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
   {
    "id": 384109,
    "slug": "blizzard-fixed-game-time-purchasing-issue",
@@ -160,6 +223,53 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384100/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384099,
+   "slug": "hunter-nerfed-in-wow-forever-hotfixes",
+   "title_fa": "کلاس Hunter در هاتفیکس‌های جدید WoW: Forever تضعیف شد",
+   "lead_fa": "به‌دنبال گزارش بازیکنان درباره قدرت بیش از حد Hunter به‌ویژه در بخش PvP، چندین تغییر کاهشی برای این کلاس روی سرورهای لایو اعمال شد.",
+   "body_fa": [
+    "با اعمال هاتفیکس‌های جدید روی سرورهای لایو، تغییراتی کاهشی برای کلاس Hunter در نظر گرفته شده است. بسیاری از بازیکنان اعلام کرده بودند که این کلاس در بازی WoW: Forever به‌ویژه در بخش PvP بیش از حد قدرتمند احساس می‌شد.",
+    {
+     "t": "h",
+     "x": "جزئیات تغییرات و تضعیف قابلیت‌ها"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "باف آسیب Lone Wolf از ۲۰٪ به ۱۵٪ کاهش یافت.",
+      "میزان آسیب Arcane Shot از ۲۸۰ به ۱۹۶ کاهش پیدا کرد.",
+      "میزان Attack Power قابلیت Hunter's Mark در بالاترین رنک از ۱۴۳ به ۹۰ رسید.",
+      "میزان آسیب Summon Hawk در بالاترین رنک از ۱۰۸ به ۸۱ و ضریب Attack Power آن از 0.05 به 0.04 کاهش یافت.",
+      "میزان Attack Power قابلیت Trueshot Aura از ۱۰۰ به ۹۰ کاهش یافت.",
+      "قابلیت Volley اکنون دارای ۳۰ ثانیه Cooldown است.",
+      "قابلیت Strider Kick اکنون Cooldown مشترک با Aimed Shot و Multi-Shot دارد."
+     ]
+    },
+    "این هاتفیکس‌ها توانایی‌های آسیب‌رسان و ویژگی‌های تقویتی کلاس Hunter را هدف قرار داده و زمان بازیابی جدیدی را نیز برای برخی مهارت‌ها تعیین کرده است."
+   ],
+   "tags_fa": [
+    "هاتفیکس",
+    "WoW Forever",
+    "هانتر",
+    "تغییرات کلاسی"
+   ],
+   "items": [],
+   "title_en": "Hunter Nerfed in WoW: Forever Hotfixes",
+   "source_url": "https://www.wowhead.com/news=384099",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384099-hunter-nerfed-in-wow-forever-hotfixes.html",
+   "published_at": "2026-12-04T19:35:20Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384099/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384099/1.jpg",
      "cap": ""
     }
    ]
@@ -683,6 +793,169 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384080/1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384078,
+   "slug": "spoilers-models-and-animations-datamined-for-midnight-s-final-boss",
+   "title_fa": "دی‌ماین مدل‌ها و انیمیشن‌های غول آخر Midnight در سرور آزمایشی",
+   "lead_fa": "داده‌های استخراج‌شده از نسخه آزمایشی پچ 12.2 جزئیات و مدل‌های مربوط به مبارزه با Xal'atath را فاش کرده است.",
+   "body_fa": [
+    "با بررسی فایل‌های سرور آزمایشی Patch 12.2 PTR، مدل‌های تازه‌ای از مبارزه با Xal'atath به دست آمده است که جزئیات ظاهری این رویارویی را مشخص می‌کند.",
+    {
+     "t": "h",
+     "x": "مدل‌ها و انیمیشن‌های Xal'atath"
+    },
+    "در پچ 12.2 دو مدل جدید برای Xal'atath استخراج شده است. مدل نخست در Dungeon Journal بازی به نمایش درآمده، در حالی که مدل دوم در هیچ بخشی ثبت نشده است. وجود این مدل دوم و انیمیشن‌های مربوط به آن می‌تواند نشان‌دهنده تغییر شکل ظاهری او در جریان مبارزه باشد.",
+    {
+     "t": "h",
+     "x": "مدل Worldsoul و مکانیزم مبارزه"
+    },
+    "طبق اطلاعات استخراج‌شده، Xal'atath در جریان این نبرد به شکلی مداوم در حال تخلیه انرژی از Worldsoul و استفاده از قابلیت Devour the Worldsoul خواهد بود. همچنین مدل‌هایی کشف شده است که به نظر می‌رسد به عنوان بخشی از همین انکانتر حضور داشته باشند."
+   ],
+   "tags_fa": [
+    "PTR",
+    "دیتاماین",
+    "Xal'atath",
+    "Midnight"
+   ],
+   "items": [],
+   "title_en": "[SPOILERS] Models and Animations Datamined for Midnight's Final Boss",
+   "source_url": "https://www.wowhead.com/news=384078",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384078-spoilers-models-and-animations-datamined-for-midnight-s-final-boss.html",
+   "published_at": "2026-12-03T19:22:34Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384078/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384078/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384079,
+   "slug": "all-new-paladin-racial-mounts-in-patch-12-2",
+   "title_fa": "مانت‌های نژادی جدید برای کلاس Paladin در پچ 12.2 استخراج شد",
+   "lead_fa": "با اضافه شدن امکان انتخاب کلاس Paladin برای سه نژاد جدید در پچ 12.2، مانت‌های نژادی اختصاصی آن‌ها دیتاماین شده است.",
+   "body_fa": [
+    "در پچ 12.2 سه نژاد جدید می‌توانند کلاس Paladin را انتخاب کنند که این موضوع به معنای اضافه شدن مانت‌های نژادی اختصاصی جدید برای بازیکنان خواهد بود.",
+    {
+     "t": "h",
+     "x": "نژادهای جدید و مانت‌های اختصاصی"
+    },
+    "نژادهای Darkspear Trolls، Night Elves و Forsaken سرانجام می‌توانند به عنوان Paladin بازی کنند و مانت‌های نژادی اختصاصی آن‌ها دیتاماین شده است. این سه نژاد سال‌ها از گزینه‌های محبوب بازیکنان برای دسترسی به این کلاس بودند و اکنون امکان اضافه کردن این مانت‌ها به مجموعه‌ها فراهم می‌شود.",
+    {
+     "t": "ul",
+     "xs": [
+      "Night Elf",
+      "Darkspear Troll",
+      "Forsaken"
+     ]
+    },
+    "مانت مخصوص Forsaken Paladin مشابه و همتای مانت Undead Paladin بازی در Forever به شمار می‌رود.",
+    {
+     "t": "note",
+     "x": "داده‌های آماری استخراج‌شده ارقامی مانند ۱۱ مورد برای Night Elf، ۱۰ مورد برای Dwarf و در مجموع ۱۳۷ مورد کلی را در کنار سایر نژادها نشان می‌دهد.",
+     "kind": "info"
+    }
+   ],
+   "tags_fa": [
+    "پچ 12.2",
+    "Paladin",
+    "دیتاماین",
+    "مانت"
+   ],
+   "items": [
+    {
+     "item": {
+      "name": "Incorrect",
+      "rows": [
+       [
+        "Human",
+        "۹"
+       ],
+       [
+        "Dwarf",
+        "۱۰"
+       ],
+       [
+        "Night Elf",
+        "۱۱"
+       ],
+       [
+        "Gnome",
+        "۸"
+       ],
+       [
+        "Draenei",
+        "۱۰"
+       ],
+       [
+        "Worgen",
+        "۹"
+       ],
+       [
+        "Pandaren",
+        "۹"
+       ],
+       [
+        "Void Elf",
+        "۹"
+       ],
+       [
+        "Lightforged Draenei",
+        "۹"
+       ],
+       [
+        "Dark Iron Dwarf",
+        "۱۰"
+       ],
+       [
+        "Kul Tiran",
+        "۱۰"
+       ],
+       [
+        "Mechagnome",
+        "۸"
+       ],
+       [
+        "Dracthyr",
+        "۷"
+       ],
+       [
+        "Earthen",
+        "۹"
+       ],
+       [
+        "Haranir",
+        "۹"
+       ],
+       [
+        "TOTAL",
+        "۱۳۷"
+       ]
+      ],
+      "spec": [],
+      "quality": ""
+     }
+    }
+   ],
+   "title_en": "All New Paladin Racial Mounts in Patch 12.2",
+   "source_url": "https://www.wowhead.com/news=384079",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384079-all-new-paladin-racial-mounts-in-patch-12-2.html",
+   "published_at": "2026-12-03T19:12:45Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384079/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384079/1.jpg",
      "cap": ""
     }
    ]
@@ -3297,272 +3570,9 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 383912,
-   "slug": "wow-forever-continuing-to-break-records-with-over-15-million-character",
-   "title_fa": "ثبت آمارهای خیره‌کننده در WoW: Forever با ساخت بیش از ۱۵ میلیون کاراکتر",
-   "lead_fa": "شرکت Blizzard با انتشار آماری از دو هفتهٔ اول عرضهٔ WoW: Forever، از ساخت بیش از ۱۵ میلیون کاراکتر و تکمیل نزدیک به ۱.۵ میلیارد کوئست خبر داد.",
-   "body_fa": [
-    "بازی WoW: Forever با عبور از مرز ۱۵ میلیون کاراکتر ساخته‌شده و تکمیل نزدیک به ۱.۵ میلیارد کوئست، همچنان به رکوردشکنی‌های خود ادامه می‌دهد. شرکت Blizzard با انتشار پستی در شبکه اجتماعی X (توییتر سابق)، مجموعه‌ای از آمارهای تازه را مربوط به دو هفتهٔ نخست پس از لانچ این بازی به اشتراک گذاشت.",
-    {
-     "t": "h",
-     "x": "آمار عملکرد بازیکنان در دو هفتهٔ نخست"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "کاراکترهای ساخته‌شده: ۱۵,۱۶۰,۱۴۷",
-      "کوئست‌های تکمیل‌شده: ۱,۴۸۰,۳۴۳,۳۵۷",
-      "دشمنان شکست‌خورده: ۹,۷۸۶,۹۲۵,۸۰۶",
-      "گیلدهای ایجادشده: ۱۴۰,۷۶۴",
-      "آیتم‌های کمپی استفاده‌شده: ۲۸,۶۹۶,۳۸۶",
-      "گروه‌های تشکیل‌شده: ۷۱,۳۰۹,۸۸۹",
-      "کشته‌های بخش PvP رقم: ۲۸,۹۳۸,۵۶۹",
-      "مرگ بازیکنان: ۱۹۶,۸۵۱,۷۶۱"
-     ]
-    },
-    {
-     "t": "note",
-     "x": "مرگبارترین باس بازی در این مدت Archmage Arugal در دانجن Shadowfang Keep بوده است.",
-     "kind": "info"
-    },
-    "علاوه بر این آمارها، Holly Longdale نیز در توییتر اعلام کرد که تعداد بازیکنان هفتگی Forever در مقایسه با آنچه طی ۱۵ سال گذشته در WoW دیده شده، بیشتر است."
-   ],
-   "tags_fa": [
-    "Forever",
-    "Blizzard",
-    "آمار بازی"
-   ],
-   "items": [],
-   "title_en": "WoW: Forever Continuing to Break Records With Over 15 Million Characters Created",
-   "source_url": "https://www.wowhead.com/news=383912",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383912-wow-forever-continuing-to-break-records-with-over-15-million-character.html",
-   "published_at": "2026-11-18T00:04:50Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383912/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383912/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 383910,
-   "slug": "blizzard-removing-gold-and-applying-account-suspensions-to-significant",
-   "title_fa": "برخورد بلیزارد با سواستفاده‌کنندگان از فارم Blackmaw Hold و حذف گلدها",
-   "lead_fa": "بلیزارد اعلام کرد تمام گلد به‌دست‌آمده از باگ Blackmaw Hold را حذف می‌کند و حساب کاربری سواستفاده‌کنندگان اصلی را به حالت تعلیق درمی‌آورد.",
-   "body_fa": [
-    "طی روزهای گذشته گروه بزرگی از دشمنان غیرالیت در دانجن Blackmaw Hold شناسایی شدند که به اشتباه لوت کامل یک دشمن الیت را دراپ می‌کردند. بلیزارد روز گذشته با انتشار یک هاتفیکس این باگ را برطرف کرد و هم‌زمان بررسی اثرات اقتصادی آن را آغاز نمود.",
-    {
-     "t": "quote",
-     "x": "بازیکنانی که صرفاً چند بار دانجن Blackmaw Hold را تمام کرده و به شکل طبیعی از لوت اضافی سود برده‌اند خطایی نکرده‌اند و هیچ‌کس نباید نگران به خطر افتادن حساب خود به خاطر بهره‌مندی تصادفی از یک باگ باشد. اما چند صد بازیکن در سراسر جهان متوجه این موضوع شدند که این قضیه عمدی نیست و زمان قابل‌توجهی را فقط به فارم آن گروه از دشمنان اختصاص دادند. دیروز برای جلوگیری از اثرات گسترده‌تر بر اقتصاد بازی، روی حساب‌های این دسته از بازیکنان قفل اقتصادی اعمال کردیم تا میزان این سودهای سوءاستفاده‌جویانه، از جمله گلد حاصل از فروش آیتم‌های باگ‌خورده به وندورها را بررسی کنیم. امروز نیز در حال حذف تمامی این گلدهای به‌دست‌آمده و تعلیق حساب بازیکنان خاطی اصلی هستیم.",
-     "by": "Blizzard"
-    },
-    {
-     "t": "note",
-     "x": "بلیزارد تأکید کرده است بازیکنانی که به شکل اتفاقی و با انجام عادی این دانجن لوت دریافت کرده‌اند با جریمه‌ای روبه‌رو نخواهند شد.",
-     "kind": "info"
-    },
-    "تیم توسعه اعلام کرده است که نظارت بر اقتصاد بازی و متعادل نگه داشتن منابع درآمدی گلد را ادامه می‌دهد و با هرگونه سوءاستفاده عمدی از مکانیک‌های معیوب بازی مقابله خواهد کرد."
-   ],
-   "tags_fa": [
-    "بلیزارد",
-    "هاتفیکس",
-    "تعلیق اکانت",
-    "اقتصاد بازی"
-   ],
-   "items": [],
-   "title_en": "Blizzard Removing Gold and Applying Account Suspensions to Significant Abusers of Blackmaw Hold Farm",
-   "source_url": "https://www.wowhead.com/news=383910",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383910-blizzard-removing-gold-and-applying-account-suspensions-to-significant.html",
-   "published_at": "2026-11-17T18:39:41Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383910/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383910/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 383909,
-   "slug": "spell-power-added-to-soulforge-paladin-armor-item-hotfixes-in-wow-fore",
-   "title_fa": "اضافه شدن Spell Power به ست Soulforge پالادین در WoW: Forever",
-   "lead_fa": "جدیدترین هاتفیکس‌های بازی WoW: Forever مشخصات برخی آیتم‌ها را تغییر داده و Spell Power را به ست زره Soulforge کلاس Paladin افزوده است.",
-   "body_fa": [
-    "در تازه‌ترین تغییرات اعمال‌شده برای آیتم‌های WoW: Forever، ست دانجن Soulforge ویژه کلاس Paladin دستخوش دگرگونی شده است؛ ویژگی Strength از این ست حذف شده، مقدار Intellect افزایش یافته و Spell Power به تمامی قطعات آن اضافه شده است.",
-    {
-     "t": "h",
-     "x": "تغییرات ست Soulforge برای Paladin"
-    },
-    {
-     "t": "table",
-     "head": [
-      "قطعه زره",
-      "تغییرات مشخصات"
-     ],
-     "rows": [
-      [
-       "[[item:Soulforge Wristguards]]",
-       "دارای ۸+ Intellect (قبلاً ۵+) و ۶+ Spell Power"
-      ],
-      [
-       "[[item:Soulforge Waistguard]]",
-       "دارای ۱۳+ Intellect (قبلاً ۱۰+) و ۱۲+ Spell Power"
-      ],
-      [
-       "[[item:Soulforge Pauldrons]]",
-       "دارای ۱۲+ Intellect (قبلاً ۸+) و ۹+ Spell Power"
-      ],
-      [
-       "[[item:Soulforge Legguards]]",
-       "دارای ۱۶+ Intellect (قبلاً ۱۴+) و ۱۶+ Spell Power"
-      ],
-      [
-       "[[item:Soulforge Faceguard]]",
-       "دارای ۱۸+ Intellect (قبلاً ۱۱+) و ۱۳+ Spell Power"
-      ],
-      [
-       "[[item:Soulforge Handguards]]",
-       "دارای ۱+ Intellect (قبلاً ۱۰+) و ۱۲+ Spell Power"
-      ],
-      [
-       "[[item:Soulforge Sabatons]]",
-       "دارای ۱۲+ Intellect (قبلاً ۷+) و ۸+ Spell Power"
-      ],
-      [
-       "[[item:Soulforge Chestguards]]",
-       "دارای ۱۸+ Intellect (قبلاً ۱۲+) و ۱۴+ Spell Power"
-      ]
-     ]
-    },
-    {
-     "t": "h",
-     "x": "سایر تغییرات آیتم‌ها"
-    },
-    "علاوه بر ست دانجن، چند آیتم و کارت دیگر نیز تغییراتی در آمار و عملکرد خود داشته‌اند:",
-    {
-     "t": "ul",
-     "xs": [
-      "آیتم [[item:Everstaring Abomination Eye]] اکنون ۶+ Spirit می‌دهد (قبلاً ۱۴+ بود).",
-      "آیتم [[item:Escape Plan]] اکنون ۵۴-۱۰۲ آسیب (Damage) وارد می‌کند (قبلاً ۷۰ بود).",
-      "ترینکت [[item:Darkmoon Card: Blue Dragon]] اکنون ۳٪ شانس فعال‌سازی دارد (قبلاً ۲٪ بود).",
-      "ترینکت [[item:Darkmoon Card: Heroism]] اکنون ۱۵۸ تا ۲۳۸ هیل می‌کند (قبلاً ۱۲۰ تا ۱۸۰ بود) و در Strongholds و Cities نیز دو برابر بیشتر فعال می‌شود.",
-      "ترینکت [[item:Darkmoon Card: Maelstrom]] اکنون دو برابر آسیب بیشتر به دشمنان از نوع aquatic وارد می‌کند."
-     ]
-    }
-   ],
-   "tags_fa": [
-    "هاتفیکس",
-    "WoW Forever",
-    "آیتم",
-    "Paladin"
-   ],
-   "items": [],
-   "title_en": "Spell Power Added to Soulforge Paladin Armor - Item Hotfixes in WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=383909",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383909-spell-power-added-to-soulforge-paladin-armor-item-hotfixes-in-wow-fore.html",
-   "published_at": "2026-11-17T18:37:40Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383909/1.png",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383909/1.png",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 383908,
-   "slug": "echoes-of-the-worldcore-patch-12-1-7-releases-on-december-1",
-   "title_fa": "پچ 12.1.7 با عنوان Echoes of the Worldcore در تاریخ ۱ دسامبر منتشر می‌شود",
-   "lead_fa": "به‌روزرسانی محتوایی بعدی با نام Echoes of the Worldcore در تاریخ ۱ دسامبر همراه با کمپین داستانی تازه، حالت Talebound و ماموریت‌های جدید Lorewalking در دسترس قرار می‌گیرد.",
-   "body_fa": [
-    "پچ 12.1.7 در تاریخ ۱ دسامبر هم‌زمان با نگهداری هفتگی منطقه‌ای عرضه خواهد شد. در این به‌روزرسانی محتوایی، بازیکنان به Dornogal بازمی‌گردند تا مسیر ورود به Worldcore را بازیابی کنند، در حالت جدید Talebound با روایت‌های ماورایی روبه‌رو شوند و همراه با Li Li Stormstout در جریان داستان‌های تاریخی Azeroth قدم بردارند.",
-    {
-     "t": "h",
-     "x": "کمپین داستانی: The Return to Dornogal"
-    },
-    "ساختار Worldcore توسط Xal’atath شکسته شده و تنها مسیر دستیابی به آن از میان Coreway آسیب‌دیده در Dornogal می‌گذرد. در این کمپین جدید، بازیکنان در کنار شخصیت‌های Arator، Brinthe، Dagran و Brann تلاش می‌کنند تا راه دسترسی دوباره به Coreway و اعماق Worldcore را بیابند.",
-    {
-     "t": "h",
-     "x": "حالت بازی Talebound"
-    },
-    "رویداد Talebound یک حالت بازی جدید در سبک اکشن نقش‌آفرینی (action RPG) برای بخش PvE است. در این بخش، بازیکنان وارد وقایع تاریک یک Storyteller مرموز می‌شوند و ماجراهای هولناک او را از نزدیک تجربه می‌کنند.",
-    {
-     "t": "h",
-     "x": "ماموریت‌های Lorewalking با حضور Li Li Stormstout"
-    },
-    "شخصیت Apprentice Lorewalker Li Li Stormstout در شهرهای Stormwind، Orgrimmar و Silvermoon City مستقر خواهد شد تا رویدادهای شاخص تاریخ Azeroth را برای بازیکنان سطح 10 و بالاتر روایت کند. این ماجراجویی شامل چهار خط داستانی مختلف است:",
-    {
-     "t": "ul",
-     "xs": [
-      "Jaina: بررسی مسیر زندگی Jaina Proudmoore، فراز و نشیب‌های او و تاثیری که Daughter of the Sea بر تاریخ گذاشته است.",
-      "Thrall: مروری بر نقش‌های گوناگون Thrall در مقام برده، وارچیف، شامان، پدر و کشاورز و تصمیم‌های دشوار او.",
-      "Titans: بررسی پیشینه تایتان‌ها، چگونگی آشنایی با آن‌ها و اهداف واقعی این موجودات قدرتمند.",
-      "Tyr: بررسی جایگاه نگهبان تایتان‌ها Tyr پس از بازگشت دوباره‌اش و تاثیری که بر آینده جهان خواهد داشت."
-     ]
-    },
-    "در طول تجربه Lorewalking، رابط کاربری ویژه‌ای در زیر مینی‌مپ فعال می‌شود که به بازیکنان امکان می‌دهد با فشردن دکمه Ask a Question درباره جزییات کلیدی داستان سوال بپرسند یا با کلیک روی علامت X از آن خارج شوند. این ماجراها بدون محدودیت قابل تکرار هستند.",
-    {
-     "t": "note",
-     "x": "در حین حضور در سیستم Lorewalking نمی‌توان هیچ کوئست دیگری را آغاز کرد یا ادامه داد. با وجود امکان متوقف کردن و بازگشت به داستان، در صورت شروع یک خط داستانی دیگر پیش از اتمام روایت قبلی، تمامی پیشرفت شما در آن ریست خواهد شد.",
-     "kind": "warn"
-    },
-    {
-     "t": "h",
-     "x": "بازگشت رویداد Turbulent Timeways"
-    },
-    "رویداد Turbulent Timeways هم‌زمان با آغاز این پچ به مدت هشت هفته در دسترس خواهد بود. بازیکنانی که بتوانند در طول این رویداد، اچیومنت Master of the Turbulent Timeways VI را با حفظ باف Mastery of the Timeways به مدت هر چهار هفته اختیاری تکمیل کنند، مانت هوایی Markeet of the Infinite Skyriding Mount را به دست خواهند آورد. به‌علاوه، فروشندگان Timewalking آیتم‌های دکوری جدیدی برای Housing Decor عرضه می‌کنند. اتمام هر دانجن این بخش ۵٪ باف تجمعی Knowledge of the Timeways می‌دهد که پس از ۴ بار پاکسازی به باف ۳۰ درصدی کسب تجربه با نام Mastery of Timeways ارتقا می‌یابد. همچنین کوئست‌های Timewalking در Silvermoon City از طرف Archmage Aethas Sunreaver برای مدتی محدود صندوقچه Cache of Quel'Thalas Treasures را در سطح Heroic ارائه خواهند داد. گسترش Omnium Folio در این به‌روزرسانی، بازیکنان می‌توانند ۲ عدد Motes of Omnial Inquiry تازه کسب کنند و به ۲ رون جدید دسترسی داشته باشند:",
-    {
-     "t": "ul",
-     "xs": [
-      "رون Rune of Empowerment: مقدار آمار دریافتی از رون‌های Critical Power، Burning Haste، Masterful Cunning یا Versatile Warrior را ۲۰٪ افزایش می‌دهد.",
-      "رون Rune of Critical Mass: در صورت استفاده از Rune of Void-Touched Orbs، وارد کردن صدمه یا هیلینگ شانس فراخوانی ۳ گوی با دمیج Void به دشمنان یا هیل به یاران در فاصله ۵ یاردی را دارد. همچنین با Core Rune مدل Rune of Unleashed Fire، شانس ایجاد انفجار با دمیج Fire تقسیم‌شده بین دشمنان یا هیل تقسیم‌شده بین یاران در فاصله 10 یاردی فراهم می‌شود."
-     ]
-    },
-    "برای کسب اطلاعات بیشتر درباره Sunstrider Omnium و تاریخچه آن، می‌توان با Magister Umbric، Grand Magister Rommath یا Custodian Veldharin در محوطه Lycaneum واقع در جزیره Isle of Quel’Danas گفتگو کرد."
-   ],
-   "tags_fa": [
-    "پچ 12.1.7",
-    "Midnight",
-    "Echoes of the Worldcore",
-    "رویداد Timewalking"
-   ],
-   "items": [],
-   "title_en": "Echoes of the Worldcore - Patch 12.1.7 Releases on December 1",
-   "source_url": "https://www.wowhead.com/news=383908",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383908-echoes-of-the-worldcore-patch-12-1-7-releases-on-december-1.html",
-   "published_at": "2026-11-17T18:13:26Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383908/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383908/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
-  {
-   "id": 384112,
-   "title_en": "Omnium Folio Ninja-Pulling Fixed - Midnight Hotfixes for December 4th",
-   "url": "https://www.wowhead.com/news=384112",
-   "category": "Live",
-   "published_at": "2026-12-05T02:51:39Z"
-  },
   {
    "id": 384110,
    "title_en": "Hunter Nerfs and Blackmaw Hold Purge Change - WoW: Forever Hotfixes for December 4th",
@@ -3590,13 +3600,6 @@
    "url": "https://www.wowhead.com/news=384098",
    "category": "PTR",
    "published_at": "2026-12-04T20:41:49Z"
-  },
-  {
-   "id": 384099,
-   "title_en": "Hunter Nerfed in WoW: Forever Hotfixes",
-   "url": "https://www.wowhead.com/news=384099",
-   "category": "Forever",
-   "published_at": "2026-12-04T19:35:20Z"
   },
   {
    "id": 384097,
@@ -3639,20 +3642,6 @@
    "url": "https://www.wowhead.com/news=384072",
    "category": "Forever",
    "published_at": "2026-12-03T19:30:16Z"
-  },
-  {
-   "id": 384078,
-   "title_en": "[SPOILERS] Models and Animations Datamined for Midnight's Final Boss",
-   "url": "https://www.wowhead.com/news=384078",
-   "category": "PTR",
-   "published_at": "2026-12-03T19:22:34Z"
-  },
-  {
-   "id": 384079,
-   "title_en": "All New Paladin Racial Mounts in Patch 12.2",
-   "url": "https://www.wowhead.com/news=384079",
-   "category": "PTR",
-   "published_at": "2026-12-03T19:12:45Z"
   },
   {
    "id": 384074,
@@ -3835,6 +3824,34 @@
    "url": "https://www.wowhead.com/news=384038",
    "category": "Live",
    "published_at": "2026-12-01T19:03:14Z"
+  },
+  {
+   "id": 384035,
+   "title_en": "Turbulent Timeways Starts Today: Earn the Markeet of the Infinite",
+   "url": "https://www.wowhead.com/news=384035",
+   "category": "Live",
+   "published_at": "2026-12-01T18:37:01Z"
+  },
+  {
+   "id": 384036,
+   "title_en": "No Onyxia Changes and Possible Rep-Locked Bosses: Blizzard Releases Raid Teaser for WoW: Forever",
+   "url": "https://www.wowhead.com/news=384036",
+   "category": "Forever",
+   "published_at": "2026-12-01T18:20:52Z"
+  },
+  {
+   "id": 384033,
+   "title_en": "Midnight Season 3 Tier Set Appearances Revealed in Blizzard Video",
+   "url": "https://www.wowhead.com/news=384033",
+   "category": "Live",
+   "published_at": "2026-12-01T18:01:40Z"
+  },
+  {
+   "id": 384032,
+   "title_en": "Patch 12.2 \"Eclipse\" Overview - Worldcore Raid, Legendary Weapon and Mythic+ Dungeons",
+   "url": "https://www.wowhead.com/news=384032",
+   "category": "Live",
+   "published_at": "2026-12-01T17:10:28Z"
   }
  ]
 }

@@ -69,7 +69,7 @@
   ],
   "chars": 614
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384078/1.jpg",
@@ -102,5 +102,33 @@
  },
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
  "hold_count": 1,
- "hold_at": "2026-12-05T06:09:23Z"
+ "hold_at": "2026-12-05T06:09:23Z",
+ "article_fa": {
+  "title_fa": "دی‌ماین مدل‌ها و انیمیشن‌های غول آخر Midnight در سرور آزمایشی",
+  "lead_fa": "داده‌های استخراج‌شده از نسخه آزمایشی پچ 12.2 جزئیات و مدل‌های مربوط به مبارزه با Xal'atath را فاش کرده است.",
+  "body_fa": [
+   "با بررسی فایل‌های سرور آزمایشی Patch 12.2 PTR، مدل‌های تازه‌ای از مبارزه با Xal'atath به دست آمده است که جزئیات ظاهری این رویارویی را مشخص می‌کند.",
+   {
+    "t": "h",
+    "x": "مدل‌ها و انیمیشن‌های Xal'atath"
+   },
+   "در پچ 12.2 دو مدل جدید برای Xal'atath استخراج شده است. مدل نخست در Dungeon Journal بازی به نمایش درآمده، در حالی که مدل دوم در هیچ بخشی ثبت نشده است. وجود این مدل دوم و انیمیشن‌های مربوط به آن می‌تواند نشان‌دهنده تغییر شکل ظاهری او در جریان مبارزه باشد.",
+   {
+    "t": "h",
+    "x": "مدل Worldsoul و مکانیزم مبارزه"
+   },
+   "طبق اطلاعات استخراج‌شده، Xal'atath در جریان این نبرد به شکلی مداوم در حال تخلیه انرژی از Worldsoul و استفاده از قابلیت Devour the Worldsoul خواهد بود. همچنین مدل‌هایی کشف شده است که به نظر می‌رسد به عنوان بخشی از همین انکانتر حضور داشته باشند."
+  ],
+  "tags_fa": [
+   "PTR",
+   "دیتاماین",
+   "Xal'atath",
+   "Midnight"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-05T10:03:15Z"
+ }
 }

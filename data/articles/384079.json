@@ -9,7 +9,10 @@
  "source_mode": "full",
  "qa_facts": {
   "numbers": [
-   "12.2"
+   "10",
+   "11",
+   "12.2",
+   "137"
   ],
   "entities": [
    "a",
@@ -21,8 +24,13 @@
    "been",
    "can",
    "collections",
+   "dark",
    "darkspear",
    "datamined",
+   "dracthyr",
+   "draenei",
+   "dwarf",
+   "earthen",
    "elf",
    "elves",
    "exclusive",
@@ -33,12 +41,21 @@
    "forever",
    "forsaken",
    "from",
+   "gnome",
+   "haranir",
    "have",
+   "human",
    "in",
+   "incorrect",
+   "iron",
    "is",
+   "kul",
+   "lightforged",
    "means",
+   "mechagnome",
    "mount",
    "mounts",
+   "name",
    "new",
    "night",
    "no",
@@ -47,33 +64,152 @@
    "one's",
    "paladin",
    "paladins",
+   "pandaren",
    "patch",
    "players",
    "races",
    "racial",
+   "rows",
    "so",
+   "spec",
    "surprise",
    "that",
    "the",
    "their",
    "these",
    "three",
+   "tiran",
    "to",
+   "total",
    "troll",
    "trolls",
    "twin",
    "undead",
+   "void",
    "will",
+   "worgen",
    "years"
   ],
   "chars": 494
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384079/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384079/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384079/1.jpg",
+ "article_fa": {
+  "title_fa": "مانت‌های نژادی جدید برای کلاس Paladin در پچ 12.2 استخراج شد",
+  "lead_fa": "با اضافه شدن امکان انتخاب کلاس Paladin برای سه نژاد جدید در پچ 12.2، مانت‌های نژادی اختصاصی آن‌ها دیتاماین شده است.",
+  "body_fa": [
+   "در پچ 12.2 سه نژاد جدید می‌توانند کلاس Paladin را انتخاب کنند که این موضوع به معنای اضافه شدن مانت‌های نژادی اختصاصی جدید برای بازیکنان خواهد بود.",
+   {
+    "t": "h",
+    "x": "نژادهای جدید و مانت‌های اختصاصی"
+   },
+   "نژادهای Darkspear Trolls، Night Elves و Forsaken سرانجام می‌توانند به عنوان Paladin بازی کنند و مانت‌های نژادی اختصاصی آن‌ها دیتاماین شده است. این سه نژاد سال‌ها از گزینه‌های محبوب بازیکنان برای دسترسی به این کلاس بودند و اکنون امکان اضافه کردن این مانت‌ها به مجموعه‌ها فراهم می‌شود.",
+   {
+    "t": "ul",
+    "xs": [
+     "Night Elf",
+     "Darkspear Troll",
+     "Forsaken"
+    ]
+   },
+   "مانت مخصوص Forsaken Paladin مشابه و همتای مانت Undead Paladin بازی در Forever به شمار می‌رود.",
+   {
+    "t": "note",
+    "x": "داده‌های آماری استخراج‌شده ارقامی مانند ۱۱ مورد برای Night Elf، ۱۰ مورد برای Dwarf و در مجموع ۱۳۷ مورد کلی را در کنار سایر نژادها نشان می‌دهد.",
+    "kind": "info"
+   }
+  ],
+  "tags_fa": [
+   "پچ 12.2",
+   "Paladin",
+   "دیتاماین",
+   "مانت"
+  ]
+ },
+ "items": [
+  {
+   "item": {
+    "name": "Incorrect",
+    "rows": [
+     [
+      "Human",
+      "۹"
+     ],
+     [
+      "Dwarf",
+      "۱۰"
+     ],
+     [
+      "Night Elf",
+      "۱۱"
+     ],
+     [
+      "Gnome",
+      "۸"
+     ],
+     [
+      "Draenei",
+      "۱۰"
+     ],
+     [
+      "Worgen",
+      "۹"
+     ],
+     [
+      "Pandaren",
+      "۹"
+     ],
+     [
+      "Void Elf",
+      "۹"
+     ],
+     [
+      "Lightforged Draenei",
+      "۹"
+     ],
+     [
+      "Dark Iron Dwarf",
+      "۱۰"
+     ],
+     [
+      "Kul Tiran",
+      "۱۰"
+     ],
+     [
+      "Mechagnome",
+      "۸"
+     ],
+     [
+      "Dracthyr",
+      "۷"
+     ],
+     [
+      "Earthen",
+      "۹"
+     ],
+     [
+      "Haranir",
+      "۹"
+     ],
+     [
+      "TOTAL",
+      "۱۳۷"
+     ]
+    ],
+    "spec": [],
+    "quality": ""
+   }
+  }
+ ],
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-05T10:04:18Z"
+ }
 }

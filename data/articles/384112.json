@@ -118,7 +118,7 @@
   ],
   "chars": 921
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384112/1.jpg",
@@ -128,5 +128,56 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384112/1.jpg",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 401 UNAUTHENTICATED: The bound service account is deleted or disabled. The service account bound to the API key must be active.)",
  "hold_count": 1,
- "hold_at": "2026-12-05T05:59:28Z"
+ "hold_at": "2026-12-05T05:59:28Z",
+ "article_fa": {
+  "title_fa": "رفع مشکل پول ناخواسته با Omnium Folio در هاتفیکس‌های ۴ دسامبر Midnight",
+  "lead_fa": "بلیزارد در تازه‌ترین هاتفیکس‌های بازی، ایراد هدف‌گیری ناخواسته با Omnium Folio و چند مشکل در کوئست‌ها، رابط کاربری و سیستم‌های دیگر را برطرف کرد.",
+  "body_fa": [
+   "بلیزارد فهرستی از هاتفیکس‌های جدید را به تاریخ ۴ دسامبر 2026 منتشر کرده است که یکی از تغییرات برجستهٔ آن، برطرف شدن مشکل هدف‌گیری ناخواسته دشمنان خارج از مبارزه توسط [[item:Omnium Folio]] است.",
+   {
+    "t": "h",
+    "x": "آیتم‌ها و مسکن (Housing)"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "دکور Winter Veil Pine Tree اکنون می‌تواند به کاتالوگ Housing اضافه شود.",
+     "ایرادی که در آن با ایمیون شدن هدف اصلی به هر دلیل، رون‌های [[item:Omnium Folio]] دشمنانی را هدف می‌گرفتند که خارج از مبارزه بودند، برطرف شد."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "کوئست‌ها و اعتبارات (Reputation)"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "مشکل دیده شدن Turalyon در طول خط داستانی The Coreway Advance در حالتی که شخصیت بازیکن در کمپین The War Within در حال پیشروی بود، اصلاح شد.",
+     "ایراد قطع شدن صحنه‌ها با حضور Tyr یا Brinthe در مأموریت‌های Access Granted و Family Road Trip برطرف گردید.",
+     "مشکلی که باعث می‌شد هنگام ورود به محتواهای قدیمی‌تر برخی Reputationها ریست شوند، رفع شد."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "رابط کاربری و دسترسی‌پذیری"
+   },
+   "در بخش رابط کاربری، ایرادی که می‌توانست منجر به از دست رفتن ماکروها، تنظیمات UI یا کلیدهای میانبر (Keybinds) شود رفع شده است.",
+   {
+    "t": "quote",
+    "x": "ما همچنان در حال بررسی این موضوع هستیم که آیا تنظیماتی که پیش‌تر از دست رفته‌اند قابلیت بازیابی دارند یا خیر.",
+    "by": "تیم توسعه‌دهندگان بلیزارد"
+   }
+  ],
+  "tags_fa": [
+   "هاتفیکس",
+   "Midnight",
+   "رابط کاربری",
+   "Housing"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-05T09:57:58Z"
+ }
 }

@@ -81,7 +81,7 @@
   ],
   "chars": 631
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384099/1.jpg",
@@ -91,5 +91,40 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384099/1.jpg",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
  "hold_count": 1,
- "hold_at": "2026-12-05T06:04:57Z"
+ "hold_at": "2026-12-05T06:04:57Z",
+ "article_fa": {
+  "title_fa": "کلاس Hunter در هاتفیکس‌های جدید WoW: Forever تضعیف شد",
+  "lead_fa": "به‌دنبال گزارش بازیکنان درباره قدرت بیش از حد Hunter به‌ویژه در بخش PvP، چندین تغییر کاهشی برای این کلاس روی سرورهای لایو اعمال شد.",
+  "body_fa": [
+   "با اعمال هاتفیکس‌های جدید روی سرورهای لایو، تغییراتی کاهشی برای کلاس Hunter در نظر گرفته شده است. بسیاری از بازیکنان اعلام کرده بودند که این کلاس در بازی WoW: Forever به‌ویژه در بخش PvP بیش از حد قدرتمند احساس می‌شد.",
+   {
+    "t": "h",
+    "x": "جزئیات تغییرات و تضعیف قابلیت‌ها"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "باف آسیب Lone Wolf از ۲۰٪ به ۱۵٪ کاهش یافت.",
+     "میزان آسیب Arcane Shot از ۲۸۰ به ۱۹۶ کاهش پیدا کرد.",
+     "میزان Attack Power قابلیت Hunter's Mark در بالاترین رنک از ۱۴۳ به ۹۰ رسید.",
+     "میزان آسیب Summon Hawk در بالاترین رنک از ۱۰۸ به ۸۱ و ضریب Attack Power آن از 0.05 به 0.04 کاهش یافت.",
+     "میزان Attack Power قابلیت Trueshot Aura از ۱۰۰ به ۹۰ کاهش یافت.",
+     "قابلیت Volley اکنون دارای ۳۰ ثانیه Cooldown است.",
+     "قابلیت Strider Kick اکنون Cooldown مشترک با Aimed Shot و Multi-Shot دارد."
+    ]
+   },
+   "این هاتفیکس‌ها توانایی‌های آسیب‌رسان و ویژگی‌های تقویتی کلاس Hunter را هدف قرار داده و زمان بازیابی جدیدی را نیز برای برخی مهارت‌ها تعیین کرده است."
+  ],
+  "tags_fa": [
+   "هاتفیکس",
+   "WoW Forever",
+   "هانتر",
+   "تغییرات کلاسی"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-05T10:01:31Z"
+ }
 }
