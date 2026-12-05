@@ -1,0 +1,11 @@
+source: wowfarsi.ir/report
+at: 2026-12-05T09:35:07Z
+
+[Bug] WoWFA 1.2.2.813-beta b71309 misses=6 errors=0 ;; aura :: The
+
+**Type:** Bug
+
+### Description
+WoWFA 1.2.2.813-beta b71309 misses=6 errors=0 ;; aura :: The Desert Rose :: BuffFrame<UIParent#1 :: x3 ;; quest :: Blackmaw Magic :: list :: x1 ;; quest :: Fragment of the Firelands :: list :: x1 ;; spell :: The Desert Rose ::  :: x1 ;; quest :: Unstable Magic :: list :: x1 ;; quest :: Witch Doctor Ti'ik :: list :: x1 ;; trace :: t=807013 :: aura+ :: 1 Warchief's Blessing ;; trace :: t=807081 :: state :: tracker warn>off nil ;; perf :: up=807205s ;; perf :: wrap :: auras :: n=59 ms=106 ;; perf :: wrap :: npc :: n=21 ms=4 ;; perf :: wrap :: tracker :: n=6 ms=3 ;; perf :: wrap :: room_boot :: n=7 ms=0 ;; perf :: wrap :: dungeons :: n=11 ms=0 ;; perf :: event :: PLAYER_LOGIN :: n=1 ms=7 ;; perf :: event :: QUEST_LOG_UPDATE :: n=4 ms=5 ;; perf :: event :: ADDON_LOADED :: n=7 ms=1 ;; perf :: event :: CHAT_MSG_YELL :: n=10 ms=0 ;; perf :: event :: CHAT_MSG_MONSTER_YELL :: n=2 ms=0 ;; perf :: mem :: 90684 KB ;; perf :: data :: names.boss :: n=31 est=3 KB ;; perf :: data :: names.zone :: n=1588 est=197 KB ;; perf :: data :: names.tree :: n=30 est=3 KB ;; perf :: data :: names.class :: n=19 est=2 KB ;; perf :: data :: names.npc :: n=10533 est=1331 KB ;; perf :: data :: names.spell :: n=1410 est=167 KB ;; perf :: data :: quests :: n=5344 est=4120 KB ;; perf :: data :: qobj :: n=8511 est=1541 KB ;; perf :: data :: tpl :: n=2366 est=880 KB ;; perf :: data :: ui :: n=25 est=2 KB ;; perf :: data :: saved: harvest quests :: n=24 est=2 KB ;; perf :: data :: saved: harvest npc names :: n=0 est=0 KB ;; perf :: data :: saved: settings and logs :: n=159 est=13 KB ;; perf :: data :: total est=8267 KB ;; perf :: lua heap of the whole game :: 732803 KB
+
+_Sent from wowfarsi.ir/report_
