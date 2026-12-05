@@ -1,6 +1,6 @@
 {
  "day": "2026-12-05",
- "published_today": 20,
+ "published_today": 24,
  "held": {
   "384106": {
    "reason": "G3 long English run: The Winged Horror projects an orb of Void towards its target. Upon col... | G3 long English run: Physical damage and detonating any munitions that player is holding. T... | G3 long English run: The Ravenous Shade fixates on a single target and attempts to Consume ...",
@@ -21,6 +21,11 @@
    "reason": "G7 body: plain paragraphs must be >=40 chars",
    "at": "2026-12-05T13:01:08Z",
    "at_ts": 1796475668.838602
+  },
+  "384049": {
+   "reason": "بخش «سایر اخبار و هاتفیکس‌های هم‌زمان» و فهرست تیترهای سایدبار (هاتفیکس‌های ۱۱ ساعته و پچ ۱۲.۲) جزو خبر اصلی نیستند و از منوی ناوبری/سایدبار وارد متن خبر شده‌اند. | هشدار: 1",
+   "at": "2026-12-05T14:45:39Z",
+   "at_ts": 1796481939.233572
   }
  },
  "ingest_fails": {
@@ -62,63 +67,12 @@
   "383541": 1,
   "383487": 1,
   "383519": 1,
-  "384049": 1,
   "384048": 1
  },
- "updated_at": "2026-12-05T13:02:36Z",
+ "updated_at": "2026-12-05T14:45:39Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "383940",
-    "ts": "2026-12-02T22:08:34Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 35.2,
-    "attempts": 1
-   },
-   {
-    "id": "383907",
-    "ts": "2026-12-02T22:09:21Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 47.0,
-    "attempts": 1
-   },
-   {
-    "id": "383903",
-    "ts": "2026-12-02T22:09:39Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 17.7,
-    "attempts": 1
-   },
-   {
-    "id": "383824",
-    "ts": "2026-12-02T22:10:26Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 47.3,
-    "attempts": 1
-   },
-   {
-    "id": "383741",
-    "ts": "2026-12-02T22:11:20Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 54.2,
-    "attempts": 1
-   },
    {
     "id": "383725",
     "ts": "2026-12-02T22:12:14Z",
@@ -4067,6 +4021,56 @@
     "blocks": 0,
     "warns": 0,
     "sec": 87.3,
+    "attempts": 2
+   },
+   {
+    "id": "384055",
+    "ts": "2026-12-05T14:16:00Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 132.9,
+    "attempts": 1
+   },
+   {
+    "id": "384059",
+    "ts": "2026-12-05T14:20:38Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 278.5,
+    "attempts": 1
+   },
+   {
+    "id": "384057",
+    "ts": "2026-12-05T14:23:31Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 172.7,
+    "attempts": 1
+   },
+   {
+    "id": "384052",
+    "ts": "2026-12-05T14:28:32Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 300.5,
+    "attempts": 1
+   },
+   {
+    "id": "384049",
+    "ts": "2026-12-05T14:45:39Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 1,
+    "sec": 1027.1,
     "attempts": 2
    }
   ]
