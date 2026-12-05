@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T13:50:38Z",
+ "generated": "2026-12-05T13:53:01Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -497,44 +497,39 @@
    "id": 384096,
    "slug": "mage-and-warlock-nerfs-in-latest-patch-12-2-ptr-class-tuning",
    "title_fa": "تضعیف Mage و Warlock در جدیدترین تغییرات تعادل کلاس‌ها روی PTR پچ 12.2",
-   "lead_fa": "بلیزارد در آستانهٔ تست رید امروز، تغییرات کلاسی جدیدی روی سرور PTR پچ 12.2 اعمال کرد که شامل نرف‌هایی برای Mage و Warlock می‌شود.",
+   "lead_fa": "بلیزارد با انتشار هات‌فیکسی روی سرور PTR پچ 12.2، تغییراتی را برای برطرف کردن عملکرد بیش از حد انتظار برخی کلاس‌ها اعمال کرد.",
    "body_fa": [
-    "سازندگان بازی صبح امروز پیش از آغاز تست‌های جدید رید، تغییراتی را در قالب هاتفیکس روی محیط PTR پچ 12.2 اعمال کردند تا موارد نامتعادلی را که در آزمایش‌های دیروز شناسایی شده بودند مهار کنند.",
+    "سازندگان پیش از آزمون‌های Raid، اصلاحاتی را برای کلاس‌ها روی سرور آزمایشی پچ 12.2 فعال کرده‌اند تا موارد غیرعادی شناسایی‌شده در تست‌های اخیر را تعدیل کنند.",
     {
      "t": "quote",
-     "x": "ما امروز صبح تغییرات اندکی را از طریق هاتفیکس روی محیط PTR اعمال می‌کنیم تا پیش از تست رید امروز پیاده‌سازی شوند. هدف این تغییرات رفع موارد نامتعادلی است که در جریان تست رید دیروز مشخص شدند. از بازخوردها و تلاش‌های آزمایشی شما سپاسگزاریم!",
+     "x": "ما امروز صبح پیش از تست‌های Raid امروز، چند تنظیم کلاسی را از طریق هات‌فیکس روی محیط PTR اعمال می‌کنیم. هدف این تغییرات برطرف کردن موارد غیرعادی است که طی تست Raid دیروز شناسایی شدند. از بازخوردها و تلاش‌های شما در تست سپاسگزاریم!",
      "by": "Blizzard"
     },
     {
      "t": "h",
-     "x": "تغییرات Hunter و Mage"
+     "x": "جزئیات تغییرات کلاس‌ها"
     },
-    "در بخش کلاس Hunter برای تخصص BeastMastery، ایرادی در پاداش ست ۴ تکهٔ Midnight Season 3 برطرف شد؛ در این باگ اثر Void Nova با هر بار استفاده از Kill Command فعال می‌شد، در حالی که باید فقط هنگام تحت تأثیر بودن Void Claws رخ دهد.",
-    "برای کلاس Mage و تخصص Frost، پاداش ست ۴ تکهٔ Midnight Season 3 با تضعیف مواجه شد؛ خسارت Comet احضارشده توسط این پاداش ۵۰٪ کاهش یافت و همچنین نرخ تکرار احضار Comet نیز کم شد.",
-    {
-     "t": "h",
-     "x": "نرف‌های Warlock"
-    },
-    "کلاس Warlock و به‌ویژه تخصص Affliction با درخت استعداد Hellcaller شاهد کاهش چشمگیر خسارت بوده است:",
     {
      "t": "ul",
      "xs": [
-      "کاهش ۳۵٪ خسارت Blackened Soul",
-      "کاهش ۴۰٪ خسارت Dark Harvest",
-      "کاهش ۲۵٪ خسارت Unstable Affliction"
+      "کلاس Hunter در تخصص BeastMastery: اصلاح مشکلی در Midnight Season 3 4-Set Bonus که طی آن افکت Void Nova به جای فعال شدن فقط در زمان اثر Void Claws، با هر بار زدن Kill Command اجرا می‌شد.",
+      "کلاس Mage در تخصص Frost: آسیب Comet احضارشده توسط Midnight Season 3 4-Set Bonus به میزان 50% کاهش یافت و همچنین دفعات احضار آن کمتر شد.",
+      "کلاس Warlock در تخصص Affliction و هیرو تلنت Hellcaller: میزان آسیب Blackened Soul معادل 35% کاهش یافت.",
+      "کلاس Warlock در تخصص Affliction و هیرو تلنت Hellcaller: میزان آسیب Dark Harvest به میزان 40% کاهش یافت.",
+      "کلاس Warlock در تخصص Affliction: آسیب Unstable Affliction معادل 25% کاهش پیدا کرد."
      ]
     },
     {
      "t": "quote",
-     "x": "ما در حال بررسی خروجی بیش از حد انتظار Affliction هستیم تا خسارت آن به سایر تخصص‌های آسیب‌رسان نزدیک‌تر شود. ما عملکرد آن را زیر نظر خواهیم داشت و در صورت نیاز تنظیمات بیشتری انجام می‌دهیم.",
+     "x": "ما بازدهی فراتر از حد انتظار Affliction را تعدیل می‌کنیم تا میزان آسیب آن به دیگر تخصص‌های Damage نزدیک‌تر شود. عملکرد آن را زیر نظر خواهیم داشت و در صورت نیاز تنظیمات بیشتری انجام می‌دهیم.",
      "by": "Blizzard"
     }
    ],
    "tags_fa": [
     "پچ 12.2",
-    "PTR",
-    "هاتفیکس",
-    "تیونینگ کلاس‌ها"
+    "سرور PTR",
+    "کلاس‌های وارکرفت",
+    "هات‌فیکس"
    ],
    "items": [],
    "title_en": "Mage and Warlock Nerfs in Latest Patch 12.2 PTR Class Tuning",
@@ -1585,6 +1580,64 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384070/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384069,
+   "slug": "midnight-season-3-tier-set-bonuses-revealed",
+   "title_fa": "بونس‌های ست تیر فصل ۳ اکسپنشن Midnight مشخص شدند",
+   "lead_fa": "جزئیات بونس‌های دو تکه و چهار تکه ست‌های کلاسی فصل ۳ اکسپنشن Midnight در قلمروی آزمایشی PTR مشخص شد.",
+   "body_fa": [
+    "با گسترش نفوذ Void در Azeroth به دست Xal'atath و Devouring Host، زره‌های کلاسی بازیکنان در فصل ۳ به انرژی تاریک این نیرو آلوده شده‌اند. طبق اعلام طراحان، هدف از این ست‌ها خلق افکت‌های پیچیده‌تر در مقایسه با فصل ۲ و کاوش در فضاهای تازه با بهره‌گیری از Void است.",
+    {
+     "t": "note",
+     "x": "برای تست این بونس‌ها در PTR، می‌توانید به Setzertauren در نزدیکی وندورهای فعلی PvP و مشاغل در Orgrimmar و Stormwind City مراجعه کنید.",
+     "kind": "tip"
+    },
+    {
+     "t": "h",
+     "x": "تغییرات ست‌های کلاسی تانک و هیلر"
+    },
+    "در کلاس Death Knight برای спеک Blood، ضربه با Heart Strike در زمان فعال بودن Dancing Rune Weapon افکت Void Erosion ایجاد می‌کند که آسیب را ۱٪ تا سقف 10% برای 15 ثانیه افزایش می‌دهد، و بکارگیری Death Strike کول‌داون Dancing Rune Weapon را ۲ ثانیه کاهش می‌دهد. در спеک Restoration کلس Druid، استفاده از Soul of the Forest سبب ساخت Void Orb روی Wild Growth می‌شود و هیل آن مدت اثر هات‌های شما را 0.5 ثانیه افزایش می‌دهد.",
+    "برای Paladin با спеک Holy، گوی ایجادشده ۲۵٪ از آسیب یا درمان Holy Shock را ذخیره می‌کند و Beacon of Virtue دو بار Holy Shock با قدرت 100% روی هدف اصلی می‌زند. همچنین در спеک Restoration کلس Shaman، استفاده از توتم‌ها سبب احضار Shadow Conduit Totem شده که تا میزان 100% هیل انجام‌شده را انباشته و با Nature's Swiftness میان حداکثر ۵ یار پخش می‌کند.",
+    "در تخصص Preservation کلس Evoker، توانایی Verdant Embrace به میزان ۳۵٪ درمان بیشتر دارد و ۲ کپی با بازدهی 80% احضار می‌کند. همچنین Mistweaver کلس Monk با کاهش ۵ ثانیه‌ای کول‌داون Thunder Focus Tea و تشکیل حباب جاذب با Zen Pulse مواجه است.",
+    {
+     "t": "h",
+     "x": "بونس‌های کلس‌های DPS"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "در спеک Frost کلس Death Knight مصرف Killing Machine کول‌داون Empower Rune Weapon را 1.0 ثانیه کاهش می‌دهد و Killing Streak به ازای هر استک 1.5% قدرت می‌دهد؛ برای Unholy نیز Soul Reaper با Scourge Strike تا ۱.۵ ثانیه (حداکثر ۹ ثانیه) تمدید شده و هر ثانیه ۱۵٪ آسیب بیشتری به شکل پالس می‌زند.",
+      "برای спеک Havoc کلس Demon Hunter کول‌داون Eye Beam پنج ثانیه کم و آسیب آن ۶۵٪ زیاد می‌شود؛ روح احضارشده یک Void Beam در مدت 1.6 ثانیه اجرا می‌کند.",
+      "در کلس Druid، спеک Feral به ازای مصرف هر ۲۲۵ انرژی یک شارژ Void Slash می‌گیرد و بونسی ۴ تکه با ۱۲٪ آسیب اضافه به شکل Shadow برای Bleedها به مدت ۶ ثانیه فعال می‌شود.",
+      "در کلس Rogue، توانایی Shiv در спеک Assassination تا ۲۰۰۰٪ آسیب بیشتری می‌زند؛ برای Outlaw شلیک‌های تیر Void تا ۸٪ آسیب سلاح را بالا می‌برد و Subtlety نسخه کپی با توان ۷۰٪ احضار می‌کند.",
+      "در کلاس Warlock، برای спеک Affliction اثر Dark Harvest بیست درصد سریع‌تر و با ۲۰٪ قدرت بیشتر اجرا شده و کپی Darkglare با کارایی 50% ظاهر می‌شود؛ در Destruction آسیب Soul Fire پانزده درصد (15%) بالا رفته و نیمی از آن به شکل Shadow آسیب می‌زند.",
+      "در спеک Retribution کلس Paladin، توانایی Greater Judgment تا ۱۰٪ ارتقا یافته و در پنج ثانیه پایانی فاسد شدن، بازیابی ابیلیتی‌های بالای ۳۰ ثانیه ۲۰۰٪ سریع‌تر می‌شود.",
+      "برای спеک Balance کلس Druid، توان Voidfire به میزان ۱۰٪ قوی‌تر شده و ۵ پوینت Astral Power می‌سازد، در حالی که спеک Shadow کلس Priest شانس ۲۵٪ برای ساخت روح‌های Void و کاهش 1.5 ثانیه‌ای کول‌داون Mind Blast دریافت می‌کند."
+     ]
+    },
+    "توسعه‌دهندگان از بازیکنان درخواست کرده‌اند تا تأثیرات نامطلوب در چرخش اسکیل‌ها، تجمع بی‌رویه منابع یا استفاده مکرر از یک توانایی را در کنار باگ‌ها گزارش دهند."
+   ],
+   "tags_fa": [
+    "تیر ست",
+    "PTR",
+    "Midnight"
+   ],
+   "items": [],
+   "title_en": "Midnight Season 3 Tier Set Bonuses Revealed",
+   "source_url": "https://www.wowhead.com/news=384069",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384069-midnight-season-3-tier-set-bonuses-revealed.html",
+   "published_at": "2026-12-03T18:11:38Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384069/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384069/1.jpg",
      "cap": ""
     }
    ]
@@ -3660,49 +3713,6 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 383922,
-   "slug": "new-winter-veil-music-on-patch-12-1-7-ptr-references-winter-veil-mini",
-   "title_fa": "موسیقی جدید Winter Veil در PTR پچ 12.1.7 به یک مینی‌گیم اشاره دارد",
-   "lead_fa": "فایل صوتی جدیدی برای رویداد Winter Veil به سرور آزمایشی پچ 12.1.7 اضافه شده که حاوی اشاره‌ای به یک مینی‌گیم اختصاصی است.",
-   "body_fa": [
-    "در سرورهای PTR پچ 12.1.7، یک قطعه موسیقی جدید برای رویداد Winter Veil قرار گرفته است. نام این فایل موسیقی به یک مینی‌گیم جدید با عنوان Winter Veil Mini-Game اشاره دارد.",
-    {
-     "t": "h",
-     "x": "به‌روزرسانی‌های رویداد Winter Veil برای سال 2026"
-    },
-    "رویداد Winter Veil در پچ 12.1.7 همراه با آپدیت‌های تازه‌ای خواهد بود که شامل محتواهای زیر است:",
-    {
-     "t": "ul",
-     "xs": [
-      "مانت جدید Winterrrgl's Pine-Powered Candy Cane Contraption",
-      "پت جدید",
-      "دکور جدید"
-     ]
-    },
-    "هنوز به‌طور دقیق مشخص نیست که این مینی‌گیم چه سازوکاری دارد، اما این احتمال مطرح است که با فعالیت‌های جدید Neighborhood که احتمالاً همراه با تعطیلات این فصل عرضه می‌شوند، مرتبط باشد."
-   ],
-   "tags_fa": [
-    "PTR",
-    "Winter Veil",
-    "پچ 12.1.7"
-   ],
-   "items": [],
-   "title_en": "New Winter Veil Music on Patch 12.1.7 PTR References \"Winter Veil Mini-Game\"",
-   "source_url": "https://www.wowhead.com/news=383922",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383922-new-winter-veil-music-on-patch-12-1-7-ptr-references-winter-veil-mini.html",
-   "published_at": "2026-11-20T14:00:00Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383922/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383922/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
@@ -3740,13 +3750,6 @@
    "url": "https://www.wowhead.com/news=384074",
    "category": "Forever",
    "published_at": "2026-12-03T18:55:41Z"
-  },
-  {
-   "id": 384069,
-   "title_en": "Midnight Season 3 Tier Set Bonuses Revealed",
-   "url": "https://www.wowhead.com/news=384069",
-   "category": "PTR",
-   "published_at": "2026-12-03T18:11:38Z"
   },
   {
    "id": 384064,
@@ -3985,6 +3988,13 @@
    "url": "https://www.wowhead.com/news=383978",
    "category": "Live",
    "published_at": "2026-11-24T19:55:46Z"
+  },
+  {
+   "id": 383977,
+   "title_en": "Last Week to Obtain Aqir Invasion Feat of Strength Achievements Before Removal",
+   "url": "https://www.wowhead.com/news=383977",
+   "category": "Live",
+   "published_at": "2026-11-24T16:30:16Z"
   }
  ]
 }
