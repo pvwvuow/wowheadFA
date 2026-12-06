@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T09:00:59Z",
+ "generated": "2026-12-06T10:10:05Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -2697,6 +2697,103 @@
    ]
   },
   {
+   "id": 384041,
+   "slug": "omnium-folio-points-reset-midnight-patch-12-1-7-known-issues-and-infor",
+   "title_fa": "ریست امتیازهای Omnium Folio و مشکلات شناخته‌شده در پچ 12.1.7 بازی Midnight",
+   "lead_fa": "با انتشار به‌روزرسانی Midnight: Echoes of the Worldcore در پچ 12.1.7، تمامی امتیازهای Omnium Folio ریست شدند و بلیزارد فهرستی از مشکلات شناخته‌شدهٔ این آپدیت را به اشتراک گذاشت.",
+   "body_fa": [
+    "با در دسترس قرار گرفتن به‌روزرسانی محتوایی Midnight: Echoes of the Worldcore در پچ 12.1.7، شرکت Blizzard فهرستی از اطلاعات و مشکلات فنی در دست بررسی را منتشر کرد. بر این اساس، با اضافه شدن رون‌های جدید به سیستم Omnium Folio، تمام امتیازهای قبلی بازیکنان بازنشانی شده است تا امکان انتخاب گره‌های تازه را داشته باشند.",
+    {
+     "t": "note",
+     "x": "بازیکنان باید امتیازهای قبلی خود را مجدداً تخصیص دهند تا در حین تلاش برای باز کردن امتیاز بعدی، نودهای جدید را به دلخواه انتخاب کنند.",
+     "kind": "info"
+    },
+    {
+     "t": "h",
+     "x": "فهرست مشکلات فنی در حال بررسی"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "در Tattered Theater Curtain فاصلهٔ قابل‌مشاهده‌ای بین پرده‌های جلو و عقب دیده می‌شود.",
+      "در صورت جابه‌جا شدن اتاق ورودی (Entry room)، بازیکن به مدت ۱ تا ۵ ثانیه خارج از اتاق ریسپاون می‌شود.",
+      "آیتم تزئینی Blue Vulpera Cushion در مدل خود بالشتک‌های اضافی نمایش می‌دهد.",
+      "برخی از وسایل نشستن، بازیکن را در ارتفاع نامناسبی قرار می‌دهند.",
+      "یک اسلات رنگ در Striped Theater Curtain تاثیری روی رنگ آن نمی‌گذارد.",
+      "آیتم‌های Tabards در زره سینه (chest armor) دچار تداخل گرافیکی (Clipping) می‌شوند.",
+      "افزایش لول در حالت Edit Mode باعث بازنشانی تمام تغییرات ذخیره‌نشده می‌شود.",
+      "قابلیت Cooldown Manager برای اسلات‌های خالی باف ترینکت، به جای پنهان کردن آن‌ها متن No buff to track را نمایش می‌دهد."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "اطلاعات تکمیلی و بازخوردها"
+    },
+    "این گزارش در تاریخ ۱ دسامبر 2026 ذیل شناسهٔ 384041 ثبت شده است. در بحث‌های پیرامون این به‌روزرسانی، بازیکنان به مواردی نظیر الزام انجام 40 کوئست جهانی برای پیگیری مسیرها، مشکلات تنظیمات گرافیکی دایرکت‌ایکس 12 و نمایش ۲۰ دیدگاه اولیه اشاره داشته‌اند؛ در حالی که اخبار دیگری نظیر تغییرات آزمایشی پچ 12.2 PTR نیز حدود 18 ساعت پیش از این گزارش مورد توجه جامعه قرار گرفته بود."
+   ],
+   "tags_fa": [
+    "پچ 12.1.7",
+    "Midnight",
+    "مشکلات فنی",
+    "بلیزارد"
+   ],
+   "items": [],
+   "title_en": "Omnium Folio Points Reset - Midnight Patch 12.1.7 Known Issues and Information",
+   "source_url": "https://www.wowhead.com/news=384041",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384041-omnium-folio-points-reset-midnight-patch-12-1-7-known-issues-and-infor.html",
+   "published_at": "2026-12-02T00:26:29Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384041/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384041/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384040,
+   "slug": "maintenance-for-patch-12-1-7-on-na-servers-extended",
+   "title_fa": "تمدید زمان نگهداری و خاموشی سرورهای NA برای پچ 12.1.7",
+   "lead_fa": "شرکت Blizzard از تمدید زمان عملیات نگهداری سرورهای منطقه NA برای اعمال پچ 12.1.7 خبر داد.",
+   "body_fa": [
+    "شرکت Blizzard اعلام کرده است که فرایند نگهداری سرورهای آمریکای شمالی (NA) برای پچ 12.1.7 با تمدید زمان همراه شده است.",
+    {
+     "t": "h",
+     "x": "جزئیات زمان‌بندی اعلام‌شده"
+    },
+    "طبق اطلاعیه منتشرشده از سوی BlizzardCS در شبکه اجتماعی X و همچنین اعلان لانچر Battle.net، زمان پایان نگهداری سرورهای NA تا ساعت 5:00 PM PST / 8:00 PM EST تمدید شده است.",
+    {
+     "t": "note",
+     "x": "این خبر با شناسه 384040 در تاریخ ۱ دسامبر 2026 منتشر شده است و در بازخوردهای مرتبط، کاربرانی نظیر Alix95 به سابقه بیست‌ساله اختلالات مشابه در روزهای سه‌شنبه (بیش از 20 سال) اشاره داشته‌اند؛ درحالی‌که هم‌زمان مواردی چون پچ 12.2 و به‌روزرسانی‌های نسخه 12 نیز در جریان اخبار بازی قرار دارند.",
+     "kind": "info"
+    }
+   ],
+   "tags_fa": [
+    "پچ 12.1.7",
+    "سرورهای NA",
+    "نگهداری سرور",
+    "Blizzard"
+   ],
+   "items": [],
+   "title_en": "Maintenance for Patch 12.1.7 on NA Servers Extended",
+   "source_url": "https://www.wowhead.com/news=384040",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384040-maintenance-for-patch-12-1-7-on-na-servers-extended.html",
+   "published_at": "2026-12-01T23:10:09Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384040/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384040/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
    "id": 384025,
    "slug": "wow-forever-nominated-for-players-voice-award-for-the-game-awards",
    "title_fa": "نامزدی WoW: Forever در بخش Players' Voice رویداد The Game Awards",
@@ -3601,104 +3698,6 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 383884,
-   "slug": "the-best-way-to-level-lockpicking-to-max-in-wow-forever",
-   "title_fa": "بهترین روش برای افزایش مهارت Lockpicking تا سطح ۳۰۰ در WoW: Forever",
-   "lead_fa": "پس از نرف روش قدیمی در Blackrock Depths، بازیکنان کلاس Rogue در WoW: Forever اکنون باید برای رساندن مهارت Lockpicking به حداکثر از مسیرهای متفاوتی استفاده کنند.",
-   "body_fa": [
-    "مهارت Lockpicking قابلیت‌های کاربردی متنوعی به کلاس Rogue می‌بخشد که از جمله آن‌ها می‌توان به باز کردن صندوق‌های قفل‌شده دیگر بازیکنان در ازای طلا و گشودن درها و صندوق‌های موجود در سیاه‌چاله‌ها اشاره کرد. در نسخه Classic این بازی، بازیکنان از روشی مشخص برای ارتقای این مهارت استفاده می‌کردند، اما با تغییرات اعمال‌شده در WoW: Forever این مسیر تضعیف شده است و بازی‌کنندگان ناچارند روش‌های جایگزین را دنبال کنند.",
-    {
-     "t": "h",
-     "x": "تغییرات Shadowforge و نرف روش قبلی"
-    },
-    "در گذشته، بازیکنان Rogue برای رساندن مهارت خود از ۲۵۰ به ۳۰۰ به دانجن Blackrock Depths می‌رفتند تا سه در نیازمند Shadowforge Key و همچنین خود قفل Shadowforge را باز کنند. با این حال بر اساس بررسی‌ها، قفل Shadowforge در حوالی مهارت ۲۶۵ به رنگ خاکستری درمی‌آید و دیگر امکان ارتقای مهارت تا سطح ۳۰۰ از طریق این قفل وجود ندارد.",
-    {
-     "t": "h",
-     "x": "مکان پیشنهادی جدید: Tyr’s Hand"
-    },
-    "در حال حاضر بهترین شیوه برای ارتقای مهارت، رفتن به منطقه Tyr’s Hand واقع در Eastern Plaguelands است که پر از دشمنان Elite است. در سرتاسر این محوطه صندوق‌های Scarlet Footlockers پراکنده شده‌اند که می‌توان برای پیشرفت این مهارت از آن‌ها کمک گرفت.",
-    {
-     "t": "note",
-     "x": "داشتن مهارت ۳۰۰ به Rogueها اجازه می‌دهد به جای دریافت Crescent Key از Pusillin در Dire Maul East، درِ Dire Maul North را مستقیماً باز کنند.",
-     "kind": "tip"
-    },
-    "رساندن مهارت به سطح ۳۰۰ به Rogueها کمک می‌کند کاربرد خود را در گروه‌ها و سیاه‌چاله‌ها حفظ کنند و برای گشودن درها یا صندوق‌های مختلف بدون نیاز به کلیدهای مربوطه اقدام کنند."
-   ],
-   "tags_fa": [
-    "WoW Forever",
-    "راهنمای مهارت",
-    "Rogue",
-    "Lockpicking"
-   ],
-   "items": [],
-   "title_en": "The Best Way to Level Lockpicking to Max in WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=383884",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383884-the-best-way-to-level-lockpicking-to-max-in-wow-forever.html",
-   "published_at": "2026-11-22T15:00:00Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383884/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383884/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 383950,
-   "slug": "maximum-dungeons-per-hour-reduced-in-wow-forever-hotfix-solo-gold-farm",
-   "title_fa": "کاهش سقف دانجن‌های ساعتی در WoW: Forever با اعمال هاتفیکس جدید",
-   "lead_fa": "بلیزارد در هاتفیکس‌های اخیر سقف ورود به دانجن‌ها در هر ساعت را در WoW: Forever کاهش داد و آن را با نسخه اصلی Classic Era همگام کرد.",
-   "body_fa": [
-    "شرکت Blizzard با انتشار هاتفیکس‌هایی اعلام کرد که حداکثر تعداد دانجن‌هایی که بازیکنان می‌توانند در هر ساعت به پایان برسانند را به پنج عدد کاهش داده است. بازی WoW: Forever در ابتدا با قفل ۱۰ دانجن در هر ساعت راه‌اندازی شده بود و این تغییر، آن را با سقف نسخه اصلی Classic Era تطبیق می‌دهد. هنوز مشخص نیست که آیا افزایش اولیه به ۱۰ دانجن در ساعت عمدی بوده یا از عوارض استفاده از کلاینت مدرن بازی ناشی شده است.",
-    {
-     "t": "h",
-     "x": "تاثیر تغییرات بر پاکسازی کامل و فارم‌های سریع"
-    },
-    "این تصمیم نباید تاثیری بر بازیکنانی بگذارد که برای ارتقای لول یا کسب تجهیزات، دانجن‌ها را به صورت کامل پاکسازی می‌کنند؛ زیرا پاکسازی کامل سیاهچاله‌ها در WoW: Forever معمولاً حداقل ۳۰ دقیقه زمان می‌برد و این دسته از بازیکنان هرگز به این سقف نخواهند رسید. با این حال، بازیکنانی که به دنبال اهداف یا آیتم‌های خاص هستند، بسته به مدت‌زمان هر بار ورود، ممکن است تحت تاثیر قرار گیرند. با سقف ۵ دانجن در ساعت، در صورتی که هر دور کمتر از ۱۲ دقیقه زمان ببرد، به محدودیت جدید برخورد خواهید کرد.",
-    {
-     "t": "note",
-     "x": "با سقف جدید، هر دور دانجن که کمتر از ۱۲ دقیقه طول بکشد شما را با محدودیت ورود مواجه خواهد کرد.",
-     "kind": "warn"
-    },
-    {
-     "t": "h",
-     "x": "مقابله با روش‌های فارم گلد تک‌نفره"
-    },
-    "به نظر می‌رسد Blizzard در تلاش است با مهار روش‌های فارم مستقیم گلد، ورود بی‌رویه این ارز را به اقتصاد بازی کنترل کند. سولو کردن هر سیاهچاله‌ای صرف‌نظر از سطح آن، با فروش مستقیم لوت‌های دریافتی به فروشندگان داخل بازی، مقدار قابل توجهی Gold فراهم می‌کند.",
-    "یکی از رایج‌ترین شیوه‌ها برای فارم تک‌نفره ترش‌ها، سوءاستفاده از سیستم مسیریابی دشمنان است. بازیکنان توانایی پرش دارند، در حالی که ماب‌ها عموماً این امکان را ندارند. در نقاط خاصی، بازیکنان می‌توانند در کمتر از یک ثانیه به بالا و پایین بپرند و همین امر باعث انحراف مسیر ۱۰ ثانیه‌ای یا بیشتر ماب‌ها می‌شود؛ اتفاقی که زمینه سولو کردن محتواهایی را که برای چند نفر طراحی شده فراهم می‌سازد.",
-    {
-     "t": "h",
-     "x": "محدود شدن فارم‌های سریع Krol'dok Stronghold و Blackmaw Hold"
-    },
-    "به عنوان نمونه، فارم جدید Krol'dok Stronghold در حدود ۵ دقیقه قابل انجام است. این دشمنان بر خلاف فارم Blackmaw Hold که از پاکسازی‌های سریع نفع می‌برد، احتمالاً لوت مورد نظر را رها می‌کنند. هر دوی این روش‌ها می‌توانند به سرعت انجام شوند و اکنون بازیکنان برای انجام چنین فارم‌هایی با محدودیت قفل دانجن مواجه می‌شوند.",
-    "انتظار می‌رود روش‌های فارم بیشتری در آینده کشف شوند و این تغییر احتمالاً شیوه بلیزارد برای جلوگیری از حجم بسیار زیاد فارم در دانجن‌ها در ادامه مسیر است."
-   ],
-   "tags_fa": [
-    "هاتفیکس",
-    "WoW Forever",
-    "دانجن",
-    "گلد"
-   ],
-   "items": [],
-   "title_en": "Maximum Dungeons Per Hour Reduced in WoW: Forever Hotfix - Solo Gold Farming Nerf?",
-   "source_url": "https://www.wowhead.com/news=383950",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383950-maximum-dungeons-per-hour-reduced-in-wow-forever-hotfix-solo-gold-farm.html",
-   "published_at": "2026-11-21T19:26:27Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383950/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383950/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
@@ -3778,20 +3777,6 @@
    "url": "https://www.wowhead.com/news=384042",
    "category": "Live",
    "published_at": "2026-12-02T01:23:18Z"
-  },
-  {
-   "id": 384041,
-   "title_en": "Omnium Folio Points Reset - Midnight Patch 12.1.7 Known Issues and Information",
-   "url": "https://www.wowhead.com/news=384041",
-   "category": "Live",
-   "published_at": "2026-12-02T00:26:29Z"
-  },
-  {
-   "id": 384040,
-   "title_en": "Maintenance for Patch 12.1.7 on NA Servers Extended",
-   "url": "https://www.wowhead.com/news=384040",
-   "category": "Live",
-   "published_at": "2026-12-01T23:10:09Z"
   },
   {
    "id": 384039,
@@ -3981,6 +3966,20 @@
    "url": "https://www.wowhead.com/news=383968",
    "category": "Forever",
    "published_at": "2026-11-23T21:20:40Z"
+  },
+  {
+   "id": 383967,
+   "title_en": "World Buffs Now Persist Through Loading Screen & Nerf to Dire Maul Tribute Buff - World Buff Hotfixes in WoW: Forever",
+   "url": "https://www.wowhead.com/news=383967",
+   "category": "Forever",
+   "published_at": "2026-11-23T19:39:02Z"
+  },
+  {
+   "id": 383955,
+   "title_en": "Uldaman Boss No Longer Drops Loot - Nerf to Gold Farming Strategy",
+   "url": "https://www.wowhead.com/news=383955",
+   "category": "Forever",
+   "published_at": "2026-11-23T01:00:37Z"
   }
  ]
 }
