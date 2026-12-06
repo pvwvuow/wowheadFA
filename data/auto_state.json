@@ -1,6 +1,6 @@
 {
  "day": "2026-12-06",
- "published_today": 8,
+ "published_today": 10,
  "held": {
   "384092": {
    "reason": "G5 English token not in source: lightning",
@@ -41,63 +41,28 @@
    "reason": "G5 English token not in source: npc | G6 space before punctuation | G9 block 5: unknown type 'warn'",
    "at": "2026-12-06T10:07:48Z",
    "at_ts": 1796551668.349666
+  },
+  "384038": {
+   "reason": "بخش پایانی در کادر دوم شامل ارقام، اطلاعات حاشیه‌ای و ادعاهای مربوط به کامنت‌های کاربران («سهمیهٔ 20 نفری کامنت‌ها»، «۳۰ یا ۴۰ و ۶۰ نقطه»، «۱۵ سال سابقه»، شماره خبر 384038 و غیره) است که به عنوان فکت خبری و پیوند با پچ‌ها به شکل غیرواقعی و گمراه‌کننده سرهم‌بندی شده است.",
+   "at": "2026-12-06T10:38:04Z",
+   "at_ts": 1796553484.702503
+  },
+  "384036": {
+   "reason": "بخش note ادعا می‌کند که گزارش خبر یا پچ 1.60.1 نشان می‌دهد 2.6 درصد بازیکنان در لول 60 هستند، در حالی که این آمار صرفاً نظر یکی از کاربران در بخش کامنت‌ها با ارجاع به وب‌سایت شخص ثالث Icy Veins بوده و جزو متن اصلی خبر یا گزارش رسمی بلیزارد نیست. | G5 English token not in source: forge",
+   "at": "2026-12-06T10:58:13Z",
+   "at_ts": 1796554693.208405
+  },
+  "384031": {
+   "reason": "خطای مدل در بازنویسی: Gemini request failed: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+   "at": "2026-12-06T11:12:18Z",
+   "at_ts": 1796555538.867125
   }
  },
  "ingest_fails": {},
- "updated_at": "2026-12-06T10:07:48Z",
+ "updated_at": "2026-12-06T11:12:18Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "384031",
-    "ts": "2026-12-03T16:44:51Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 48.2,
-    "attempts": 1
-   },
-   {
-    "id": "384013",
-    "ts": "2026-12-03T16:45:27Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 36.3,
-    "attempts": 1
-   },
-   {
-    "id": "384030",
-    "ts": "2026-12-03T16:46:04Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 36.9,
-    "attempts": 1
-   },
-   {
-    "id": "384028",
-    "ts": "2026-12-03T16:46:53Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 48.6,
-    "attempts": 1
-   },
-   {
-    "id": "384011",
-    "ts": "2026-12-03T16:47:41Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 48.7,
-    "attempts": 1
-   },
    {
     "id": "384026",
     "ts": "2026-12-03T16:48:28Z",
@@ -4046,6 +4011,56 @@
     "blocks": 3,
     "warns": 0,
     "sec": 476.4,
+    "attempts": 2
+   },
+   {
+    "id": "384038",
+    "ts": "2026-12-06T10:38:04Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 420.9,
+    "attempts": 2
+   },
+   {
+    "id": "384035",
+    "ts": "2026-12-06T10:46:58Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 533.4,
+    "attempts": 2
+   },
+   {
+    "id": "384036",
+    "ts": "2026-12-06T10:58:13Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 2,
+    "warns": 0,
+    "sec": 675.1,
+    "attempts": 2
+   },
+   {
+    "id": "384032",
+    "ts": "2026-12-06T11:05:19Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 426.3,
+    "attempts": 1
+   },
+   {
+    "id": "384031",
+    "ts": "2026-12-06T11:12:18Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 419.4,
     "attempts": 2
    }
   ]
