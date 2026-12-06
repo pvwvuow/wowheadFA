@@ -1,198 +1,33 @@
 {
  "day": "2026-12-06",
- "published_today": 10,
+ "published_today": 11,
  "held": {
   "384092": {
-   "reason": "G5 English token not in source: lightning",
-   "at": "2026-12-06T08:08:50Z",
-   "at_ts": 1796544530.503621
+   "reason": "G5 English token not in source: lightning | G9 block 6: ul needs xs list (2+) | G9 block 8: ul needs xs list (2+)",
+   "at": "2026-12-06T17:10:37Z",
+   "at_ts": 1796577037.572691
   },
   "384052": {
-   "reason": "پاراگراف آخر کامنت‌های تصادفی کاربران و متادیتا (نظیر تاریخ انتشار، شماره خبر ۳۸۴۰۵۲، مقایسه درآمد ۲.۵ برابری بازی‌ها، اشتراک ۱۵ دلاری و پچ‌های خیالی ۱۳ و ۱۳.۱) را به عنوان فکت‌های گزارش رسمی مطرح کرده و ادعاهایی کاملاً نامربوط به متن خبر اصلی اضافه کرده است.",
-   "at": "2026-12-06T08:10:35Z",
-   "at_ts": 1796544635.585819
+   "reason": "G4 numbers from source missing in article: 02, 1.0, 11, 11.0, 12.2, 12.2.7, 13, 13.1",
+   "at": "2026-12-06T17:17:44Z",
+   "at_ts": 1796577464.922257
   },
   "384049": {
-   "reason": "جمله آخر شامل ادعاهای ساختگی درباره «کدهای سیستمی 11، 12 و 18»، «تست‌های PTR پچ بعدی یعنی 12.2 هم‌اکنون در جریان است» و «رضایت 100 درصدی جامعه از محتوا» است که در متن اصلی خبر وجود ندارند و از سایدبار/کامنت‌های طعنه‌آمیز به اشتباه استخراج و ادعا شده‌اند.",
-   "at": "2026-12-06T08:13:25Z",
-   "at_ts": 1796544805.66941
+   "reason": "بازبین پاسخ معتبر نداد: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge) | G4 ",
+   "at": "2026-12-06T17:24:51Z",
+   "at_ts": 1796577891.658782
   },
-  "384046": {
-   "reason": "G4 numbers from source missing in article: 10, 100, 11, 12.2, 20, 2026, 22, 384046",
-   "at": "2026-12-06T08:47:32Z",
-   "at_ts": 1796546852.631637
-  },
-  "384044": {
-   "reason": "G5 English token not in source: disconnect | G5 English token not in source: rollback",
-   "at": "2026-12-06T08:59:00Z",
-   "at_ts": 1796547540.765852
-  },
-  "384042": {
-   "reason": "G4 numbers from source missing in article: 0.2, 12.2, 18, 20, 2026, 384042, 47.8, 51.8",
-   "at": "2026-12-06T09:33:13Z",
-   "at_ts": 1796549593.153753
-  },
-  "384039": {
-   "reason": "G4 numbers from source missing in article: 1.60.1, 12, 13, 16, 2.0, 22, 30, 45",
-   "at": "2026-12-06T09:59:51Z",
-   "at_ts": 1796551191.979546
-  },
-  "384037": {
-   "reason": "G5 English token not in source: npc | G6 space before punctuation | G9 block 5: unknown type 'warn'",
-   "at": "2026-12-06T10:07:48Z",
-   "at_ts": 1796551668.349666
-  },
-  "384038": {
-   "reason": "بخش پایانی در کادر دوم شامل ارقام، اطلاعات حاشیه‌ای و ادعاهای مربوط به کامنت‌های کاربران («سهمیهٔ 20 نفری کامنت‌ها»، «۳۰ یا ۴۰ و ۶۰ نقطه»، «۱۵ سال سابقه»، شماره خبر 384038 و غیره) است که به عنوان فکت خبری و پیوند با پچ‌ها به شکل غیرواقعی و گمراه‌کننده سرهم‌بندی شده است.",
-   "at": "2026-12-06T10:38:04Z",
-   "at_ts": 1796553484.702503
-  },
-  "384036": {
-   "reason": "بخش note ادعا می‌کند که گزارش خبر یا پچ 1.60.1 نشان می‌دهد 2.6 درصد بازیکنان در لول 60 هستند، در حالی که این آمار صرفاً نظر یکی از کاربران در بخش کامنت‌ها با ارجاع به وب‌سایت شخص ثالث Icy Veins بوده و جزو متن اصلی خبر یا گزارش رسمی بلیزارد نیست. | G5 English token not in source: forge",
-   "at": "2026-12-06T10:58:13Z",
-   "at_ts": 1796554693.208405
-  },
-  "384031": {
-   "reason": "خطای مدل در بازنویسی: Gemini request failed: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-   "at": "2026-12-06T11:12:18Z",
-   "at_ts": 1796555538.867125
+  "384013": {
+   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
+   "at": "2026-12-06T17:33:48Z",
+   "at_ts": 1796578428.980405
   }
  },
  "ingest_fails": {},
- "updated_at": "2026-12-06T11:12:18Z",
+ "updated_at": "2026-12-06T17:33:48Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "384026",
-    "ts": "2026-12-03T16:48:28Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 46.7,
-    "attempts": 1
-   },
-   {
-    "id": "384014",
-    "ts": "2026-12-03T16:48:55Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 27.6,
-    "attempts": 1
-   },
-   {
-    "id": "384023",
-    "ts": "2026-12-03T16:49:36Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 40.5,
-    "attempts": 1
-   },
-   {
-    "id": "384020",
-    "ts": "2026-12-03T16:50:35Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 59.4,
-    "attempts": 1
-   },
-   {
-    "id": "384019",
-    "ts": "2026-12-03T16:51:23Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 47.5,
-    "attempts": 1
-   },
-   {
-    "id": "383263",
-    "ts": "2026-12-03T16:51:55Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 31.9,
-    "attempts": 1
-   },
-   {
-    "id": "383988",
-    "ts": "2026-12-03T16:52:34Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 38.9,
-    "attempts": 1
-   },
-   {
-    "id": "383986",
-    "ts": "2026-12-03T16:53:37Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 63.6,
-    "attempts": 1
-   },
-   {
-    "id": "383812",
-    "ts": "2026-12-03T16:54:19Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 41.9,
-    "attempts": 1
-   },
-   {
-    "id": "383978",
-    "ts": "2026-12-03T16:55:15Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 55.8,
-    "attempts": 1
-   },
-   {
-    "id": "383977",
-    "ts": "2026-12-03T16:56:07Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 52.3,
-    "attempts": 1
-   },
-   {
-    "id": "383961",
-    "ts": "2026-12-03T16:57:06Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 58.4,
-    "attempts": 1
-   },
-   {
-    "id": "383972",
-    "ts": "2026-12-03T16:57:42Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 36.8,
-    "attempts": 1
-   },
    {
     "id": "383969",
     "ts": "2026-12-03T16:58:37Z",
@@ -4061,6 +3896,136 @@
     "blocks": 0,
     "warns": 0,
     "sec": 419.4,
+    "attempts": 2
+   },
+   {
+    "id": "384111",
+    "ts": "2026-12-06T17:04:52Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 198.4,
+    "attempts": 1
+   },
+   {
+    "id": "384092",
+    "ts": "2026-12-06T17:10:37Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 4,
+    "warns": 0,
+    "sec": 344.7,
+    "attempts": 2
+   },
+   {
+    "id": "384052",
+    "ts": "2026-12-06T17:17:44Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 427.3,
+    "attempts": 2
+   },
+   {
+    "id": "384049",
+    "ts": "2026-12-06T17:24:51Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 2,
+    "warns": 0,
+    "sec": 426.7,
+    "attempts": 2
+   },
+   {
+    "id": "384046",
+    "ts": "2026-12-06T17:25:42Z",
+    "path": "primary",
+    "result": "skip",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 51.2,
+    "attempts": 1
+   },
+   {
+    "id": "384044",
+    "ts": "2026-12-06T17:26:01Z",
+    "path": "primary",
+    "result": "skip",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 18.7,
+    "attempts": 1
+   },
+   {
+    "id": "384042",
+    "ts": "2026-12-06T17:28:17Z",
+    "path": "primary",
+    "result": "skip",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 136.4,
+    "attempts": 1
+   },
+   {
+    "id": "384039",
+    "ts": "2026-12-06T17:30:06Z",
+    "path": "primary",
+    "result": "skip",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 108.3,
+    "attempts": 1
+   },
+   {
+    "id": "384037",
+    "ts": "2026-12-06T17:30:24Z",
+    "path": "primary",
+    "result": "skip",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 18.3,
+    "attempts": 1
+   },
+   {
+    "id": "384038",
+    "ts": "2026-12-06T17:31:01Z",
+    "path": "primary",
+    "result": "skip",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 36.7,
+    "attempts": 1
+   },
+   {
+    "id": "384036",
+    "ts": "2026-12-06T17:31:40Z",
+    "path": "primary",
+    "result": "skip",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 39.1,
+    "attempts": 1
+   },
+   {
+    "id": "384031",
+    "ts": "2026-12-06T17:32:25Z",
+    "path": "primary",
+    "result": "skip",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 44.9,
+    "attempts": 1
+   },
+   {
+    "id": "384013",
+    "ts": "2026-12-06T17:33:48Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 83.7,
     "attempts": 2
    }
   ]
