@@ -235,6 +235,7 @@
    "currently",
    "customer",
    "cutting",
+   "d",
    "dads",
    "daily",
    "date",
@@ -951,7 +952,7 @@
   ],
   "chars": 17749
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383976/1.jpg",
@@ -1001,5 +1002,50 @@
    "Durotar Supply",
    "راهنمای بازی"
   ]
+ },
+ "article_fa": {
+  "title_fa": "روش افزایش سریع‌تر شهرت Azeroth Commerce و Durotar Supply در WoW: Forever",
+  "lead_fa": "بازیکنان سرورهای WoW: Forever می‌توانند پس از رسیدن به سطح Friendly، با استفاده از آیتم Forged Delivery Receipt سرعت کسب اعتبار خود را افزایش دهند.",
+  "body_fa": [
+   "در پادکست اخیر سرورهای WoW: Forever، شرکت Blizzard به شفاف‌سازی سازوکار کسب اعتبار برای دو فکشن Azeroth Commerce Authority و Durotar Supply and Logistics پرداخت. سازندگان اشاره کردند که در ابتدا پیرامون تفاوت میان دریافت اعتبار این دو گروه و کسب ارز Merchant's Favor میان بازیکنان سردرگمی وجود داشته است.",
+   {
+    "t": "h",
+    "x": "تفاوت کسب اعتبار و ارز فکشن"
+   },
+   "در حالت پایه، بازیکنان با تحویل دادن Craftsman's Writs (مانند Craftsman's Writ: Shadoweave Robe در Level 10) به NPCهای پراکنده در سراسر نقشه اعتبار فکشن را دریافت می‌کنند، در حالی که تحویل جعبه‌های Waylaid Crates (مانند Waylaid Crate: Apprentice Ingots که نیازمند مواردی چون ۲۰ یا ۱۰ شمش است) برای به دست آوردن ارز Merchant's Favor در نظر گرفته شده است.",
+   {
+    "t": "h",
+    "x": "کاربرد Forged Delivery Receipt در سطح Friendly"
+   },
+   "پس از رسیدن به سطح Friendly با هر یک از این دو فکشن، امکانی فراهم می‌شود تا بتوان از جعبه‌های Waylaid Crates نیز برای کسب اعتبار بهره برد. برای این منظور، بازیکنان باید جعبه‌های تکمیل‌شده را به همراه آیتم Forged Delivery Receipt تحویل دهند تا نیازی به گشت‌وگذار طولانی در تمام مناطق قاره نباشد و کار در یک مکان ثابت انجام گیرد.",
+   {
+    "t": "ul",
+    "xs": [
+     "فکشن Alliance: خرید رسید از Dianne Softstep در Redridge Mountains با مختصات /way 9.2 76.4",
+     "فکشن Horde: خرید رسید از Kurvelk Shadowhoof در The Barrens با مختصات /way 49.8 30.0"
+    ]
+   },
+   {
+    "t": "note",
+    "x": "این فروشندگان با عنوان Uncertified Scribes در کمپ‌های مربوطه مستقر هستند و مراجعه به آن‌ها موجب صرفه‌جویی چشمگیر در زمان جابه‌جایی می‌شود.",
+    "kind": "tip"
+   },
+   {
+    "t": "h",
+    "x": "جزئیات محاسبات و دیدگاه‌های کاربران"
+   },
+   "بر اساس بازخوردهای ثبت‌شده توسط بازیکنان در Patch 1.60.1 و گزارش شماره 383976 در تاریخ 2026-12-02، هر رسید هزینه‌ای معادل ۱۵ واحد Favor داشته و ۵۰ اعتبار اضافه می‌کند. برای نمونه، رسیدن از Revered به Exalted به ۲۱ هزار اعتبار (21 000) نیازمند است که طبق تجربه بازیکنان به ۴۱۰ صندوق، ۳۲۸۰ عدد Strut، ۶۵۶۰ سنگ آهن، ۲۰۰ گلد هزینه و صرف ۱۱ تا ۱۰۰ ساعت زمان منجر می‌شود؛ موضوعی که نقدهای گسترده‌ای پیرامون دشواری آن در لول‌های 30 تا 60 و وضعیت هاتفیکس‌های ۱۷ و ۱۸ ساعت پیش در پی داشته است."
+  ],
+  "tags_fa": [
+   "WoW Forever",
+   "Azeroth Commerce",
+   "Durotar Supply",
+   "راهنمای بازی"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-06T08:40:44Z"
  }
 }

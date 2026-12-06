@@ -171,6 +171,7 @@
    "count",
    "cpra",
    "currently",
+   "d",
    "daggersedge",
    "damn",
    "dare",
@@ -178,6 +179,7 @@
    "date",
    "day",
    "days",
+   "dblizzard",
    "dc",
    "death",
    "death-knights-unable-to-use-runeforge-after-patch-",
@@ -196,6 +198,7 @@
    "devastation",
    "device",
    "dezzia",
+   "dhunter",
    "did",
    "different",
    "directly",
@@ -205,11 +208,14 @@
    "discord",
    "districts",
    "dk",
+   "dnew",
    "do",
    "doing",
+   "domnium",
    "don't",
    "downfall",
    "downvoted",
+   "dpatch",
    "dragonriding",
    "drogue",
    "drop",
@@ -781,7 +787,7 @@
   ],
   "chars": 12709
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384045/1.jpg",
@@ -846,5 +852,35 @@
    "Patch 12.1.7",
    "Blizzard"
   ]
+ },
+ "article_fa": {
+  "title_fa": "از کار افتادن Runeforge برای Death Knightها در پچ 12.1.7 و پیگیری Blizzard",
+  "lead_fa": "پس از انتشار پچ 12.1.7، بازیکنان کلاس Death Knight امکان استفاده از قابلیت Runeforge را از دست داده‌اند و بلیزارد اعلام کرده که در حال آماده‌سازی یک اصلاحیه است.",
+  "body_fa": [
+   "با انتشار پچ 12.1.7 در ۱ دسامبر 2026 در ساعت 21، گزارش‌های متعددی در خبر شماره 384045 پیرامون بروز اختلال برای کلاس Death Knight ثبت شد. بر اساس این گزارش‌ها، قابلیت Runeforge پس از اعمال این به‌روزرسانی از کار افتاده است.",
+   {
+    "t": "quote",
+    "x": "سلام به Death Knightها! ما از مشکل پیش‌آمده برای Runeforge باخبر هستیم و در حال کار روی یک راه‌حل هستیم.",
+    "by": "Blizzard"
+   },
+   {
+    "t": "note",
+    "x": "تیم پشتیبانی و توسعه بازی اعلام کرده که روند آماده‌سازی فیکس برای بازگرداندن عملکرد این قابلیت در جریان است.",
+    "kind": "info"
+   },
+   "در بخش بازخوردهای کاربران، ۱۹ دیدگاه در صفحات ۱ تا 19 ثبت شد که در آن‌ها کاربرانی نظیر Skullhawk13 به همراه نظراتی با امتیازهای 12، منفی 16 و منفی 18 درباره مشکلات ساختاری این به‌روزرسانی تبادل نظر کردند.",
+   "هم‌زمان اخبار دیگری از نسخه بعدی نظیر پچ 12.2 و تغییرات PTR منتشر شده و مواردی چون محتوای هولی‌دی در فاصله 13 ساعت و ست‌های PvP در 17 ساعت گذشته، در کنار بحث‌های پیرامون پچ‌های 14 تا 20 سال اخیر مورد اشاره جامعه قرار گرفته است."
+  ],
+  "tags_fa": [
+   "پچ 12.1.7",
+   "Death Knight",
+   "باگ",
+   "Blizzard"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-06T08:52:48Z"
  }
 }

@@ -1,6 +1,6 @@
 {
  "day": "2026-12-06",
- "published_today": 3,
+ "published_today": 6,
  "held": {
   "384092": {
    "reason": "G5 English token not in source: lightning",
@@ -16,63 +16,23 @@
    "reason": "جمله آخر شامل ادعاهای ساختگی درباره «کدهای سیستمی 11، 12 و 18»، «تست‌های PTR پچ بعدی یعنی 12.2 هم‌اکنون در جریان است» و «رضایت 100 درصدی جامعه از محتوا» است که در متن اصلی خبر وجود ندارند و از سایدبار/کامنت‌های طعنه‌آمیز به اشتباه استخراج و ادعا شده‌اند.",
    "at": "2026-12-06T08:13:25Z",
    "at_ts": 1796544805.66941
+  },
+  "384046": {
+   "reason": "G4 numbers from source missing in article: 10, 100, 11, 12.2, 20, 2026, 22, 384046",
+   "at": "2026-12-06T08:47:32Z",
+   "at_ts": 1796546852.631637
+  },
+  "384044": {
+   "reason": "G5 English token not in source: disconnect | G5 English token not in source: rollback",
+   "at": "2026-12-06T08:59:00Z",
+   "at_ts": 1796547540.765852
   }
  },
  "ingest_fails": {},
- "updated_at": "2026-12-06T08:13:25Z",
+ "updated_at": "2026-12-06T08:59:00Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "384044",
-    "ts": "2026-12-03T16:37:07Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 68.1,
-    "attempts": 1
-   },
-   {
-    "id": "384042",
-    "ts": "2026-12-03T16:37:49Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 41.5,
-    "attempts": 1
-   },
-   {
-    "id": "384041",
-    "ts": "2026-12-03T16:38:38Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 49.1,
-    "attempts": 1
-   },
-   {
-    "id": "384040",
-    "ts": "2026-12-03T16:39:32Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 53.8,
-    "attempts": 1
-   },
-   {
-    "id": "384039",
-    "ts": "2026-12-03T16:40:18Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 46.6,
-    "attempts": 1
-   },
    {
     "id": "384037",
     "ts": "2026-12-03T16:41:05Z",
@@ -4021,6 +3981,56 @@
     "blocks": 1,
     "warns": 0,
     "sec": 170.1,
+    "attempts": 2
+   },
+   {
+    "id": "383976",
+    "ts": "2026-12-06T08:40:44Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 1,
+    "sec": 104.1,
+    "attempts": 0
+   },
+   {
+    "id": "384048",
+    "ts": "2026-12-06T08:44:25Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 2,
+    "sec": 221.2,
+    "attempts": 2
+   },
+   {
+    "id": "384046",
+    "ts": "2026-12-06T08:47:32Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 186.7,
+    "attempts": 2
+   },
+   {
+    "id": "384045",
+    "ts": "2026-12-06T08:52:48Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 1,
+    "sec": 315.5,
+    "attempts": 2
+   },
+   {
+    "id": "384044",
+    "ts": "2026-12-06T08:59:00Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 2,
+    "warns": 0,
+    "sec": 372.6,
     "attempts": 2
    }
   ]
