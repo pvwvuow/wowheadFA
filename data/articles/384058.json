@@ -297,5 +297,89 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384058/1.jpg",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 401 UNAUTHENTICATED: The bound service account is deleted or disabled. The service account bound to the API key must be active.)",
  "hold_count": 1,
- "hold_at": "2026-12-05T20:12:34Z"
+ "hold_at": "2026-12-05T20:12:34Z",
+ "last_rejected": {
+  "title_fa": "سیاه‌چال جدید The Shapers' Terrace در WoW: Forever معرفی شد",
+  "lead_fa": "سیاه‌چال جدید The Shapers' Terrace برای بازیکنان سطح ۵۵ تا ۶۰ در منطقهٔ Un'Goro Crater در دسترس قرار گرفت.",
+  "body_fa": [
+   "سیاه‌چال The Shapers' Terrace یک دانجن سطح ۵۷ تا ۶۰ در Un'Goro Crater است که بازیکنان بازهٔ ۵۵ تا ۶۰ را به چالش می‌کشد. این سیاه‌چال حالتی نسبتاً بزرگ و غیرخطی دارد و بازیکنان می‌توانند مسیرهای مختلفی را برای پیشروی در میان موجودات ساکن این پایگاه Titan انتخاب کنند.",
+   {
+    "t": "h",
+    "x": "کوئست‌ها و پاداش‌ها"
+   },
+   "در مجموع ۳ کوئست برای Alliance و Horde وجود دارد و یک کوئست برای بازیکنان Alliance در ورودی دانجن آغاز می‌شود.",
+   {
+    "t": "table",
+    "head": [
+     "نام کوئست",
+     "سطح",
+     "محل شروع و مختصات"
+    ],
+    "rows": [
+     [
+      "Panic at the Digsite",
+      "55",
+      "Ironforge, Hall of Explorers - Curator Thorius /way 72.8 16.8"
+     ],
+     [
+      "Mapping the Way Forward",
+      "55",
+      "Ironforge, Hall of Explorers - Curator Thorius /way 72.8 16.8"
+     ],
+     [
+      "Digestible Research",
+      "55",
+      "The Shaper's Terrace, ورودی سیاه‌چال"
+     ],
+     [
+      "Crystalline Elements",
+      "55",
+      "Skywatcher Plateau, Mulgore - Mayena Earthseeker /way 34.8 22.0"
+     ],
+     [
+      "Essence of Seeping Slimes",
+      "55",
+      "The Apothecarium, The Undercity - Chemist Fuely /way 48.0 72.2"
+     ],
+     [
+      "The Dark Crystal",
+      "55",
+      "The Apothecariumn, The Undercity - Master Apothecary Faranell /way 48.6 69.6"
+     ]
+    ]
+   },
+   "پاداش‌های شاخص این مأموریت‌ها شامل مواردی مانند [[item:Reinforced Muck Protectors]] از کوئست Digestible Research، شانهٔ میل [[item:Diemetradon Scale Spaulders]]، آیتم [[item:Crystalline Pauldrons]] از کوئست Panic at the Digsite و اسلحهٔ Polearm با نام [[item:Beastslayer's Trident]] از کوئست Mapping the Way Forward می‌شود. کوئست The Dark Crystal نیز پاداش‌های خود را ارائه می‌دهد.",
+   {
+    "t": "h",
+    "x": "باس‌های دانجن The Shapers' Terrace"
+   },
+   "این دانجن در مجموع ۱۰ باس دارد که احضار چهار مورد از آن‌ها نیازمند کریستال‌های قدرت Un'Goro است:",
+   {
+    "t": "ul",
+    "xs": [
+     "Titanosaur: یک تیرانوسور بزرگ و قدرتمند که در Path of the Shaper گشت می‌زند و دو توانایی Terrifying Roar و Mighty Blow دارد.",
+     "Snowtalon: نیازمند 15 عدد Blue Power Crystals؛ این باس با توانایی‌های Frost Nova و Howling Blast آسیب AoE شدید از نوع Frost وارد می‌کند.",
+     "Cinder: با نیروی آتش فعال می‌شود، به 15 عدد Red Power Crystals نیاز دارد و طلسم Conflagration را روی هدف اصلی Threat اجرا می‌کند.",
+     "Venomridge: انکانتری بسیار ساده با دو توانایی Poison Bolt Volley و Tendon Rip.",
+     "Bolt: نیازمند 15 عدد Yellow Power Crystals؛ با الکتریسیته نیرو می‌گیرد و با Chain Lightning و Thunderclap دمیج AoE می‌دهد.",
+     "Thunderhoof: دارای توانایی‌های برقی گوناگون شامل Lightning Bolt، Shock، Chain Lightning، Thunderclap و Lightning Cloud.",
+     "Vitrix: برای احضار نیاز به 15 عدد Green Power Crystals دارد و با Poison Shock دمیج مستقیم سنگین می‌زند و با Leech Poison از تانک سلامت می‌دزدد.",
+     "Izha'Rel و Tor'Rel: رویارویی دونفره که یکی مبتنی بر آتش و دیگری یخ است و باید مراقب استک‌های Fiery Talons و توانایی Frost Shock بود.",
+     "Direhorn Matriarch: شبیه به Horridon در Throne of Thunder؛ با Puncture روی تانک دمیج استک‌شونده وارد کرده و با Trihorn Charge به سمت بازیکنان حمله می‌کند.",
+     "Nanaya: محافظ The Shaper's Terrace که با چهار نوع Power Crystals انرژی می‌گیرد و بر اساس کریستال‌های دریافتی، توانایی‌های جدید به دست می‌آورد."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "دشمنان عادی (Trash)"
+   },
+   "دشمنان عادی در این سیاه‌چال بسیار متراکم هستند و دمیج سنگینی به تانک وارد می‌کنند. با وجود اینکه توانایی‌های زیادی ندارند، پول کردن تعداد بیش از حد آن‌ها می‌تواند مرگبار باشد. همچنین Tyranosaurها و Devilsaurها هیولاهای فوق‌العاده قدرتمندی محسوب می‌شوند که از مکانیک کشندهٔ Terrifying Roar با پنج ثانیه AoE Fear استفاده می‌کنند."
+  ],
+  "tags_fa": [
+   "سیاهچال",
+   "Un'Goro Crater",
+   "The Shapers' Terrace",
+   "WoW Forever"
+  ]
+ }
 }

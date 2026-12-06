@@ -1,8 +1,56 @@
 {
- "generated": "2026-12-06T00:22:30Z",
+ "generated": "2026-12-06T02:19:03Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
+  {
+   "id": 384103,
+   "slug": "winter-veil-decor-available-now-ahead-of-holiday",
+   "title_fa": "دسترسی زودهنگام به تزئینات Winter Veil برای خانه‌ها",
+   "lead_fa": "فروشندگان رویداد Winter Veil اجناس خود را پیش از آغاز رسمی این جشن در دسترس بازیکنان قرار داده‌اند.",
+   "body_fa": [
+    "رویداد Winter Veil امسال زودتر از موعد آغاز شده است. مشابه آنچه در Hallow's End رخ داد، دو فروشنده با نام‌های Holly Twinklebright و Jolli Maxiboom کالاهای خود را پیش از فرا رسیدن تعطیلات به‌روزرسانی کرده‌اند تا بازیکنان بتوانند با تزئینات تازه به استقبال کریسمس بروند.",
+    {
+     "t": "note",
+     "x": "برای دریافت یک عدد از هر تزئین باید هزینه بپردازید، اما تدارک دیدن خانه‌ای کاملاً تزئین‌شده به همراه هدیه برای همه به هزینه‌ای بیشتر نیاز دارد.",
+     "kind": "info"
+    },
+    {
+     "t": "h",
+     "x": "فهرست تزئینات در دسترس"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "تزئین [[item:Gift Bow]]",
+      "تزئین [[item:Stitched Winter Veil Stocking]]",
+      "تزئین [[item:Gilded Red Wrapped Gift]]",
+      "درخت تزئینی [[item:Sparsely Decorated Winter Veil Pine Tree]]"
+     ]
+    },
+    "این تزئینات ویژه هم‌اکنون از طریق فروشندگان یادشده قابل تهیه هستند."
+   ],
+   "tags_fa": [
+    "رویدادها",
+    "Winter Veil",
+    "تزئینات"
+   ],
+   "items": [],
+   "title_en": "Winter Veil Decor Available Now Ahead of Holiday",
+   "source_url": "https://www.wowhead.com/news=384103",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384103-winter-veil-decor-available-now-ahead-of-holiday.html",
+   "published_at": "2026-12-05T19:00:00Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384103/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384103/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
   {
    "id": 384112,
    "slug": "omnium-folio-ninja-pulling-fixed-midnight-hotfixes-for-december-4th",
@@ -3614,69 +3662,9 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 383890,
-   "slug": "unlock-a-dungeon-shortcut-in-wow-forever-with-the-compound-key",
-   "title_fa": "باز کردن میان‌بر سیاه‌چال Krol'dok Stronghold در WoW: Forever با Compound Key",
-   "lead_fa": "بازیکنان در سیاه‌چال Krol'dok Stronghold می‌توانند با ساخت کلید Krol'dok Compound Key، مسیرهای میان‌بر را برای دسترسی سریع‌تر به باس نهایی باز کنند.",
-   "body_fa": [
-    "سیاه‌چال Krol'dok Stronghold یکی از ۹ سیاه‌چال جدید در World of Warcraft Forever است که مأموریتی درون خود دارد؛ با انجام این زنجیره‌کوئست کلیدی می‌سازید که با باز کردن درهای مختلف، مسیر ران‌های بعدی را بسیار کوتاه‌تر می‌کند.",
-    {
-     "t": "h",
-     "x": "مراحل دریافت کلید و منابع مورد نیاز"
-    },
-    "شروع این زنجیره با دریافت آیتم مأموریت Krol'dok Moulding از یک NPC داخل سیاه‌چال به نام Tunk پس از شکست دادن او همراه است. بازیکنان Horde باید این آیتم را به Kreza Darkthorn در Rog’mar و بازیکنان Alliance به Alphonse Dumas در Farholde Keep تحویل دهند که هر دو در Riverglades مستقر هستند.",
-    {
-     "t": "note",
-     "x": "پیش از ورود به سیاه‌چال می‌توانید آیتم‌های ۴ عدد Thick Leather و ۱۲ عدد Iron Bar را آماده کنید تا بلافاصله مأموریت بعدی یعنی Key Ingredients را تحویل داده و Krol'dok Compound Key را به دست آورید.",
-     "kind": "tip"
-    },
-    "مجموع تجربه اهدایی حاصل از این دو مأموریت حدود 7,000 اکسپی است.",
-    {
-     "t": "h",
-     "x": "مسیر میان‌بر به باس آخر"
-    },
-    "پس از تصاحب Krol'dok Compound Key، می‌توانید دوباره وارد سیاه‌چال Krol'dok Stronghold شوید و دو در را باز کنید تا مسیر مستقیمی به باس پایانی، یعنی Overlord Mugg ایجاد شود:",
-    {
-     "t": "ul",
-     "xs": [
-      "درِ نخست دقیقاً پشت سر باس دوم به نام Twilight Commander Zarmok قرار گرفته است.",
-      "در ادامه، دروازه Krol'dok Gate در مسیری به سمت چپ محل اولیه حضور Tunk واقع شده است."
-     ]
-    },
-    "پس از عبور از این در، مسیر را ادامه دهید تا Overlord Mugg را در سمت چپ مشاهده کنید. این مسیر سریع امکان فارم آیتم‌هایی نظیر تالیسمان قدرتمند Emblem of Slamming را که برای محدوده سطحی اوایل دهه 40 بسیار کاربردی است، فراهم می‌کند."
-   ],
-   "tags_fa": [
-    "سیاه چال",
-    "راهنما",
-    "WoW Forever"
-   ],
-   "items": [],
-   "title_en": "Unlock a Dungeon Shortcut in WoW: Forever with the Compound Key",
-   "source_url": "https://www.wowhead.com/news=383890",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383890-unlock-a-dungeon-shortcut-in-wow-forever-with-the-compound-key.html",
-   "published_at": "2026-11-20T16:00:00Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383890/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383890/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
-  {
-   "id": 384103,
-   "title_en": "Winter Veil Decor Available Now Ahead of Holiday",
-   "url": "https://www.wowhead.com/news=384103",
-   "category": "Live",
-   "published_at": "2026-12-05T19:00:00Z"
-  },
   {
    "id": 384058,
    "title_en": "Discover the Shapers' Terrace: New Dungeon in WoW: Forever",
@@ -3949,6 +3937,13 @@
    "url": "https://www.wowhead.com/news=383812",
    "category": "Forever",
    "published_at": "2026-11-25T15:00:00Z"
+  },
+  {
+   "id": 383978,
+   "title_en": "Earn 10% Reputation Bonus During Pilgrim's Bounty",
+   "url": "https://www.wowhead.com/news=383978",
+   "category": "Live",
+   "published_at": "2026-11-24T19:55:46Z"
   }
  ]
 }

@@ -75,12 +75,48 @@
   ],
   "chars": 442
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384103/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384103/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384103/1.jpg",
+ "article_fa": {
+  "title_fa": "دسترسی زودهنگام به تزئینات Winter Veil برای خانه‌ها",
+  "lead_fa": "فروشندگان رویداد Winter Veil اجناس خود را پیش از آغاز رسمی این جشن در دسترس بازیکنان قرار داده‌اند.",
+  "body_fa": [
+   "رویداد Winter Veil امسال زودتر از موعد آغاز شده است. مشابه آنچه در Hallow's End رخ داد، دو فروشنده با نام‌های Holly Twinklebright و Jolli Maxiboom کالاهای خود را پیش از فرا رسیدن تعطیلات به‌روزرسانی کرده‌اند تا بازیکنان بتوانند با تزئینات تازه به استقبال کریسمس بروند.",
+   {
+    "t": "note",
+    "x": "برای دریافت یک عدد از هر تزئین باید هزینه بپردازید، اما تدارک دیدن خانه‌ای کاملاً تزئین‌شده به همراه هدیه برای همه به هزینه‌ای بیشتر نیاز دارد.",
+    "kind": "info"
+   },
+   {
+    "t": "h",
+    "x": "فهرست تزئینات در دسترس"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "تزئین [[item:Gift Bow]]",
+     "تزئین [[item:Stitched Winter Veil Stocking]]",
+     "تزئین [[item:Gilded Red Wrapped Gift]]",
+     "درخت تزئینی [[item:Sparsely Decorated Winter Veil Pine Tree]]"
+    ]
+   },
+   "این تزئینات ویژه هم‌اکنون از طریق فروشندگان یادشده قابل تهیه هستند."
+  ],
+  "tags_fa": [
+   "رویدادها",
+   "Winter Veil",
+   "تزئینات"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-06T02:01:44Z"
+ }
 }
