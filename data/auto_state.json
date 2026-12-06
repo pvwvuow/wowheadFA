@@ -1,83 +1,28 @@
 {
  "day": "2026-12-06",
- "published_today": 1,
+ "published_today": 3,
  "held": {
-  "384058": {
-   "reason": "G5 English token not in source: pauldrons | G5 English token not in source: protectors",
-   "at": "2026-12-06T02:03:24Z",
-   "at_ts": 1796522604.834829
+  "384092": {
+   "reason": "G5 English token not in source: lightning",
+   "at": "2026-12-06T08:08:50Z",
+   "at_ts": 1796544530.503621
   },
-  "384113": {
-   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 401 UNAUTHENTICATED: The bound service account is deleted or disabled. The service account bound to the API key must be active.)",
-   "at": "2026-12-06T02:04:11Z",
-   "at_ts": 1796522651.128511
+  "384052": {
+   "reason": "پاراگراف آخر کامنت‌های تصادفی کاربران و متادیتا (نظیر تاریخ انتشار، شماره خبر ۳۸۴۰۵۲، مقایسه درآمد ۲.۵ برابری بازی‌ها، اشتراک ۱۵ دلاری و پچ‌های خیالی ۱۳ و ۱۳.۱) را به عنوان فکت‌های گزارش رسمی مطرح کرده و ادعاهایی کاملاً نامربوط به متن خبر اصلی اضافه کرده است.",
+   "at": "2026-12-06T08:10:35Z",
+   "at_ts": 1796544635.585819
   },
-  "384041": {
-   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
-   "at": "2026-12-06T02:13:51Z",
-   "at_ts": 1796523231.825607
-  },
-  "384039": {
-   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
-   "at": "2026-12-06T02:16:47Z",
-   "at_ts": 1796523407.871408
+  "384049": {
+   "reason": "جمله آخر شامل ادعاهای ساختگی درباره «کدهای سیستمی 11، 12 و 18»، «تست‌های PTR پچ بعدی یعنی 12.2 هم‌اکنون در جریان است» و «رضایت 100 درصدی جامعه از محتوا» است که در متن اصلی خبر وجود ندارند و از سایدبار/کامنت‌های طعنه‌آمیز به اشتباه استخراج و ادعا شده‌اند.",
+   "at": "2026-12-06T08:13:25Z",
+   "at_ts": 1796544805.66941
   }
  },
  "ingest_fails": {},
- "updated_at": "2026-12-06T05:00:53Z",
+ "updated_at": "2026-12-06T08:13:25Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "384048",
-    "ts": "2026-12-03T16:32:54Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 58.4,
-    "attempts": 1
-   },
-   {
-    "id": "384024",
-    "ts": "2026-12-03T16:33:44Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 49.7,
-    "attempts": 1
-   },
-   {
-    "id": "384018",
-    "ts": "2026-12-03T16:34:16Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 31.8,
-    "attempts": 1
-   },
-   {
-    "id": "384046",
-    "ts": "2026-12-03T16:35:04Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 48.1,
-    "attempts": 1
-   },
-   {
-    "id": "384045",
-    "ts": "2026-12-03T16:35:59Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 55.3,
-    "attempts": 1
-   },
    {
     "id": "384044",
     "ts": "2026-12-03T16:37:07Z",
@@ -4027,6 +3972,56 @@
     "warns": 0,
     "sec": 56.2,
     "attempts": 1
+   },
+   {
+    "id": "384058",
+    "ts": "2026-12-06T08:06:16Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 53.7,
+    "attempts": 0
+   },
+   {
+    "id": "384113",
+    "ts": "2026-12-06T08:06:51Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 35.4,
+    "attempts": 1
+   },
+   {
+    "id": "384092",
+    "ts": "2026-12-06T08:08:50Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 118.8,
+    "attempts": 2
+   },
+   {
+    "id": "384052",
+    "ts": "2026-12-06T08:10:35Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 105.1,
+    "attempts": 2
+   },
+   {
+    "id": "384049",
+    "ts": "2026-12-06T08:13:25Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 170.1,
+    "attempts": 2
    }
   ]
  }

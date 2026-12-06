@@ -9,11 +9,13 @@
  "source_mode": "full",
  "qa_facts": {
   "numbers": [
-   "12.2"
+   "12.2",
+   "15"
   ],
   "entities": [
    "a",
    "addition",
+   "ads",
    "again",
    "all",
    "and",
@@ -22,6 +24,8 @@
    "armor",
    "armorarsenal",
    "armorensemble",
+   "armoritem",
+   "armorregalia",
    "armortwilight",
    "arsenal",
    "arsenals",
@@ -31,6 +35,7 @@
    "battle",
    "becoming",
    "blizzard",
+   "card",
    "cataclysm",
    "cataclysmic",
    "chain",
@@ -63,6 +68,7 @@
    "ensembles",
    "eternal",
    "evoker",
+   "felskin",
    "felweave",
    "felweaveensemble",
    "ferocious",
@@ -93,6 +99,7 @@
    "midnight",
    "mists",
    "monk",
+   "name",
    "new",
    "notorious",
    "obsidian",
@@ -112,14 +119,17 @@
    "recently",
    "regalia",
    "relentless",
+   "remove",
    "returning",
    "ringmail",
    "ringmailensemble",
    "rogue",
+   "rows",
    "ruthless",
    "satin",
    "scaled",
    "scaledensemble",
+   "season",
    "set",
    "setarsenal",
    "sets",
@@ -131,6 +141,7 @@
    "sinister",
    "skirmisher's",
    "so",
+   "spec",
    "speculate",
    "tabard",
    "tabardsarsenal",
@@ -147,6 +158,7 @@
    "venomous",
    "verdant",
    "vicious",
+   "vindictive",
    "war",
    "warlock",
    "warlords",
@@ -157,15 +169,16 @@
    "weapons",
    "weaponsarsenal",
    "weaponsensemble",
+   "weaponsregalia",
    "wild",
    "with",
    "within",
    "wrath",
    "wrathful"
   ],
-  "chars": 15041
+  "chars": 23807
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384113/1.png",
@@ -175,5 +188,107 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384113/1.png",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 401 UNAUTHENTICATED: The bound service account is deleted or disabled. The service account bound to the API key must be active.)",
  "hold_count": 1,
- "hold_at": "2026-12-06T02:04:11Z"
+ "hold_at": "2026-12-06T02:04:11Z",
+ "article_fa": {
+  "title_fa": "بازگشت ست‌های Elite ترنسموگ PvP در پچ 12.2",
+  "lead_fa": "داده‌کاوی‌های پچ 12.2 روی سرور PTR از بازگشت مجموعه‌ای از ست‌های ترنسموگ قدیمی PvP Elite در قالب مسیر جدید خبر می‌دهد.",
+  "body_fa": [
+   "شرکت Blizzard اخیراً اعلام کرد که با اضافه شدن یک مسیر پیشرفت جدید تحت عنوان PvP Journey در پچ 12.2، مجموعه‌ای منتخب از ست‌های ترنسموگ قدیمی PvP Elite بار دیگر در دسترس بازیکنان قرار خواهد گرفت.",
+   "در جریان بررسی فایل‌های سرور آزمایشی PTR، آیتم‌های متعددی در قالب Arsenal، Ensemble و Regalia کشف شده‌اند که گمان می‌رود همان ست‌های بازگشتی اعلام‌شده باشند.",
+   {
+    "t": "h",
+    "x": "اکسپنشن‌های شامل ست‌های بازگشتی"
+   },
+   "این آیتم‌های استخراج‌شده طیف گسترده‌ای از بسته‌های الحاقی بازی از دوره‌های گذشته تا کنونی را در بر می‌گیرند:",
+   {
+    "t": "ul",
+    "xs": [
+     "بسته‌های قدیمی‌تر نظیر Wrath of the Lich King، Cataclysm و Mists of Pandaria شامل فصل‌هایی مانند Season 15",
+     "اکسپنشن‌های Warlords of Draenor، Legion و Battle for Azeroth",
+     "محتوای مربوط به Shadowlands، Dragonflight، The War Within و حتی ست‌های تدارک‌دیده‌شده برای Midnight"
+    ]
+   },
+   {
+    "t": "note",
+    "x": "این پاداش‌ها شامل انواع سلاح‌ها، زره‌های کامل برای کلاس‌ها و جنس‌های مختلف و همچنین Tabard و Cloak مربوط به گلادیاتورهای هر فصل است.",
+    "kind": "info"
+   },
+   "برخی از نمونه‌های مهم دیتاماین‌شده در این پچ شامل مواردی مثل [[item:147630]] و مجموعه‌های سلاح فصل‌های گوناگون هستند که مسیر PvP Journey بازیکنان را پر خواهند کرد."
+  ],
+  "tags_fa": [
+   "پی‌وی‌پی",
+   "ترنسموگ",
+   "PTR",
+   "پچ 12.2"
+  ]
+ },
+ "items": [
+  {
+   "item": {
+    "name": "MIDNIGHT",
+    "rows": [],
+    "spec": [
+     "Season 1",
+     "Season 2",
+     "Season 3"
+    ],
+    "quality": ""
+   }
+  },
+  {
+   "item": {
+    "name": "Remove All Ads",
+    "rows": [],
+    "spec": [
+     "Season 1",
+     "Season 2",
+     "Season 3"
+    ],
+    "quality": ""
+   }
+  },
+  {
+   "item": {
+    "name": "BATTLE FOR AZEROTH",
+    "rows": [],
+    "spec": [
+     "Season 1",
+     "Season 2",
+     "Season 3",
+     "Season 4"
+    ],
+    "quality": ""
+   }
+  },
+  {
+   "item": {
+    "name": "MISTS OF PANDARIA",
+    "rows": [],
+    "spec": [
+     "Season 1",
+     "Season 2",
+     "Season 3",
+     "Season 15"
+    ],
+    "quality": ""
+   }
+  },
+  {
+   "item": {
+    "name": "CATACLYSM",
+    "rows": [],
+    "spec": [
+     "Season 1",
+     "Season 2",
+     "Season 3"
+    ],
+    "quality": ""
+   }
+  }
+ ],
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-06T08:06:51Z"
+ }
 }
