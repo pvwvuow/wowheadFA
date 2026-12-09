@@ -1,8 +1,143 @@
 {
- "generated": "2026-12-09T01:32:44Z",
+ "generated": "2026-12-09T03:40:33Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
+  {
+   "id": 384149,
+   "slug": "what-do-fabled-stats-do-on-gear-in-patch-12-2",
+   "title_fa": "بررسی عملکرد و تأثیر آمارهای Fabled روی تجهیزات در پچ 12.2",
+   "lead_fa": "پچ 12.2 سیستم جدید Fabled را به همراه ۸ ویژگی تازه برای تجهیزات معرفی می‌کند که ساختار و سازوکار متفاوتی نسبت به آمارهای معمولی دارند.",
+   "body_fa": [
+    "در پچ 12.2 سیستم جدید Fabled معرفی می‌شود که شامل ۸ ویژگی جدید قابل اضافه شدن به تجهیزات است. بررسی دقیق‌تر این ساختار نشان می‌دهد که این موارد در عمل طلسم و اسپل هستند و نه آمارهای عددی معمول. مقادیر عددی درج‌شده روی آیتم‌ها جنبه ظاهری دارند و تأثیری روی کارکرد هر ویژگی نمی‌گذارند.",
+    {
+     "t": "h",
+     "x": "فهرست هشت‌گانه قابلیت‌های Fabled"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "Chronosurge (آماری که ارائه می‌دهد با Item level اسکیل می‌شود و ۵٪ شانس شلیک دارد که در تولتیپ ذکر نشده است)",
+      "Critical Overpower",
+      "Readiness",
+      "Reaping",
+      "Grit",
+      "Spirit (میزان بازیابی سلامتی با Item level اسکیل می‌شود)",
+      "Vigilance",
+      "Warding"
+     ]
+    },
+    {
+     "t": "h",
+     "x": "نحوه مقیاس‌پذیری و تفاوت ارزش افکت‌ها"
+    },
+    "بسیاری از این افکت‌ها مقادیر ثابتی دارند و به‌جز دو مورد Chronosurge و Spirit، مستقیماً با Item level اسکیل نمی‌شوند؛ بلکه بر پایه درصدی هستند که به شکل غیرمستقیم با Item level تغییر می‌کند. در حال حاضر ارزش کاربردی این افکت‌ها بسیار متفاوت به نظر می‌رسد؛ به عنوان مثال افکت Readiness در زمان نگارش این بررسی ۵٪ کاهش کول‌دان ارائه می‌دهد. این کاهش، کول‌دان یک توانایی ۲ دقیقه‌ای را به ۱ دقیقه و ۵۴ ثانیه می‌رساند که احتمالاً کست اضافه‌ای در طول مبارزه ایجاد نمی‌کند، در حالی که اثری مانند Chronosurge همواره و حتی برای تخصص‌هایی که به Haste علاقه‌ای ندارند ارزش مداوم به همراه دارد.",
+    {
+     "t": "h",
+     "x": "تغییرات در نحوه دریافت آیتم‌ها و چالش‌های باقی‌مانده"
+    },
+    "از نظر دریافت تجهیزات، این ساختار یک دگرگونی مهم دارد. پیش از این آیتم‌های دارای افکت از دو باس آخر دراپ می‌شدند که توزیع لوت را مختل می‌کرد؛ اما اکنون می‌توان این افکت‌ها را از طریق Mythic+ یا به‌طور کلی از ریدهای Mythic به دست آورد و نیازی به فارم مداوم دو باس پایانی نیست.",
+    {
+     "t": "note",
+     "x": "هر کدام از این آیتم‌ها همیشه یک اثر تهاجمی و یک اثر دفاعی دارند که می‌تواند باعث ایجاد فشار برای استفاده از آیتم‌های Best in Slot بدون توجه به آمارهای ثانویه مورد علاقه بازیکنان شود.",
+     "kind": "info"
+    }
+   ],
+   "tags_fa": [
+    "پچ 12.2",
+    "سیستم Fabled",
+    "تجهیزات",
+    "پی‌تی‌آر"
+   ],
+   "items": [],
+   "title_en": "What do Fabled Stats Do on Gear in Patch 12.2?",
+   "source_url": "https://www.wowhead.com/news=384149",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384149-what-do-fabled-stats-do-on-gear-in-patch-12-2.html",
+   "published_at": "2026-12-08T23:32:50Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384149/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384149/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384147,
+   "slug": "midnight-season-3-delves-features-optional-challenges-for-increased-re",
+   "title_fa": "معرفی چالش‌های اختیاری برای پاداش بیشتر در Delves سیزن ۳ افزونه Midnight",
+   "lead_fa": "در سیزن ۳ و پچ 12.2، بازیکنان می‌توانند با فعال‌سازی چالش‌های اختیاری در Delves دشواری را افزایش داده و پاداش‌های بهتری دریافت کنند.",
+   "body_fa": [
+    "در سیزن ۳ افزونه Midnight، شخصیتی به نام Astalor چالش‌های ویژه‌ای به نام Astalor’s Challenge برای علاقه‌مندان به محتوای دشوارتر تدارک دیده است. این غول جدید Delve مجموعه‌ای از آزمون‌های اختیاری را در پچ 12.2 ارائه می‌دهد که با فعال‌سازی آن‌ها میزان سختی و پاداش مراحل افزایش می‌یابد.",
+    {
+     "t": "h",
+     "x": "نحوه دسترسی به چالش‌های Astalor"
+    },
+    "برای باز کردن این چالش‌ها، باید به Delve Journey Rank 5 برسید و وارد یک Bountiful Delve در سطح Tier 11 شوید. در آنجا تصویری از Image of Astalor ظاهر شده و گزینه‌های موجود را به شما نمایش می‌دهد.",
+    {
+     "t": "h",
+     "x": "چهار چالش اختیاری"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "چالش Echo of Predation: موجوداتی به نام Seething Echoes of Predation در طول Delve روی اعضای گروه قفل می‌شوند و در صورت برخورد فورا آن‌ها را می‌کشند. این اشباح تنها زمانی حرکت می‌کنند که هدف آن‌ها راه برود یا در حالت مبارزه باشد.",
+      "چالش Anguish Incarnate: یک ادد مخصوص با نام Raging Coalesced Anguish داخل محیط ظاهر می‌شود که باید پیش از به پایان رساندن مرحله آن را پیدا کرده و شکست دهید.",
+      "چالش One Life: باید Delve را بدون مرگ کامل کنید و امکان دریافت جان اضافی وجود ندارد.",
+      "چالش Delver’s Trial: سطح آیتم شما تا پایان Delve روی مقدار 324 محدود می‌شود (در حالی که سطح آیتم پیشنهادی برای Tier 11 در سیزن ۳ برابر با ۳۵۴ است)."
+     ]
+    },
+    {
+     "t": "note",
+     "x": "در ابتدا می‌توانید در هر اجرا حداکثر دو چالش را هم‌زمان انتخاب کنید، اما پس از رسیدن به Renown Rank 8 امکان فعال‌سازی هر چهار چالش فراهم می‌شود.",
+     "kind": "info"
+    },
+    {
+     "t": "h",
+     "x": "پاداش‌ها و ماموریت هفتگی"
+    },
+    "در انتهای مسیر، پاداش‌های شما در صندوقچه‌ای به نام Anguished Reliquary قرار می‌گیرد و میزان پاداش بر اساس تعداد چالش‌های فعال تعیین می‌شود. در کنار مواردی چون Crests، Undercoin، Anguish، Delver’s Journey و Voidlight Marl، قطعاتی به نام Heroic Agony Fragments دریافت خواهید کرد. با ترکیب شش عدد از این قطعات، یک قطعه تجهیزات تصادفی از نوع Hero 2/6 ساخته می‌شود.",
+    "همچنین Astalor کوئستی با نام Trial by Anguish در اختیار هر کاراکتر قرار می‌دهد. انجام این ماموریت نیازمند تکمیل چهار مرحله Tier 11 Bountiful Delve با حداقل یک چالش فعال است و یک انگشتر قدرتمند پاداش می‌دهد.",
+    {
+     "t": "h",
+     "x": "مجموعه اچیومنت‌ها"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "اچیومنت Agonizing Challenge I: اتمام یک Delve با حداقل یک چالش فعال",
+      "اچیومنت Agonizing Challenge II: اتمام یک Delve با حداقل دو چالش فعال",
+      "اچیومنت Agonizing Challenge III: اتمام یک Delve با حداقل سه چالش فعال",
+      "اچیومنت Agonizing Challenge IV: اتمام یک Delve با هر چهار چالش فعال"
+     ]
+    },
+    "با تکمیل این اچیومنت‌ها تایتل Anguish Incarnate به شما اعطا خواهد شد. این چالش‌ها هم‌اکنون در سرور Public Test Realm (PTR) در دسترس قرار دارند؛ جایی که تمامی سطوح باز و به‌صورت Bountiful بوده و رنک بازیکنان برای تست کامل روی Renown Rank 10 تنظیم شده است."
+   ],
+   "tags_fa": [
+    "پچ 12.2",
+    "Midnight",
+    "Delves",
+    "PTR"
+   ],
+   "items": [],
+   "title_en": "Midnight Season 3 Delves Features Optional Challenges for Increased Rewards",
+   "source_url": "https://www.wowhead.com/news=384147",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384147-midnight-season-3-delves-features-optional-challenges-for-increased-re.html",
+   "published_at": "2026-12-08T21:39:57Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384147/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384147/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
   {
    "id": 384111,
    "slug": "weapon-models-in-patch-12-2-azerite-void-and-legendary",
@@ -3648,141 +3783,9 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 383983,
-   "slug": "updated-ascendant-venomstone-drops-increased-from-venomous-abyss-bosse",
-   "title_fa": "افزایش دریافت Ascendant Venomstone از ریج و دانجن‌های Mythic+",
-   "lead_fa": "با ریست هفتگی اخیر، میزان دریافت Ascendant Venomstone از باس‌های Venomous Abyss و کلیدهای سطح بالای Mythic+ افزایش یافته است.",
-   "body_fa": [
-    "با ریست هفتگی، باس‌های Venomous Abyss و Mythic Keystones سطح 12 یا بالاتر اکنون Ascended Venomstones بیشتری دراپ می‌کنند. در Patch 12.1.5، آیتم Ascendant Venomstone از منابع گوناگون در دسترس قرار گرفت و به بازیکنان امکان داد برخی از لوت‌های اندگیم خود را با صرف 10 عدد Venomstone برای هر قطعه ارتقا دهند.",
-    "میزان دراپ Ascendant Venomstone بر اساس درجهٔ سختی محتوا تغییر کرده و از منابع مختلف بیشتر شده است:",
-    {
-     "t": "ul",
-     "xs": [
-      "حالت Heroic: هر باس اکنون ۲ عدد Ascendant Venomstones می‌دهد",
-      "حالت Mythic: هر باس اکنون ۴ عدد Ascendant Venomstones می‌دهد",
-      "کلیدهای 14 تا 17: در هر ران ۲ عدد Ascendant Venomstones می‌دهد",
-      "کلیدهای 18 یا بالاتر: در هر ران ۳ عدد Ascendant Venomstones می‌دهد"
-     ]
-    },
-    {
-     "t": "table",
-     "head": [
-      "نوع محتوا",
-      "تعداد Ascendant Venomstone"
-     ],
-     "rows": [
-      [
-       "Mythic Raid Bosses",
-       "4"
-      ],
-      [
-       "Heroic Raid Bosses",
-       "2"
-      ],
-      [
-       "Mythic Keystone Dungeon (+10)",
-       "1"
-      ],
-      [
-       "Mythic Keystone Dungeon (+14)",
-       "2"
-      ],
-      [
-       "Mythic Keystone Dungeon (+18)",
-       "3"
-      ],
-      [
-       "Delve Bountiful Coffers (Tier 11)",
-       "1"
-      ],
-      [
-       "Nightmare Prey Equipment Caches",
-       "1"
-      ]
-     ]
-    },
-    {
-     "t": "note",
-     "x": "بازیکنان هفتهٔ آینده می‌توانند در مجموع 30 عدد Venomstone از تجربهٔ Talebound به دست آورند.",
-     "kind": "tip"
-    },
-    "Blizzard اشاره کرده است که جزئیات بیشتر درباره این تغییرات در مقاله‌ای در آینده منتشر خواهد شد."
-   ],
-   "tags_fa": [],
-   "items": [],
-   "title_en": "[UPDATED] Ascendant Venomstone Drops Increased from Venomous Abyss Bosses and +14 or Higher Mythic+ Keystones",
-   "source_url": "https://www.wowhead.com/news=383983",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383983-updated-ascendant-venomstone-drops-increased-from-venomous-abyss-bosse.html",
-   "published_at": "2026-11-24T23:51:40Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383983/1.png",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383983/1.png",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 383980,
-   "slug": "watch-al-aketh-rising-new-motion-comic-for-wow-forever",
-   "title_fa": "انتشار موشن کامیک Al'Aketh Rising برای WoW: Forever",
-   "lead_fa": "بلیزارد موشن کامیک تازه‌ای با نام Al'Aketh Rising برای WoW: Forever منتشر کرد که ماجرای پاسبانی محلی در جزیرهٔ Zephras Isle را روایت می‌کند.",
-   "body_fa": [
-    "شرکت Blizzard موشن کامیک جدیدی را تحت عنوان Al'Aketh Rising برای WoW: Forever منتشر کرده است. این اثر داستانی ماجراهای یکی از مأموران محلی بنام Constable Aonda از گروه Skyborne را در Zephras Isle پیگیری می‌کند.",
-    {
-     "t": "h",
-     "x": "خلاصهٔ داستان Al'Aketh Rising"
-    },
-    "در این داستان، Constable Aonda راهی یک سکونتگاه دورافتاده می‌شود؛ مکانی که ظاهراً تحت نظارت و کنترلی شدید اداره می‌شود. در این میان، زندانیان تحت مراقبت شدید جابه‌جا می‌شوند، غریبه‌ها با باوری دلهره‌آور لبخند می‌زنند و سکوتی ناخوشایند تهدیدی فزاینده را پنهان می‌کند.",
-    "او برای نزدیک‌تر شدن به حقیقت همراهی نشان می‌دهد، اما خیلی زود در میان اهداف پنهان و تعصبی افراطی گرفتار می‌شود؛ جایی که در سرزمینی زیر سلطهٔ بادها، ایمان کورکورانه می‌تواند به یک طوفان بدل شود.",
-    {
-     "t": "h",
-     "x": "اطلاعات و دست‌اندرکاران"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "راوی: Sam Slade در نقش Constable Aonda",
-      "حروف‌چینی و طراحی متن: AndWorld Design",
-      "قالب دسترسی: نسخهٔ قابل دانلود به‌صورت PDF"
-     ]
-    }
-   ],
-   "tags_fa": [
-    "کمیک",
-    "Forever",
-    "Blizzard"
-   ],
-   "items": [],
-   "title_en": "Watch \"Al'Aketh Rising\" - New Motion Comic for WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=383980",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383980-watch-al-aketh-rising-new-motion-comic-for-wow-forever.html",
-   "published_at": "2026-11-24T18:06:43Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383980/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383980/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
-  {
-   "id": 384149,
-   "title_en": "What do Fabled Stats Do on Gear in Patch 12.2?",
-   "url": "https://www.wowhead.com/news=384149",
-   "category": "PTR",
-   "published_at": "2026-12-08T23:32:50Z"
-  },
   {
    "id": 384152,
    "title_en": "Datamined Class Changes and Tier Set Tuning for Patch 12.2 PTR",
@@ -3803,13 +3806,6 @@
    "url": "https://www.wowhead.com/news=384150",
    "category": "PTR",
    "published_at": "2026-12-08T22:08:12Z"
-  },
-  {
-   "id": 384147,
-   "title_en": "Midnight Season 3 Delves Features Optional Challenges for Increased Rewards",
-   "url": "https://www.wowhead.com/news=384147",
-   "category": "Live",
-   "published_at": "2026-12-08T21:39:57Z"
   },
   {
    "id": 384143,
@@ -4055,6 +4051,20 @@
    "url": "https://www.wowhead.com/news=384037",
    "category": "PTR",
    "published_at": "2026-12-01T19:36:08Z"
+  },
+  {
+   "id": 384038,
+   "title_en": "Top-Ranking Mythic+ Achievements Now Earned By Spec in Midnight Season 3",
+   "url": "https://www.wowhead.com/news=384038",
+   "category": "Live",
+   "published_at": "2026-12-01T19:03:14Z"
+  },
+  {
+   "id": 384036,
+   "title_en": "No Onyxia Changes and Possible Rep-Locked Bosses: Blizzard Releases Raid Teaser for WoW: Forever",
+   "url": "https://www.wowhead.com/news=384036",
+   "category": "Forever",
+   "published_at": "2026-12-01T18:20:52Z"
   }
  ]
 }
