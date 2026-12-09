@@ -1,100 +1,25 @@
 {
  "day": "2026-12-09",
- "published_today": 4,
+ "published_today": 8,
  "held": {
   "384152": {
    "reason": "G4 numbers from source missing in article: 0%2, 104.314%78.2355, 20%25, 26%30, 30%25, 300%200, 417.256%312.942, 839.552%503.731 | G5 English token not in source: outlaw | G5 English token not in source: enhancement | هشدار: 1",
    "at": "2026-12-09T10:29:35Z",
    "at_ts": 1796812175.289917
+  },
+  "384139": {
+   "reason": "بازبین پاسخ معتبر نداد: Gemini request failed: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | G4 numbers from source missing in article: 0.5, 1.60.1, 10, 11, 11:06, 12, 13, 19",
+   "at": "2026-12-09T12:09:03Z",
+   "at_ts": 1796818143.20608
   }
  },
  "ingest_fails": {
   "383735": 1
  },
- "updated_at": "2026-12-09T10:29:35Z",
+ "updated_at": "2026-12-09T12:09:03Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "384046",
-    "ts": "2026-12-08T21:55:21Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 23.4,
-    "attempts": 1
-   },
-   {
-    "id": "384044",
-    "ts": "2026-12-08T21:55:43Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 21.8,
-    "attempts": 1
-   },
-   {
-    "id": "384042",
-    "ts": "2026-12-08T21:56:05Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 21.9,
-    "attempts": 1
-   },
-   {
-    "id": "384039",
-    "ts": "2026-12-08T21:56:08Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 2.7,
-    "attempts": 1
-   },
-   {
-    "id": "384037",
-    "ts": "2026-12-08T21:56:21Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 13.5,
-    "attempts": 1
-   },
-   {
-    "id": "384038",
-    "ts": "2026-12-08T21:56:44Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 22.3,
-    "attempts": 1
-   },
-   {
-    "id": "384036",
-    "ts": "2026-12-08T21:56:57Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 13.6,
-    "attempts": 1
-   },
-   {
-    "id": "384031",
-    "ts": "2026-12-08T21:57:08Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 10.5,
-    "attempts": 1
-   },
    {
     "id": "384013",
     "ts": "2026-12-08T21:57:29Z",
@@ -4013,6 +3938,86 @@
     "blocks": 3,
     "warns": 1,
     "sec": 129.6,
+    "attempts": 2
+   },
+   {
+    "id": "384148",
+    "ts": "2026-12-09T11:39:11Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 194.1,
+    "attempts": 1
+   },
+   {
+    "id": "384150",
+    "ts": "2026-12-09T11:40:42Z",
+    "path": "primary",
+    "result": "skip",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 91.1,
+    "attempts": 1
+   },
+   {
+    "id": "384143",
+    "ts": "2026-12-09T11:44:37Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 235.2,
+    "attempts": 1
+   },
+   {
+    "id": "384144",
+    "ts": "2026-12-09T11:52:07Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 449.9,
+    "attempts": 1
+   },
+   {
+    "id": "384142",
+    "ts": "2026-12-09T11:54:52Z",
+    "path": "primary",
+    "result": "skip",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 164.9,
+    "attempts": 1
+   },
+   {
+    "id": "384141",
+    "ts": "2026-12-09T11:59:22Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 269.6,
+    "attempts": 0
+   },
+   {
+    "id": "384140",
+    "ts": "2026-12-09T12:01:13Z",
+    "path": "primary",
+    "result": "skip",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 111.1,
+    "attempts": 1
+   },
+   {
+    "id": "384139",
+    "ts": "2026-12-09T12:09:03Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 2,
+    "warns": 0,
+    "sec": 470.0,
     "attempts": 2
    }
   ]
