@@ -1,62 +1,18 @@
 {
  "day": "2026-12-09",
- "published_today": 10,
- "held": {},
+ "published_today": 14,
+ "held": {
+  "384159": {
+   "reason": "G5 English token not in source: wood | G5 English token not in source: professions | G5 English token not in source: camping",
+   "at": "2026-12-09T21:56:39Z",
+   "at_ts": 1796853399.502492
+  }
+ },
  "ingest_fails": {},
- "updated_at": "2026-12-09T20:33:48Z",
+ "updated_at": "2026-12-09T22:04:17Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "384130",
-    "ts": "2026-12-09T04:16:32Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 10.6,
-    "attempts": 1
-   },
-   {
-    "id": "384125",
-    "ts": "2026-12-09T04:17:00Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 28.2,
-    "attempts": 1
-   },
-   {
-    "id": "384127",
-    "ts": "2026-12-09T04:17:16Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 16.0,
-    "attempts": 1
-   },
-   {
-    "id": "384126",
-    "ts": "2026-12-09T04:17:45Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 29.0,
-    "attempts": 1
-   },
-   {
-    "id": "384115",
-    "ts": "2026-12-09T04:17:53Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 8.0,
-    "attempts": 1
-   },
    {
     "id": "384104",
     "ts": "2026-12-09T04:18:24Z",
@@ -4005,6 +3961,56 @@
     "blocks": 0,
     "warns": 0,
     "sec": 37.3,
+    "attempts": 1
+   },
+   {
+    "id": "384164",
+    "ts": "2026-12-09T21:52:38Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 270.0,
+    "attempts": 2
+   },
+   {
+    "id": "384159",
+    "ts": "2026-12-09T21:56:39Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 3,
+    "warns": 0,
+    "sec": 240.7,
+    "attempts": 2
+   },
+   {
+    "id": "384157",
+    "ts": "2026-12-09T22:00:44Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 245.1,
+    "attempts": 1
+   },
+   {
+    "id": "384151",
+    "ts": "2026-12-09T22:02:07Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 82.6,
+    "attempts": 1
+   },
+   {
+    "id": "384158",
+    "ts": "2026-12-09T22:04:17Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 130.0,
     "attempts": 1
    }
   ]
