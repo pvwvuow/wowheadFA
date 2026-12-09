@@ -159,7 +159,7 @@
   ],
   "chars": 1761
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384151/1.jpg",
@@ -167,7 +167,47 @@
   }
  ],
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384151/1.jpg",
- "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
- "hold_count": 1,
- "hold_at": "2026-12-09T21:11:36Z"
+ "article_fa": {
+  "title_fa": "فیلتر جدید جست‌وجوی Stat در Auction House پچ 12.2",
+  "lead_fa": "در پچ 12.2 امکان جست‌وجوی مستقیم بر اساس Statهای مختلف به Auction House اضافه می‌شود تا یافتن آیتم‌ها آسان‌تر شود.",
+  "body_fa": [
+   "در پچ 12.2 بازیکنان می‌توانند در نوار جست‌وجوی Auction House بر اساس Statهای مشخص به جست‌وجو بپردازند؛ قابلیتی که خرید آیتم‌های مد نظر از جمله gemها و consumables را بسیار ساده‌تر می‌کند.",
+   {
+    "t": "h",
+    "x": "نحوه کارکرد جست‌وجو بر اساس Stat"
+   },
+   "از این پس با وارد کردن نام Stat در نوار جست‌وجوی Auction House، آیتم‌هایی که آن Stat را می‌دهند نمایش داده می‌شوند. فیلترهای Stat گسترش یافته‌اند تا شامل مواردی با چند Stat باشند، نه صرفاً آیتم‌هایی که منحصراً یک ویژگی خاص دارند.",
+   "بازیکنان می‌توانند نام کامل یک مشخصه مثل Mastery یا بخش کوتاه‌شده‌ای از آن مانند Mast را بنویسند. همچنین جست‌وجوی هم‌زمان چند Stat در یک خط امکان‌پذیر است تا آیتم‌های مد نظر دقیق‌تر پیدا شوند.",
+   {
+    "t": "ul",
+    "xs": [
+     "جست‌وجوی نمونه: Str Mas",
+     "جست‌وجوی نمونه: multicraft resourcefulness",
+     "جست‌وجوی ترکیب‌هایی مانند crit mastery برای یافتن gemهای خاص"
+    ]
+   },
+   {
+    "t": "h",
+    "x": "وضعیت تست در PTR و باگ‌های فعلی"
+   },
+   "در سرور PTR امکان جست‌وجوی Primary Stats، Secondary Stats و Tertiary Stats فراهم است. با این حال، در حالی که Secondary Stats و Tertiary Stats عملکرد مناسبی دارند، وضعیت Primary Stats هنوز چندان مطلوب نیست.",
+   "بسیاری از consumables دارای Primary Stat بسته به کلاس تغییر می‌کنند یا در توضیحات آن‌ها صرفاً عبارت Primary Stat ذکر شده است؛ برای نمونه [[item:Light's Potential]] یا [[item:Enchant Chest - Mark of the Worldsoul]] با عبارت Agi پیدا نمی‌شوند، اما برای [[item:Void-Touched Augment Rune]] کار می‌کند.",
+   {
+    "t": "note",
+    "x": "در حال حاضر جست‌وجوی حروفی باگ‌هایی دارد؛ مثلاً جست‌وجوی Agi آیتم [[item:Flask of the Magisters]] را به دلیل وجود حروف agi در نامش می‌آورد، یا جست‌وجوی Str آیتم‌های دارای Critical Strike را نمایش می‌دهد.",
+    "kind": "warn"
+   },
+   "با وجود باگ‌های فعلی در PTR، انتظار می‌رود پس از رفع این ایرادات، جست‌وجوی دقیق در Auction House بهبود چشمگیری پیدا کند."
+  ],
+  "tags_fa": [
+   "پچ 12.2",
+   "Auction House",
+   "PTR"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-09T22:02:07Z"
+ }
 }
