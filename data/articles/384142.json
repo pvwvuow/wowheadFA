@@ -99,12 +99,51 @@
   ],
   "chars": 1317
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384142/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384142/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384142/1.jpg",
+ "article_fa": {
+  "title_fa": "بازگشت جوایز قدیمی Recruit-a-Friend در بسته جشن ۵۰ دلاری World of Warcraft",
+  "lead_fa": "به مناسبت سی‌امین سالگرد Battle.net، بسته جدید Celebration Bundle با هفت پاداش قدیمی سیستم Recruit-a-Friend در دسترس بازیکنان قرار گرفته است.",
+  "body_fa": [
+   "به مناسبت ۳۰ سالگی Battle.net، بسته جدید World of Warcraft Celebration Bundle با قیمت ۵۰ دلار (یا معادل منطقه‌ای آن) در دسترس قرار گرفته است. این بسته ویژه تا ۵ ژانویه قابل خریداری خواهد بود و شامل هفت جایزه قدیمی از سیستم Recruit-a-Friend است که در حالت عادی دیگر در بازی در دسترس نیستند.",
+   {
+    "t": "h",
+    "x": "آیتم‌های موجود در بسته"
+   },
+   "جوایز گنجانده‌شده در این بسته به دوره‌های گذشته بازی تعلق دارند و شامل موارد زیر می‌شوند:",
+   {
+    "t": "ul",
+    "xs": [
+     "[[item:Renowned Explorer's Tabard]] (در اصل متعلق به Recruit-a-Friend در BFA)",
+     "[[item:Keys to the Explorer's Jungle Hopper]] (در اصل متعلق به Recruit-a-Friend در BFA)",
+     "[[item:Reins of the Explorer's Dunetrekker]] (در اصل متعلق به Recruit-a-Friend در BFA)",
+     "[[item:Renowned Explorer's Rucksack]] (در اصل متعلق به Recruit-a-Friend در BFA)",
+     "[[item:Ensemble: Renowned Explorer's Attire]] (در اصل متعلق به Recruit-a-Friend در BFA)",
+     "[[item:Rikki's Pith Helmet]] (در اصل متعلق به Recruit-a-Friend در BFA)",
+     "[[item:Enchanted Jade]] (در اصل متعلق به Recruit-a-Friend در MoP)"
+    ]
+   },
+   {
+    "t": "note",
+    "x": "طبق توضیحات رسمی این بسته، در صورتی که یک یا چند آیتم از قبل در Collection بازیکن موجود باشد، قیمت نهایی بسته به‌طور خودکار کاهش می‌یابد تا این موارد محاسبه نشوند.",
+    "kind": "info"
+   }
+  ],
+  "tags_fa": [
+   "فروشگاه بلیزارد",
+   "Recruit-a-Friend",
+   "Battle.net"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-09T11:10:49Z"
+ }
 }
