@@ -116,12 +116,48 @@
   ],
   "chars": 1021
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384140/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384140/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384140/1.jpg",
+ "article_fa": {
+  "title_fa": "کوئست هفتگی جدید برای پاکسازی سیاهچال‌های Blackrock و شانس دریافت ۱۰۰ گلد",
+  "lead_fa": "کوئست هفتگی این هفته با نام In Demand - Blackrock Legal Records در دسترس قرار گرفته و از بازیکنان می‌خواهد با شکست باس‌های نهایی سه دانجن Blackrock، شانس خود را برای دریافت ۱۰۰ گلد امتحان کنند.",
+  "body_fa": [
+   "کوئست هفتگی این هفته با عنوان In Demand - Blackrock Legal Records فعال شده است و بازیکنان را موظف می‌کند سه دانجن منطقهٔ Blackrock را برای به دست آوردن گلد اضافی به پایان برسانند.",
+   {
+    "t": "h",
+    "x": "آیتم‌های مورد نیاز و باس‌های هدف"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "دریافت [[item:Nefarion's Remit]] از General Drakkisath (آخرین باس در UBRS)",
+     "دریافت [[item:Overseer's License]] از Overlord Wyrmthalak (آخرین باس در LBRS)",
+     "دریافت [[item:Bronzebeard Wedding Contract]] از Emperor Dagran Thaurissan (آخرین باس در BRD)"
+    ]
+   },
+   "این سه سیاهچال برای بازیکنان در لول 60 بسیار رایج‌تر هستند، زیرا در مقایسه با سیاهچال‌های هفتهٔ گذشته یعنی Shaper's Terrace، Sunken Temple و Blackmaw Hold، بسیاری از آیتم‌های Pre-Raid BiS از دانجن‌های Blackrock به دست می‌آیند.",
+   "علاوه بر این، خط کوئست Tier 0 و 0.5 نیز بازیکنان را وارد این سیاهچال‌ها می‌کند؛ بنابراین پیدا کردن گروه و اتمام این کوئست هفتگی بسیار آسان‌تر خواهد بود.",
+   {
+    "t": "note",
+    "x": "برای دریافت این مأموریت به Booty Bay بروید و با Pix Xizzix صحبت کنید، یا از دوستانتان بخواهید آن را با شما به اشتراک بگذارند (Share).",
+    "kind": "info"
+   }
+  ],
+  "tags_fa": [
+   "کوئست هفتگی",
+   "سیاهچال",
+   "گلد"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-09T15:20:30Z"
+ }
 }
