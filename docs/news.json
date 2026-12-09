@@ -1,56 +1,148 @@
 {
- "generated": "2026-12-09T23:17:46Z",
+ "generated": "2026-12-09T23:19:56Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
   {
-   "id": 384159,
-   "slug": "forever-raid-compendium-barrow-deeps-onyxia-s-lair-and-hyjal-summit",
-   "title_fa": "مجموعه راهنماهای رید در World of Warcraft: Forever",
-   "lead_fa": "نخستین مجموعه از ریدهای World of Warcraft: Forever تا ساعاتی دیگر در دسترس قرار می‌گیرد و راهنماهای مربوط به باس‌ها، استراتژی‌ها و غنایم منتشر شده‌اند.",
+   "id": 384164,
+   "slug": "eu-players-unable-to-loot-items-if-main-backpack-is-full",
+   "title_fa": "مشکل لوت نشدن آیتم‌ها برای بازیکنان سرورهای اروپا در صورت پر بودن کوله‌پشتی اصلی",
+   "lead_fa": "بازیکنان سرورهای اروپا با مشکلی مواجه شده‌اند که در صورت پر بودن کوله‌پشتی اصلی، آیتم‌های جدید وارد کیف‌هایشان نمی‌شود.",
    "body_fa": [
-    "نخستین ریدهای World of Warcraft: Forever تا چند ساعت دیگر آغاز می‌شوند. این محتوا شامل سه رید با ظرفیت‌های متفاوت است و راهنماهای لازم برای رویارویی با باس‌ها، لوت و نیازمندی‌های ورود آماده شده‌اند.",
+    "گزارش‌های متعددی از سوی بازیکنان منطقه EU منتشر شده است که نشان می‌دهد آیتم‌های دریافتی وارد کیف آن‌ها نمی‌شوند. این باگ هنگام خرید از Auction House، استفاده از بونس رول روی Ula'tek یا تمام کردن یک Delve رخ داده است.",
+    "طبق کشف بازیکنان، این ایراد به داشتن فضای خالی در کوله‌پشتی اصلی یا همان Main Backpack مربوط است؛ چرا که پس از خالی کردن فضا در کوله‌پشتی اصلی و خروج و ورود دوباره به بازی، غنایم ظاهر می‌شوند.",
+    {
+     "t": "quote",
+     "x": "سلام به همگی! این یک مشکل شناخته‌شده است که بازیکنان EU را تحت تأثیر قرار داده و ما در تلاشیم تا امشب آن را برطرف کنیم. در این فاصله، آیتم‌های متأثر نباید برای همیشه از دست بروند و پس از آزاد کردن فضا در کوله‌پشتی اصلی خود و ورود مجدد به بازی یا زدن reload/ باید دوباره ظاهر شوند. از گزارش‌های شما سپاسگزاریم.",
+     "by": "Blizzard"
+    },
+    {
+     "t": "note",
+     "x": "بازیکنان سرورهای اروپا برای اطمینان از وجود فضای خالی همیشگی در کوله‌پشتی اصلی، در حال حاضر می‌توانند ادان کیف خود را غیرفعال کنند.",
+     "kind": "tip"
+    },
+    "شرکت Blizzard تأیید کرده که از این اختلال باخبر است، آیتم‌ها برای همیشه پاک نخواهند شد و تیم سازنده قصد دارد تا امشب مشکل را رفع کند."
+   ],
+   "tags_fa": [
+    "باگ",
+    "مشکلات سرور",
+    "لوت",
+    "کوله‌پشتی"
+   ],
+   "items": [],
+   "title_en": "EU Players Unable to Loot Items if Main Backpack is Full",
+   "source_url": "https://www.wowhead.com/news=384164",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384164-eu-players-unable-to-loot-items-if-main-backpack-is-full.html",
+   "published_at": "2026-12-09T19:15:30Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384164/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384164/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384157,
+   "slug": "players-can-now-skin-mobs-above-level-60-in-wow-forever",
+   "title_fa": "امکان Skin کردن موجودات بالاتر از لول ۶۰ در WoW: Forever فراهم شد",
+   "lead_fa": "با انتشار یک هاتفیکس، بازیکنان WoW: Forever اکنون می‌توانند موجودات بالاتر از لول ۶۰، از جمله The Beast در دانجن Upper Blackrock Spire را Skin کنند.",
+   "body_fa": [
+    "در بازی WoW: Forever بازیکنان اکنون قادرند موجودات بالاتر از لول ۶۰ را Skin کنند که باس The Beast در Upper Blackrock Spire (UBRS) نیز شامل آن می‌شود.",
     {
      "t": "h",
-     "x": "سه رید در دسترس"
+     "x": "نحوه محاسبه مهارت Skinning و عبور از سقف مهارت"
     },
+    "به‌جز موجودات سطح پایین، بازیکنان برای Skin کردن یک موجود باید به اندازه ۵ برابر لول آن موجود مهارت Skinning داشته باشند؛ برای مثال مهارت ۲۰۰ برای یک موجود لول ۴۰ و مهارت ۳۰۰ برای یک موجود لول ۶۰ نیاز است. در دانجن‌های اندگیم مانند Upper Blackrock Spire، برخی موجودات قابل اسکین در لول‌های ۶۱ و ۶۲ قرار دارند که به‌ترتیب به مهارت‌های ۳۰۵ و ۳۱۰ نیاز خواهند داشت.",
+    "از آنجا که سقف مهارت در WoW: Forever روی ۳۰۰ قرار دارد، بازیکنان برای رسیدن به ارقام بالاتر باید آیتم‌هایی با بونوس مهارت Skinning تجهیز کنند. رایج‌ترین آیتم [[item:Pip's Skinner]] از باس The Beast در UBRS است و روش دیگر نیز استفاده از انچنت دستکش با نام Enchant Gloves - Advanced Skinning به شمار می‌رود.",
+    {
+     "t": "h",
+     "x": "مشکل اولیه و برطرف شدن آن در هاتفیکس"
+    },
+    "از زمان عرضه WoW: Forever، بازیکنان متوجه شده بودند که حتی با داشتن مهارت کافی، امکان Skin کردن موجودات بالاتر از لول ۶۰ وجود نداشت. این موضوع مانع دسترسی بازیکنان به متریال ارزشمند [[item:Pristine Hide of the Beast]] از باس The Beast می‌شد؛ آیتمی که در ساخت برخی تجهیزات باارزش برای Pre-BiS کاربرد دارد.",
+    "با اینکه برخی آیتم‌های کرفتینگ دیگر مربوط به Skinning هنوز در بازی نیستند (مانند Core Hounds در Molten Core)، بسیاری از بازیکنان نگران اسکین کردن Onyxia در روز عرضه این رید بودند؛ موردی که نیازمند مهارت ۳۱۵ است و آیتم [[item:Scale of Onyxia]] از آن دراپ می‌شود. این متریال برای ساخت [[item:Onyxia Scale Cloak]] نیاز خواهد بود که آیتم لازمی برای رید Blackwing Lair محسوب می‌شود، هرچند این رید هنوز برای WoW: Forever معرفی نشده است.",
+    {
+     "t": "note",
+     "x": "با هاتفیکس دیروز، امکان Skin کردن موجودات بالاتر از لول ۶۰ در صورت داشتن مهارت مورد نیاز فعال شده است. اگر امروز به سراغ UBRS یا Onyxia می‌روید، آیتم‌های تقویت Skinning خود را همراه ببرید.",
+     "kind": "tip"
+    }
+   ],
+   "tags_fa": [
+    "WoW Forever",
+    "هاتفیکس",
+    "Skinning",
+    "UBRS"
+   ],
+   "items": [],
+   "title_en": "Players Can Now Skin Mobs Above Level 60 in WoW: Forever",
+   "source_url": "https://www.wowhead.com/news=384157",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384157-players-can-now-skin-mobs-above-level-60-in-wow-forever.html",
+   "published_at": "2026-12-09T16:30:05Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384157/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384157/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384151,
+   "slug": "new-auction-house-filter-in-patch-12-2-makes-for-easier-searches",
+   "title_fa": "فیلتر جدید جست‌وجوی Stat در Auction House پچ 12.2",
+   "lead_fa": "در پچ 12.2 امکان جست‌وجوی مستقیم بر اساس Statهای مختلف به Auction House اضافه می‌شود تا یافتن آیتم‌ها آسان‌تر شود.",
+   "body_fa": [
+    "در پچ 12.2 بازیکنان می‌توانند در نوار جست‌وجوی Auction House بر اساس Statهای مشخص به جست‌وجو بپردازند؛ قابلیتی که خرید آیتم‌های مد نظر از جمله gemها و consumables را بسیار ساده‌تر می‌کند.",
+    {
+     "t": "h",
+     "x": "نحوه کارکرد جست‌وجو بر اساس Stat"
+    },
+    "از این پس با وارد کردن نام Stat در نوار جست‌وجوی Auction House، آیتم‌هایی که آن Stat را می‌دهند نمایش داده می‌شوند. فیلترهای Stat گسترش یافته‌اند تا شامل مواردی با چند Stat باشند، نه صرفاً آیتم‌هایی که منحصراً یک ویژگی خاص دارند.",
+    "بازیکنان می‌توانند نام کامل یک مشخصه مثل Mastery یا بخش کوتاه‌شده‌ای از آن مانند Mast را بنویسند. همچنین جست‌وجوی هم‌زمان چند Stat در یک خط امکان‌پذیر است تا آیتم‌های مد نظر دقیق‌تر پیدا شوند.",
     {
      "t": "ul",
      "xs": [
-      "Onyxia's Lair: یک رید ۴۰ نفره با حضور تک‌باس Onyxia که تنها رید بازگشتی کلاسیک در زمان عرضه است و ورود به آن نیازمند زنجیره‌کوئست attunement ویژه هر فکشن است.",
-      "Barrow Deeps: ریدی کاملاً جدید و ۱۰ نفره با باس‌های منحصر‌به‌فرد و بدون سابقه آزمایش در PTR.",
-      "Hyjal Summit: نخستین رید ۲۰ نفره که محتوایی کاملاً تازه محسوب می‌شود و در محدوده Nordrassil جریان دارد."
+      "جست‌وجوی نمونه: Str Mas",
+      "جست‌وجوی نمونه: multicraft resourcefulness",
+      "جست‌وجوی ترکیب‌هایی مانند crit mastery برای یافتن gemهای خاص"
      ]
     },
     {
      "t": "h",
-     "x": "سیستم‌های جدید و سلاح لجندری"
+     "x": "وضعیت تست در PTR و باگ‌های فعلی"
     },
-    "این نسخه تمرکز بالایی بر سیستم‌های تازه دارد که شامل افکت‌های biome و یک legendary staff کاملاً جدید برای هیلرها می‌شود. راهنماهایی نیز برای بخش‌هایی مانند Taldramir و اقلام مصرفی رید تدارک دیده شده است.",
+    "در سرور PTR امکان جست‌وجوی Primary Stats، Secondary Stats و Tertiary Stats فراهم است. با این حال، در حالی که Secondary Stats و Tertiary Stats عملکرد مناسبی دارند، وضعیت Primary Stats هنوز چندان مطلوب نیست.",
+    "بسیاری از consumables دارای Primary Stat بسته به کلاس تغییر می‌کنند یا در توضیحات آن‌ها صرفاً عبارت Primary Stat ذکر شده است؛ برای نمونه [[item:Light's Potential]] یا [[item:Enchant Chest - Mark of the Worldsoul]] با عبارت Agi پیدا نمی‌شوند، اما برای [[item:Void-Touched Augment Rune]] کار می‌کند.",
     {
      "t": "note",
-     "x": "به دلیل پنهان بودن آیتم‌ها تا زمان کشف آن‌ها توسط بازیکنان، فهرست‌های سنتی BiS از پیش آماده نیستند و هم‌گام با پیشروی در ریدها به‌روزرسانی خواهند شد.",
-     "kind": "info"
+     "x": "در حال حاضر جست‌وجوی حروفی باگ‌هایی دارد؛ مثلاً جست‌وجوی Agi آیتم [[item:Flask of the Magisters]] را به دلیل وجود حروف agi در نامش می‌آورد، یا جست‌وجوی Str آیتم‌های دارای Critical Strike را نمایش می‌دهد.",
+     "kind": "warn"
     },
-    "هم‌زمان با آغاز ریدها و کشف جزئیات غنایم و باس‌ها، اطلاعات تکمیلی و راهنماهای کلاس‌ها در دسترس قرار خواهند گرفت."
+    "با وجود باگ‌های فعلی در PTR، انتظار می‌رود پس از رفع این ایرادات، جست‌وجوی دقیق در Auction House بهبود چشمگیری پیدا کند."
    ],
    "tags_fa": [
-    "World of Warcraft: Forever",
-    "رید",
-    "راهنما"
+    "پچ 12.2",
+    "Auction House",
+    "PTR"
    ],
    "items": [],
-   "title_en": "Forever Raid Compendium: Barrow Deeps, Onyxia's Lair, and Hyjal Summit",
-   "source_url": "https://www.wowhead.com/news=384159",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384159-forever-raid-compendium-barrow-deeps-onyxia-s-lair-and-hyjal-summit.html",
-   "published_at": "2026-12-09T17:00:00Z",
+   "title_en": "New Auction House Filter in Patch 12.2 Makes for Easier Searches",
+   "source_url": "https://www.wowhead.com/news=384151",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384151-new-auction-house-filter-in-patch-12-2-makes-for-easier-searches.html",
+   "published_at": "2026-12-09T16:00:00Z",
    "model": "gemini-flash-latest",
    "via": "auto-gemini",
    "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384159/1.jpg",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384151/1.jpg",
    "images": [
     {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384159/1.jpg",
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384151/1.jpg",
      "cap": ""
     }
    ]
@@ -59,34 +151,34 @@
    "id": 384158,
    "slug": "darkmoon-decks-become-available-today-before-raids-open",
    "title_fa": "در دسترس قرار گرفتن Darkmoon Decks پیش از بازگشایی ریدها",
-   "lead_fa": "بلیزارد اعلام کرده است که Darkmoon Decks پیش از آغاز به کار ریدها در دسترس بازیکنان قرار خواهند گرفت.",
+   "lead_fa": "بلیزارد اعلام کرده است که Darkmoon Decks پیش از آغاز به کار ریدها در دسترس بازیکنان قرار می‌گیرد.",
    "body_fa": [
-    "طبق اعلام Blizzard، کارت‌های Darkmoon Decks امروز و پیش از آغاز ریدها فعال می‌شوند. در حال حاضر Darkmoon Faire در خارج از Thunder Bluff واقع در منطقه Mulgore مستقر است و به همین دلیل بازیکنان Alliance مسیر نسبتاً طولانی‌تری برای رسیدن به آن پیش رو دارند.",
-    "در بررسی‌های صورت‌گرفته مشخص شده است که این دسته‌ها حدود دو ساعت پیش از فعال شدن رسمی ریدها در دسترس و قابل استفاده خواهند بود.",
+    "طبق اعلام بلیزارد، بازیکنان می‌توانند Darkmoon Decks را پیش از باز شدن ریدها دریافت کنند. رویداد Darkmoon Faire در حال حاضر بیرون از Thunder Bluff در منطقهٔ Mulgore مستقر است و به همین دلیل بازیکنان Alliance برای رسیدن به آن مسیر طولانی‌تری در پیش دارند.",
+    "با بررسی‌های انجام‌شده، این دک‌ها فردا و حدود دو ساعت پیش از فعال شدن رسمی ریدها، فعال و در دسترس خواهند بود.",
     {
      "t": "h",
-     "x": "گزینه‌های موجود برای دریافت کارت‌ها"
+     "x": "کارت‌ها و دسته‌های مربوطه"
     },
-    "بازیکنانی که پیش از ورود به رید به دنبال دریافت کارت‌های Darkmoon Card هستند، گزینه‌های زیر را در اختیار دارند:",
+    "اگر قصد دارید پیش از ورود به رید یکی از کارت‌های Darkmoon Card را تهیه کنید، گزینه‌های موجود به شرح زیر هستند:",
     {
      "t": "ul",
      "xs": [
-      "دریافت [[item:Darkmoon Card: Blue Dragon]] از Beasts Deck",
-      "دریافت [[item:Darkmoon Card: Maelstrom]] از Elementals Deck",
-      "دریافت [[item:Darkmoon Card: Twisting Nether]] از Portals Deck",
-      "دریافت [[item:Darkmoon Card: Heroism]] از Warlords Deck"
+      "[[item:Darkmoon Card: Blue Dragon]] از Beasts Deck",
+      "[[item:Darkmoon Card: Maelstrom]] از Elementals Deck",
+      "[[item:Darkmoon Card: Twisting Nether]] از Portals Deck",
+      "[[item:Darkmoon Card: Heroism]] از Warlords Deck"
      ]
     },
     {
      "t": "note",
-     "x": "محل استقرار فیر در بیرون Thunder Bluff است و بازیکنان جناح الاینس باید مسافتی را برای رسیدن به آن طی کنند.",
+     "x": "محل برگزاری رویداد در Mulgore و نزدیکی Thunder Bluff قرار دارد؛ بنابراین بازیکنان جبههٔ Alliance باید زمان بیشتری را برای رسیدن به محل در نظر بگیرند.",
      "kind": "info"
     }
    ],
    "tags_fa": [
-    "دارک‌مون فیر",
     "رید",
-    "آیتم"
+    "دارک‌مون فیر",
+    "بلیزارد"
    ],
    "items": [],
    "title_en": "Darkmoon Decks Become Available Today Before Raids Open",
@@ -3707,128 +3799,22 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384045,
-   "slug": "death-knights-unable-to-use-runeforge-after-patch-12-1-7-blizzard-work",
-   "title_fa": "از کار افتادن Runeforge برای Death Knightها در پچ 12.1.7 و پیگیری Blizzard",
-   "lead_fa": "پس از انتشار پچ 12.1.7، بازیکنان کلاس Death Knight امکان استفاده از قابلیت Runeforge را از دست داده‌اند و بلیزارد اعلام کرده که در حال آماده‌سازی یک اصلاحیه است.",
-   "body_fa": [
-    "با انتشار پچ 12.1.7 در ۱ دسامبر 2026 در ساعت 21، گزارش‌های متعددی در خبر شماره 384045 پیرامون بروز اختلال برای کلاس Death Knight ثبت شد. بر اساس این گزارش‌ها، قابلیت Runeforge پس از اعمال این به‌روزرسانی از کار افتاده است.",
-    {
-     "t": "quote",
-     "x": "سلام به Death Knightها! ما از مشکل پیش‌آمده برای Runeforge باخبر هستیم و در حال کار روی یک راه‌حل هستیم.",
-     "by": "Blizzard"
-    },
-    {
-     "t": "note",
-     "x": "تیم پشتیبانی و توسعه بازی اعلام کرده که روند آماده‌سازی فیکس برای بازگرداندن عملکرد این قابلیت در جریان است.",
-     "kind": "info"
-    },
-    "در بخش بازخوردهای کاربران، ۱۹ دیدگاه در صفحات ۱ تا 19 ثبت شد که در آن‌ها کاربرانی نظیر Skullhawk13 به همراه نظراتی با امتیازهای 12، منفی 16 و منفی 18 درباره مشکلات ساختاری این به‌روزرسانی تبادل نظر کردند.",
-    "هم‌زمان اخبار دیگری از نسخه بعدی نظیر پچ 12.2 و تغییرات PTR منتشر شده و مواردی چون محتوای هولی‌دی در فاصله 13 ساعت و ست‌های PvP در 17 ساعت گذشته، در کنار بحث‌های پیرامون پچ‌های 14 تا 20 سال اخیر مورد اشاره جامعه قرار گرفته است."
-   ],
-   "tags_fa": [
-    "پچ 12.1.7",
-    "Death Knight",
-    "باگ",
-    "Blizzard"
-   ],
-   "items": [],
-   "title_en": "Death Knights Unable to Use Runeforge After Patch 12.1.7 - Blizzard Working on Fix",
-   "source_url": "https://www.wowhead.com/news=384045",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384045-death-knights-unable-to-use-runeforge-after-patch-12-1-7-blizzard-work.html",
-   "published_at": "2026-12-02T03:30:11Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384045/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384045/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384041,
-   "slug": "omnium-folio-points-reset-midnight-patch-12-1-7-known-issues-and-infor",
-   "title_fa": "ریست امتیازهای Omnium Folio و مشکلات شناخته‌شده در پچ 12.1.7 بازی Midnight",
-   "lead_fa": "با انتشار به‌روزرسانی Midnight: Echoes of the Worldcore در پچ 12.1.7، تمامی امتیازهای Omnium Folio ریست شدند و بلیزارد فهرستی از مشکلات شناخته‌شدهٔ این آپدیت را به اشتراک گذاشت.",
-   "body_fa": [
-    "با در دسترس قرار گرفتن به‌روزرسانی محتوایی Midnight: Echoes of the Worldcore در پچ 12.1.7، شرکت Blizzard فهرستی از اطلاعات و مشکلات فنی در دست بررسی را منتشر کرد. بر این اساس، با اضافه شدن رون‌های جدید به سیستم Omnium Folio، تمام امتیازهای قبلی بازیکنان بازنشانی شده است تا امکان انتخاب گره‌های تازه را داشته باشند.",
-    {
-     "t": "note",
-     "x": "بازیکنان باید امتیازهای قبلی خود را مجدداً تخصیص دهند تا در حین تلاش برای باز کردن امتیاز بعدی، نودهای جدید را به دلخواه انتخاب کنند.",
-     "kind": "info"
-    },
-    {
-     "t": "h",
-     "x": "فهرست مشکلات فنی در حال بررسی"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "در Tattered Theater Curtain فاصلهٔ قابل‌مشاهده‌ای بین پرده‌های جلو و عقب دیده می‌شود.",
-      "در صورت جابه‌جا شدن اتاق ورودی (Entry room)، بازیکن به مدت ۱ تا ۵ ثانیه خارج از اتاق ریسپاون می‌شود.",
-      "آیتم تزئینی Blue Vulpera Cushion در مدل خود بالشتک‌های اضافی نمایش می‌دهد.",
-      "برخی از وسایل نشستن، بازیکن را در ارتفاع نامناسبی قرار می‌دهند.",
-      "یک اسلات رنگ در Striped Theater Curtain تاثیری روی رنگ آن نمی‌گذارد.",
-      "آیتم‌های Tabards در زره سینه (chest armor) دچار تداخل گرافیکی (Clipping) می‌شوند.",
-      "افزایش لول در حالت Edit Mode باعث بازنشانی تمام تغییرات ذخیره‌نشده می‌شود.",
-      "قابلیت Cooldown Manager برای اسلات‌های خالی باف ترینکت، به جای پنهان کردن آن‌ها متن No buff to track را نمایش می‌دهد."
-     ]
-    },
-    {
-     "t": "h",
-     "x": "اطلاعات تکمیلی و بازخوردها"
-    },
-    "این گزارش در تاریخ ۱ دسامبر 2026 ذیل شناسهٔ 384041 ثبت شده است. در بحث‌های پیرامون این به‌روزرسانی، بازیکنان به مواردی نظیر الزام انجام 40 کوئست جهانی برای پیگیری مسیرها، مشکلات تنظیمات گرافیکی دایرکت‌ایکس 12 و نمایش ۲۰ دیدگاه اولیه اشاره داشته‌اند؛ در حالی که اخبار دیگری نظیر تغییرات آزمایشی پچ 12.2 PTR نیز حدود 18 ساعت پیش از این گزارش مورد توجه جامعه قرار گرفته بود."
-   ],
-   "tags_fa": [
-    "پچ 12.1.7",
-    "Midnight",
-    "مشکلات فنی",
-    "بلیزارد"
-   ],
-   "items": [],
-   "title_en": "Omnium Folio Points Reset - Midnight Patch 12.1.7 Known Issues and Information",
-   "source_url": "https://www.wowhead.com/news=384041",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384041-omnium-folio-points-reset-midnight-patch-12-1-7-known-issues-and-infor.html",
-   "published_at": "2026-12-02T00:26:29Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384041/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384041/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
   {
-   "id": 384164,
-   "title_en": "EU Players Unable to Loot Items if Main Backpack is Full",
-   "url": "https://www.wowhead.com/news=384164",
-   "category": "Live",
-   "published_at": "2026-12-09T19:15:30Z"
-  },
-  {
-   "id": 384157,
-   "title_en": "Players Can Now Skin Mobs Above Level 60 in WoW: Forever",
-   "url": "https://www.wowhead.com/news=384157",
+   "id": 384166,
+   "title_en": "World Buffs Apply in All Capital Cities - WoW: Forever Hotfixes for December 9th, 2026",
+   "url": "https://www.wowhead.com/news=384166",
    "category": "Forever",
-   "published_at": "2026-12-09T16:30:05Z"
+   "published_at": "2026-12-09T22:00:39Z"
   },
   {
-   "id": 384151,
-   "title_en": "New Auction House Filter in Patch 12.2 Makes for Easier Searches",
-   "url": "https://www.wowhead.com/news=384151",
-   "category": "PTR",
-   "published_at": "2026-12-09T16:00:00Z"
+   "id": 384159,
+   "title_en": "Forever Raid Compendium: Barrow Deeps, Onyxia's Lair, and Hyjal Summit",
+   "url": "https://www.wowhead.com/news=384159",
+   "category": "Forever",
+   "published_at": "2026-12-09T17:00:00Z"
   },
   {
    "id": 383183,
@@ -4088,6 +4074,13 @@
    "url": "https://www.wowhead.com/news=384013",
    "category": "Live",
    "published_at": "2026-12-01T17:00:00Z"
+  },
+  {
+   "id": 384030,
+   "title_en": "Same Weekly Max-Level Gold Quest as Last Week in WoW: Forever",
+   "url": "https://www.wowhead.com/news=384030",
+   "category": "Forever",
+   "published_at": "2026-12-01T16:59:18Z"
   }
  ]
 }
