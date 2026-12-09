@@ -1,72 +1,33 @@
 {
  "day": "2026-12-09",
- "published_today": 9,
- "held": {},
+ "published_today": 10,
+ "held": {
+  "384139": {
+   "reason": "G4 numbers from source missing in article: 0.5, 1.60.1, 10, 11, 11:06, 12, 13, 14",
+   "at": "2026-12-09T15:31:39Z",
+   "at_ts": 1796830299.220454
+  },
+  "384108": {
+   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
+   "at": "2026-12-09T15:33:43Z",
+   "at_ts": 1796830423.169867
+  },
+  "384137": {
+   "reason": "بازبین پاسخ معتبر نداد: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
+   "at": "2026-12-09T15:39:01Z",
+   "at_ts": 1796830741.595644
+  },
+  "384136": {
+   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
+   "at": "2026-12-09T15:42:10Z",
+   "at_ts": 1796830930.237512
+  }
+ },
  "ingest_fails": {},
- "updated_at": "2026-12-09T13:29:34Z",
+ "updated_at": "2026-12-09T15:42:10Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "384042",
-    "ts": "2026-12-09T00:12:48Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 5.4,
-    "attempts": 1
-   },
-   {
-    "id": "384039",
-    "ts": "2026-12-09T00:12:56Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 8.6,
-    "attempts": 1
-   },
-   {
-    "id": "384037",
-    "ts": "2026-12-09T00:13:01Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 4.8,
-    "attempts": 1
-   },
-   {
-    "id": "384038",
-    "ts": "2026-12-09T00:13:08Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 6.8,
-    "attempts": 1
-   },
-   {
-    "id": "384036",
-    "ts": "2026-12-09T00:13:14Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 6.1,
-    "attempts": 1
-   },
-   {
-    "id": "384031",
-    "ts": "2026-12-09T00:13:20Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 6.3,
-    "attempts": 1
-   },
    {
     "id": "384013",
     "ts": "2026-12-09T00:13:27Z",
@@ -4006,6 +3967,66 @@
     "warns": 0,
     "sec": 21.8,
     "attempts": 1
+   },
+   {
+    "id": "384140",
+    "ts": "2026-12-09T15:20:30Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 893.2,
+    "attempts": 1
+   },
+   {
+    "id": "384139",
+    "ts": "2026-12-09T15:31:39Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 668.4,
+    "attempts": 2
+   },
+   {
+    "id": "383962",
+    "ts": "2026-12-09T15:31:58Z",
+    "path": "primary",
+    "result": "skip",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 19.0,
+    "attempts": 1
+   },
+   {
+    "id": "384108",
+    "ts": "2026-12-09T15:33:43Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 104.9,
+    "attempts": 2
+   },
+   {
+    "id": "384137",
+    "ts": "2026-12-09T15:39:01Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 318.4,
+    "attempts": 2
+   },
+   {
+    "id": "384136",
+    "ts": "2026-12-09T15:42:10Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 188.6,
+    "attempts": 2
    }
   ]
  }
