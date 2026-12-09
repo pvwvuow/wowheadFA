@@ -86,12 +86,49 @@
   ],
   "chars": 660
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384158/1.png",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384158/1.png"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384158/1.png",
+ "article_fa": {
+  "title_fa": "در دسترس قرار گرفتن Darkmoon Decks پیش از بازگشایی ریدها",
+  "lead_fa": "بلیزارد اعلام کرده است که Darkmoon Decks پیش از آغاز به کار ریدها در دسترس بازیکنان قرار خواهند گرفت.",
+  "body_fa": [
+   "طبق اعلام Blizzard، کارت‌های Darkmoon Decks امروز و پیش از آغاز ریدها فعال می‌شوند. در حال حاضر Darkmoon Faire در خارج از Thunder Bluff واقع در منطقه Mulgore مستقر است و به همین دلیل بازیکنان Alliance مسیر نسبتاً طولانی‌تری برای رسیدن به آن پیش رو دارند.",
+   "در بررسی‌های صورت‌گرفته مشخص شده است که این دسته‌ها حدود دو ساعت پیش از فعال شدن رسمی ریدها در دسترس و قابل استفاده خواهند بود.",
+   {
+    "t": "h",
+    "x": "گزینه‌های موجود برای دریافت کارت‌ها"
+   },
+   "بازیکنانی که پیش از ورود به رید به دنبال دریافت کارت‌های Darkmoon Card هستند، گزینه‌های زیر را در اختیار دارند:",
+   {
+    "t": "ul",
+    "xs": [
+     "دریافت [[item:Darkmoon Card: Blue Dragon]] از Beasts Deck",
+     "دریافت [[item:Darkmoon Card: Maelstrom]] از Elementals Deck",
+     "دریافت [[item:Darkmoon Card: Twisting Nether]] از Portals Deck",
+     "دریافت [[item:Darkmoon Card: Heroism]] از Warlords Deck"
+    ]
+   },
+   {
+    "t": "note",
+    "x": "محل استقرار فیر در بیرون Thunder Bluff است و بازیکنان جناح الاینس باید مسافتی را برای رسیدن به آن طی کنند.",
+    "kind": "info"
+   }
+  ],
+  "tags_fa": [
+   "دارک‌مون فیر",
+   "رید",
+   "آیتم"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-09T21:14:59Z"
+ }
 }
