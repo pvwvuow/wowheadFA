@@ -167,12 +167,74 @@
   ],
   "chars": 1493
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384154/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384154/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384154/1.jpg",
+ "article_fa": {
+  "title_fa": "هاتفیکس‌های ۸ دسامبر Midnight و رفع اشکالات Omnium Folio",
+  "lead_fa": "شرکت Blizzard فهرستی از هاتفیکس‌های جدید را برای تاریخ ۸ دسامبر ۲۰۲۶ منتشر کرده است که شامل اصلاحاتی برای Omnium Folio و چند بخش دیگر بازی می‌شود.",
+  "body_fa": [
+   "شرکت Blizzard هاتفیکس‌های جدیدی برای بازی منتشر کرده که در میان آن‌ها رفع باگ‌های دیگری برای آیتم Omnium Folio به چشم می‌خورد.",
+   {
+    "t": "h",
+    "x": "اصلاحات Omnium Folio"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "رفع مشکلی که در آن Rune of Critical Mass در صورت فعال شدن Rune of Unleashed Fire روی دشمنی دیگر، می‌توانست هدف مورد نظر را وارد حالت Combat کند.",
+     "رفع مشکلی که سبب می‌شد میزان فعال‌سازی (Proc) این آیتم برای Damage Dealerها کمتر از تانک‌ها و هیلرها باشد."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "تغییرات Dungeons and Raids"
+   },
+   "در بخش سیاهچال‌ها و ریدها و در مواجهه با Gul’dan در رید The Nighthold، مشکلی برطرف شده که طی آن The Demon Within ممکن بود توانایی Will of the Demon Within را اجرا نکند و مانع از پیشرفت در این Encounter شود.",
+   {
+    "t": "h",
+    "x": "بخش Housing"
+   },
+   "برای آیتم‌های The Runed Night Fae Font و Valdrakken Walkway Arch زیرمجموعه‌هایی (blank و fences) اضافه شده است تا پیدا کردن آن‌ها بر اساس نوع ساده‌تر شود.",
+   {
+    "t": "h",
+    "x": "به‌روزرسانی‌های Talebound"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "رفع مشکلی که در آن پورتال‌های انتهای یک داستان گاهی ماجرای فعلی را تکرار می‌کردند یا به‌درستی ظاهر نمی‌شدند.",
+     "کتاب‌های موجود در کتابخانه Quillgrave که امکان تجربه دوباره داستان‌های Storyteller را می‌دهند، اکنون جلوه بصری خود را بر اساس تعداد داستان‌های جمع‌آوری‌شده در هر Tale به‌درستی نمایش می‌دهند.",
+     "بخش آموزش Arcanist در Quillgrave دیگر نیازی به کلیک روی باز کردن Alkahest برای برداشتن Arcanist’s Potion از روی میز کار ندارد."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "سایر تغییرات مناطق"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "در منطقه Darkhaven، شخصیت Konrad von Sonnesheim اگر بازیکن پشت Phalanx گیر بیفتد، او را به درون نبرد خواهد کشید.",
+     "در Greywake’s Expedition، مشکلی برطرف شد که در آن Zzyg’th پس از تکمیل Naga Shrines غیرقابل حمله باقی می‌ماند.",
+     "در Grove of the Night Court، مشکلی رفع شده که به دلیل آن Fear of Heights پرها را برای همه بازیکنان حاضر در گروه روشن نمی‌کرد."
+    ]
+   }
+  ],
+  "tags_fa": [
+   "هاتفیکس",
+   "Midnight",
+   "The Nighthold"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-09T09:34:17Z"
+ }
 }

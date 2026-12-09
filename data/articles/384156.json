@@ -159,5 +159,92 @@
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384156/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384156/1.jpg",
+ "last_rejected": {
+  "title_fa": "کاهش چشمگیر هزینه ساخت بیش از ۱۵۰ دستور در WoW: Forever",
+  "lead_fa": "جدیدترین هاتفیکس سرورهای لایو WoW: Forever هزینه ساخت بیش از ۱۵۰ دستور کرفتینگ را به طور قابل‌توجهی کاهش داده است.",
+  "body_fa": [
+   "در تازه‌ترین موج هاتفیکس‌های اعمال‌شده بر سرورهای لایو، میزان مواد اولیه موردنیاز برای ساخت بیش از ۱۵۰ دستور کرفتینگ کاهش یافته است. این تغییرات شامل فلزات، پارچه‌ها، کریستال‌ها و رنگ‌های مختلف می‌شود.",
+   {
+    "t": "h",
+    "x": "تغییرات مواد اولیه و فلزات"
+   },
+   "در بخش فلزات و ماتریال‌های پایه، تعداد موردنیاز مواد در دستورهای گوناگون تعدیل شده است:",
+   {
+    "t": "ul",
+    "xs": [
+     "کاهش Heavy Thorium Bar از ۲۴ به ۱۶، از ۲۰ به ۱۲ و از ۱۶ به ۱۰",
+     "کاهش Thorium Bar از ۳۰ به ۱۸، از ۲۴ به ۱۶ و از ۲۰ به ۱۲",
+     "کاهش Mithril Bar در چندین رسیپی از ۲۰ به ۱۲",
+     "کاهش تعداد انواع پارچه نظیر Bolt of Mageweave از ۲۸ به ۸ و Bolt of Runecloth از ۱۰ به ۶ و از ۸ به ۴"
+    ]
+   },
+   {
+    "t": "h",
+    "x": "کاهش هزینه‌های مروارید، رنگ و کریستال‌ها"
+   },
+   {
+    "t": "table",
+    "head": [
+     "ماده اولیه (Reagent)",
+     "میزان قبلی",
+     "میزان جدید"
+    ],
+    "rows": [
+     [
+      "Golden Pearl",
+      "14",
+      "2"
+     ],
+     [
+      "Golden Pearl",
+      "10",
+      "1"
+     ],
+     [
+      "Black Pearl",
+      "14",
+      "6"
+     ],
+     [
+      "Black Pearl",
+      "12",
+      "6"
+     ],
+     [
+      "Large Radiant Shard",
+      "14",
+      "2"
+     ],
+     [
+      "Globe of Water",
+      "14",
+      "6"
+     ],
+     [
+      "Heart of Fire",
+      "14",
+      "6"
+     ],
+     [
+      "Gold Bar",
+      "14",
+      "6"
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "دستورهای انچنت و آیتم‌های جدید"
+   },
+   "علاوه بر تغییرات در مقادیر، برخی متریال‌ها نظیر Greater Astral Essence، Greater Nether Essence و Enchanted Thorium Bar از دستورها حذف شده‌اند و آیتم‌های جدیدی مانند Dense Blasting Powder و Thorium Widget به عنوان پیش‌نیاز اضافه شده‌اند. همچنین ساخت ابزارهایی مانند libram of holy alacrity، libram of invocation، idol of the dream و dreamstaff تحت تأثیر قرار گرفته است.",
+   "در بخش انچنت‌ها نیز تغییراتی ثبت شده است؛ از جمله انچنت دستکش با افزایش Strength به میزان 15، افزایش damage و healing تا سقف ۵۵ روی سلاح‌های دونفره میلی، و افزایش arcane damage و holy damage تا سقف ۲۰ روی دستکش‌ها با کاهش تعداد پیش‌نیازهایی چون Frayed Abomination Stitching، Skin of Shadow و Stratholme Holy Water."
+  ],
+  "tags_fa": [
+   "هاتفیکس",
+   "Forever",
+   "کرفتینگ",
+   "پچ"
+  ]
+ }
 }
