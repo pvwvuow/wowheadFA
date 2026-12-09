@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T12:11:07Z",
+ "generated": "2026-12-09T12:13:13Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -472,6 +472,125 @@
    ]
   },
   {
+   "id": 384150,
+   "slug": "more-class-changes-and-increased-conquest-rewards-patch-12-2-developme",
+   "title_fa": "یادداشت‌های توسعه پچ 12.2: تغییرات کلاس‌ها و افزایش پاداش Conquest",
+   "lead_fa": "بلیزارد در یادداشت‌های توسعه پچ 12.2 تغییرات تازه‌ای برای کلاس‌ها، سیستم مسکن و افزایشی چشمگیر در پاداش‌های Conquest بخش PvP معرفی کرده است.",
+   "body_fa": [
+    "یادداشت‌های توسعه این هفته پچ 12.2 شامل تنظیمات متعددی برای کلاس‌ها، تغییراتی در سیستم مسکن، و بازنگری پاداش‌های Conquest در بخش PvP است. همچنین تست ریدهای نرمال و میتیک Midnight Season 3 و دانجن‌های میتیک پلاس شامل Iron Docks، Stonecore، Underrot و Maisara Caverns در این هفته انجام می‌شود.",
+    {
+     "t": "h",
+     "x": "تغییرات کلاس‌ها"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "کلاس Death Knight (تخصص Unholy): دمیج دوره‌ای محیطی Soul Reaper در ست بونوس ۴ تکه Midnight Season 3 اکنون برای بیش از ۸ هدف کاهش می‌یابد.",
+      "کلاس Hunter (تخصص Beast Mastery): دمیج Void Nova در ست بونوس ۲ تکه Midnight Season 3 به میزان 30% کاهش یافت.",
+      "کلاس Priest (تخصص Shadow): پت‌های Voidwraiths دیگر روی نوار پت بازیکن ظاهر نمی‌شوند تا امکان احضار هم‌زمان بیش از ۵ پت فراهم شود.",
+      "کلاس Rogue (تخصص Outlaw): توانایی Blade Flurry اکنون ۳۰٪ دمیج حمله را به دشمنان اطراف وارد می‌کند (قبلاً ۲۶٪ بود). تلنت Precise Cuts دمیج Blade Flurry را هنگام ضربه به ۴ هدف یا کمتر ۲۵٪ افزایش می‌دهد (قبلاً 20% بود).",
+      "کلاس Shaman: رفع مشکلات تولتیپ ست بونوس‌های Elemental؛ حل مشکل عدم تعامل Lava Lash تقویت‌شده با Arc Discharge و توانایی Thorim’s Invocation در Enhancement؛ به‌روزرسانی افکت ثانویه Ascendance به گونه‌ای که مصرف‌کننده‌های Maelstrom Weapon به ازای هر استک مصرفی شانسی برای فعال‌سازی Doom Winds به مدت ۴ ثانیه دارند؛ رفع باگ عدم افزایش دمیج Lava Lash به میزان ۱۰۰٪ با ست بونوس ۲ تکه؛ و حذف اشغال اسلات توتم‌بار توسط Shadow Conduit Totems در Restoration."
+     ]
+    },
+    {
+     "t": "quote",
+     "x": "فعال‌سازی نامنظم Doom Winds موجب جهش‌های شدید در دمیج و حس گیم‌پلی شده بود. هدف ما این است که Doom Winds اثری قابل‌اعتمادتر و مکررتر با بازه‌های کوتاه‌تر برست باشد، مشابه طراحی اولیه Windfury Weapon.",
+     "by": "Blizzard"
+    },
+    {
+     "t": "h",
+     "x": "سیستم مسکن (Housing)"
+    },
+    "چهار Endeavor جدید تحت عناوین Worldcore، Kirin Tor، Stormrook و Nazjatar اضافه شده‌اند. بازیکنان اکنون می‌توانند پاداش‌های خود را در Housing Dashboard دریافت کنند. همچنین رنگ خطوط حاشیه (Outline) برای زمان انتخاب فعال آیتم‌ها و تأیید گروه‌بندی آن‌ها به‌روزرسانی شده است.",
+    {
+     "t": "h",
+     "x": "تغییرات PvP و پاداش‌های Conquest"
+    },
+    "پاداش اولین لوت War Supply Crates در هر روز برای هر کاراکتر به ۱۰۰ امتیاز Conquest افزایش یافته است (قبلاً ۶۰ بود)، در حالی که لوت‌های بعدی در همان روز به جای 200 هانور، مقدار 100 هانور به همراه لوت‌های دیگر اعطا می‌کنند و پاداش Conquest فقط به یک بار در روز محدود است.",
+    {
+     "t": "quote",
+     "x": "در Midnight Season 3، پاداش‌های Conquest از صندوق‌های War Supply Crates را تنظیم می‌کنیم، پایه پاداش Conquest را در حالت‌های صف‌بندی‌شده افزایش می‌دهیم و Bloody Tokens را با Honor جایگزین می‌کنیم تا فعالیت‌های War Mode نیز در پیشرفت PvP Journey موثر باشند.",
+     "by": "Blizzard"
+    },
+    {
+     "t": "table",
+     "head": [
+      "حالت PvP",
+      "اولین برد روز (قبلی)",
+      "بردهای بعدی (قبلی)"
+     ],
+     "rows": [
+      [
+       "Rated Arena 2v2",
+       "۱۴۸ (۱۲۸)",
+       "۱۰۲ (۸۸)"
+      ],
+      [
+       "Rated Arena 3v3",
+       "۱۶۷ (۱۴۵)",
+       "۱۰۷ (۹۳)"
+      ],
+      [
+       "Rated Battlegrounds",
+       "۳۴۳ (۲۹۸)",
+       "۲۳۰ (۲۰۰)"
+      ],
+      [
+       "Rated Solo Shuffle",
+       "۱۳۳ (۱۱۵)",
+       "67 (۵۸)"
+      ],
+      [
+       "Rated Battleground Blitz",
+       "۱۷۳ (۱۵۰)",
+       "115 (100)"
+      ],
+      [
+       "Random Battlegrounds",
+       "—",
+       "25 (۱۸)"
+      ],
+      [
+       "Random Epic Battlegrounds",
+       "—",
+       "۴۰ (30)"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "x": "در Rated Battlegrounds باخت‌هایی که پاداش Conquest دارند اکنون ۶۳ امتیاز (قبلاً ۵۴) و در Rated Battleground Blitz معادل ۳۵ امتیاز (قبلاً ۳۰) می‌دهند.",
+     "kind": "info"
+    },
+    {
+     "t": "h",
+     "x": "حذف Bloody Tokens"
+    },
+    "ارز Bloody Tokens در Midnight Season 3 دیگر قابل دریافت نیست و هیچ ست گیر اختصاصی جدیدی برای War Mode وجود نخواهد داشت. تمام فعالیت‌هایی که پیش‌تر این ارز را اهدا می‌کردند، شامل کوئست‌های جهانی War Mode، رویداد Sparks of War، Assassin Bounties و War Supply Crates، اکنون همان مقدار Honor پاداش می‌دهند."
+   ],
+   "tags_fa": [
+    "پچ 12.2",
+    "تغییرات کلاس‌ها",
+    "پی‌وی‌پی",
+    "PTR"
+   ],
+   "items": [],
+   "title_en": "More Class Changes and Increased Conquest Rewards - Patch 12.2 Development Notes",
+   "source_url": "https://www.wowhead.com/news=384150",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384150-more-class-changes-and-increased-conquest-rewards-patch-12-2-developme.html",
+   "published_at": "2026-12-08T22:08:12Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384150/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384150/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
    "id": 384147,
    "slug": "midnight-season-3-delves-features-optional-challenges-for-increased-re",
    "title_fa": "معرفی چالش‌های اختیاری برای پاداش بیشتر در Delves سیزن ۳ افزونه Midnight",
@@ -647,6 +766,57 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384144/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384142,
+   "slug": "recruit-a-friend-rewards-return-in-new-50-usd-world-of-warcraft-celebr",
+   "title_fa": "بازگشت جوایز قدیمی Recruit-a-Friend در بسته جشن ۵۰ دلاری World of Warcraft",
+   "lead_fa": "به مناسبت سی‌امین سالگرد Battle.net، بسته جدید Celebration Bundle با هفت پاداش قدیمی سیستم Recruit-a-Friend در دسترس بازیکنان قرار گرفته است.",
+   "body_fa": [
+    "به مناسبت ۳۰ سالگی Battle.net، بسته جدید World of Warcraft Celebration Bundle با قیمت ۵۰ دلار (یا معادل منطقه‌ای آن) در دسترس قرار گرفته است. این بسته ویژه تا ۵ ژانویه قابل خریداری خواهد بود و شامل هفت جایزه قدیمی از سیستم Recruit-a-Friend است که در حالت عادی دیگر در بازی در دسترس نیستند.",
+    {
+     "t": "h",
+     "x": "آیتم‌های موجود در بسته"
+    },
+    "جوایز گنجانده‌شده در این بسته به دوره‌های گذشته بازی تعلق دارند و شامل موارد زیر می‌شوند:",
+    {
+     "t": "ul",
+     "xs": [
+      "[[item:Renowned Explorer's Tabard]] (در اصل متعلق به Recruit-a-Friend در BFA)",
+      "[[item:Keys to the Explorer's Jungle Hopper]] (در اصل متعلق به Recruit-a-Friend در BFA)",
+      "[[item:Reins of the Explorer's Dunetrekker]] (در اصل متعلق به Recruit-a-Friend در BFA)",
+      "[[item:Renowned Explorer's Rucksack]] (در اصل متعلق به Recruit-a-Friend در BFA)",
+      "[[item:Ensemble: Renowned Explorer's Attire]] (در اصل متعلق به Recruit-a-Friend در BFA)",
+      "[[item:Rikki's Pith Helmet]] (در اصل متعلق به Recruit-a-Friend در BFA)",
+      "[[item:Enchanted Jade]] (در اصل متعلق به Recruit-a-Friend در MoP)"
+     ]
+    },
+    {
+     "t": "note",
+     "x": "طبق توضیحات رسمی این بسته، در صورتی که یک یا چند آیتم از قبل در Collection بازیکن موجود باشد، قیمت نهایی بسته به‌طور خودکار کاهش می‌یابد تا این موارد محاسبه نشوند.",
+     "kind": "info"
+    }
+   ],
+   "tags_fa": [
+    "فروشگاه بلیزارد",
+    "Recruit-a-Friend",
+    "Battle.net"
+   ],
+   "items": [],
+   "title_en": "Recruit-a Friend-Rewards Return in New $50 USD World of Warcraft Celebration Bundle",
+   "source_url": "https://www.wowhead.com/news=384142",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384142-recruit-a-friend-rewards-return-in-new-50-usd-world-of-warcraft-celebr.html",
+   "published_at": "2026-12-08T18:23:26Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384142/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384142/1.jpg",
      "cap": ""
     }
    ]
@@ -3685,168 +3855,15 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384025,
-   "slug": "wow-forever-nominated-for-players-voice-award-for-the-game-awards",
-   "title_fa": "نامزدی WoW: Forever در بخش Players' Voice رویداد The Game Awards",
-   "lead_fa": "عنوان WoW: Forever در شاخهٔ Players' Voice مراسم The Game Awards نامزد شده است؛ بخشی که برندهٔ آن تماماً با رأی هواداران مشخص می‌شود.",
-   "body_fa": [
-    "پس از اعلام نامزدهای The Game Awards، بازیکنان بابت غیبت World of Warcraft در شاخهٔ Best Ongoing Game ابراز ناامیدی کرده بودند؛ آن هم با وجود عرضهٔ بسیار موفق WoW: Forever و این‌که World of Warcraft در مجموع برای بیش از 20 سال یک بازی فعال بوده است. با این حال، چنانچه این اثر آرای کافی از سوی طرفداران دریافت کند، همچنان شانس کسب یک جایزه در مراسم امسال را دارد.",
-    {
-     "t": "h",
-     "x": "سازوکار رأی‌گیری و رقبای سرسخت"
-    },
-    "این جایزه در سه مرحله برگزار می‌شود و در حال حاضر در Round 1 قرار دارد. در این مرحله، رأی‌دهندگان فهرست ۳۰ نامزد را به ۱۰ مورد کاهش می‌دهند.",
-    {
-     "t": "note",
-     "x": "دور نخست رأی‌گیری در تاریخ ۱ دسامبر ساعت 6:00 عصر به وقت GMT به پایان می‌رسد.",
-     "kind": "info"
-    },
-    "تازه‌ترین نسخهٔ World of Warcraft در این رقابت با حریفان سرسختی روبه‌رو است که نام‌های بزرگی میان آن‌ها دیده می‌شود:",
-    {
-     "t": "ul",
-     "xs": [
-      "The Legend of Zelda: Ocarina of Time Remake",
-      "Modern Warfare 4",
-      "Grand Theft Auto VI",
-      "آثاری از میان نامزدهای Best Ongoing Game شامل Fortnite و Arc Raiders"
-     ]
-    }
-   ],
-   "tags_fa": [
-    "The Game Awards",
-    "WoW: Forever",
-    "اخبار"
-   ],
-   "items": [],
-   "title_en": "WoW: Forever Nominated for Players' Voice Award for The Game Awards",
-   "source_url": "https://www.wowhead.com/news=384025",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384025-wow-forever-nominated-for-players-voice-award-for-the-game-awards.html",
-   "published_at": "2026-11-30T22:51:51Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384025/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384025/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 383989,
-   "slug": "dire-maul-tribute-chest-rewards-reduced-when-resetting-bosses-in-wow-f",
-   "title_fa": "کاهش لوت صندوق Dire Maul Tribute در صورت ریست کردن باس‌ها در WoW: Forever",
-   "lead_fa": "تست‌های انجام‌شده در WoW: Forever نشان می‌دهد که لوت صندوق Gordok Tribute بر اساس اقدامات بازیکنان و ریست شدن باس‌ها کاهش می‌یابد.",
-   "body_fa": [
-    "در بازی WoW: Forever، روند Dire Maul Tribute دستخوش تغییر شده است و صندوق تریبیوت در صورت انجام برخی اقدامات در طول ران، لوت کمتری در اختیارتان می‌گذارد. این تغییرات پاداش به‌صورت رسمی توسط Blizzard تأیید نشده و از طریق آزمایش‌ها به دست آمده است.",
-    "در حالت عادی برای تکمیل کامل Dire Maul: North به روش Tribute (یا همان DMT)، باید تنها باس نهایی کشته شود و پنج باس قبلی زنده بمانند: Guard Mol'dar، Guard Fengus، Guard Slip'kik، Captain Kromcrush و Cho'Rush the Observer. با کشتن King Gordok در حضور این باس‌ها، صندوق Gordok Tribute ظاهر می‌شود که شامل آیتم‌های ارزشمند pre-BiS مانند سلاح تانک دروید [[item:Unyielding Maul]] است.",
-    {
-     "t": "h",
-     "x": "نحوه کارکرد جریمه‌ها در WoW: Forever"
-    },
-    "بر اساس داده‌های جمع‌آوری‌شده، صندوق در حالت پایه می‌تواند تا ۳ آیتم Blue داشته باشد، اما با رخ دادن هر جریمه، یک قطعه آبی از صندوق حذف می‌شود و حداقل آن احتمالاً ۱ آیتم خواهد بود.",
-    {
-     "t": "ul",
-     "xs": [
-      "ریست کردن یک Guard، Captain یا King Gordok",
-      "صحبت نکردن با Captain Kromcrush و خارج نکردن او از پست نگهبانی‌اش"
-     ]
-    },
-    "این سیستم به این معنی است که اگر یکی از اعضای گروه برای ادامه مسیر اگروباس را بکشد و با مرگ خود آن را ریست کند، از لوت نهایی کاسته خواهد شد. برای رد شدن از Captain Kromcrush بدون ریست کردن، گزینه‌هایی چون استفاده از Gordok Ogre Suit، پوشن Invisibility یا Stealth باقی می‌ماند. همچنین مشخص شده که اگر پس از کشتن King Gordok و دوستانه شدن کاپیتان، پیش از ظاهر کردن صندوق با او صحبت کنید و او را بفرستید، جریمه دوم اعمال نمی‌شود.",
-    {
-     "t": "note",
-     "x": "آزمایش‌ها نشان داده است که تله گذاشتن یا نگذاشتن برای باس دوم هیچ تأثیری روی تعداد آیتم‌های آبی صندوق ندارد.",
-     "kind": "info"
-    },
-    {
-     "t": "h",
-     "x": "نتایج تست‌های انجام‌شده"
-    },
-    {
-     "t": "table",
-     "head": [
-      "وضعیت تله",
-      "روش عبور از کاپیتان",
-      "وضعیت کاپیتان در پست",
-      "تعداد Rare"
-     ],
-     "rows": [
-      [
-       "No Trap",
-       "Reset Captain",
-       "در پست ماند",
-       "1 Rare Item"
-      ],
-      [
-       "No Trap",
-       "Stealth Captain",
-       "در پست ماند",
-       "2 Rare Items"
-      ],
-      [
-       "Trap",
-       "Stealth Captain",
-       "در پست ماند",
-       "2 Rare Items"
-      ],
-      [
-       "Trap",
-       "Ogre Suit Captain",
-       "خارج شد",
-       "3 Rare Items"
-      ],
-      [
-       "Trap",
-       "Stealth Captain",
-       "پس از مرگ King خارج شد",
-       "3 Rare Items"
-      ]
-     ]
-    },
-    "تنها دفعاتی که ۳ آیتم Rare از صندوق به دست آمد، مواردی بود که Captain Kromcrush چه قبل از مرگ پادشاه و چه پس از آن، از پست خود کنار فرستاده شد."
-   ],
-   "tags_fa": [],
-   "items": [],
-   "title_en": "Dire Maul Tribute Chest Rewards Reduced When Resetting Bosses in WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=383989",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383989-dire-maul-tribute-chest-rewards-reduced-when-resetting-bosses-in-wow-f.html",
-   "published_at": "2026-11-28T15:43:54Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383989/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383989/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
-  {
-   "id": 384150,
-   "title_en": "More Class Changes and Increased Conquest Rewards - Patch 12.2 Development Notes",
-   "url": "https://www.wowhead.com/news=384150",
-   "category": "PTR",
-   "published_at": "2026-12-08T22:08:12Z"
-  },
   {
    "id": 384145,
    "title_en": "Blizzard Posts Dungeon Dynamics Video: Making a Party, Survival Tips, and Loot \"Honor System\" Commentary",
    "url": "https://www.wowhead.com/news=384145",
    "category": "Forever",
    "published_at": "2026-12-08T19:34:26Z"
-  },
-  {
-   "id": 384142,
-   "title_en": "Recruit-a Friend-Rewards Return in New $50 USD World of Warcraft Celebration Bundle",
-   "url": "https://www.wowhead.com/news=384142",
-   "category": "Live",
-   "published_at": "2026-12-08T18:23:26Z"
   },
   {
    "id": 384140,
@@ -4106,6 +4123,20 @@
    "url": "https://www.wowhead.com/news=384028",
    "category": "Live",
    "published_at": "2026-12-01T15:55:54Z"
+  },
+  {
+   "id": 384011,
+   "title_en": "All Known Biomes in WoW: Forever - Where to Find Them, How to Gear For Them",
+   "url": "https://www.wowhead.com/news=384011",
+   "category": "Forever",
+   "published_at": "2026-12-01T15:00:00Z"
+  },
+  {
+   "id": 384026,
+   "title_en": "Ion Hazzikostas is Taking Over as Executive Producer of WoW",
+   "url": "https://www.wowhead.com/news=384026",
+   "category": "WoW",
+   "published_at": "2026-11-30T21:18:18Z"
   }
  ]
 }
