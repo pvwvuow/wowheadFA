@@ -407,12 +407,119 @@
   ],
   "chars": 5924
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384150/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384150/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384150/1.jpg",
+ "article_fa": {
+  "title_fa": "یادداشت‌های توسعه پچ 12.2: تغییرات کلاس‌ها و افزایش پاداش Conquest",
+  "lead_fa": "بلیزارد در یادداشت‌های توسعه پچ 12.2 تغییرات تازه‌ای برای کلاس‌ها، سیستم مسکن و افزایشی چشمگیر در پاداش‌های Conquest بخش PvP معرفی کرده است.",
+  "body_fa": [
+   "یادداشت‌های توسعه این هفته پچ 12.2 شامل تنظیمات متعددی برای کلاس‌ها، تغییراتی در سیستم مسکن، و بازنگری پاداش‌های Conquest در بخش PvP است. همچنین تست ریدهای نرمال و میتیک Midnight Season 3 و دانجن‌های میتیک پلاس شامل Iron Docks، Stonecore، Underrot و Maisara Caverns در این هفته انجام می‌شود.",
+   {
+    "t": "h",
+    "x": "تغییرات کلاس‌ها"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "کلاس Death Knight (تخصص Unholy): دمیج دوره‌ای محیطی Soul Reaper در ست بونوس ۴ تکه Midnight Season 3 اکنون برای بیش از ۸ هدف کاهش می‌یابد.",
+     "کلاس Hunter (تخصص Beast Mastery): دمیج Void Nova در ست بونوس ۲ تکه Midnight Season 3 به میزان 30% کاهش یافت.",
+     "کلاس Priest (تخصص Shadow): پت‌های Voidwraiths دیگر روی نوار پت بازیکن ظاهر نمی‌شوند تا امکان احضار هم‌زمان بیش از ۵ پت فراهم شود.",
+     "کلاس Rogue (تخصص Outlaw): توانایی Blade Flurry اکنون ۳۰٪ دمیج حمله را به دشمنان اطراف وارد می‌کند (قبلاً ۲۶٪ بود). تلنت Precise Cuts دمیج Blade Flurry را هنگام ضربه به ۴ هدف یا کمتر ۲۵٪ افزایش می‌دهد (قبلاً 20% بود).",
+     "کلاس Shaman: رفع مشکلات تولتیپ ست بونوس‌های Elemental؛ حل مشکل عدم تعامل Lava Lash تقویت‌شده با Arc Discharge و توانایی Thorim’s Invocation در Enhancement؛ به‌روزرسانی افکت ثانویه Ascendance به گونه‌ای که مصرف‌کننده‌های Maelstrom Weapon به ازای هر استک مصرفی شانسی برای فعال‌سازی Doom Winds به مدت ۴ ثانیه دارند؛ رفع باگ عدم افزایش دمیج Lava Lash به میزان ۱۰۰٪ با ست بونوس ۲ تکه؛ و حذف اشغال اسلات توتم‌بار توسط Shadow Conduit Totems در Restoration."
+    ]
+   },
+   {
+    "t": "quote",
+    "x": "فعال‌سازی نامنظم Doom Winds موجب جهش‌های شدید در دمیج و حس گیم‌پلی شده بود. هدف ما این است که Doom Winds اثری قابل‌اعتمادتر و مکررتر با بازه‌های کوتاه‌تر برست باشد، مشابه طراحی اولیه Windfury Weapon.",
+    "by": "Blizzard"
+   },
+   {
+    "t": "h",
+    "x": "سیستم مسکن (Housing)"
+   },
+   "چهار Endeavor جدید تحت عناوین Worldcore، Kirin Tor، Stormrook و Nazjatar اضافه شده‌اند. بازیکنان اکنون می‌توانند پاداش‌های خود را در Housing Dashboard دریافت کنند. همچنین رنگ خطوط حاشیه (Outline) برای زمان انتخاب فعال آیتم‌ها و تأیید گروه‌بندی آن‌ها به‌روزرسانی شده است.",
+   {
+    "t": "h",
+    "x": "تغییرات PvP و پاداش‌های Conquest"
+   },
+   "پاداش اولین لوت War Supply Crates در هر روز برای هر کاراکتر به ۱۰۰ امتیاز Conquest افزایش یافته است (قبلاً ۶۰ بود)، در حالی که لوت‌های بعدی در همان روز به جای 200 هانور، مقدار 100 هانور به همراه لوت‌های دیگر اعطا می‌کنند و پاداش Conquest فقط به یک بار در روز محدود است.",
+   {
+    "t": "quote",
+    "x": "در Midnight Season 3، پاداش‌های Conquest از صندوق‌های War Supply Crates را تنظیم می‌کنیم، پایه پاداش Conquest را در حالت‌های صف‌بندی‌شده افزایش می‌دهیم و Bloody Tokens را با Honor جایگزین می‌کنیم تا فعالیت‌های War Mode نیز در پیشرفت PvP Journey موثر باشند.",
+    "by": "Blizzard"
+   },
+   {
+    "t": "table",
+    "head": [
+     "حالت PvP",
+     "اولین برد روز (قبلی)",
+     "بردهای بعدی (قبلی)"
+    ],
+    "rows": [
+     [
+      "Rated Arena 2v2",
+      "۱۴۸ (۱۲۸)",
+      "۱۰۲ (۸۸)"
+     ],
+     [
+      "Rated Arena 3v3",
+      "۱۶۷ (۱۴۵)",
+      "۱۰۷ (۹۳)"
+     ],
+     [
+      "Rated Battlegrounds",
+      "۳۴۳ (۲۹۸)",
+      "۲۳۰ (۲۰۰)"
+     ],
+     [
+      "Rated Solo Shuffle",
+      "۱۳۳ (۱۱۵)",
+      "67 (۵۸)"
+     ],
+     [
+      "Rated Battleground Blitz",
+      "۱۷۳ (۱۵۰)",
+      "115 (100)"
+     ],
+     [
+      "Random Battlegrounds",
+      "—",
+      "25 (۱۸)"
+     ],
+     [
+      "Random Epic Battlegrounds",
+      "—",
+      "۴۰ (30)"
+     ]
+    ]
+   },
+   {
+    "t": "note",
+    "x": "در Rated Battlegrounds باخت‌هایی که پاداش Conquest دارند اکنون ۶۳ امتیاز (قبلاً ۵۴) و در Rated Battleground Blitz معادل ۳۵ امتیاز (قبلاً ۳۰) می‌دهند.",
+    "kind": "info"
+   },
+   {
+    "t": "h",
+    "x": "حذف Bloody Tokens"
+   },
+   "ارز Bloody Tokens در Midnight Season 3 دیگر قابل دریافت نیست و هیچ ست گیر اختصاصی جدیدی برای War Mode وجود نخواهد داشت. تمام فعالیت‌هایی که پیش‌تر این ارز را اهدا می‌کردند، شامل کوئست‌های جهانی War Mode، رویداد Sparks of War، Assassin Bounties و War Supply Crates، اکنون همان مقدار Honor پاداش می‌دهند."
+  ],
+  "tags_fa": [
+   "پچ 12.2",
+   "تغییرات کلاس‌ها",
+   "پی‌وی‌پی",
+   "PTR"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-09T11:00:47Z"
+ }
 }

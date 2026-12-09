@@ -1,6 +1,6 @@
 {
  "day": "2026-12-09",
- "published_today": 4,
+ "published_today": 9,
  "held": {
   "384156": {
    "reason": "عبارت «WoW: Forever» در تیتر و لید و تگ‌ها اضافه شده است، در حالی که در متن منبع نام Forever وجود ندارد و تنها عبارت کلی live servers آمده است.",
@@ -11,60 +11,10 @@
  "ingest_fails": {
   "383735": 1
  },
- "updated_at": "2026-12-09T09:45:16Z",
+ "updated_at": "2026-12-09T11:10:49Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "384046",
-    "ts": "2026-12-08T21:55:21Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 23.4,
-    "attempts": 1
-   },
-   {
-    "id": "384044",
-    "ts": "2026-12-08T21:55:43Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 21.8,
-    "attempts": 1
-   },
-   {
-    "id": "384042",
-    "ts": "2026-12-08T21:56:05Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 21.9,
-    "attempts": 1
-   },
-   {
-    "id": "384039",
-    "ts": "2026-12-08T21:56:08Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 2.7,
-    "attempts": 1
-   },
-   {
-    "id": "384037",
-    "ts": "2026-12-08T21:56:21Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 13.5,
-    "attempts": 1
-   },
    {
     "id": "384038",
     "ts": "2026-12-08T21:56:44Z",
@@ -4014,6 +3964,56 @@
     "warns": 1,
     "sec": 410.3,
     "attempts": 2
+   },
+   {
+    "id": "384148",
+    "ts": "2026-12-09T10:55:59Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 21.9,
+    "attempts": 1
+   },
+   {
+    "id": "384150",
+    "ts": "2026-12-09T11:00:47Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 288.0,
+    "attempts": 1
+   },
+   {
+    "id": "384143",
+    "ts": "2026-12-09T11:08:18Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 451.3,
+    "attempts": 2
+   },
+   {
+    "id": "384144",
+    "ts": "2026-12-09T11:08:48Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 29.3,
+    "attempts": 0
+   },
+   {
+    "id": "384142",
+    "ts": "2026-12-09T11:10:49Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 121.4,
+    "attempts": 1
    }
   ]
  }
