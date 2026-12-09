@@ -461,12 +461,107 @@
   ],
   "chars": 7859
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384153/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384153/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384153/1.jpg",
+ "article_fa": {
+  "title_fa": "هاتفیکس‌های ۸ دسامبر سرور WoW: Forever؛ ارتقای سلامت پت‌ها و تغییر ساختار Writs",
+  "lead_fa": "بلیزارد در هاتفیکس‌های تازه برای سرور WoW: Forever تغییراتی در سلامت پت‌ها اعمال کرده و ساختار ماموریت‌های Craftsman's Writs و جوایز مشاغل را بازنگری کرده است.",
+  "body_fa": [
+   "در به‌روزرسانی ۸ دسامبر 2026 تغییرات گسترده‌ای برای جبران اثرات افزایش قبلی استامینای بازیکنان در بازی اعمال شده است؛ این تغییرات سلامت پت‌ها، منابع مختلف درمان نظیر Healthstone و تعادل اسپل‌های نژادی را در بر می‌گیرد.",
+   {
+    "t": "h",
+    "x": "تغییرات کلاس‌ها و پت‌ها"
+   },
+   "برای دو کلاس Hunter و Warlock سلامت پایه و اسکیلینگ سلامت تمامی پت‌ها ۲۵٪ افزایش پیدا کرده است. همچنین با رفع باگی که سبب افزایش ناخواسته دمیج پت‌ها شده بود، دمیج اتو اتک آن‌ها ۲۰٪ کاهش یافته است. میزان هیل توانایی‌های Mend Pet و Health Funnel نیز ۲۵٪ افزایش یافته است.",
+   {
+    "t": "ul",
+    "xs": [
+     "اصلاح خطای دریافت بیش از حد شانس ضربه توسط پت هانتر؛ اکنون شانس ضربه آن‌ها مستقیماً از Ranged Hit Chance هانتر تبعیت می‌کند.",
+     "رفع باگ کاهش بیش از اندازه دمیج Summon Hawk.",
+     "رفع باگ یادگیری مهارت سوارکاری Apprentice برای Paladin و Warlock پس از کسب مانت لول 40؛ سوار شدن بر مانت کلاسی این مهارت را به طور خودکار اعطا خواهد کرد."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "آیتم‌ها، اسپل‌ها و ابزار درمانی"
+   },
+   "در پی افزایش پیشین Stamina، منابع متعددی در بازی تقویت شدند. تمامی رنک‌های Healthstone، آیتم‌های Enriched Manna Biscuit، Alterac Manna Biscuit، Whipper Root Tuber، Ankh of Life، Major Recombobulator، Minor Recombobulator و Orb of Noh’Orahil به همراه Orb of Dar’Orahil معادل ۲۵٪ افزایش هیل دریافت کردند.",
+   {
+    "t": "ul",
+    "xs": [
+     "افزایش ۵۰٪ میزان سلامت آیتم Lesser Arcanum of Constitution (تولتیپ آن بعداً به‌روزرسانی می‌شود).",
+     "افزایش ۲۵٪ میزان جذب صدمه (Absorb) برای آیتم‌های Arena Grand Master، کمربند Gnomish Harm Prevention Belt، افکت Jang’thraze the Protector، تمام نسخه‌های Talisman of Arathor و Defiler’s Talisman، و جذب آتش برای Mark of the Red Flight و Blazing Emblem.",
+     "افزایش ۲۵٪ در هیل آیتم‌های Tea with Sugar، Crystal Restore، Night Dragon’s Breath، Razorlash Root، Restoring Balm و Tessa’s Tonic (بدون افزایش در میزان مانا).",
+     "رفع باگ تریگر اشتباه با حملات فاقد دمیج یا فعال‌سازی مضاعف توسط Execute برای سلاح‌های Iceblade Hacker، Warblade of Caer Darrow، Dreadfrost Saber و ست Defias Enforcer’s Garb.",
+     "اصلاح کارکرد اینچنت The Revelation Enchant در مصرف نادرست توسط کست اولیه Holy Shock و Light’s Vigil."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "تغییرات مشاغل و Craftsman's Writs"
+   },
+   "ماموریت‌های Craftsman’s Writs از حالت دیلی خارج شده و به کوئست‌های با یک‌بار تکمیل تبدیل شدند. همچنین هزینه ساخت دستورهای فکشن‌ها به طور چشمگیری کاهش و رپیوتیشن دریافتی از آن‌ها افزایش یافته است.",
+   {
+    "t": "table",
+    "head": [
+     "نوع ماموریت",
+     "میزان اعتبار جدید (قبلی)",
+     "پاداش گلد جدید (قبلی)",
+     "شرط لول"
+    ],
+    "rows": [
+     [
+      "Journeyman",
+      "175 (بود 75)",
+      "تا 1 گلد (بود 50 سیلور)",
+      "-"
+     ],
+     [
+      "Expert",
+      "225 (بود 125)",
+      "تا 2 گلد و 50 سیلور (بود 1 گلد)",
+      "نیازمند لول 20"
+     ],
+     [
+      "Artisan",
+      "300 (بود 200)",
+      "تا 6 گلد (بود 2 گلد)",
+      "نیازمند لول 35"
+     ]
+    ]
+   },
+   {
+    "t": "note",
+    "x": "دو ماموریت یک‌بارمصرف جدید با نام‌های «!You're Hired» و «Special Deliveries» از Dokimi و Marcy Baker در دسترس قرار گرفته‌اند که به ترتیب جوایزی چون 3000 و 4000 اعتبار فکشن، ۲۵ و 30 امتیاز Merchant’s Favor و بسته‌های Sealed Writ ارائه می‌دهند. پیشرفت این ماموریت‌ها برای کارهای انجام‌شده از قبل لحاظ می‌شود.",
+    "kind": "info"
+   },
+   "علاوه بر این، در دستورهای ساخت آیتم‌ها Schematic: Gyrofreeze Ice Reflector مجدداً از Xizzer Fizzbolt و Pattern: Stormshroud Pants از Leonard Porter و Werg Thickblade قابل خرید است. یادگیری Mooncloth Boots پس از کوئست Sacred Cloth نیز اصلاح شده و در صورتی که آن را ندارید، با مهارت Tailoring بالاتر از ۲۴۰ می‌توانید به Meilosh مراجعه کنید. ماموریت‌ها و نژادها",
+   "در بخش ابیلیتی‌های نژادی، Touch of the Grave اکنون ۴٪ از حداکثر سلامت Undead را دمیج می‌زند (قبلاً ۵٪ بود) و ۲۵٪ بیشتر درمان می‌کند، تغییری که برای هماهنگی با اندازه جدید پول سلامتی بازیکنان لحاظ شده است.",
+   {
+    "t": "ul",
+    "xs": [
+     "باکس مدارک کوئست More Valuable Than Gold اکنون Bind on Pickup است.",
+     "در صورت گم شدن آیتم Symbol of Life در خط کوئست پالادین A Lesson in Divinity در Bandarion Keep، کاراکتر Danitha Morr مجدداً آن را با اطمینان در اختیارتان می‌گذارد.",
+     "آیتم Moonsilver Blade برای کوئست Old Fire-Eye دیگر قابل فروش به وندورها نیست و در صورت گم شدن، از Ott در Tarren Mill قابل تهیه خواهد بود."
+    ]
+   }
+  ],
+  "tags_fa": [
+   "هاتفیکس",
+   "Forever",
+   "تیونینگ کلاس‌ها",
+   "مشاغل"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-09T10:27:25Z"
+ }
 }

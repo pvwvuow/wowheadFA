@@ -167,12 +167,67 @@
   ],
   "chars": 1493
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384154/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384154/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384154/1.jpg",
+ "article_fa": {
+  "title_fa": "هاتفیکس‌های ۸ دسامبر؛ رفع باگ‌های Omnium Folio و دانجن‌ها",
+  "lead_fa": "بلیزارد در به‌روزرسانی ۸ دسامبر ۲۰۲۶، اصلاحات جدیدی را برای آیتم Omnium Folio، سیستم مسکن و بخش‌های مختلف سیاه‌چاله‌ها اعمال کرد.",
+  "body_fa": [
+   "شرکت Blizzard هاتفیکس‌های جدیدی برای تاریخ ۸ دسامبر ۲۰۲۶ منتشر کرده است که شامل بهبودها و اصلاحاتی برای سیستم‌های مختلف بازی و به‌ویژه Omnium Folio می‌شود.",
+   {
+    "t": "h",
+    "x": "اصلاحات Omnium Folio"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "مشکلی که در آن Rune of Critical Mass با فعال‌شدن Rune of Unleashed Fire روی دشمنی دیگر باعث ورود یک دشمن هدف‌گذاری‌شده به مبارزه می‌شد، برطرف شد.",
+     "باگی که باعث می‌شد نقش‌های Damage dealer نسبت به Tankها و Healerها کمتر شاهد فعال‌شدن اثرهای Omnium Folio باشند، رفع شد."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "دانجن‌ها و ریدها"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "The Nighthold (مبارزه Gul’dan): مشکلی که طی آن The Demon Within ممکن بود توانایی Will of the Demon Within را اجرا نکند و مانع پیشروی در نبرد شود، برطرف شد.",
+     "Darkhaven: ان‌پی‌سی Konrad von Sonnesheim در صورتی که بازیکن پشت Phalanx گیر کند، اکنون او را به داخل نبرد می‌کشد.",
+     "Greywake’s Expedition: مشکلی که در آن Zzyg’th پس از تکمیل Naga Shrines غیرقابل‌حمله باقی می‌ماند، رفع شد.",
+     "Grove of the Night Court: مشکلی که در آن Fear of Heights پرها را برای همه بازیکنان گروه روشن نمی‌کرد، برطرف گردید."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "بخش Housing و محتوای Talebound"
+   },
+   "در بخش Housing، گزینه‌های The Runed Night Fae Font و Valdrakken Walkway Arch اکنون دارای زیردسته‌بندی (دسته‌های خالی و fences) شده‌اند تا پیدا کردن آن‌ها بر اساس نوع آسان‌تر شود.",
+   {
+    "t": "ul",
+    "xs": [
+     "مشکلی که در آن پورتال‌های انتهای یک داستان گاهی داستان فعلی را تکرار کرده یا به‌درستی ظاهر نمی‌شدند، برطرف شد.",
+     "کتاب‌های موجود در کتابخانه Quillgrave که امکان تجربه دوباره داستان‌های Storyteller را می‌دهند، اکنون جلوه‌های بصری خود را بر اساس تعداد داستان‌های جمع‌آوری‌شده در هر قصه به درستی نشان می‌دهند.",
+     "آموزش Arcanist در Quillgrave دیگر نیازی به کلیک روی آنلاک Alkahest برای برداشتن Arcanist’s Potion از روی میز کار ندارد."
+    ]
+   }
+  ],
+  "tags_fa": [
+   "هاتفیکس",
+   "Midnight",
+   "دانجن",
+   "Housing"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-09T10:24:50Z"
+ }
 }
