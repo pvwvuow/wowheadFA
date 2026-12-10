@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T00:23:56Z",
+ "generated": "2026-12-10T02:17:04Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -41,6 +41,61 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384164/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384159,
+   "slug": "forever-raid-compendium-barrow-deeps-onyxia-s-lair-and-hyjal-summit",
+   "title_fa": "راهنمای ریدهای آغازین World of Warcraft: Forever منتشر شد",
+   "lead_fa": "مجموعه اول ریدهای World of Warcraft: Forever تا ساعاتی دیگر در دسترس قرار می‌گیرد و راهنماهای مربوط به باس‌ها، استراتژی‌ها و سیستم‌های تازه منتشر شده‌اند.",
+   "body_fa": [
+    "نخستین مجموعه از ریدهای World of Warcraft: Forever ظرف چند ساعت آینده آغاز می‌شود و محتوای جدیدی شامل باس‌ها، استراتژی‌ها و لوت‌های تازه پیش روی بازیکنان قرار می‌گیرد.",
+    {
+     "t": "h",
+     "x": "رید چهل‌نفره Onyxia's Lair"
+    },
+    "رید Onyxia's Lair یک محتوای ۴۰ نفره است و تنها رید بازگشتی از Classic در زمان عرضه محسوب می‌شود که فقط یک باس به نام Onyxia دارد. ورود به این رید نیازمند زنجیره کوئست‌های Attunement مخصوص هر فرکشن است تا بازیکنان در هفته اول امکان ورود به آن را داشته باشند.",
+    {
+     "t": "h",
+     "x": "ریدهای کاملاً جدید Barrow Deeps و Hyjal Summit"
+    },
+    "علاوه بر رید کلاسیک، دو محتوای کاملاً جدید که پیش از این هرگز در PTR آزمایش نشده‌اند در دسترس قرار می‌گیرند:",
+    {
+     "t": "ul",
+     "xs": [
+      "رید Barrow Deeps: یک رید ۱۰ نفره و کاملاً تازه با محیطی جدید و باس‌های اختصاصی که اطلاعات آن همراه با جامعه بازیکنان گردآوری می‌شود.",
+      "رید Hyjal Summit: نخستین رید ۲۰ نفره در Forever و محیطی دست‌نخورده در اطراف Nordrassil که تاکنون تست نشده است."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "سیستم‌ها، بیوم‌ها و آیتم لجندری"
+    },
+    {
+     "t": "note",
+     "x": "با توجه به پنهان بودن آیتم‌ها تا زمان کشف آن‌ها توسط بازیکنان، ارائه فهرست‌های سنتی BiS ناممکن بوده است و راهنماهای کلاس‌ها هم‌زمان با پیشروی در ریدها به‌روزرسانی خواهند شد.",
+     "kind": "info"
+    }
+   ],
+   "tags_fa": [
+    "رید",
+    "راهنما",
+    "Forever"
+   ],
+   "items": [],
+   "title_en": "Forever Raid Compendium: Barrow Deeps, Onyxia's Lair, and Hyjal Summit",
+   "source_url": "https://www.wowhead.com/news=384159",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384159-forever-raid-compendium-barrow-deeps-onyxia-s-lair-and-hyjal-summit.html",
+   "published_at": "2026-12-09T17:00:00Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384159/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384159/1.jpg",
      "cap": ""
     }
    ]
@@ -192,6 +247,70 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384158/1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 383183,
+   "slug": "where-will-the-story-go-next-in-wow-forever",
+   "title_fa": "بررسی مسیر داستانی و مناطق احتمالی آینده در WoW: Forever",
+   "lead_fa": "با گذشت حدود یک ماه از آغاز WoW: Forever و نزدیک شدن به بازگشایی ریدها، سرنخ‌های ارائه‌شده در Blizzcon و رویداد PAX Australia از مناطق و داستان‌های احتمالی آینده پرده برمی‌دارند.",
+   "body_fa": [
+    "داستان WoW: Forever با فاصله گرفتن از خط زمانی نسخه اصلی، مسیر متفاوتی را در دوران کلاسیک در پیش گرفته است. با توجه به نام بازی و سابقه دو دهه بسته‌های الحاقی، جریان مداومی از محتوای تازه در راه خواهد بود؛ از ایده‌های کاملاً جدید مانند Skyborne گرفته تا بازطراحی بخش‌های قدیمی مانند نسخه به‌روزشده Molten Core.",
+    {
+     "t": "h",
+     "x": "نقشه معرفی‌شده در Blizzcon و مناطق محتمل"
+    },
+    "در زمان رونمایی بازی در Blizzcon، نقشه‌ای از دوران کلاسیک با علامت‌گذاری دایره‌هایی در مناطق مختلف به نمایش درآمد. مناطقی مانند کوه‌های شمالی Hinterlands و خط ساحلی شرقی Stranglethorn از جمله نقاط کوچکتری بودند که علامت خوردند، اما چند منطقه پتانسیل تبدیل شدن به زون‌های کامل را دارند:",
+    {
+     "t": "ul",
+     "xs": [
+      "منطقه Gilneas: بیشترین شانس را برای زون بعدی دارد. شکل این منطقه روی نقشه Eastern Kingdoms و دروازه Greymane Wall در Silverpine Forest به نسخه Cataclysm شبیه شده و تصویر Gilneas City به همراه نسخه زمینی Dalaran در پس‌زمینه برنامه زمانی بازی دیده شده است. این منطقه به احتمال زیاد همان بخش قابل‌بازی جدید تاییدشده برای بهار ۲۰۲۷ خواهد بود.",
+      "منطقه Quel'thalas: به گفته Aggrend در پادکست بازی، برنامه‌های اولیه برای الف‌های عالی‌رتبه و الف‌های خونین کنار گذاشته شد تا این سرزمین در آینده فراتر از یک منطقه آغازین ساده توسعه یابد. همچنین پیش از خلق Skyborne، الف‌های عالی‌رتبه به عنوان نژادی برای Alliance تست شده بودند.",
+      "منطقه Twilight Highlands: با توجه به محتواهای ارائه‌شده برای دورف‌ها (کلاس Shaman و دانجن‌های Hall of Thanes و Excavation Site: Wetlands) و تجمع اژدهایان سرخ در بیرون دیوارهای Grim Batol، حضور این منطقه ممکن است؛ شاید با نامی برگرفته از دوران پیش از Cataclysm مانند شهر Northeron.",
+      "منطقه Uldum: با اضافه شدن یک Tauren priest در Mulgore بدون ارتباط با ریشه‌های Wrath of the Lich King، ممکن است تمرکز این منطقه به طرح‌های اولیه تایتان‌ها و پرستش An'she بازگردد.",
+      "منطقه Un'goro Crater: حضور یک پورتال دوم در دانجن جدید Shaper's Terrace و تصویر پررنگ آن در لودینگ اسکرین Kalimdor، احتمال وجود یک ورودی رید به شیوه نسخه‌های کلاسیک را افزایش داده است.",
+      "منطقه Stonetalon Peak: غارهای بخش غربی Stonetalon Mountains که در Warcraft 3 محل رویارویی اولیه Thrall، Cairne و Jaina Proudmoore بودند، در نسخه اصلی دست‌نخورده باقی ماندند و اکنون زمینه مناسبی برای محتوای جدید دارند."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "مفاهیم نیمه‌کاره در پنل PAX Australia"
+    },
+    "در پنل طراحی بازی در PAX Australia، کانسپت‌هایی از فایل‌های دست‌نخورده نسخه کلاسیک مطرح شد که هرچند طبق تاکید Clay Stone تضمینی برای اضافه شدن قطعی آنها نیست، اما ایده‌های جالبی را نشان می‌دهند:",
+    {
+     "t": "ul",
+     "xs": [
+      "بتل‌گراند Azshara Crater: میدان نبردی نیمه‌کاره با دو مجسمه بزرگ اژدها که می‌تواند همراه با فکشن‌های منطقه Azshara محتوای PvP جدیدی بسازد.",
+      "منطقه Emerald Dream: مناطق نیمه‌کاره آن در فایل‌های کلاسیک دارای اقلیم‌های گوناگون بوده و حال‌وهوای متفاوتی با آنچه بعدها در Dragonflight پیاده شد به نمایش می‌گذارد.",
+      "برج Karazhan و بخش Karazhan Crypts: کانسپت اولیه کلاسیک با معماری خشن‌تر از نسخه TBC و همچنین منطقه Upside-Down Sinners که پس از رویدادهای Season of Discovery می‌تواند به یک دانجن سنتی در Deadwind Pass بدل شود."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "سرنوشت شمشیر Ashbringer و Scarlet Enclave"
+    },
+    "طبق اظهارات مطرح‌شده در پادکست داستانی Forever، بازیکنان در آینده به محتوای Scarlet Enclave بازخواهند گشت. با توجه به سرنوشت Corrupted Ashbringer و تفاوت‌های موجود در خط زمانی فعلی و منطقه Mount Hyjal، ممکن است رویدادهای داستانی متفاوتی برای پالایش این سلاح مشهور رقم بخورد."
+   ],
+   "tags_fa": [
+    "WoW Forever",
+    "اخبار بیلیزارد",
+    "بررسی داستانی",
+    "کلاسیک"
+   ],
+   "items": [],
+   "title_en": "Where Will the Story Go Next in WoW: Forever?",
+   "source_url": "https://www.wowhead.com/news=383183",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383183-where-will-the-story-go-next-in-wow-forever.html",
+   "published_at": "2026-12-09T15:00:00Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383183/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383183/1.jpg",
      "cap": ""
     }
    ]
@@ -1105,6 +1224,91 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384140/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384137,
+   "slug": "save-your-ui-now-blizzard-rolling-back-ui-of-all-players-on-wednesday",
+   "title_fa": "بازگردانی تنظیمات رابط کاربری تمام بازیکنان توسط Blizzard در ۹ دسامبر",
+   "lead_fa": "بلیزارد تنظیمات رابط کاربری و کلیدهای میانبر تمام بازیکنان را به وضعیت پیش از انتشار به‌روزرسانی Patch 12.1.7 برمی‌گرداند.",
+   "body_fa": [
+    "در روز چهارشنبه ۹ دسامبر، شرکت Blizzard تنظیمات UI و کلیدهای میانبر (Keybindings) تمام بازیکنان را به وضعیت پیش از آپدیت Patch 12.1.7 بازمی‌گرداند. این فرآیند رول‌بک برای سرورهای NA در روز چهارشنبه ۹ دسامبر و برای سرورهای EU در روز پنج‌شنبه ۱۰ دسامبر انجام می‌شود و شامل رابط کاربری و ماکروها خواهد بود.",
+    {
+     "t": "quote",
+     "x": "با عرضه Talebound در هفته گذشته، باگی ایجاد شد که می‌توانست کلیدهای میانبر، ماکروها، تنظیمات Edit Mode و متغیرهای کنسول (CVars) برخی از بازیکنان را بازنویسی کند. از صبر شما در زمان بررسی راهکار بازیابی این تنظیمات سپاسگزاریم. می‌دانیم تنظیم این موارد چقدر زمان می‌برد و از دست دادن آن‌ها چقدر آزاردهنده است. اگرچه مشکل اصلی برطرف شده، اما بازیابی داده‌های آسیب‌دیده نیازمند بازگرداندن کلیدهای میانبر، ماکروها، تنظیمات Edit Mode و CVars تمام بازیکنان به تازه‌ترین نسخه پشتیبان پیش از به‌روزرسانی Midnight: Echoes of the Worldcore است. این بازیابی طی یک دوره کوتاه داون‌تایم در چهارشنبه ۹ دسامبر انجام خواهد شد.",
+     "by": "Blizzard"
+    },
+    "برای اکثر بازیکنانی که پس از به‌روزرسانی Echoes of the Worldcore تغییرات چشمگیری در کلیدهای میانبر، ماکروها، تنظیمات Edit Mode یا CVars ایجاد نکرده‌اند، نیازی به انجام هیچ کاری نیست. اما بازیکنانی که می‌خواهند تغییرات اعمال‌شده پس از این به‌روزرسانی (از جمله تغییرات Talebound) را حفظ کنند، می‌توانند از فایل‌های پشتیبان محلی استفاده کنند.",
+    {
+     "t": "h",
+     "x": "راهنمای بازیابی تنظیمات از فایل پشتیبان محلی"
+    },
+    "اگر ترجیح می‌دهید ماکروها، کلیدهای میانبر، متغیرهای کنسول یا تنظیمات Edit Mode ساخته‌شده پس از آپدیت هفته گذشته را نگه دارید، می‌توانید پس از رول‌بک در ۹ دسامبر، آن‌ها را از فایل‌های با پسوند old. بازیابی کنید. نیازی به باز کردن یا تبدیل فایل‌ها نیست؛ کافی است پسوند old. را از نام آن‌ها حذف کنید.",
+    {
+     "t": "ol",
+     "xs": [
+      "پیش از باز کردن بازی، World of Warcraft را به طور کامل ببندید و آن را در صفحه انتخاب شخصیت رها نکنید. در برنامه Battle.net، روی آیکون چرخ‌دنده کنار Play کلیک کرده و Show in Explorer یا Show in Finder را انتخاب کنید. وارد پوشه retail_ و سپس WTF و در نهایت Account شوید. کل پوشه WTF را روی دسکتاپ کپی کرده و نام آن را WoW Settings Backup بگذارید. اگر هنوز پس از بازیابی وارد بازی نشده‌اید، این کار را حتماً پیش از نخستین لاگین انجام دهید، زیرا بازی ممکن است فایل‌های old. را جایگزین کند.",
+      "اجازه دهید بازیابی خودکار به پایان برسد؛ با اکانت مربوطه وارد بازی شده، روی یک کاراکتر وارد جهان بازی شوید و سپس کاملاً خارج شوید تا دانلود تنظیمات بازیابی‌شده سرور کامل شود.",
+      "تنها فایل‌های مورد نیاز را بازگردانید؛ از پوشه پشتیبان روی دسکتاپ به مسیر WTF و سپس Account بروید و پوشه مربوط به اکانت خود را پیدا کنید. فایل old. مورد نظر را به پوشه متناظر در محل نصب بازی منتقل کرده و با حذف پسوند old. نام آن را تغییر دهید.",
+      "وارد بازی شوید و تنظیمات بازگردانده‌شده را بررسی کنید. تا زمانی که یک‌بار خارج نشده و دوباره وارد بازی نشده‌اید و از ماندگاری تنظیمات مطمئن نشده‌اید، نسخه پشتیبان روی دسکتاپ را نگه دارید. به فایل cache.md5 دست نزنید و آن را حذف یا کپی نکنید."
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      "تنظیمات مورد نظر",
+      "نام نهایی فایل پس از تغییر"
+     ],
+     "rows": [
+      [
+       "ماکروها (Macros)",
+       "macros-cache.txt"
+      ],
+      [
+       "کلیدهای میانبر سراسری اکانت (Account-wide keybindings)",
+       "bindings-cache.wtf"
+      ],
+      [
+       "تنظیمات سراسری بازی (Account-wide game settings)",
+       "config-cache.wtf"
+      ],
+      [
+       "چیدمان‌های Edit Mode سراسری اکانت (Account-wide Edit Mode layouts)",
+       "edit-mode-cache-account.txt"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "x": "پیش از تغییر نام، مطمئن شوید که نمایش پسوند فایل‌ها در ویندوز یا مک فعال است؛ نام نهایی باید دقیقاً مطابق جدول باشد (برای نمونه macros-cache.txt نه macros-cache.txt.old). همچنین می‌توانید فایل macros-cache.old را در یک ویرایشگر متنی باز کرده و ماکروهای مورد نظر را جداگانه به پنجره macro/ درون بازی کپی کنید.",
+     "kind": "tip"
+    },
+    {
+     "t": "note",
+     "x": "فایل‌های old. در واقع پشتیبان‌های اخیر تنظیمات شما هستند؛ اگر این فایل‌ها وجود نداشته باشند یا محتوای فعلی بازی را در خود داشته باشند، تغییر نام آن‌ها نسخه قدیمی‌تری را بازیابی نخواهد کرد.",
+     "kind": "warn"
+    }
+   ],
+   "tags_fa": [
+    "رابط کاربری",
+    "بلیزارد",
+    "پچ 12.1.7",
+    "تنظیمات بازی"
+   ],
+   "items": [],
+   "title_en": "Save Your UI Now - Blizzard Rolling Back UI of ALL Players on Wednesday, December 9th",
+   "source_url": "https://www.wowhead.com/news=384137",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384137-save-your-ui-now-blizzard-rolling-back-ui-of-all-players-on-wednesday.html",
+   "published_at": "2026-12-08T03:14:43Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384137/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384137/1.jpg",
      "cap": ""
     }
    ]
@@ -3634,171 +3838,6 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384048,
-   "slug": "na-wow-token-price-skyrockets-to-new-highs",
-   "title_fa": "رکوردشکنی قیمت WoW Token در سرورهای NA",
-   "lead_fa": "قیمت WoW Token در ریلم‌های NA با انتشار Patch 12.1.7 جهش چشمگیری تجربه کرد و به اوج تاریخی جدیدی رسید.",
-   "body_fa": [
-    "با انتشار Patch 12.1.7 در تاریخ 2026-12-02، بهای WoW Token در ریلم‌های NA جهش شدیدی را ثبت کرد و طبق گزارش منتشرشده در پست شماره 384048 به رقم بی‌پیشینهٔ 570 هزار گلد رسید. بر اساس داده‌های wowtoken.app، این میزان نشان‌دهندهٔ افزایشی بیش از 100 هزار گلد نسبت به روز قبل و رکوردهای پیشین است.",
-    {
-     "t": "h",
-     "x": "دلایل احتمالی جهش قیمت"
-    },
-    "علت اصلی این جهش ممکن است عدم امکان خرید توکن توسط برخی بازیکنان در ساعات آغازین صبح باشد؛ هرچند برخی کاربران گزارش دادند موفق به خرید شده‌اند. عامل احتمالی دیگر، تمایل بازیکنان به تهیه Game Time یا تبدیل آن به Battle.net Balance برای دریافت 365 Day Subscription Bundle عنوان شده است.",
-    {
-     "t": "note",
-     "x": "برای بازیکنانی که قصد ذخیره طلا تا پیش از عرضه Patch 12.2 دارند یا به دنبال خرید مانت ۷ میلیونی هستند، این افزایش ارزش گلد فرصت سودآوری به همراه داشته است.",
-     "kind": "tip"
-    },
-    {
-     "t": "h",
-     "x": "نوسانات شدید در نظرات کاربران"
-    },
-    "در بخش دیدگاه‌های پیرامون این رویداد، کاربران به تغییرات گسترده قیمت اشاره کردند؛ از جمله اینکه نمودار بلافاصله پس از رسیدن به بالای 500 هزار گلد، دوباره به محدودهٔ 300 هزار گلد و حوالی 20 دلار بازگشت. همچنین کاربری با اشاره به کاهش موجودی خود پس از تمدید اشتراک به 15.8 میلیون، وضع قیمت در سرورهای دیگر را مقایسه کرد، در حالی که گزارش‌های دیگری در بازهٔ 15 یا 17 ساعت قبل نیز منتشر شده بود.",
-    "این تغییرات شدید نشان می‌دهد که وضعیت تقاضا و عرضه به دنبال به‌روزرسانی‌های تازه به سرعت دستخوش تحول می‌شود."
-   ],
-   "tags_fa": [
-    "WoW Token",
-    "اقتصاد بازی",
-    "Patch 12.1.7"
-   ],
-   "items": [],
-   "title_en": "NA WoW Token Price Skyrockets to New Highs",
-   "source_url": "https://www.wowhead.com/news=384048",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384048-na-wow-token-price-skyrockets-to-new-highs.html",
-   "published_at": "2026-12-02T15:38:00Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384048/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384048/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384024,
-   "slug": "every-reward-you-can-earn-from-talebound",
-   "title_fa": "جوایز و اچیومنت‌های رویداد Talebound در پچ 12.1.7",
-   "lead_fa": "با ورود حالت Talebound در پچ 12.1.7، بازیکنان می‌توانند با انجام سناریوها و اچیومنت‌های مختلف به ارز Bound Silver و جوایزی نظیر تجهیزات Hero، مانت و اسباب‌بازی دست پیدا کنند.",
-   "body_fa": [
-    "در پچ 12.1.7 رویداد Talebound در دسترس بازیکنان قرار گرفته است که مجموعه‌ای متنوع از پاداش‌ها را به همراه دارد. با پیشروی در داستان‌ها، تکمیل درجه‌های سختی و بازی با کلاس‌های گوناگون، اچیومنت‌های متعددی آزاد می‌شوند که ارز Bound Silver را در اختیارتان قرار می‌دهند.",
-    {
-     "t": "h",
-     "x": "جوایز قابل خرید و فروشنده رویداد"
-    },
-    "به‌دست‌آوردن این دستاوردها امکان خرید آیتم‌های درون‌بازی را برای کاراکترهای افزونه Midnight فراهم می‌کند. پاداش‌هایی مانند تجهیزات مسیر Hero، آیتم‌های Bonus Rolls و همچنین Ascendant Venomstones از جمله این موارد هستند.",
-    {
-     "t": "note",
-     "x": "این پاداش‌ها از طریق فروشنده‌ای به نام Travelling Raven واقع در نزدیکی Trading Post در شهر Silvermoon قابل خریداری هستند.",
-     "kind": "info"
-    },
-    "علاوه بر تجهیزات قدرتی، عناوینی تزئینی، اسباب‌بازی‌ها، صفحه بارگذاری Warband و یک Hearthstone نیز در دسترس است. همچنین مانت پروازی ویژه‌ای با نام Shadowbound Storybook در فروشگاه وجود دارد که نمونه‌ای از Shadowtome را تداعی می‌کند.",
-    {
-     "t": "h",
-     "x": "انواع پاداش‌های ظاهری"
-    },
-    "فروشگاه رویداد شامل اقلام تزئینی متعددی است که دسته‌های زیر را دربرمی‌گیرد:",
-    {
-     "t": "ul",
-     "xs": [
-      "مانت‌هایی نظیر Autumn Dream Jumper، Lost Mare of the Maddening Faire و Enchanted Woodland Wanderer",
-      "پت‌های جنگی از جمله Bewitching Familiar و Slayer's Faithful Tracker",
-      "ست‌های کامل ترنسموگ یا Ensemble برای زره‌ها و کلاه‌های متنوع",
-      "انواع پوسته‌های سلاح، ماسک‌ها و آیتم‌های تزئینی دکوراسیون (Decor)"
-     ]
-    },
-    "مجموعه‌ای از پازل‌ها و نبردهای نهایی در Tales of the Storyteller در سطوح سختی مختلف پیش‌روی بازیکنان است که تکمیل هرکدام سهمی در آزادسازی کلکسیون‌های این حالت دارد."
-   ],
-   "tags_fa": [
-    "پچ 12.1.7",
-    "رویداد Talebound",
-    "جوایز رویداد",
-    "Midnight"
-   ],
-   "items": [],
-   "title_en": "Every Reward You Can Earn from Talebound",
-   "source_url": "https://www.wowhead.com/news=384024",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384024-every-reward-you-can-earn-from-talebound.html",
-   "published_at": "2026-12-02T15:00:00Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384024/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384024/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384018,
-   "slug": "forever-alone-self-found-and-under-leveled-in-forever",
-   "title_fa": "چالش Forever Alone؛ پاک‌سازی دانجن‌ها به‌صورت سولو و Self-Found در پروژه Forever",
-   "lead_fa": "بازیکنی به نام Bonniesdad در پروژه Forever مسیر متفاوتی را در پیش گرفته و با محدودیت‌های شدید فردی دانجن‌ها را به تنهایی پاک‌سازی می‌کند.",
-   "body_fa": [
-    "در حالی که بسیاری از بازیکنان Forever به سمت لول ۶۰ پیش می‌روند و برای رید رفتن با گیلدهای خود آماده می‌شوند، بازیکنی با نام Bonniesdad مسیر کاملاً متفاوتی را انتخاب کرده است: تنهایی، با محدودیت‌های Self-Found و لولی پایین‌تر از حد معمول. او این ماجراجویی را در قالب یک مجموعه ویدیو در YouTube مستند می‌کند.",
-    {
-     "t": "h",
-     "x": "قوانین سخت‌گیرانهٔ این چالش"
-    },
-    "این بازیکن مجموعه‌ای از محدودیت‌های خاص را برای تجربه بازی خود تعیین کرده است و آن‌ها را موبه‌مو رعایت می‌کند:",
-    {
-     "t": "ul",
-     "xs": [
-      "حالت Self-Found: عدم استفاده از Auction House، رد کردن هرگونه تبادل مستقیم (Trade) و استفاده نکردن از Mail",
-      "ممنوعیت تشکیل گروه با سایر بازیکنان",
-      "پاک‌سازی هر دانجن به شکل کاملاً سولو، با این شرط که شروع ورود به دانجن باید دقیقاً در لول باس آخر آن دانجن باشد"
-     ]
-    },
-    {
-     "t": "quote",
-     "x": "هرگز نمی‌توان انکار کرد که من در WoW یک تازه‌کار مطلق هستم. من عاشق چالش هستم، اما نه به این دلیل که به بازی مسلط شده‌ام و حوصله‌ام سر رفته؛ در حقیقت من پیش از این هرگز از لول ۳۳ بالاتر نرفته‌ام و پیش از Forever هم فقط در حالت هاردکور بازی کرده بودم. من فقط از تجربه بازی‌های بسیار بسیار سخت لذت می‌برم.",
-     "by": "Bonniesdad"
-    },
-    {
-     "t": "h",
-     "x": "دلایل انتخاب Hunter و نژاد Night Elf"
-    },
-    "او در پاسخ به این پرسش که چرا کلاس Hunter را برای این چالش برگزیده، به ویژگی‌های منحصر‌به‌فرد این کلاس اشاره کرد. پت هانتر عملاً تعداد اعضای تیم را به 1.5 می‌رساند و توانایی تانک کردن کوتاه‌مدت را فراهم می‌کند. علاوه بر آن، مبارزه از راه دور امکان کایت کردن را می‌دهد و اتو اتک در مقایسه با کلاسی مانند Warlock باعث می‌شود آسیب‌رسانی کاملاً وابسته به مانا نباشد.",
-    "انتخاب نژاد Night Elf نیز به دلیل قابلیت Shadowmeld بوده است؛ این ویژگی امکان جابه‌جا کردن تهدید (aggro) بین بازیکن و پت را فراهم می‌سازد و به عنوان یک راه فرار حیاتی، بارها ارزش خود را در موقعیت‌های خطرناک ثابت کرده است.",
-    {
-     "t": "h",
-     "x": "آماده‌سازی طولانی و چالش‌های پیش رو"
-    },
-    "برنامه‌ریزی و تحقیق درباره باس‌ها برای او متفاوت است؛ به عنوان نمونه برای دانجن Ruins of Lordaeron او عامدانه هیچ اطلاعاتی را از قبل جستجو نکرد. با این حال بخش آماده‌سازی بسیار زمان‌بر است و تدارک مواردی نظیر اسکرول‌ها، غذای باف و Target Dummy در حالت Self-Found تا ۳۰ ساعت برای هر دانجن زمان می‌برد.",
-    {
-     "t": "note",
-     "x": "این بازیکن در پاسخ به میزان اشتیاقش برای Forever Hardcore در مقیاس ۱ تا ۱۰۰۰، عدد ۱۰۰۱ را اعلام کرد و قصد دارد پس از عرضه، این مسیر را در هاردکور نیز امتحان کند.",
-     "kind": "info"
-    },
-    "مسیر Bonniesdad ثابت می‌کند که در سرور Forever راه‌های مختلفی برای لذت بردن از بازی وجود دارد. او در حال حاضر به همراه پت خود Rupert، چالش دانجن Wailing Caverns را پیش رو دارد."
-   ],
-   "tags_fa": [
-    "جامعه بازیکنان",
-    "چالش سولو",
-    "Forever"
-   ],
-   "items": [],
-   "title_en": "Forever Alone: Self-Found and Under-Leveled in Forever",
-   "source_url": "https://www.wowhead.com/news=384018",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384018-forever-alone-self-found-and-under-leveled-in-forever.html",
-   "published_at": "2026-12-02T14:00:00Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384018/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384018/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
@@ -3808,20 +3847,6 @@
    "url": "https://www.wowhead.com/news=384166",
    "category": "Forever",
    "published_at": "2026-12-09T22:00:39Z"
-  },
-  {
-   "id": 384159,
-   "title_en": "Forever Raid Compendium: Barrow Deeps, Onyxia's Lair, and Hyjal Summit",
-   "url": "https://www.wowhead.com/news=384159",
-   "category": "Forever",
-   "published_at": "2026-12-09T17:00:00Z"
-  },
-  {
-   "id": 383183,
-   "title_en": "Where Will the Story Go Next in WoW: Forever?",
-   "url": "https://www.wowhead.com/news=383183",
-   "category": "Forever",
-   "published_at": "2026-12-09T15:00:00Z"
   },
   {
    "id": 384133,
@@ -3857,13 +3882,6 @@
    "url": "https://www.wowhead.com/news=384108",
    "category": "PTR",
    "published_at": "2026-12-08T14:00:00Z"
-  },
-  {
-   "id": 384137,
-   "title_en": "Save Your UI Now - Blizzard Rolling Back UI of ALL Players on Wednesday, December 9th",
-   "url": "https://www.wowhead.com/news=384137",
-   "category": "Live",
-   "published_at": "2026-12-08T03:14:43Z"
   },
   {
    "id": 384136,
@@ -4081,6 +4099,27 @@
    "url": "https://www.wowhead.com/news=384030",
    "category": "Forever",
    "published_at": "2026-12-01T16:59:18Z"
+  },
+  {
+   "id": 384028,
+   "title_en": "Get Two New Pets in December 2026 Trading Post",
+   "url": "https://www.wowhead.com/news=384028",
+   "category": "Live",
+   "published_at": "2026-12-01T15:55:54Z"
+  },
+  {
+   "id": 384011,
+   "title_en": "All Known Biomes in WoW: Forever - Where to Find Them, How to Gear For Them",
+   "url": "https://www.wowhead.com/news=384011",
+   "category": "Forever",
+   "published_at": "2026-12-01T15:00:00Z"
+  },
+  {
+   "id": 384026,
+   "title_en": "Ion Hazzikostas is Taking Over as Executive Producer of WoW",
+   "url": "https://www.wowhead.com/news=384026",
+   "category": "WoW",
+   "published_at": "2026-11-30T21:18:18Z"
   }
  ]
 }
