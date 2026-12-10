@@ -78,12 +78,68 @@
   ],
   "chars": 522
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384171/1.png",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384171/1.png"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384171/1.png",
+ "article_fa": {
+  "title_fa": "دسته‌بندی توکن‌های ست تیر در WoW: Forever",
+  "lead_fa": "در نخستین تیر از WoW: Forever، توکن‌های ست زرهی از باس‌های سه رید مختلف در دسترس قرار می‌گیرند و هر کلاس برای دریافت آن‌ها با دو کلاس دیگر رقابت می‌کند.",
+  "body_fa": [
+   "نخستین تیر از WoW: Forever توکن‌های ست زرهی را میان باس‌های هر سه رید بازی توزیع کرده است و بازیکنان می‌توانند قطعات مربوط به ست‌های خود را از این ریدها تهیه کنند.",
+   {
+    "t": "h",
+    "x": "محل لوت قطعات تیر"
+   },
+   "تاکنون جزئیات مربوط به دراپ سه اسلات از این قطعات به شرح زیر مشخص شده است:",
+   {
+    "t": "ul",
+    "xs": [
+     "رید 40-Man برای Onyxia: دراپ Helm",
+     "رید 20-Man برای Tracker Stillwind: دراپ Boots",
+     "رید 20-Man برای Kathris: دراپ Shoulders"
+    ]
+   },
+   {
+    "t": "h",
+    "x": "دسته‌بندی کلاس‌ها برای توکن‌ها"
+   },
+   "هر کلاس در رقابت بر سر Tier Token با دو کلاس دیگر هم‌گروه است. این دسته‌بندی‌ها به سه گروه تقسیم می‌شوند:",
+   {
+    "t": "table",
+    "head": [
+     "نام گروه توکن",
+     "کلاس‌های رقیب"
+    ],
+    "rows": [
+     [
+      "Harbinger",
+      "Warrior، Shaman، Warlock"
+     ],
+     [
+      "Sentinel",
+      "Paladin، Rogue، Priest"
+     ],
+     [
+      "Warden",
+      "Hunter، Mage، Druid"
+     ]
+    ]
+   }
+  ],
+  "tags_fa": [
+   "WoW Forever",
+   "تیر ست",
+   "رید"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-10T02:40:56Z"
+ }
 }

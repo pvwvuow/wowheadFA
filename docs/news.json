@@ -1,8 +1,76 @@
 {
- "generated": "2026-12-10T02:19:12Z",
+ "generated": "2026-12-10T02:54:25Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
+  {
+   "id": 384171,
+   "slug": "tier-token-groupings-in-wow-forever",
+   "title_fa": "دسته‌بندی توکن‌های ست تیر در WoW: Forever",
+   "lead_fa": "در نخستین تیر از WoW: Forever، توکن‌های ست زرهی از باس‌های سه رید مختلف در دسترس قرار می‌گیرند و هر کلاس برای دریافت آن‌ها با دو کلاس دیگر رقابت می‌کند.",
+   "body_fa": [
+    "نخستین تیر از WoW: Forever توکن‌های ست زرهی را میان باس‌های هر سه رید بازی توزیع کرده است و بازیکنان می‌توانند قطعات مربوط به ست‌های خود را از این ریدها تهیه کنند.",
+    {
+     "t": "h",
+     "x": "محل لوت قطعات تیر"
+    },
+    "تاکنون جزئیات مربوط به دراپ سه اسلات از این قطعات به شرح زیر مشخص شده است:",
+    {
+     "t": "ul",
+     "xs": [
+      "رید 40-Man برای Onyxia: دراپ Helm",
+      "رید 20-Man برای Tracker Stillwind: دراپ Boots",
+      "رید 20-Man برای Kathris: دراپ Shoulders"
+     ]
+    },
+    {
+     "t": "h",
+     "x": "دسته‌بندی کلاس‌ها برای توکن‌ها"
+    },
+    "هر کلاس در رقابت بر سر Tier Token با دو کلاس دیگر هم‌گروه است. این دسته‌بندی‌ها به سه گروه تقسیم می‌شوند:",
+    {
+     "t": "table",
+     "head": [
+      "نام گروه توکن",
+      "کلاس‌های رقیب"
+     ],
+     "rows": [
+      [
+       "Harbinger",
+       "Warrior، Shaman، Warlock"
+      ],
+      [
+       "Sentinel",
+       "Paladin، Rogue، Priest"
+      ],
+      [
+       "Warden",
+       "Hunter، Mage، Druid"
+      ]
+     ]
+    }
+   ],
+   "tags_fa": [
+    "WoW Forever",
+    "تیر ست",
+    "رید"
+   ],
+   "items": [],
+   "title_en": "Tier Token Groupings in WoW: Forever",
+   "source_url": "https://www.wowhead.com/news=384171",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384171-tier-token-groupings-in-wow-forever.html",
+   "published_at": "2026-12-10T00:25:53Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384171/1.png",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384171/1.png",
+     "cap": ""
+    }
+   ]
+  },
   {
    "id": 384164,
    "slug": "eu-players-unable-to-loot-items-if-main-backpack-is-full",
@@ -3781,73 +3849,9 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 383976,
-   "slug": "earn-azeroth-commerce-durotar-supply-reputation-faster-in-wow-forever",
-   "title_fa": "روش افزایش سریع‌تر شهرت Azeroth Commerce و Durotar Supply در WoW: Forever",
-   "lead_fa": "بازیکنان سرورهای WoW: Forever می‌توانند پس از رسیدن به سطح Friendly، با استفاده از آیتم Forged Delivery Receipt سرعت کسب اعتبار خود را افزایش دهند.",
-   "body_fa": [
-    "در پادکست اخیر سرورهای WoW: Forever، شرکت Blizzard به شفاف‌سازی سازوکار کسب اعتبار برای دو فکشن Azeroth Commerce Authority و Durotar Supply and Logistics پرداخت. سازندگان اشاره کردند که در ابتدا پیرامون تفاوت میان دریافت اعتبار این دو گروه و کسب ارز Merchant's Favor میان بازیکنان سردرگمی وجود داشته است.",
-    {
-     "t": "h",
-     "x": "تفاوت کسب اعتبار و ارز فکشن"
-    },
-    "در حالت پایه، بازیکنان با تحویل دادن Craftsman's Writs (مانند Craftsman's Writ: Shadoweave Robe در Level 10) به NPCهای پراکنده در سراسر نقشه اعتبار فکشن را دریافت می‌کنند، در حالی که تحویل جعبه‌های Waylaid Crates (مانند Waylaid Crate: Apprentice Ingots که نیازمند مواردی چون ۲۰ یا ۱۰ شمش است) برای به دست آوردن ارز Merchant's Favor در نظر گرفته شده است.",
-    {
-     "t": "h",
-     "x": "کاربرد Forged Delivery Receipt در سطح Friendly"
-    },
-    "پس از رسیدن به سطح Friendly با هر یک از این دو فکشن، امکانی فراهم می‌شود تا بتوان از جعبه‌های Waylaid Crates نیز برای کسب اعتبار بهره برد. برای این منظور، بازیکنان باید جعبه‌های تکمیل‌شده را به همراه آیتم Forged Delivery Receipt تحویل دهند تا نیازی به گشت‌وگذار طولانی در تمام مناطق قاره نباشد و کار در یک مکان ثابت انجام گیرد.",
-    {
-     "t": "ul",
-     "xs": [
-      "فکشن Alliance: خرید رسید از Dianne Softstep در Redridge Mountains با مختصات /way 9.2 76.4",
-      "فکشن Horde: خرید رسید از Kurvelk Shadowhoof در The Barrens با مختصات /way 49.8 30.0"
-     ]
-    },
-    {
-     "t": "note",
-     "x": "این فروشندگان با عنوان Uncertified Scribes در کمپ‌های مربوطه مستقر هستند و مراجعه به آن‌ها موجب صرفه‌جویی چشمگیر در زمان جابه‌جایی می‌شود.",
-     "kind": "tip"
-    },
-    {
-     "t": "h",
-     "x": "جزئیات محاسبات و دیدگاه‌های کاربران"
-    },
-    "بر اساس بازخوردهای ثبت‌شده توسط بازیکنان در Patch 1.60.1 و گزارش شماره 383976 در تاریخ 2026-12-02، هر رسید هزینه‌ای معادل ۱۵ واحد Favor داشته و ۵۰ اعتبار اضافه می‌کند. برای نمونه، رسیدن از Revered به Exalted به ۲۱ هزار اعتبار (21 000) نیازمند است که طبق تجربه بازیکنان به ۴۱۰ صندوق، ۳۲۸۰ عدد Strut، ۶۵۶۰ سنگ آهن، ۲۰۰ گلد هزینه و صرف ۱۱ تا ۱۰۰ ساعت زمان منجر می‌شود؛ موضوعی که نقدهای گسترده‌ای پیرامون دشواری آن در لول‌های 30 تا 60 و وضعیت هاتفیکس‌های ۱۷ و ۱۸ ساعت پیش در پی داشته است."
-   ],
-   "tags_fa": [
-    "WoW Forever",
-    "Azeroth Commerce",
-    "Durotar Supply",
-    "راهنمای بازی"
-   ],
-   "items": [],
-   "title_en": "Earn Azeroth Commerce/Durotar Supply Reputation Faster in WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=383976",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383976-earn-azeroth-commerce-durotar-supply-reputation-faster-in-wow-forever.html",
-   "published_at": "2026-12-02T16:00:00Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383976/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383976/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
-  {
-   "id": 384171,
-   "title_en": "Tier Token Groupings in WoW: Forever",
-   "url": "https://www.wowhead.com/news=384171",
-   "category": "Forever",
-   "published_at": "2026-12-10T00:25:53Z"
-  },
   {
    "id": 384169,
    "title_en": "New Cloth Healing Pants Grant Double Spell Power at Night in WoW: Forever",
@@ -4120,6 +4124,13 @@
    "url": "https://www.wowhead.com/news=384028",
    "category": "Live",
    "published_at": "2026-12-01T15:55:54Z"
+  },
+  {
+   "id": 384011,
+   "title_en": "All Known Biomes in WoW: Forever - Where to Find Them, How to Gear For Them",
+   "url": "https://www.wowhead.com/news=384011",
+   "category": "Forever",
+   "published_at": "2026-12-01T15:00:00Z"
   }
  ]
 }
