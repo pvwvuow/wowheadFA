@@ -72,7 +72,7 @@
   ],
   "chars": 467
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384188/1.jpg",
@@ -82,5 +82,28 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384188/1.jpg",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 401 UNAUTHENTICATED: The bound service account is deleted or disabled. The service account bound to the API key must be active.)",
  "hold_count": 1,
- "hold_at": "2026-12-11T01:17:52Z"
+ "hold_at": "2026-12-11T01:17:52Z",
+ "article_fa": {
+  "title_fa": "سلاح لجندری Taldramir, the Whispering Wood در سرورهای لایو رؤیت شد",
+  "lead_fa": "سلاح لجندری مخصوص Healer با نام Taldramir, the Whispering Wood پس از یک هاتفیکس اخیر در سرورهای لایو بازی نمایان شده است.",
+  "body_fa": [
+   "سلاح لجندری هیلر با نام [[item:Taldramir, the Whispering Wood]] در بازی آشکار شده و اکنون در سرورهای زنده قابل مشاهده است. این موضوع به دنبال اعمال یک هاتفیکس اخیر رخ داده است.",
+   {
+    "t": "note",
+    "x": "احتمال دارد بازیکنی به آیتم یا کوئست آغازین مورد نیاز برای فعال‌سازی این رویداد و شروع ماموریت دست پیدا کرده باشد.",
+    "kind": "info"
+   },
+   "در پی این اتفاق، بازیکنان شروع به لینک کردن این سلاح عصا (staff) در چت‌های عمومی (general chats) کرده‌اند و بحث‌های متعددی پیرامون آن در انجمن‌ها و جامعه‌های مختلف بازیکنان شکل گرفته است."
+  ],
+  "tags_fa": [
+   "لجندری",
+   "هاتفیکس",
+   "سرورهای لایو"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-11T09:29:02Z"
+ }
 }
