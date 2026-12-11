@@ -103,12 +103,37 @@
   ],
   "chars": 907
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384195/1.png",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384195/1.png"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384195/1.png",
+ "article_fa": {
+  "title_fa": "انتقال صدای Text to Speech به کانال صوتی Dialogue در پچ 12.1.7",
+  "lead_fa": "در پچ 12.1.7 و سرور آزمایشی پچ 12.2، صدای قابلیت Text to Speech به کانال صوتی Dialogue منتقل شده است.",
+  "body_fa": [
+   "در پچ 12.1.7، خروجی صوتی قابلیت Text to Speech یا همان TTS از طریق کانال صوتی Dialogue پخش می‌شود؛ تغییری که روی PTR پچ 12.2 نیز مشاهده شده است.",
+   "بسیاری از بازیکنان از TTS برای یادآوری‌های Cooldown Manager یا ادان‌ها استفاده می‌کنند. اگر کانال صوتی Dialogue را در تنظیمات بازی خاموش کرده باشید، دیگر هیچ‌یک از گزینه‌های TTS را نخواهید شنید و برای شنیدن هشدارهای مربوط به ادان‌ها، healer cooldowns یا Cooldown Manager باید این کانال صوتی را فعال کنید.",
+   {
+    "t": "note",
+    "x": "این تغییر در حال حاضر در یادداشت‌های پچ ثبت نشده و مشخص نیست که آیا عمدی بوده یا یک باگ است.",
+    "kind": "warn"
+   },
+   "اگر این مسئله یک باگ باشد، تا زمان برطرف شدن آن، صدای Text to Speech با دیالوگ‌های صوتی باس‌ها در یک کانال صوتی مشترک پخش می‌شود؛ موردی که شاید برخی بازیکنان علاقه‌ای به شنیدن آن نداشته باشند، هرچند در انکانتر Ula'tek مشکلی ایجاد نخواهد کرد."
+  ],
+  "tags_fa": [
+   "پچ 12.1.7",
+   "PTR",
+   "تنظیمات صوتی",
+   "ادان"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-11T17:24:40Z"
+ }
 }

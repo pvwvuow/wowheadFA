@@ -105,12 +105,41 @@
   ],
   "chars": 965
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384172/1.png",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384172/1.png"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384172/1.png",
+ "article_fa": {
+  "title_fa": "کسب انگشترهای جدید از طریق فارم اعتبار Barrow Deeps در WoW: Forever",
+  "lead_fa": "بازیکنان می‌توانند با فارم ترش‌های رید Barrow Deeps به سطح اعتبار Friendly با فرکشن The Watchers برسند و انگشتر جدید دریافت کنند.",
+  "body_fa": [
+   "بازیکنان کار خود را با اعتبار Neutral نزد The Watchers آغاز می‌کنند و می‌توانند درون رید Barrow Deeps اعتبار به دست آورند. تا پیش از رسیدن به Friendly، امکان فارم اعتبار از طریق ترش‌ها وجود دارد و هر ترش ماب بین ۵ تا ۴۰ اعتبار می‌دهد.",
+   {
+    "t": "note",
+    "x": "با رسیدن به سطح Friendly، ترش‌ها دیگر اعتباری نمی‌دهند اما امکان دریافت انگشتر اعتبار فراهم می‌شود.",
+    "kind": "info"
+   },
+   {
+    "t": "h",
+    "x": "نحوه دریافت انگشتر"
+   },
+   "پس از رسیدن به اعتبار Friendly، می‌توانید به نزد Nelanna Keeneye در مختصات 52.8 40.4 با کد 1452 بروید. او کوئیست A Ring of Gems را ارائه می‌دهد که با تحویل ۸ عدد Enchanted Thorium Bar می‌توانید یک انگشتر بگیرید.",
+   "اگر برای آف‌اسپک خود انگشتر دیگری می‌خواهید، طبق گزارش برخی بازیکنان در سطح اعتبار Honored می‌توانید انگشترهای اضافی خریداری کنید. در سطوح بالاتر اعتبار نیز انگشترهای دیگری وجود دارد که در راهنمای اعتبار The Watchers آمده است."
+  ],
+  "tags_fa": [
+   "WoW Forever",
+   "Barrow Deeps",
+   "The Watchers",
+   "اعتبار"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-11T17:29:18Z"
+ }
 }

@@ -92,12 +92,41 @@
   ],
   "chars": 746
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384162/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384162/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384162/1.jpg",
+ "article_fa": {
+  "title_fa": "رون دائمی جدید در پچ 12.2 با قیمت ۱۰۰ هزار گلد در دسترس قرار گرفت",
+  "lead_fa": "در سرور آزمایشی پچ 12.2 یک رون دائمی جدید در دسترس قرار گرفته است که برای خرید آن باید به سطح Renown مشخصی رسید و ۱۰۰ هزار گلد پرداخت کرد.",
+  "body_fa": [
+   "در سرور PTR پچ 12.2 یک Reusable Augment rune جدید برای بازیکنان در دسترس قرار گرفته است. همانند اکسپنشن‌های گذشته، سیزن سوم Midnight نیز شامل یک رون دائمی است که دسترسی به آن به کسب شهرت با فکشن جدید وابسته خواهد بود.",
+   {
+    "t": "h",
+    "x": "شرایط خرید Radiant Augment Rune"
+   },
+   "بازیکنان پس از رسیدن به Renown 15 نزد فکشن The Radiant Core می‌توانند آیتم [[item:Radiant Augment Rune]] را خریداری کنند. هزینه خرید این آیتم ۱۰۰ هزار گلد (100k gold) تعیین شده است؛ رقمی که در The War Within نیز برای رون دائمی معادل ۱۰۰٬۰۰۰ گلد (100,000 gold) بود و هزینه سنگینی به حساب می‌آید.",
+   {
+    "t": "note",
+    "x": "هرچند اعتبار شهرت Warband میان تمام شخصیت‌ها مشترک است و مسیر دسترسی به Permanent Augment rune را برای همه باز می‌کند، اما هر شخصیت برای داشتن این آیتم باید هزینه گلد آن را جداگانه بپردازد.",
+    "kind": "info"
+   },
+   "با توجه به این موضوع، مگر اینکه قصد داشته باشید در Season 3 فعالیت‌های بسیار زیادی را تنها روی یک شخصیت انجام دهید، شاید ترجیح دهید همچنان از [[item:Void-Touched Augment Rune]] استفاده کنید."
+  ],
+  "tags_fa": [
+   "پچ 12.2",
+   "سرور آزمایشی PTR",
+   "Midnight",
+   "رون تقویت"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-11T17:21:18Z"
+ }
 }

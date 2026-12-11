@@ -111,7 +111,7 @@
   ],
   "chars": 836
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384169/1.png",
@@ -121,5 +121,29 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384169/1.png",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
  "hold_count": 1,
- "hold_at": "2026-12-11T14:09:19Z"
+ "hold_at": "2026-12-11T14:09:19Z",
+ "article_fa": {
+  "title_fa": "دو برابر شدن Spell Power یک شلوار در شب در WoW: Forever",
+  "lead_fa": "در میان لوت‌های جدید ریدهای WoW: Forever شلواری پارچه‌ای برای هیلرها دیده شده که مقدار Spell Power آن در ساعات شب دو برابر می‌شود.",
+  "body_fa": [
+   "با پیشروی بازیکنان در ریدهای WoW: Forever، اطلاعات تازه‌ای از آیتم‌های لوت این محتوا به دست آمده است. طبق آنچه Zirene در یک پادکست مطرح کرده بود، هدف این است که مفهوم BiS در WoW: Forever کنار گذاشته شود و حالا آیتمی مشاهده شده که به نظر می‌رسد در همین مسیر طراحی شده است.",
+   "آیتم [[item:Moonwoven Leggings]] در ظاهر یک شلوار پارچه‌ای معمولی مختص هیلینگ به نظر می‌رسد، اما ویژگی کاملاً منحصربه‌فردی دارد؛ میزان Spell Power این آیتم در طول شب دو برابر می‌شود.",
+   {
+    "t": "note",
+    "x": "بر اساس اطلاعات حاصل از Datamining، برآورد می‌شود که این اثر ویژه از ساعت ۹ شب به وقت سرور تا ۵:۳۰ صبح به وقت سرور فعال باشد.",
+    "kind": "info"
+   },
+   "در صورتی که خارج از این بازهٔ زمانی مشغول انجام فعالیت‌ها باشید، مقدار اثر این آیتم کمتر خواهد بود و کاراکتر شما اندکی ضعیف‌تر می‌شود."
+  ],
+  "tags_fa": [
+   "WoW Forever",
+   "لوت رید",
+   "آیتم‌ها"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-11T17:43:16Z"
+ }
 }
