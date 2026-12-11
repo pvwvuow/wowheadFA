@@ -252,7 +252,7 @@
   ],
   "chars": 2510
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384166/1.jpg",
@@ -305,5 +305,56 @@
    "WoW Forever",
    "دانجن"
   ]
+ },
+ "article_fa": {
+  "title_fa": "دریافت World Buff در تمام پایتخت‌ها با هاتفیکس‌های جدید WoW: Forever",
+  "lead_fa": "تغییرات تازه سرور WoW: Forever سیستم اعمال World Buffها را به همه پایتخت‌ها منتقل کرده و توزیع آن‌ها را در مناطق لول‌آپ اولیه متوقف ساخته است.",
+  "body_fa": [
+   "در هاتفیکس‌های اعمال‌شده در تاریخ ۹ دسامبر 2026 برای World of Warcraft: Forever، شیوه دریافت باف‌های محیطی دستخوش اصلاح شده و تمرکز بر حضور بازیکنان در شهرهای اصلی قرار گرفته است.",
+   {
+    "t": "h",
+    "x": "تغییرات باف‌های جهانی"
+   },
+   "طبق به‌روزرسانی جدید، World Buffهای The Warchief’s Blessing و Might of Stormwind در کنار Rallying Cry of the Dragonslayer اکنون بازیکنان حاضر در تمامی پایتخت‌ها شامل Orgrimmar، Undercity، Thunder Bluff، Stormwind، Ironforge و Darnassus را تحت تأثیر قرار می‌دهند.",
+   "در مقابل، دو باف Warchief’s Blessing و Might of Stormwind دیگر روی بازیکنان حاضر در مناطق Durotar، The Barrens، Elwynn Forest، Westfall یا Redridge Mountains اعمال نخواهند شد.",
+   {
+    "t": "quote",
+    "x": "این تنظیمات برآمده از هدف ما برای حفظ و پرورش تجربه‌های اجتماعی و تکیه بر لحظات مشترک جشن در شهرهای پایتخت است؛ جایی که بازیکنان پیش از حرکت به سوی ماجراجویی بعدی خود به‌طور طبیعی گرد هم می‌آیند. ما همچنین می‌خواهیم تمامی شهرها به مکان‌هایی مرتبط و ارزشمند برای دریافت این مزایای قدرتمند بدل شوند، نه فقط Stormwind و Orgrimmar. همچنین دریافتیم که رسیدن این دو باف به مناطق اولیه انسان‌ها و ارک‌ها در دنیایی بدون قلمرو، باعث می‌شد شخصیت‌های لول‌پایین به‌طور مداوم قدرتی فراتر از حد داشته باشند که روند مراحل ابتدایی را بیش از اندازه ساده می‌کرد و فشاری برای لول‌آپ انحصاری در این مناطق پدید می‌آورد. یک شخصیت تازه همچنان می‌تواند با سفر به نزدیک‌ترین شهر پایتخت این باف را کسب کند.",
+    "by": "Blizzard"
+   },
+   {
+    "t": "h",
+    "x": "اصلاحات دانجن‌ها و مأموریت‌ها"
+   },
+   "در دانجن Stratholme، آیتم Premium Grimm Tobacco اکنون به‌طور پیوسته باعث احضار Ezra Grimm می‌شود و Grand Crusader Dathrohan نیز با رسیدن نوار سلامت به ۴۰٪، همیشه تغییر شکل خواهد داد.",
+   {
+    "t": "ul",
+    "xs": [
+     "دک‌های Darkmoon Faire فعال و عملیاتی شده‌اند.",
+     "افسون‌های Enchant Bracer - Lesser Deflection و Enchant Necklace - Deflection اکنون به جای مقدار نادرست +۲، طبق متن خود +۵ Defense می‌دهند.",
+     "مأموریت The Man in the Iron Chains پس از آزاد کردن Mason Connery از سلولش در نزدیکی باس آخر، در ورودی Alcaz Prison قابل تحویل است.",
+     "کلاس Paladin در صورت دریافت نکردن یا گم شدن آیتم آغازگر مأموریت The Bloody Missive پس از تکمیل Elrick, Paladin of the Silver Hand، می‌تواند آن را از Bartender Lillian در Theramore Inn خریداری کند.",
+     "زمان لازم برای واجد شرایط شدن بازیکنان جهت لوت کردن Twilight Artifact برای مأموریت Release Them در Searing Gorge به شکل چشمگیری کاهش یافت.",
+     "زمان بازیابی (Respawn) شخصیت Magregan Deepshadow برای مأموریت Amulet of Secrets تنظیم شد.",
+     "امکان تعامل کاربران گیم‌پد با Carved Figurine در جریان مأموریت Wet Job بهبود یافته است."
+    ]
+   },
+   {
+    "t": "note",
+    "x": "شخصیت‌های تازه در صورت نیاز به بهره‌مندی از این باف‌های قدرتمند می‌توانند به نزدیک‌ترین پایتخت سفر کنند.",
+    "kind": "tip"
+   }
+  ],
+  "tags_fa": [
+   "هاتفیکس",
+   "World Buffs",
+   "WoW Forever",
+   "دانجن"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-11T21:29:31Z"
  }
 }

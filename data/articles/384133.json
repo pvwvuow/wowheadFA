@@ -199,7 +199,7 @@
   ],
   "chars": 2425
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384133/1.png",
@@ -209,5 +209,43 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384133/1.png",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
  "hold_count": 1,
- "hold_at": "2026-12-10T02:42:02Z"
+ "hold_at": "2026-12-10T02:42:02Z",
+ "article_fa": {
+  "title_fa": "تأمین تمام متریال‌های Patron Orders حاوی Knowledge در پچ 12.2",
+  "lead_fa": "در پچ 12.2 سفارش‌های Patron Orders که پاداش Knowledge دارند، تمامی متریال‌های لازم را به همراه خواهند داشت و نیازی به صرف گلد نخواهند داشت.",
+  "body_fa": [
+   "در پچ 12.2 تغییر مهمی در سیستم حرفه‌ها اعمال می‌شود که طبق آن سفارش‌های Patron Orders حاوی پاداش Knowledge همیشه تمامی متریال‌های موردنیاز را تأمین می‌کنند. سیستم Patron Orders منبع اصلی کسب Profession Knowledge برای تکمیل درخت مهارت‌های مشاغل است، اما پیش از این سفارش‌ها اغلب شامل تمام مواد اولیه نبودند و بازیکنان ناچار بودند منابع و گلد اضافه‌ای را برای پیشرفت هفتگی خود هزینه کنند.",
+   {
+    "t": "h",
+    "x": "جزئیات تغییرات سیستم Patron Orders"
+   },
+   "طبق اعلام، این سفارش‌های تأمین‌شده فقط به دستورالعمل‌هایی نیاز دارند که بازیکن از قبل یاد گرفته است، بنابراین هر سفارشی که پاداش Knowledge داشته باشد بدون نیاز به هزینه متریال قابل تکمیل خواهد بود. با این حال، انجام برخی از این سفارش‌ها ممکن است همچنان نیازمند Concentration باشد. به دلیل اینکه تمامی متریال‌ها توسط سفارش‌دهنده فراهم می‌شود، این سفارش‌ها کمیسیون کمتری پرداخت می‌کنند و دیگر شامل کیسه‌های متریال نیستند.",
+   {
+    "t": "quote",
+    "x": "سفارش‌های Patron Orders قلب تپنده پیشرفت هفتگی مشاغل هستند، اما همیشه عادلانه به نظر نمی‌رسیدند. در به‌روزرسانی World of Warcraft: Eclipse ما پیشرفت پایدار را از چالش‌های اختیاری جدا می‌کنیم. مشتریانی که این سفارش‌ها را ثبت می‌کنند همیشه تمامی متریال‌ها را تأمین می‌کنند و دستورالعمل‌هایی را می‌خواهند که شما بلد هستید؛ تکمیل این سفارش‌ها زمان شما را هزینه می‌کند، نه گلد شما را.",
+    "by": "Blizzard"
+   },
+   {
+    "t": "h",
+    "x": "سفارش‌های دارای متریال اضافه و Artisan's Acuity"
+   },
+   "در کنار این موارد، همچنان سفارش‌هایی وجود خواهند داشت که پاداش‌های متفرقه نظیر کیسه‌های مواد اولیه یا Artisan's Acuity ارائه می‌دهند. برای این دسته از سفارش‌ها همه متریال‌ها تأمین نمی‌شود. بازیکنان می‌توانند سفارش‌های اضافی را از طریق The Radiant Core Renown و خط کوئست Deepskar Settlement آزاد کنند.",
+   {
+    "t": "note",
+    "x": "به گفته سازندگان، بازخورد بازیکنان در طول آپدیت Eclipse رصد شده و پاداش‌ها و زمان‌بندی این سفارش‌ها بر اساس آن تنظیم خواهد شد.",
+    "kind": "info"
+   }
+  ],
+  "tags_fa": [
+   "پچ 12.2",
+   "حرفه‌ها",
+   "Patron Orders",
+   "Eclipse"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-11T21:31:18Z"
+ }
 }
