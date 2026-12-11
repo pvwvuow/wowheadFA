@@ -60,12 +60,72 @@
   ],
   "chars": 512
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384196/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384196/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384196/1.jpg",
+ "article_fa": {
+  "title_fa": "تقویت شیلدهای Mage و Priest در جدیدترین هاتفیکس‌های سرور لایو",
+  "lead_fa": "هاتفیکس‌های جدیدی روی سرورهای لایو اعمال شده است که قدرت شیلدهای کلاس‌های Mage و Priest و همچنین توانایی Drain Life کلاس Warlock را افزایش می‌دهد.",
+  "body_fa": [
+   "طبق آخرین هاتفیکس‌هایی که هم‌اکنون روی سرورهای لایو قرار گرفته‌اند، توانایی‌های محافظتی و شیلدهای متعلق به Mage و Priest با ارتقا همراه شده‌اند.",
+   {
+    "t": "h",
+    "x": "تغییرات اسپل‌های Mage"
+   },
+   "در کلاس Mage، میزان جذب شیلد برای چندین توانایی مختلف افزایش یافته است:",
+   {
+    "t": "ul",
+    "xs": [
+     "شیلد اسپل Ice Barrier در بالاترین رنک ۱۰٪ و در رنک‌های پایین‌تر ۲۰٪ افزایش یافته است.",
+     "شیلدهای Fire Ward و Frost Ward در بالاترین رنک ۱۵٪ و در رنک‌های پایین‌تر ۳۰٪ افزایش یافته‌اند.",
+     "میزان جذب Mana Shield در بالاترین رنک ۸٪ و در رنک‌های پایین‌تر ۲۰٪ تقویت شده است."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "تغییرات اسپل‌های Priest و Warlock"
+   },
+   "علاوه بر Mage، کلاس Priest و همچنین اسپل Drain Life در کلاس Warlock نیز دستخوش تغییرات شده‌اند:",
+   {
+    "t": "table",
+    "head": [
+     "اسپل",
+     "کلاس",
+     "افزایش در بالاترین رنک",
+     "تغییرات در رنک‌های پایین‌تر"
+    ],
+    "rows": [
+     [
+      "Power Word: Shield",
+      "Priest",
+      "6.9%",
+      "تا ۳۰٪ کاهش در مقیاس (scaling down to 30%)"
+     ],
+     [
+      "Drain Life",
+      "Warlock",
+      "۱۰٪ (میزان Health drain)",
+      "۲۰٪ (میزان Health drain)"
+     ]
+    ]
+   },
+   "این تغییرات تدافعی هم‌اکنون در بازی فعال و در دسترس بازیکنان هستند."
+  ],
+  "tags_fa": [
+   "هاتفیکس",
+   "Mage",
+   "Priest",
+   "Warlock"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-11T22:44:24Z"
+ }
 }
