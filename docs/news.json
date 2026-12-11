@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T14:04:16Z",
+ "generated": "2026-12-11T14:06:50Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -518,55 +518,81 @@
    ]
   },
   {
-   "id": 384160,
-   "slug": "find-a-crafter-with-wowhead-s-new-tool",
-   "title_fa": "معرفی ابزار Find a Crafter در Wowhead برای پیدا کردن سازندگان آیتم",
-   "lead_fa": "سایت Wowhead ابزار جدیدی به نام Find a Crafter راه‌اندازی کرده است که پیدا کردن بازیکنان دارای دستور ساخت آیتم‌های مورد نیاز را آسان‌تر می‌کند.",
+   "id": 384173,
+   "slug": "talebound-classes-buffed-world-of-warcraft-midnight-hotfixes-in-decemb",
+   "title_fa": "تقویت کلاس‌های Talebound و کاهش قدرت دشمنان در هات‌فیکس‌های ۹ دسامبر Midnight",
+   "lead_fa": "بلیزارد با انتشار هات‌فیکس‌های ۹ دسامبر، توانایی کلاس‌ها در Talebound را تقویت کرد و از میزان سلامت و آسیب دشمنان در درجه سختی Normal کاست.",
    "body_fa": [
-    "آماده شدن برای رید معمولاً نیازمند تهیه آیتم‌های ساختنی گوناگونی مانند Consumables، اینچنت‌ها یا قطعات تجهیزات است. در شرایطی که دوستان یا اعضای گیلد توانایی ساخت آیتم مورد نظر را نداشته باشند، بازیکنان ناچار به ارسال پیام در Trade Chat و انتظار برای پاسخ هستند؛ ابزار جدید Find a Crafter در Wowhead برای حل این مشکل طراحی شده است.",
+    "پس از گذشت یک هفته از عرضه Talebound، اولین موج از تغییرات بالانس برای این بخش منتشر شد. این تغییرات با هدف تسهیل روند بازی و تشویق به آزمودن بیلدهای مختلف اعمال شده‌اند.",
+    {
+     "t": "quote",
+     "x": "اکنون که Talebound به مدت یک هفته در دسترس بوده است، در حال اعمال برخی تنظیمات تعادلی هستیم که نخستین تغییرات آن امروز اعمال می‌شوند. این موارد شامل کاهش سلامت و میزان آسیب دشمنان در بخش آموزشی و درجه سختی Normal، بهبود مهارت‌های ضعیف‌تر کلاس‌ها، افزایش سرعت کسب Tales of Valor برای تشویق بازیکنان به آزمودن بیلدها، و تمدید مدت‌زمان Stagger در برابر دشمنان عادی است.",
+     "by": "Blizzard"
+    },
     {
      "t": "h",
-     "x": "نحوه کارکرد و فیلترهای ابزار Find a Crafter"
+     "x": "تغییرات بخش آموزشی Red Hollow و درجه سختی Normal"
     },
-    "این ابزار بر اساس داده‌های Wowhead Client و API رسمی Blizzard کار می‌کند. مشخصات کاراکترهایی که اطلاعاتشان از طریق کلاینت بارگذاری شده فهرست می‌شود و اولویت نمایش با کاراکترهایی است که اخیراً آنلاین بوده‌اند. بازیکنانی که مایل به حضور در این فهرست نیستند نیز امکان حذف کاراکترهای خود از فرایند آپلود را دارند.",
-    "برای پیدا کردن سازنده، می‌توان دستور ساخت یا نام آیتم را جستجو کرد و سپس نتایج را با فیلترهای مشخص محدود ساخت:",
     {
      "t": "ul",
      "xs": [
-      "فیلتر Region",
-      "فیلتر Ruleset",
-      "فیلتر Faction",
-      "فیلتر بر اساس میزان زمان سپری‌شده از آخرین حضور آنلاین"
+      "کاهش ۲۰٪ سلامت دشمنان",
+      "کاهش ۳۳٪ آسیب جادوها (Spell Damage) دشمنان",
+      "کاهش ۳۳٪ آسیب ضربات خودکار (Auto-attack Damage) دشمنان"
+     ]
+    },
+    {
+     "t": "h",
+     "x": "تغییرات کلاس‌ها و سیستم Talebound"
+    },
+    "مدت‌زمان Stagger در برابر دشمنان عادی از 0.75 ثانیه به ۱ ثانیه افزایش یافته است. همچنین Tales of Valor با سرعت ۵۰٪ بیشتر به دست می‌آید.",
+    {
+     "t": "ul",
+     "xs": [
+      "کلاس Witch: آسیب عنکبوت بزرگ در توانایی Winter Spiders به میزان ۲۰٪ افزایش یافت.",
+      "کلاس Witch: آسیب Stars در توانایی Feline Communions به میزان ۱۵٪ بیشتر شد.",
+      "کلاس Slayer: آسیب Shrapnel Round به میزان ۱۰٪ افزایش پیدا کرد.",
+      "کلاس Slayer: آسیب Minefield معادل 12.5٪ تقویت شد.",
+      "کلاس Slayer: آسیب توانایی Explosive Shot در سطوح توانمندی ۱، ۲ و ۳ به ترتیب به میزان ۱۰٪، 7.5٪ و ۵٪ افزایش یافت.",
+      "کلاس Inquisitor: آسیب دوره‌ای توانایی Condemn به میزان ۳۰٪ بیشتر شد."
      ]
     },
     {
      "t": "note",
-     "x": "پس از یافتن سازنده مناسب، یک قالب پیام زمزمه (Whisper) آماده در اختیارتان قرار می‌گیرد تا بتوانید آن را مستقیماً برای بازیکن ارسال کنید؛ برای نمونه پیامی جهت درخواست ساخت Major Frenzy Potion.",
-     "kind": "tip"
+     "x": "با باز شدن تلنت‌های Scribe، احتمال دیدن ۳ گزینه انتخابی از Powers در Tales of the Storyteller افزایش می‌یابد. در صورت وجود ۳ گزینه، حداقل یک انتخاب تضمین‌شده از قدرت‌های Scribe خواهد بود (در صورتی که تلنت بازنشده باقی مانده باشد). با باز شدن کامل کلاس، بازیکنان همیشه ۳ انتخاب دریافت خواهند کرد.",
+     "kind": "info"
     },
     {
      "t": "h",
-     "x": "دسترسی مستقیم از صفحات دیتابیس"
+     "x": "رفع باگ‌های دیگر"
     },
-    "علاوه بر صفحه اختصاصی ابزار، امکان دسترسی به سازندگان از داخل پایگاه داده Wowhead نیز فراهم شده است. برای نمونه با باز کردن صفحه آیتم Major Frenzy Potion و مراجعه به بخش Related، تب تازه‌ای با عنوان Crafters و همان فیلترها در دسترس قرار دارد تا مشاهده متریال‌ها و یافتن سازنده در یک صفحه امکان‌پذیر باشد."
+    {
+     "t": "ul",
+     "xs": [
+      "بخش Omnium Folio: مشکلی که باعث می‌شد کوئست «Seeking Knowledge: Memories and Tales» دقیقا به ۴۰ عدد Imprinted Tales نیاز داشته باشد و مانع تکمیل آن شود برطرف شد.",
+      "بخش Darkhaven: مشکلی که منجر می‌شد Konrad von Sonnesheim از بیرون کلیسا پول شود رفع شد.",
+      "رفع مشکلی که در آن بازیکنان پس از خروج از محدوده مجاز در یک لوپ گیر می‌افتادند."
+     ]
+    },
+    "توسعه‌دهندگان همچنین اعلام کرده‌اند که طی روزهای آینده تنظیمات تعادلی هدفمندی روی باس‌ها، شفاف‌سازی مکانیک‌های آن‌ها و تقویت قدرت‌های ضعیف‌تر اعمال خواهد شد."
    ],
    "tags_fa": [
-    "ابزارها",
-    "Wowhead",
-    "کرفتینگ"
+    "هاتفیکس",
+    "Midnight",
+    "تیونینگ کلاس‌ها"
    ],
    "items": [],
-   "title_en": "Find a Crafter with Wowhead's New Tool",
-   "source_url": "https://www.wowhead.com/news=384160",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384160-find-a-crafter-with-wowhead-s-new-tool.html",
-   "published_at": "2026-12-10T14:00:00Z",
+   "title_en": "Talebound Classes Buffed - World of Warcraft: Midnight Hotfixes in December 9",
+   "source_url": "https://www.wowhead.com/news=384173",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384173-talebound-classes-buffed-world-of-warcraft-midnight-hotfixes-in-decemb.html",
+   "published_at": "2026-12-10T04:34:49Z",
    "model": "gemini-flash-latest",
    "via": "auto-gemini",
    "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384160/1.jpg",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384173/1.jpg",
    "images": [
     {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384160/1.jpg",
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384173/1.jpg",
      "cap": ""
     }
    ]
@@ -3774,18 +3800,18 @@
    "published_at": "2026-12-10T17:18:34Z"
   },
   {
+   "id": 384160,
+   "title_en": "Find a Crafter with Wowhead's New Tool",
+   "url": "https://www.wowhead.com/news=384160",
+   "category": "Forever",
+   "published_at": "2026-12-10T14:00:00Z"
+  },
+  {
    "id": 384176,
    "title_en": "Emergency Realm Maintenance Tonight for WoW: Forever",
    "url": "https://www.wowhead.com/news=384176",
    "category": "Forever",
    "published_at": "2026-12-10T05:45:05Z"
-  },
-  {
-   "id": 384173,
-   "title_en": "Talebound Classes Buffed - World of Warcraft: Midnight Hotfixes in December 9",
-   "url": "https://www.wowhead.com/news=384173",
-   "category": "Live",
-   "published_at": "2026-12-10T04:34:49Z"
   },
   {
    "id": 384174,
