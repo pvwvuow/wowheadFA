@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T09:40:56Z",
+ "generated": "2026-12-11T13:38:22Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -260,6 +260,61 @@
    ]
   },
   {
+   "id": 384180,
+   "slug": "over-300-new-items-discovered-from-the-wow-forever-s-newest-raids",
+   "title_fa": "کشف بیش از ۳۰۰ آیتم جدید در ریدهای جدید WoW: Forever",
+   "lead_fa": "با ورود گیلدهای مختلف به اولین رید تیر در WoW: Forever بیش از ۳۰۰ آیتم جدید به دست آمده که برخی از جالب‌ترین افکت‌های آن‌ها مورد توجه قرار گرفته است.",
+   "body_fa": [
+    "روز گذشته بازیکنان و گیلدهای متعددی وارد جدیدترین ریدهای پروژهٔ WoW: Forever شدند و لوت‌های فراوانی به دست آوردند. در جریان این پیشروی‌ها بیش از ۳۰۰ آیتم جدید شناسایی شده است که سازوکارها و افکت‌های بسیار متفاوتی را ارائه می‌دهند.",
+    {
+     "t": "h",
+     "x": "وابستگی افکت‌ها به زمان واقعی و وضعیت کیف‌ها"
+    },
+    "برخی از این تجهیزات با توجه به زمان واقعی در طول شبانه‌روز تغییر می‌کنند و قدرت افکت آن‌ها در ساعات مشخصی از روز یا شب افزایش می‌یابد. حتی یک آیتم ویژه وجود دارد که در طول سال و بسته به فصل‌ها و زمان سال، اثر خود را به کلی دگرگون می‌سازد.",
+    "علاوه بر این، برای بازیکنانی که تجهیزات Plate به تن می‌کنند آیتمی با افکت ویژه در نظر گرفته شده که در صورت پر بودن کامل تمام کیف‌های کاراکتر، مقدار مشخصی Strength اضافی به آن‌ها می‌دهد.",
+    {
+     "t": "h",
+     "x": "قابلیت‌ها و افکت‌های کاربردی در مبارزات"
+    },
+    "تجهیزات کشف‌شده تنوع بالایی از خصوصیات کاربردی و مبارزاتی را پوشش می‌دهند:",
+    {
+     "t": "ul",
+     "xs": [
+      "تجهیزات شنا (Swimming) که بازیکنان را برای محیط‌های آبی آماده می‌کند",
+      "تغییرات Threat به شکل افزایش یا کاهش آن برای کنترل بهتر جریان مبارزه",
+      "افکت‌های Anti-CC که شانس برخورد برخی کنترل‌کننده‌های جمعیت (CC) خاص را کاهش می‌دهند",
+      "کاربردهای موقعیتی (Situational Utility) مانند جلوگیری از ضربات Knockback یا شانس پاک‌سازی Poison روی شخصیت",
+      "سلاح‌هایی با افکت‌های متفاوت مثل کاهش احتمال Miss شدن حملات یا شانس Purge کردن هدف در زمان ضربه"
+     ]
+    },
+    {
+     "t": "note",
+     "x": "در میان سلاح‌ها، یک عصا با ظاهری مشابه کلید وجود دارد که افکتی منحصر‌به‌فرد به نام Key to the Kingdom با خود به همراه دارد.",
+     "kind": "info"
+    }
+   ],
+   "tags_fa": [
+    "Forever",
+    "آیتم‌ها",
+    "رید"
+   ],
+   "items": [],
+   "title_en": "Over 300 New Items Discovered from the WoW: Forever's Newest Raids",
+   "source_url": "https://www.wowhead.com/news=384180",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384180-over-300-new-items-discovered-from-the-wow-forever-s-newest-raids.html",
+   "published_at": "2026-12-10T21:43:28Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384180/1.png",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384180/1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
    "id": 384178,
    "slug": "the-dawn-waker-secret-has-been-solved-in-wow-forever-for-now",
    "title_fa": "راز Dawn Waker در سرور WoW: Forever حل شد",
@@ -352,6 +407,86 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384181/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384173,
+   "slug": "talebound-classes-buffed-world-of-warcraft-midnight-hotfixes-in-decemb",
+   "title_fa": "تقویت کلاس‌های Talebound و کاهش قدرت دشمنان در هات‌فیکس‌های ۹ دسامبر Midnight",
+   "lead_fa": "بلیزارد با انتشار هات‌فیکس‌های ۹ دسامبر، توانایی کلاس‌ها در Talebound را تقویت کرد و از میزان سلامت و آسیب دشمنان در درجه سختی Normal کاست.",
+   "body_fa": [
+    "پس از گذشت یک هفته از عرضه Talebound، اولین موج از تغییرات بالانس برای این بخش منتشر شد. این تغییرات با هدف تسهیل روند بازی و تشویق به آزمودن بیلدهای مختلف اعمال شده‌اند.",
+    {
+     "t": "quote",
+     "x": "اکنون که Talebound به مدت یک هفته در دسترس بوده است، در حال اعمال برخی تنظیمات تعادلی هستیم که نخستین تغییرات آن امروز اعمال می‌شوند. این موارد شامل کاهش سلامت و میزان آسیب دشمنان در بخش آموزشی و درجه سختی Normal، بهبود مهارت‌های ضعیف‌تر کلاس‌ها، افزایش سرعت کسب Tales of Valor برای تشویق بازیکنان به آزمودن بیلدها، و تمدید مدت‌زمان Stagger در برابر دشمنان عادی است.",
+     "by": "Blizzard"
+    },
+    {
+     "t": "h",
+     "x": "تغییرات بخش آموزشی Red Hollow و درجه سختی Normal"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "کاهش ۲۰٪ سلامت دشمنان",
+      "کاهش ۳۳٪ آسیب جادوها (Spell Damage) دشمنان",
+      "کاهش ۳۳٪ آسیب ضربات خودکار (Auto-attack Damage) دشمنان"
+     ]
+    },
+    {
+     "t": "h",
+     "x": "تغییرات کلاس‌ها و سیستم Talebound"
+    },
+    "مدت‌زمان Stagger در برابر دشمنان عادی از 0.75 ثانیه به ۱ ثانیه افزایش یافته است. همچنین Tales of Valor با سرعت ۵۰٪ بیشتر به دست می‌آید.",
+    {
+     "t": "ul",
+     "xs": [
+      "کلاس Witch: آسیب عنکبوت بزرگ در توانایی Winter Spiders به میزان ۲۰٪ افزایش یافت.",
+      "کلاس Witch: آسیب Stars در توانایی Feline Communions به میزان ۱۵٪ بیشتر شد.",
+      "کلاس Slayer: آسیب Shrapnel Round به میزان ۱۰٪ افزایش پیدا کرد.",
+      "کلاس Slayer: آسیب Minefield معادل 12.5٪ تقویت شد.",
+      "کلاس Slayer: آسیب توانایی Explosive Shot در سطوح توانمندی ۱، ۲ و ۳ به ترتیب به میزان ۱۰٪، 7.5٪ و ۵٪ افزایش یافت.",
+      "کلاس Inquisitor: آسیب دوره‌ای توانایی Condemn به میزان ۳۰٪ بیشتر شد."
+     ]
+    },
+    {
+     "t": "note",
+     "x": "با باز شدن تلنت‌های Scribe، احتمال دیدن ۳ گزینه انتخابی از Powers در Tales of the Storyteller افزایش می‌یابد. در صورت وجود ۳ گزینه، حداقل یک انتخاب تضمین‌شده از قدرت‌های Scribe خواهد بود (در صورتی که تلنت بازنشده باقی مانده باشد). با باز شدن کامل کلاس، بازیکنان همیشه ۳ انتخاب دریافت خواهند کرد.",
+     "kind": "info"
+    },
+    {
+     "t": "h",
+     "x": "رفع باگ‌های دیگر"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "بخش Omnium Folio: مشکلی که باعث می‌شد کوئست «Seeking Knowledge: Memories and Tales» دقیقا به ۴۰ عدد Imprinted Tales نیاز داشته باشد و مانع تکمیل آن شود برطرف شد.",
+      "بخش Darkhaven: مشکلی که منجر می‌شد Konrad von Sonnesheim از بیرون کلیسا پول شود رفع شد.",
+      "رفع مشکلی که در آن بازیکنان پس از خروج از محدوده مجاز در یک لوپ گیر می‌افتادند."
+     ]
+    },
+    "توسعه‌دهندگان همچنین اعلام کرده‌اند که طی روزهای آینده تنظیمات تعادلی هدفمندی روی باس‌ها، شفاف‌سازی مکانیک‌های آن‌ها و تقویت قدرت‌های ضعیف‌تر اعمال خواهد شد."
+   ],
+   "tags_fa": [
+    "هاتفیکس",
+    "Midnight",
+    "تیونینگ کلاس‌ها"
+   ],
+   "items": [],
+   "title_en": "Talebound Classes Buffed - World of Warcraft: Midnight Hotfixes in December 9",
+   "source_url": "https://www.wowhead.com/news=384173",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384173-talebound-classes-buffed-world-of-warcraft-midnight-hotfixes-in-decemb.html",
+   "published_at": "2026-12-10T04:34:49Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384173/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384173/1.jpg",
      "cap": ""
     }
    ]
@@ -3674,145 +3809,6 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384069,
-   "slug": "midnight-season-3-tier-set-bonuses-revealed",
-   "title_fa": "بونس‌های ست تیر فصل ۳ اکسپنشن Midnight مشخص شدند",
-   "lead_fa": "جزئیات بونس‌های دو تکه و چهار تکه ست‌های کلاسی فصل ۳ اکسپنشن Midnight در قلمروی آزمایشی PTR مشخص شد.",
-   "body_fa": [
-    "با گسترش نفوذ Void در Azeroth به دست Xal'atath و Devouring Host، زره‌های کلاسی بازیکنان در فصل ۳ به انرژی تاریک این نیرو آلوده شده‌اند. طبق اعلام طراحان، هدف از این ست‌ها خلق افکت‌های پیچیده‌تر در مقایسه با فصل ۲ و کاوش در فضاهای تازه با بهره‌گیری از Void است.",
-    {
-     "t": "note",
-     "x": "برای تست این بونس‌ها در PTR، می‌توانید به Setzertauren در نزدیکی وندورهای فعلی PvP و مشاغل در Orgrimmar و Stormwind City مراجعه کنید.",
-     "kind": "tip"
-    },
-    {
-     "t": "h",
-     "x": "تغییرات ست‌های کلاسی تانک و هیلر"
-    },
-    "در کلاس Death Knight برای спеک Blood، ضربه با Heart Strike در زمان فعال بودن Dancing Rune Weapon افکت Void Erosion ایجاد می‌کند که آسیب را ۱٪ تا سقف 10% برای 15 ثانیه افزایش می‌دهد، و بکارگیری Death Strike کول‌داون Dancing Rune Weapon را ۲ ثانیه کاهش می‌دهد. در спеک Restoration کلس Druid، استفاده از Soul of the Forest سبب ساخت Void Orb روی Wild Growth می‌شود و هیل آن مدت اثر هات‌های شما را 0.5 ثانیه افزایش می‌دهد.",
-    "برای Paladin با спеک Holy، گوی ایجادشده ۲۵٪ از آسیب یا درمان Holy Shock را ذخیره می‌کند و Beacon of Virtue دو بار Holy Shock با قدرت 100% روی هدف اصلی می‌زند. همچنین در спеک Restoration کلس Shaman، استفاده از توتم‌ها سبب احضار Shadow Conduit Totem شده که تا میزان 100% هیل انجام‌شده را انباشته و با Nature's Swiftness میان حداکثر ۵ یار پخش می‌کند.",
-    "در تخصص Preservation کلس Evoker، توانایی Verdant Embrace به میزان ۳۵٪ درمان بیشتر دارد و ۲ کپی با بازدهی 80% احضار می‌کند. همچنین Mistweaver کلس Monk با کاهش ۵ ثانیه‌ای کول‌داون Thunder Focus Tea و تشکیل حباب جاذب با Zen Pulse مواجه است.",
-    {
-     "t": "h",
-     "x": "بونس‌های کلس‌های DPS"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "در спеک Frost کلس Death Knight مصرف Killing Machine کول‌داون Empower Rune Weapon را 1.0 ثانیه کاهش می‌دهد و Killing Streak به ازای هر استک 1.5% قدرت می‌دهد؛ برای Unholy نیز Soul Reaper با Scourge Strike تا ۱.۵ ثانیه (حداکثر ۹ ثانیه) تمدید شده و هر ثانیه ۱۵٪ آسیب بیشتری به شکل پالس می‌زند.",
-      "برای спеک Havoc کلس Demon Hunter کول‌داون Eye Beam پنج ثانیه کم و آسیب آن ۶۵٪ زیاد می‌شود؛ روح احضارشده یک Void Beam در مدت 1.6 ثانیه اجرا می‌کند.",
-      "در کلس Druid، спеک Feral به ازای مصرف هر ۲۲۵ انرژی یک شارژ Void Slash می‌گیرد و بونسی ۴ تکه با ۱۲٪ آسیب اضافه به شکل Shadow برای Bleedها به مدت ۶ ثانیه فعال می‌شود.",
-      "در کلس Rogue، توانایی Shiv در спеک Assassination تا ۲۰۰۰٪ آسیب بیشتری می‌زند؛ برای Outlaw شلیک‌های تیر Void تا ۸٪ آسیب سلاح را بالا می‌برد و Subtlety نسخه کپی با توان ۷۰٪ احضار می‌کند.",
-      "در کلاس Warlock، برای спеک Affliction اثر Dark Harvest بیست درصد سریع‌تر و با ۲۰٪ قدرت بیشتر اجرا شده و کپی Darkglare با کارایی 50% ظاهر می‌شود؛ در Destruction آسیب Soul Fire پانزده درصد (15%) بالا رفته و نیمی از آن به شکل Shadow آسیب می‌زند.",
-      "در спеک Retribution کلس Paladin، توانایی Greater Judgment تا ۱۰٪ ارتقا یافته و در پنج ثانیه پایانی فاسد شدن، بازیابی ابیلیتی‌های بالای ۳۰ ثانیه ۲۰۰٪ سریع‌تر می‌شود.",
-      "برای спеک Balance کلس Druid، توان Voidfire به میزان ۱۰٪ قوی‌تر شده و ۵ پوینت Astral Power می‌سازد، در حالی که спеک Shadow کلس Priest شانس ۲۵٪ برای ساخت روح‌های Void و کاهش 1.5 ثانیه‌ای کول‌داون Mind Blast دریافت می‌کند."
-     ]
-    },
-    "توسعه‌دهندگان از بازیکنان درخواست کرده‌اند تا تأثیرات نامطلوب در چرخش اسکیل‌ها، تجمع بی‌رویه منابع یا استفاده مکرر از یک توانایی را در کنار باگ‌ها گزارش دهند."
-   ],
-   "tags_fa": [
-    "تیر ست",
-    "PTR",
-    "Midnight"
-   ],
-   "items": [],
-   "title_en": "Midnight Season 3 Tier Set Bonuses Revealed",
-   "source_url": "https://www.wowhead.com/news=384069",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384069-midnight-season-3-tier-set-bonuses-revealed.html",
-   "published_at": "2026-12-03T18:11:38Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384069/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384069/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384068,
-   "slug": "fury-of-the-sunwell-patch-announced-for-tbc-anniversary",
-   "title_fa": "تاریخ عرضه پچ Fury of the Sunwell برای TBC Anniversary اعلام شد",
-   "lead_fa": "شرکت Blizzard تاریخ انتشار پچ Fury of the Sunwell را برای TBC Anniversary اعلام کرد؛ این به‌روزرسانی محتوایی در تاریخ ۱۴ ژانویه در دسترس قرار می‌گیرد.",
-   "body_fa": [
-    "شرکت Blizzard تاریخ عرضه به‌روزرسانی محتوایی بعدی سرورهای TBC Anniversary با نام Fury of the Sunwell را مشخص کرد. این پچ در تاریخ ۱۴ ژانویه ۲۰۲۷ ساعت 3:00 بعدازظهر به وقت PST (ساعت ۲۳:۰۰ به وقت GMT) به‌صورت جهانی منتشر می‌شود و بازیکنان در این پچ به Isle of Quel'Danas و رید Sunwell Plateau قدم خواهند گذاشت.",
-    {
-     "t": "h",
-     "x": "نیروهای Shattered Sun Offensive و آزادسازی جزیره"
-    },
-    "نیروهای متحد Shattrath به Isle of Quel'Danas یورش برده‌اند تا با Kael'thas و ارتش Burning Legion مقابله کنند. بازیکنان با انجام مجموعه‌ای از کوئست‌های روزانه، اعتبار (Reputation) خود را با فرکشن Shattered Sun Offensive ارتقا می‌دهند. پیشرفت در این منطقه نیازمند همکاری تمام بازیکنان ریلم است و با تکمیل کوئست‌ها توسط کل ریلم، نیروهای کمکی جدید به همراه خدمات، کالاها و کوئست‌های روزانه بیشتر از راه می‌رسند. پس از تکمیل پایگاه، فروشندگان Badge of Justice برای عرضه تجهیزات Epic و جم‌های Epic در کنار آهنگران، هتل‌داران و کیمیاگران در دسترس خواهند بود.",
-    {
-     "t": "h",
-     "x": "دانجن Magisters' Terrace و رید Sunwell Plateau"
-    },
-    "دانجن پنج‌نفره Magisters' Terrace در منطقه Isle of Quel'Danas واقع در Eastern Kingdoms در دسترس است و باس‌های آن شامل Selin Fireheart، Vexallus، Priestess Delrissa و Kael’thas Sunstrider هستند.",
-    "در رید Sunwell Plateau نیز بازیکنان با Kalecgos، Brutallus، Felmyst، The Eredar Twins، M'uru و در نهایت Kil'jaeden روبرو می‌شوند. ورود به این رید به هیچ Attunement اولیه‌ای نیاز ندارد و تمام باس‌ها از همان ابتدا در دسترس هستند. همچنین بازیکنان می‌توانند قطعات باقی‌مانده از ست Tier 6 را در این رید جمع‌آوری کنند.",
-    {
-     "t": "h",
-     "x": "جزئیات و تاریخ آغاز Arena Season 4"
-    },
-    "فصل سوم آرنا در تاریخ ۴ ژانویه (همزمان با ری‌استارت هفتگی ریلم‌ها) به پایان می‌رسد و پس از تعمیرات هفتگی در ۱۹ ژانویه، فصل چهارم آغاز خواهد شد. در پایان فصل چهارم، بازیکنان واجد شرایط تایتل Brutal Gladiator و مانت Brutal Netherdrake را دریافت خواهند کرد.",
-    {
-     "t": "table",
-     "head": [
-      "آیتم",
-      "امتیاز شخصی مورد نیاز (Personal Rating)"
-     ],
-     "rows": [
-      [
-       "Brutal Gladiator Shoulders",
-       "2000"
-      ],
-      [
-       "Brutal Gladiator Weapons",
-       "1700"
-      ],
-      [
-       "Guardian’s Boots",
-       "بدون نیاز به ریتینگ"
-      ],
-      [
-       "Guardian’s Rings",
-       "بدون نیاز به ریتینگ"
-      ],
-      [
-       "Guardian’s Bracers",
-       "بدون نیاز به ریتینگ"
-      ]
-     ]
-    },
-    {
-     "t": "note",
-     "x": "شرط ریتینگ شخصی فقط برای خرید این تجهیزات است و برای پوشیدن آن‌ها نیازی به حفظ ریتینگ نیست. آیتم‌های فصل‌های گذشته نیازی به ریتینگ ندارند و به محض کسب ارز لازم قابل خریداری هستند.",
-     "kind": "info"
-    },
-    "در پایان فصل سوم، تمام امتیازات باقی‌مانده Arena Points با نسبت ۱ به ۱۰ به Honor Points تبدیل می‌شوند. درست پیش از شروع فصل چهارم، ست‌های Arena Season 3 با تخفیف و بدون شرط ریتینگ در دسترس قرار می‌گیرند و تجهیزات Arena Season 2 نیز از طریق فروشندگان Honor در Hall of Legends شهر Orgrimmar و Champion’s Hall شهر Stormwind قابل خرید خواهند بود."
-   ],
-   "tags_fa": [
-    "TBC Anniversary",
-    "Sunwell Plateau",
-    "آرنا",
-    "بلیزارد"
-   ],
-   "items": [],
-   "title_en": "Fury of the Sunwell Patch Announced for TBC Anniversary",
-   "source_url": "https://www.wowhead.com/news=384068",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384068-fury-of-the-sunwell-patch-announced-for-tbc-anniversary.html",
-   "published_at": "2026-12-03T18:07:44Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384068/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384068/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
@@ -3822,13 +3818,6 @@
    "url": "https://www.wowhead.com/news=384193",
    "category": "WoW",
    "published_at": "2026-12-11T03:50:58Z"
-  },
-  {
-   "id": 384180,
-   "title_en": "Over 300 New Items Discovered from the WoW: Forever's Newest Raids",
-   "url": "https://www.wowhead.com/news=384180",
-   "category": "Forever",
-   "published_at": "2026-12-10T21:43:28Z"
   },
   {
    "id": 384183,
@@ -3871,13 +3860,6 @@
    "url": "https://www.wowhead.com/news=384176",
    "category": "Forever",
    "published_at": "2026-12-10T05:45:05Z"
-  },
-  {
-   "id": 384173,
-   "title_en": "Talebound Classes Buffed - World of Warcraft: Midnight Hotfixes in December 9",
-   "url": "https://www.wowhead.com/news=384173",
-   "category": "Live",
-   "published_at": "2026-12-10T04:34:49Z"
   },
   {
    "id": 384174,
@@ -4095,6 +4077,20 @@
    "url": "https://www.wowhead.com/news=384046",
    "category": "Live",
    "published_at": "2026-12-02T04:33:04Z"
+  },
+  {
+   "id": 384044,
+   "title_en": "Blizzard Looking Into Disconnecting Issues for Patch 12.1.7",
+   "url": "https://www.wowhead.com/news=384044",
+   "category": "Live",
+   "published_at": "2026-12-02T03:05:12Z"
+  },
+  {
+   "id": 384042,
+   "title_en": "Earn the First of Two New Omnium Folio Runes This Week",
+   "url": "https://www.wowhead.com/news=384042",
+   "category": "Live",
+   "published_at": "2026-12-02T01:23:18Z"
   }
  ]
 }
