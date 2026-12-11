@@ -1,21 +1,11 @@
 {
  "day": "2026-12-11",
- "published_today": 7,
+ "published_today": 11,
  "held": {
-  "384026": {
-   "reason": "بخش note در انتهای متن اطلاعات مربوط به سوابق شغلی Ion Hazzikostas (از سال ۲۰۰۸ تا ۲۰۱۶ و...) را از بخش نظرات کاربران (Comments) برداشته و به‌عنوان فکت خبری ارائه کرده است که در متن اصلی خبر وجود ندارد. | G6 space before punctuation",
-   "at": "2026-12-11T08:03:18Z",
-   "at_ts": 1796976198.122293
-  },
-  "384180": {
-   "reason": "بازبین پاسخ معتبر نداد: Gemini request failed: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-   "at": "2026-12-11T09:31:02Z",
-   "at_ts": 1796981462.89229
-  },
-  "384183": {
-   "reason": "بازبین پاسخ معتبر نداد: Gemini request failed: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | G5 English token not in source: protection | G5 English token not in source: param",
-   "at": "2026-12-11T09:35:54Z",
-   "at_ts": 1796981754.373502
+  "384186": {
+   "reason": "G5 English token not in source: melee",
+   "at": "2026-12-11T12:53:46Z",
+   "at_ts": 1796993626.731508
   }
  },
  "ingest_fails": {
@@ -50,60 +40,10 @@
   "383961": 1,
   "383972": 1
  },
- "updated_at": "2026-12-11T09:35:54Z",
+ "updated_at": "2026-12-11T12:58:06Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "384107",
-    "ts": "2026-12-10T21:50:59Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 38.9,
-    "attempts": 1
-   },
-   {
-    "id": "384092",
-    "ts": "2026-12-10T21:51:20Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 20.7,
-    "attempts": 1
-   },
-   {
-    "id": "384052",
-    "ts": "2026-12-10T21:52:02Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 42.1,
-    "attempts": 1
-   },
-   {
-    "id": "384049",
-    "ts": "2026-12-10T21:52:26Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 24.6,
-    "attempts": 1
-   },
-   {
-    "id": "384046",
-    "ts": "2026-12-10T21:52:51Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 24.9,
-    "attempts": 1
-   },
    {
     "id": "384044",
     "ts": "2026-12-10T21:53:13Z",
@@ -4053,6 +3993,56 @@
     "warns": 0,
     "sec": 221.9,
     "attempts": 2
+   },
+   {
+    "id": "384180",
+    "ts": "2026-12-11T12:44:47Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 49.2,
+    "attempts": 0
+   },
+   {
+    "id": "384183",
+    "ts": "2026-12-11T12:48:55Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 248.9,
+    "attempts": 2
+   },
+   {
+    "id": "384186",
+    "ts": "2026-12-11T12:53:46Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 290.7,
+    "attempts": 2
+   },
+   {
+    "id": "384146",
+    "ts": "2026-12-11T12:54:58Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 72.0,
+    "attempts": 0
+   },
+   {
+    "id": "384160",
+    "ts": "2026-12-11T12:58:06Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 187.3,
+    "attempts": 1
    }
   ]
  }
