@@ -155,12 +155,57 @@
   ],
   "chars": 1286
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384004/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384004/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384004/1.jpg",
+ "article_fa": {
+  "title_fa": "بازگشت گلچین کمیک‌های طرفداری Interlude با تم شب‌های آزروث",
+  "lead_fa": "پنجمین دوره از مجموعه کمیک‌های طرفداری Interlude با محوریت زندگی شبانه شخصیت‌ها و با مشارکت ده‌ها هنرمند منتشر شد.",
+  "body_fa": [
+   "مجموعه کمیک‌های طرفداری Interlude امسال برای پنجمین بار بازگشته است. نسخه پنجم این پروژه با مضمون جدید Stories of Azeroth By Night منتشر شده و طراحی جلد آن را Kalronae بر عهده داشته است.",
+   {
+    "t": "h",
+    "x": "تاریخچه و هدف پروژه Interlude"
+   },
+   "این پروژه در ابتدا توسط یکی از هنرمندان جامعه بازیکنان به نام MeggoArt پایه‌گذاری شد. هدف آغازین آن ایجاد بستری برای خالقان بود تا روایت کنند شخصیت‌هایشان در طول وقفه زمانی سه ساله میان Shadowlands و Dragonflight مشغول چه کارهایی بوده‌اند. با گذشت زمان، این طرح به پروژه‌ای سالانه بدل شد که زندگی شخصیت‌های WoW را فراتر از چهارچوب فعالیت‌های درون بازی به تصویر می‌کشد.",
+   {
+    "t": "h",
+    "x": "جزئیات نسخه پنجم و هنرمندان"
+   },
+   "در این شماره ۵۵ کمیک مختلف از سوی ۶۶ مشارکت‌کننده گردآوری شده است. این آثار نگاه هنرمندان گوناگون را به معنای شب برای کاراکترهایشان نشان می‌دهد. پروژه مورد نظر از حضور هنرمندانی با هر سطح مهارت و هر سبک هنری استقبال می‌کند و مطالعه تمامی کمیک‌ها به صورت دیجیتال و رایگان امکان‌پذیر است.",
+   {
+    "t": "h",
+    "x": "نمونه‌هایی از کمیک‌های این مجموعه"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "کمیک Eventide کاری از CH1KENG",
+     "کمیک The Dark Before the Dawn کاری از Bishie و Scholar",
+     "کمیک An Overdue Introduction کاری از Melody Shaffer",
+     "کمیک Light Pollution کاری از Mclowes و Kottkrig",
+     "کمیک Bedtime Story کاری از Baydews",
+     "کمیک Our Sky کاری از Spaceling",
+     "کمیک Night Walk کاری از Edworm",
+     "کمیک Thalassian Nights کاری از SkyMagpie و Nat",
+     "کمیک Qui Vivra Verra کاری از Taylor Keith"
+    ]
+   }
+  ],
+  "tags_fa": [
+   "کمیک طرفداری",
+   "هنرمندان",
+   "جامعه بازیکنان"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-11T08:45:11Z"
+ }
 }
