@@ -74,7 +74,7 @@
   ],
   "chars": 566
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384176/1.jpg",
@@ -84,5 +84,32 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384176/1.jpg",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
  "hold_count": 1,
- "hold_at": "2026-12-11T06:39:54Z"
+ "hold_at": "2026-12-11T06:39:54Z",
+ "article_fa": {
+  "title_fa": "تعمیرات اضطراری امشب برای ریلم‌های WoW: Forever",
+  "lead_fa": "شرکت Blizzard با انتشار پیام‌هایی از تعمیرات و ری‌استارت اضطراری ریلم‌های WoW: Forever در امشب برای رفع یک مشکل حیاتی خبر داد.",
+  "body_fa": [
+   "طبق اعلام Blizzard از طریق پیام‌های درون‌بازی، ریلم‌های سرور WoW: Forever امشب به دلیل بروز یک «مشکل حیاتی» (critical issue) ری‌استارت خواهند شد.",
+   {
+    "t": "quote",
+    "x": "عصر به‌خیر، امشب برای حل یک مشکل حیاتی باید ریلم‌ها را ری‌استارت کنیم. این ری‌استارت‌ها برای ساعت ۲ بامداد Eastern / ساعت ۱۱ شب Pacific برنامه‌ریزی شده‌اند. زمان قطعی کوتاه خواهد بود و ریلم‌ها به سرعت آنلاین خواهند شد.",
+    "by": "Blizzard"
+   },
+   {
+    "t": "note",
+    "x": "با وجود اینکه پیام درون‌بازی زمان قطعی را کوتاه اعلام کرده است، بنر موجود در لانچر Battle.net مدت تخمینی این قطعی را ۱ ساعت ذکر می‌کند.",
+    "kind": "info"
+   }
+  ],
+  "tags_fa": [
+   "تعمیرات سرور",
+   "WoW: Forever",
+   "Battle.net"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-11T16:52:20Z"
+ }
 }

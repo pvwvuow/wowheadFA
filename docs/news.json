@@ -1,8 +1,53 @@
 {
- "generated": "2026-12-11T14:56:41Z",
+ "generated": "2026-12-11T16:55:39Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
+  {
+   "id": 384185,
+   "slug": "new-level-60-only-zone-content-coming-in-future-patch",
+   "title_fa": "معرفی منطقه جدید مخصوص سطح ۶۰ در پچ آینده WoW: Forever",
+   "lead_fa": "سازندگان بازی از اضافه شدن یک منطقه جدید بیرونی ویژه بازیکنان لول ۶۰ خبر داده‌اند که در پچ آینده در دسترس قرار خواهد گرفت.",
+   "body_fa": [
+    "در جریان پادکست WoW: Forever، شرکت Blizzard از برنامه‌های خود برای اضافه کردن یک منطقه جدید پرده برداشت که تنها برای بازیکنان لول ۶۰ طراحی شده است. Kris Zierhut در این پادکست اعلام کرد که این منطقه جدید بیرونی همزمان با پچ مربوط به تغییرات کلاس‌های Druid و Shaman منتشر خواهد شد.",
+    {
+     "t": "h",
+     "x": "تفاوت با سایر مناطق و ویژگی‌های محیطی"
+    },
+    "به گفته Kris Zierhut، مناطقی مانند Silithus، Mount Hyjal و Eastern Plaguelands برای ارتقای سطح از لول ۵۷ تا ۶۰ طراحی شده‌اند، اما این محیط کاملاً جدید منحصراً به سطح ۶۰ اختصاص دارد. حال‌وهوای این منطقه مشابه Blade's Edge Mountain در پچ TBC و همچنین بخش‌های بیرونی محوطه Black Temple توصیف شده است.",
+    {
+     "t": "quote",
+     "x": "این محیط مخصوص افراد لول ۶۰ است. مناطق الیت دارد و جایی برای کسانی است که عاشق گشت‌وگذار در دنیای بیرونی هستند تا محلی برای بازی کردن به جز دانجن‌ها و ریدها داشته باشند.",
+     "by": "Kris Zierhut"
+    },
+    {
+     "t": "note",
+     "x": "این منطقه محیطی مختص فعالیت‌های فضای باز برای لول ۶۰ فراهم می‌کند تا بازیکنان گزینه‌ای جدا از دانجن‌ها و ریدها داشته باشند.",
+     "kind": "info"
+    }
+   ],
+   "tags_fa": [
+    "WoW Forever",
+    "منطقه جدید",
+    "لول ۶۰",
+    "Blizzard"
+   ],
+   "items": [],
+   "title_en": "New Level 60 Only Zone Content Coming in Future Patch",
+   "source_url": "https://www.wowhead.com/news=384185",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384185-new-level-60-only-zone-content-coming-in-future-patch.html",
+   "published_at": "2026-12-11T14:00:00Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384185/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384185/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
   {
    "id": 384192,
    "slug": "reset-cheese-fixed-on-drakkisath-in-ubrs-wow-forever-hotfixes-for-dece",
@@ -518,6 +563,100 @@
    ]
   },
   {
+   "id": 384160,
+   "slug": "find-a-crafter-with-wowhead-s-new-tool",
+   "title_fa": "معرفی ابزار جدید Find a Crafter در سایت Wowhead",
+   "lead_fa": "سایت Wowhead ابزار جدیدی به نام Find a Crafter ارائه کرده است که به بازیکنان اجازه می‌دهد سازندگان آیتم‌ها و دستورهای ساخت مختلف را پیدا کنند.",
+   "body_fa": [
+    "آماده‌شدن برای رید معمولاً نیازمند تهیه آیتم‌های ساختنی گوناگونی نظیر تجهیزات، معجون‌ها و انچنت‌ها است. وقتی در میان دوستان یا اعضای گیلد سازنده‌ای برای یک دستور ساخت خاص پیدا نمی‌شود، بازیکنان ناچارند به چت ترید تکیه کنند. ابزار جدید Find a Crafter در Wowhead برای رفع همین چالش طراحی شده است.",
+    {
+     "t": "h",
+     "x": "نحوه کارکرد ابزار Find a Crafter"
+    },
+    "این ابزار با هماهنگی برنامه Wowhead Client فعالیت می‌کند. اطلاعات کاراکترهایی که از طریق این کلاینت آپلود می‌شوند در فهرست قرار می‌گیرد و با استفاده از API شرکت Blizzard مشخص می‌شود که هر کاراکتر به چه دستورهایی دسترسی دارد. اگر بازیکنی تمایل به قرارگرفتن در این فهرست نداشته باشد، امکان حذف کاراکترهایش از فرایند آپلود وجود دارد.",
+    "در این بخش می‌توانید دستور ساخت یا آیتم مدنظرتان را جستجو کرده و نتایج را بر اساس معیارهای زیر فیلتر کنید تا سازندگان در دسترس در سمت سرور خود را بیابید:",
+    {
+     "t": "ul",
+     "xs": [
+      "فیلتر بر اساس Region",
+      "فیلتر بر اساس Ruleset",
+      "فیلتر بر اساس Faction",
+      "فیلتر بر اساس زمان آخرین آنلاین بودن کاراکتر"
+     ]
+    },
+    "نتایج جستجو سازندگانی را که به‌تازگی آنلاین بوده‌اند در صدر فهرست نمایش می‌دهد. پس از یافتن کاراکتر مناسب، ابزار یک پیام نجوا (Whisper) آماده به شما ارائه می‌دهد تا آن را کپی کرده و به سازنده ارسال کنید؛ پیامی مانند نمونه زیر:",
+    {
+     "t": "quote",
+     "x": "سلام! آیا می‌توانی Major Frenzy Potion را برای من بسازی؟",
+     "by": "/w Wowhead"
+    },
+    {
+     "t": "h",
+     "x": "دسترسی مستقیم از پایگاه داده"
+    },
+    "امکان یافتن سازندگان مستقیماً از طریق پایگاه داده سایت نیز وجود دارد. با ورود به صفحه مربوط به یک آیتم، مانند [[item:Major Frenzy Potion]]، در بخش Related تب جدیدی تحت عنوان Crafters با همان گزینه‌های فیلتر اضافه شده است. این قابلیت اجازه می‌دهد بدون ترک صفحه، پس از بررسی آیتم و متریال‌های لازم، سازنده آن را نیز پیدا کنید."
+   ],
+   "tags_fa": [
+    "ابزار جدید",
+    "Wowhead",
+    "کرفتینگ"
+   ],
+   "items": [],
+   "title_en": "Find a Crafter with Wowhead's New Tool",
+   "source_url": "https://www.wowhead.com/news=384160",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384160-find-a-crafter-with-wowhead-s-new-tool.html",
+   "published_at": "2026-12-10T14:00:00Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384160/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384160/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384176,
+   "slug": "emergency-realm-maintenance-tonight-for-wow-forever",
+   "title_fa": "تعمیرات اضطراری امشب برای ریلم‌های WoW: Forever",
+   "lead_fa": "شرکت Blizzard با انتشار پیام‌هایی از تعمیرات و ری‌استارت اضطراری ریلم‌های WoW: Forever در امشب برای رفع یک مشکل حیاتی خبر داد.",
+   "body_fa": [
+    "طبق اعلام Blizzard از طریق پیام‌های درون‌بازی، ریلم‌های سرور WoW: Forever امشب به دلیل بروز یک «مشکل حیاتی» (critical issue) ری‌استارت خواهند شد.",
+    {
+     "t": "quote",
+     "x": "عصر به‌خیر، امشب برای حل یک مشکل حیاتی باید ریلم‌ها را ری‌استارت کنیم. این ری‌استارت‌ها برای ساعت ۲ بامداد Eastern / ساعت ۱۱ شب Pacific برنامه‌ریزی شده‌اند. زمان قطعی کوتاه خواهد بود و ریلم‌ها به سرعت آنلاین خواهند شد.",
+     "by": "Blizzard"
+    },
+    {
+     "t": "note",
+     "x": "با وجود اینکه پیام درون‌بازی زمان قطعی را کوتاه اعلام کرده است، بنر موجود در لانچر Battle.net مدت تخمینی این قطعی را ۱ ساعت ذکر می‌کند.",
+     "kind": "info"
+    }
+   ],
+   "tags_fa": [
+    "تعمیرات سرور",
+    "WoW: Forever",
+    "Battle.net"
+   ],
+   "items": [],
+   "title_en": "Emergency Realm Maintenance Tonight for WoW: Forever",
+   "source_url": "https://www.wowhead.com/news=384176",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384176-emergency-realm-maintenance-tonight-for-wow-forever.html",
+   "published_at": "2026-12-10T05:45:05Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384176/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384176/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
    "id": 384173,
    "slug": "talebound-classes-buffed-world-of-warcraft-midnight-hotfixes-in-decemb",
    "title_fa": "تقویت کلاس‌های Talebound و کاهش قدرت دشمنان در هات‌فیکس‌های ۹ دسامبر Midnight",
@@ -593,6 +732,47 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384173/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384174,
+   "slug": "world-first-hyjal-summit-cleared-by-vexillum-in-wow-forever",
+   "title_fa": "ثبت نخستین پیروزی جهانی Hyjal Summit توسط گیلد Vexillum در WoW: Forever",
+   "lead_fa": "گیلد Vexillum موفق شد با شکست باس The Wild King، عنوان World First رید Hyjal Summit را در اولین تایر رید WoW: Forever به نام خود ثبت کند.",
+   "body_fa": [
+    "رقابت فشرده بر سر تصاحب اولین تایر رید در WoW: Forever به نخستین نقطهٔ عطف بزرگ خود رسید و گیلد Vexillum موفق شد رید Hyjal Summit را به عنوان نخستین گیلد در جهان به پایان برساند.",
+    {
+     "t": "h",
+     "x": "رقابت نفس‌گیر در Hyjal Summit"
+    },
+    "این پیروزی پس از یک رقابت فوق‌العاده نزدیک حاصل شد؛ جایی که گیلد Numen و سایر رقبا شانه به شانهٔ آن‌ها پیش می‌رفتند و جایگاه صدرنشینی بارها دست‌به‌دست شد. در نهایت Vexillum با شکست دادن باس The Wild King توانست این رید را به پایان برساند و عنوان World First را کسب کند.",
+    {
+     "t": "note",
+     "x": "هرچند رید Hyjal Summit به پایان رسیده، اما رید The Barrow Deeps هنوز توسط هیچ گیلدی پاک‌سازی نشده است.",
+     "kind": "info"
+    },
+    "یکی از ریدرهای گیلد Vexillum به نام Tisumi ویدیو (VOD) و لاگ‌های مربوط به نبرد پایانی را برای مشاهدهٔ عموم به اشتراک گذاشته است تا جزئیات این رقابت و مبارزه با The Wild King در دسترس علاقه‌مندان قرار گیرد."
+   ],
+   "tags_fa": [
+    "WoW Forever",
+    "World First",
+    "Hyjal Summit",
+    "Vexillum"
+   ],
+   "items": [],
+   "title_en": "World First Hyjal Summit Cleared by Vexillum in WoW: Forever",
+   "source_url": "https://www.wowhead.com/news=384174",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384174-world-first-hyjal-summit-cleared-by-vexillum-in-wow-forever.html",
+   "published_at": "2026-12-10T03:39:34Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384174/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384174/1.jpg",
      "cap": ""
     }
    ]
@@ -3518,266 +3698,9 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384078,
-   "slug": "spoilers-models-and-animations-datamined-for-midnight-s-final-boss",
-   "title_fa": "دی‌ماین مدل‌ها و انیمیشن‌های غول آخر Midnight در سرور آزمایشی",
-   "lead_fa": "داده‌های استخراج‌شده از نسخه آزمایشی پچ 12.2 جزئیات و مدل‌های مربوط به مبارزه با Xal'atath را فاش کرده است.",
-   "body_fa": [
-    "با بررسی فایل‌های سرور آزمایشی Patch 12.2 PTR، مدل‌های تازه‌ای از مبارزه با Xal'atath به دست آمده است که جزئیات ظاهری این رویارویی را مشخص می‌کند.",
-    {
-     "t": "h",
-     "x": "مدل‌ها و انیمیشن‌های Xal'atath"
-    },
-    "در پچ 12.2 دو مدل جدید برای Xal'atath استخراج شده است. مدل نخست در Dungeon Journal بازی به نمایش درآمده، در حالی که مدل دوم در هیچ بخشی ثبت نشده است. وجود این مدل دوم و انیمیشن‌های مربوط به آن می‌تواند نشان‌دهنده تغییر شکل ظاهری او در جریان مبارزه باشد.",
-    {
-     "t": "h",
-     "x": "مدل Worldsoul و مکانیزم مبارزه"
-    },
-    "طبق اطلاعات استخراج‌شده، Xal'atath در جریان این نبرد به شکلی مداوم در حال تخلیه انرژی از Worldsoul و استفاده از قابلیت Devour the Worldsoul خواهد بود. همچنین مدل‌هایی کشف شده است که به نظر می‌رسد به عنوان بخشی از همین انکانتر حضور داشته باشند."
-   ],
-   "tags_fa": [
-    "PTR",
-    "دیتاماین",
-    "Xal'atath",
-    "Midnight"
-   ],
-   "items": [],
-   "title_en": "[SPOILERS] Models and Animations Datamined for Midnight's Final Boss",
-   "source_url": "https://www.wowhead.com/news=384078",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384078-spoilers-models-and-animations-datamined-for-midnight-s-final-boss.html",
-   "published_at": "2026-12-03T19:22:34Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384078/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384078/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384079,
-   "slug": "all-new-paladin-racial-mounts-in-patch-12-2",
-   "title_fa": "مانت‌های نژادی جدید برای کلاس Paladin در پچ 12.2 استخراج شد",
-   "lead_fa": "با اضافه شدن امکان انتخاب کلاس Paladin برای سه نژاد جدید در پچ 12.2، مانت‌های نژادی اختصاصی آن‌ها دیتاماین شده است.",
-   "body_fa": [
-    "در پچ 12.2 سه نژاد جدید می‌توانند کلاس Paladin را انتخاب کنند که این موضوع به معنای اضافه شدن مانت‌های نژادی اختصاصی جدید برای بازیکنان خواهد بود.",
-    {
-     "t": "h",
-     "x": "نژادهای جدید و مانت‌های اختصاصی"
-    },
-    "نژادهای Darkspear Trolls، Night Elves و Forsaken سرانجام می‌توانند به عنوان Paladin بازی کنند و مانت‌های نژادی اختصاصی آن‌ها دیتاماین شده است. این سه نژاد سال‌ها از گزینه‌های محبوب بازیکنان برای دسترسی به این کلاس بودند و اکنون امکان اضافه کردن این مانت‌ها به مجموعه‌ها فراهم می‌شود.",
-    {
-     "t": "ul",
-     "xs": [
-      "Night Elf",
-      "Darkspear Troll",
-      "Forsaken"
-     ]
-    },
-    "مانت مخصوص Forsaken Paladin مشابه و همتای مانت Undead Paladin بازی در Forever به شمار می‌رود.",
-    {
-     "t": "note",
-     "x": "داده‌های آماری استخراج‌شده ارقامی مانند ۱۱ مورد برای Night Elf، ۱۰ مورد برای Dwarf و در مجموع ۱۳۷ مورد کلی را در کنار سایر نژادها نشان می‌دهد.",
-     "kind": "info"
-    }
-   ],
-   "tags_fa": [
-    "پچ 12.2",
-    "Paladin",
-    "دیتاماین",
-    "مانت"
-   ],
-   "items": [
-    {
-     "item": {
-      "name": "Incorrect",
-      "rows": [
-       [
-        "Human",
-        "۹"
-       ],
-       [
-        "Dwarf",
-        "۱۰"
-       ],
-       [
-        "Night Elf",
-        "۱۱"
-       ],
-       [
-        "Gnome",
-        "۸"
-       ],
-       [
-        "Draenei",
-        "۱۰"
-       ],
-       [
-        "Worgen",
-        "۹"
-       ],
-       [
-        "Pandaren",
-        "۹"
-       ],
-       [
-        "Void Elf",
-        "۹"
-       ],
-       [
-        "Lightforged Draenei",
-        "۹"
-       ],
-       [
-        "Dark Iron Dwarf",
-        "۱۰"
-       ],
-       [
-        "Kul Tiran",
-        "۱۰"
-       ],
-       [
-        "Mechagnome",
-        "۸"
-       ],
-       [
-        "Dracthyr",
-        "۷"
-       ],
-       [
-        "Earthen",
-        "۹"
-       ],
-       [
-        "Haranir",
-        "۹"
-       ],
-       [
-        "TOTAL",
-        "۱۳۷"
-       ]
-      ],
-      "spec": [],
-      "quality": ""
-     }
-    }
-   ],
-   "title_en": "All New Paladin Racial Mounts in Patch 12.2",
-   "source_url": "https://www.wowhead.com/news=384079",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384079-all-new-paladin-racial-mounts-in-patch-12-2.html",
-   "published_at": "2026-12-03T19:12:45Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384079/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384079/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384075,
-   "slug": "mythic-raid-mount-datamined-for-patch-12-2",
-   "title_fa": "کشف مانت رید Mythic در پتچ 12.2 با بررسی داده‌های PTR",
-   "lead_fa": "با آغاز به کار PTR برای پتچ 12.2، اطلاعات مانت درجه سختی Mythic از باس نهایی اکسپنشن Midnight استخراج شده است.",
-   "body_fa": [
-    "سرور تست عمومی (PTR) برای پتچ 12.2 فعال شده و داده‌های تازه‌ای از پاداش‌های رید به دست آمده است. طبق اطلاعات استخراج‌شده، بازیکنان هنگام ورود به سرور مشاهده می‌کنند که باس نهایی اکسپنشن Midnight شخصیت Xal'atath خواهد بود که مانتی اختصاصی را دراپ می‌کند.",
-    {
-     "t": "h",
-     "x": "مانت Soulfire Pegasus"
-    },
-    "مانت [[item:Soulfire Pegasus]] به عنوان پاداش پایانی برای گردآورندگان مانت در این اکسپنشن شناخته می‌شود. در بخش توضیحات این مانت متنی درباره منشأ آن به چشم می‌خورد.",
-    {
-     "t": "quote",
-     "x": "هدیه‌ای از سوی Worldsoul که برای متوقف کردن یک فاجعه حتمی اعطا شده است.",
-     "by": "Blizzard"
-    },
-    "این داده‌ها در گزارش خبری شماره 384075 ثبت شده‌اند که در تاریخ 03 دسامبر 2026 منتشر شده بود. همچنین پیرامون نسخه جاری 12.1.7 و اخبار هم‌زمان با PTR، سرخط‌های دیگری نظیر بالانس کلاس‌ها و تغییرات رید در بازه‌های زمانی 12، 14 و 16 ساعت قبل منتشر شده بود و تعداد 20 نظر ابتدایی بازیکنان نیز نظرات متفاوتی را درباره طراحی این پگاسوس ثبت کرده است."
-   ],
-   "tags_fa": [
-    "پتچ 12.2",
-    "مانت",
-    "دیتاماینینگ",
-    "Midnight"
-   ],
-   "items": [],
-   "title_en": "Mythic Raid Mount Datamined for Patch 12.2",
-   "source_url": "https://www.wowhead.com/news=384075",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384075-mythic-raid-mount-datamined-for-patch-12-2.html",
-   "published_at": "2026-12-03T18:53:07Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384075/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384075/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384073,
-   "slug": "blizzard-nerfing-healers-in-patch-12-2-instead-of-buffing-health-again",
-   "title_fa": "کاهش مستقیم قدرت Healerها در پچ 12.2 به جای افزایش میزان Health",
-   "lead_fa": "بلیزارد در یادداشت‌های توسعه پچ 12.2 سرور PTR اعلام کرد که در Season 3 به جای افزایش میزان Health بازیکنان، قدرت درمان Healerها را مستقیماً کاهش می‌دهد.",
-   "body_fa": [
-    "در یادداشت‌های توسعه اخیر سرور PTR، شرکت Blizzard اعلام کرده است که در Season 3 به جای افزایش دوباره میزان Health، به سمت نرف مستقیم کلاس‌های هیلر خواهد رفت. در چند افزونه اخیر، قدرتمند بودن بیش از حد درمان باعث شده بود بازیکنان تنها با یک گلوبال به طور کامل هیل شوند و برای ایجاد چالش، سازندگان ناچار به افزایش دمیج دریافتی و ایجاد مکانیک‌های مرگبار تک‌ضربه (one-shot) بودند.",
-    {
-     "t": "h",
-     "x": "پیشینه تغییرات و رویکرد جدید"
-    },
-    "تلاش‌های پیشین برای حل این معضل عمدتاً بر افزایش سلامت متمرکز بود؛ از جمله افزایش ۴۰ درصدی در Dragonflight، افزایش 25 درصدی در Dragonflight Season 2 و افزایشی دیگر معادل 25 درصد در Midnight Season 2. با این حال تکرار مکرر این شرایط نشان داد راهکار قبلی کارایی لازم را نداشته و تیم توسعه این بار مسیر متفاوتی را در پیش گرفته است.",
-    {
-     "t": "quote",
-     "x": "ما خروجی کلی درمان تمام هیلرها را در ابتدای سیزن جدید کاهش می‌دهیم تا گیم‌پلی هیلینگ بهبود یابد و قدرت درمانی به دست آمده در طول فصل قبل جبران شود. این اقدام مشابه افزایش سلامت در سیزن‌های گذشته است، اما این بار مستقیماً هیلرها را نرف می‌کنیم زیرا احساس می‌کنیم این روش شفاف‌تر است و مستقیم‌تر ما را به هدفمان می‌رساند.",
-     "by": "Blizzard"
-    },
-    {
-     "t": "note",
-     "x": "این شیوه با هدف رفع ریشه‌ای قدرت هیلرها اعمال شده و باید با کاهش دمیج دشمنان همراه باشد تا از نوسان شدید و پینگ‌پنگی نوارهای سلامت جلوگیری شود.",
-     "kind": "info"
-    },
-    "با توجه به بازخوردهای بازیکنان پیرامون نارضایتی از نوسانات لحظه‌ای خطوط سلامت در تیکه‌های رید اخیر و در کنار تغییرات اعلام‌شده برای رید، انتظار می‌رود وضعیت مبارزات بهبود یابد. جزئیات تغییرات کلاس‌ها برای Season 3 در یادداشت‌های پچ 12.2 سرور آزمایشی منتشر شده است."
-   ],
-   "tags_fa": [
-    "پچ 12.2",
-    "PTR",
-    "هیلرها",
-    "تغییرات کلاس‌ها"
-   ],
-   "items": [],
-   "title_en": "Blizzard Nerfing Healers in Patch 12.2 Instead of Buffing Health (Again)",
-   "source_url": "https://www.wowhead.com/news=384073",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384073-blizzard-nerfing-healers-in-patch-12-2-instead-of-buffing-health-again.html",
-   "published_at": "2026-12-03T18:41:43Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384073/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384073/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
-  {
-   "id": 384185,
-   "title_en": "New Level 60 Only Zone Content Coming in Future Patch",
-   "url": "https://www.wowhead.com/news=384185",
-   "category": "Forever",
-   "published_at": "2026-12-11T14:00:00Z"
-  },
   {
    "id": 384193,
    "title_en": "World of Warcraft Coming to Secret Level Season 2 on Prime Video",
@@ -3798,27 +3721,6 @@
    "url": "https://www.wowhead.com/news=384182",
    "category": "Forever",
    "published_at": "2026-12-10T17:18:34Z"
-  },
-  {
-   "id": 384160,
-   "title_en": "Find a Crafter with Wowhead's New Tool",
-   "url": "https://www.wowhead.com/news=384160",
-   "category": "Forever",
-   "published_at": "2026-12-10T14:00:00Z"
-  },
-  {
-   "id": 384176,
-   "title_en": "Emergency Realm Maintenance Tonight for WoW: Forever",
-   "url": "https://www.wowhead.com/news=384176",
-   "category": "Forever",
-   "published_at": "2026-12-10T05:45:05Z"
-  },
-  {
-   "id": 384174,
-   "title_en": "World First Hyjal Summit Cleared by Vexillum in WoW: Forever",
-   "url": "https://www.wowhead.com/news=384174",
-   "category": "Forever",
-   "published_at": "2026-12-10T03:39:34Z"
   },
   {
    "id": 384172,
@@ -4050,6 +3952,34 @@
    "url": "https://www.wowhead.com/news=384039",
    "category": "Forever",
    "published_at": "2026-12-01T22:03:48Z"
+  },
+  {
+   "id": 384037,
+   "title_en": "Patch 12.2 Worldcore Raid Testing Starts Thursday",
+   "url": "https://www.wowhead.com/news=384037",
+   "category": "PTR",
+   "published_at": "2026-12-01T19:36:08Z"
+  },
+  {
+   "id": 384038,
+   "title_en": "Top-Ranking Mythic+ Achievements Now Earned By Spec in Midnight Season 3",
+   "url": "https://www.wowhead.com/news=384038",
+   "category": "Live",
+   "published_at": "2026-12-01T19:03:14Z"
+  },
+  {
+   "id": 384036,
+   "title_en": "No Onyxia Changes and Possible Rep-Locked Bosses: Blizzard Releases Raid Teaser for WoW: Forever",
+   "url": "https://www.wowhead.com/news=384036",
+   "category": "Forever",
+   "published_at": "2026-12-01T18:20:52Z"
+  },
+  {
+   "id": 384033,
+   "title_en": "Midnight Season 3 Tier Set Appearances Revealed in Blizzard Video",
+   "url": "https://www.wowhead.com/news=384033",
+   "category": "Live",
+   "published_at": "2026-12-01T18:01:40Z"
   }
  ]
 }

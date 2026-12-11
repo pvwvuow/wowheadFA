@@ -13,6 +13,8 @@
    "a",
    "able",
    "after",
+   "again",
+   "all",
    "an",
    "and",
    "any",
@@ -24,21 +26,26 @@
    "being",
    "but",
    "came",
+   "can",
    "cleared",
    "clips",
    "close",
+   "competitors",
    "congratulations",
    "conquered",
    "date",
    "deeps",
    "don't",
    "even",
+   "everyone",
+   "fight",
    "final",
    "first",
    "for",
    "forever",
    "frequently",
    "from",
+   "graciously",
    "guild",
    "guilds",
    "has",
@@ -47,17 +54,20 @@
    "in",
    "incredibly",
    "is",
+   "its",
    "kill",
    "king",
    "later",
    "lead",
    "logs",
+   "look",
    "major",
    "milestone",
    "new",
    "numen",
    "of",
    "on",
+   "one",
    "or",
    "other",
    "out",
@@ -65,10 +75,13 @@
    "perspective",
    "players",
    "pov's",
+   "provided",
    "public",
    "pull",
    "race",
    "raid",
+   "raiders",
+   "reached",
    "see",
    "seem",
    "so",
@@ -76,11 +89,13 @@
    "summit",
    "swapping",
    "tail",
+   "take",
    "the",
    "their",
    "there",
    "this",
    "tier",
+   "tisumi",
    "to",
    "top",
    "unfortunately",
@@ -88,6 +103,9 @@
    "uploaded",
    "us",
    "vexillum",
+   "vexillum's",
+   "vod",
+   "well",
    "well-earned",
    "were",
    "where",
@@ -98,9 +116,9 @@
    "wow",
    "yet"
   ],
-  "chars": 674
+  "chars": 725
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384174/1.jpg",
@@ -110,5 +128,34 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384174/1.jpg",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
  "hold_count": 2,
- "hold_at": "2026-12-11T13:34:18Z"
+ "hold_at": "2026-12-11T13:34:18Z",
+ "article_fa": {
+  "title_fa": "ثبت نخستین پیروزی جهانی Hyjal Summit توسط گیلد Vexillum در WoW: Forever",
+  "lead_fa": "گیلد Vexillum موفق شد با شکست باس The Wild King، عنوان World First رید Hyjal Summit را در اولین تایر رید WoW: Forever به نام خود ثبت کند.",
+  "body_fa": [
+   "رقابت فشرده بر سر تصاحب اولین تایر رید در WoW: Forever به نخستین نقطهٔ عطف بزرگ خود رسید و گیلد Vexillum موفق شد رید Hyjal Summit را به عنوان نخستین گیلد در جهان به پایان برساند.",
+   {
+    "t": "h",
+    "x": "رقابت نفس‌گیر در Hyjal Summit"
+   },
+   "این پیروزی پس از یک رقابت فوق‌العاده نزدیک حاصل شد؛ جایی که گیلد Numen و سایر رقبا شانه به شانهٔ آن‌ها پیش می‌رفتند و جایگاه صدرنشینی بارها دست‌به‌دست شد. در نهایت Vexillum با شکست دادن باس The Wild King توانست این رید را به پایان برساند و عنوان World First را کسب کند.",
+   {
+    "t": "note",
+    "x": "هرچند رید Hyjal Summit به پایان رسیده، اما رید The Barrow Deeps هنوز توسط هیچ گیلدی پاک‌سازی نشده است.",
+    "kind": "info"
+   },
+   "یکی از ریدرهای گیلد Vexillum به نام Tisumi ویدیو (VOD) و لاگ‌های مربوط به نبرد پایانی را برای مشاهدهٔ عموم به اشتراک گذاشته است تا جزئیات این رقابت و مبارزه با The Wild King در دسترس علاقه‌مندان قرار گیرد."
+  ],
+  "tags_fa": [
+   "WoW Forever",
+   "World First",
+   "Hyjal Summit",
+   "Vexillum"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-11T16:53:35Z"
+ }
 }
