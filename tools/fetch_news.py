@@ -318,5 +318,47 @@ def main():
     return 0
 
 
+def _collect_wowfa_reports():
+    """Collect WoWFA site reports in this loop too (12 Dec 2026).
+
+    Report collection used to run only inside discord_poster.py, whose
+    workflow triggers (schedule + workflow_run) GitHub fires unreliably:
+    on 12 Dec 2026 it did not run for ~2 h and a site report sat in the
+    inbox unseen. This loop runs every ~20 min, so collect here as well;
+    the workflow's commit step picks up the staged report files. The
+    Discord-forum part needs DISCORD_BOT_TOKEN, which this workflow does
+    not set, so here only the site inbox is polled. Never fails the run.
+    """
+    try:
+        try:
+            import requests  # noqa: F401
+        except ImportError:
+            import subprocess
+            subprocess.run([sys.executable, "-m", "pip", "install", "--quiet",
+                            "requests"], check=False, timeout=180)
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import wowfa_reports
+        print("wowfa reports:", wowfa_reports.collect(
+            ROOT, os.environ.get("DISCORD_BOT_TOKEN", "").strip()))
+        # collect() stages config.json every run (timestamp); commit it only
+        # together with a new report file, not as noise every 20 minutes.
+        import subprocess
+        staged = subprocess.run(
+            ["git", "diff", "--cached", "--name-only"], cwd=ROOT,
+            capture_output=True, text=True).stdout.splitlines()
+        if not any(p.startswith("data/wowfa_reports/") and p.endswith(".txt")
+                   for p in staged):
+            subprocess.run(["git", "restore", "--staged",
+                            "data/wowfa_reports/config.json"], cwd=ROOT,
+                           check=False)
+            subprocess.run(["git", "checkout", "--",
+                            "data/wowfa_reports/config.json"], cwd=ROOT,
+                           check=False)
+    except Exception as e:
+        print("wowfa reports: error %s: %s" % (type(e).__name__, str(e)[:200]))
+
+
 if __name__ == "__main__":
-    sys.exit(main())
+    rc = main()
+    _collect_wowfa_reports()
+    sys.exit(rc)
