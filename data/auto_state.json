@@ -1,6 +1,6 @@
 {
  "day": "2026-12-12",
- "published_today": 6,
+ "published_today": 7,
  "held": {
   "384202": {
    "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
@@ -21,6 +21,26 @@
    "reason": "G5 English token not in source: disenchant",
    "at": "2026-12-12T09:28:04Z",
    "at_ts": 1797067684.273964
+  },
+  "384139": {
+   "reason": "G4 numbers from source missing in article: 0.5, 1.60.1, 10, 11, 11:06, 12, 13, 14",
+   "at": "2026-12-12T10:41:26Z",
+   "at_ts": 1797072086.546963
+  },
+  "383962": {
+   "reason": "ادعای «همچنین ۱۵ درصد تخفیف یا مقادیر متفرقهٔ احتمالی در این مسیر محاسبه نمی‌شود» در متن منبع وجود ندارد و ابداع شده است.",
+   "at": "2026-12-12T10:42:40Z",
+   "at_ts": 1797072160.401915
+  },
+  "384136": {
+   "reason": "جمله پایانی نوت مبنی بر «شمارش رخدادها پس از بررسی وضعیت 10 مورد اصلی اعمال گردید و ۳۲ گزارش اولیه پیگیری شد» در متن منبع وجود ندارد و ادعای ساختگی است. | G5 English token not in source: npc | هشدار: 1",
+   "at": "2026-12-12T10:46:45Z",
+   "at_ts": 1797072405.762201
+  },
+  "384135": {
+   "reason": "پاراگراف سوم کامنت‌های کاربران سایت و تیترهای نوار کناری (سایدبار) را به عنوان اطلاعات یا رویدادهای هم‌زمان خبر اصلی گزارش کرده است («کاهش تخمینی از اوج ۱.۶ میلیون به کمتر از ۵۶۰ هزار اکانت» و «رسیدن پلیرهای کلاسیک به ۴۰۰ نفر» ادعاهای نامعتبر کامنت‌گذاران است نه بیانیه بلیزارد یا خبر واوهد). | G6 space before punctuation | هشدار: 1",
+   "at": "2026-12-12T10:49:03Z",
+   "at_ts": 1797072543.631021
   }
  },
  "ingest_fails": {
@@ -29,10 +49,6 @@
   "383487": 3,
   "383519": 3,
   "383543": 2,
-  "383962": 1,
-  "384108": 1,
-  "384136": 1,
-  "384135": 1,
   "384134": 1,
   "384132": 1,
   "384130": 1,
@@ -48,60 +64,10 @@
   "383972": 1,
   "383968": 1
  },
- "updated_at": "2026-12-12T09:29:58Z",
+ "updated_at": "2026-12-12T10:49:03Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "384132",
-    "ts": "2026-12-11T22:50:34Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 45.9,
-    "attempts": 1
-   },
-   {
-    "id": "384130",
-    "ts": "2026-12-11T22:52:27Z",
-    "path": "primary",
-    "result": "held",
-    "blocks": 1,
-    "warns": 0,
-    "sec": 113.2,
-    "attempts": 2
-   },
-   {
-    "id": "384127",
-    "ts": "2026-12-11T22:52:54Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 26.4,
-    "attempts": 1
-   },
-   {
-    "id": "384126",
-    "ts": "2026-12-11T22:53:31Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 37.6,
-    "attempts": 1
-   },
-   {
-    "id": "384115",
-    "ts": "2026-12-11T22:54:08Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 37.2,
-    "attempts": 1
-   },
    {
     "id": "384104",
     "ts": "2026-12-11T22:54:53Z",
@@ -4051,6 +4017,56 @@
     "warns": 0,
     "sec": 53.2,
     "attempts": 1
+   },
+   {
+    "id": "384139",
+    "ts": "2026-12-12T10:41:26Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 184.2,
+    "attempts": 2
+   },
+   {
+    "id": "383962",
+    "ts": "2026-12-12T10:42:40Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 73.9,
+    "attempts": 2
+   },
+   {
+    "id": "384108",
+    "ts": "2026-12-12T10:44:05Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 1,
+    "sec": 85.4,
+    "attempts": 1
+   },
+   {
+    "id": "384136",
+    "ts": "2026-12-12T10:46:45Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 2,
+    "warns": 1,
+    "sec": 159.9,
+    "attempts": 2
+   },
+   {
+    "id": "384135",
+    "ts": "2026-12-12T10:49:03Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 2,
+    "warns": 1,
+    "sec": 137.9,
+    "attempts": 2
    }
   ]
  }
