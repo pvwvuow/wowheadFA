@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T15:34:08Z",
+ "generated": "2026-12-12T15:36:42Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -3517,6 +3517,54 @@
    ]
   },
   {
+   "id": 384107,
+   "slug": "new-knight-armor-sets-coming-in-patch-12-2",
+   "title_fa": "کشف ست‌های جدید زره شوالیه در PTR پچ 12.2",
+   "lead_fa": "در جدیدترین بررسی‌های سرور آزمایشی PTR پچ 12.2، ست‌های زره شوالیه به همراه سلاح‌های هماهنگ شناسایی شده‌اند.",
+   "body_fa": [
+    "در جریان کاوش داده‌های سرور PTR پچ 12.2 و گزارش شماره 384107 منتشرشده در تاریخ 2026-12-06، ست‌های جدیدی موسوم به Filigreed Knight به همراه سلاح‌های هماهنگ با آن‌ها کشف شده‌اند که پس از به‌روزرسانی 12.1.7 توجه بازیکنان را جلب کرده است.",
+    {
+     "t": "h",
+     "x": "نحوه دسترسی و منابع زره‌ها"
+    },
+    "طبق اطلاعات فعلی استخراج‌شده از این نسخه آزمایشی، روش‌های متفاوتی برای به دست آوردن رنگ‌بندی‌های گوناگون این ست‌ها وجود دارد:",
+    {
+     "t": "ul",
+     "xs": [
+      "منبع دسترسی چندین مدل از این ست‌ها بخش Trading Post مشخص شده است.",
+      "مدل‌های Brass و Platinum در حال حاضر منبع مشخصی درون فایل‌های بازی ندارند."
+     ]
+    },
+    {
+     "t": "note",
+     "x": "این مجموعه‌ها شامل ست‌های کامل به همراه سلاح‌های متناسب با طراحی آن‌ها هستند.",
+     "kind": "info"
+    },
+    "در کنار این زره‌ها، گزارش‌های دیگری از تغییرات اخیر در بازه ۱۱ تا ۲۲ ساعت گذشته از جمله تنظیمات روزهای 11 و 12 و 15 دسامبر سال 2026 در پچ‌های جاری منتشر شده بود، و اکنون این ست‌های شوالیه نیز بخشی از محتوای کشف‌شده برای آینده محسوب می‌شوند و ۲۰ دیدگاه اولیه پیرامون ظاهر آن‌ها به ثبت رسیده است."
+   ],
+   "tags_fa": [
+    "پچ 12.2",
+    "PTR",
+    "زره",
+    "تراسموگ"
+   ],
+   "items": [],
+   "title_en": "New Knight Armor Sets Coming in Patch 12.2",
+   "source_url": "https://www.wowhead.com/news=384107",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384107-new-knight-armor-sets-coming-in-patch-12-2.html",
+   "published_at": "2026-12-06T19:00:00Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384107/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384107/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
    "id": 384111,
    "slug": "weapon-models-in-patch-12-2-azerite-void-and-legendary",
    "title_fa": "مدل سلاح‌های Patch 12.2: از تم‌های Azerite و Void تا خنجر Legendary",
@@ -3600,107 +3648,6 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384103/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384058,
-   "slug": "discover-the-shapers-terrace-new-dungeon-in-wow-forever",
-   "title_fa": "سیاه‌چال جدید The Shapers' Terrace در WoW: Forever معرفی شد",
-   "lead_fa": "سیاه‌چال جدید The Shapers' Terrace برای بازیکنان سطح ۵۵ تا ۶۰ در منطقهٔ Un'Goro Crater در دسترس قرار گرفت.",
-   "body_fa": [
-    "سیاه‌چال The Shapers' Terrace یک دانجن سطح ۵۷ تا ۶۰ در Un'Goro Crater است که بازیکنان بازهٔ ۵۵ تا ۶۰ را به چالش می‌کشد. این سیاه‌چال حالتی نسبتاً بزرگ و غیرخطی دارد و بازیکنان می‌توانند مسیرهای مختلفی را برای پیشروی در میان موجودات ساکن این پایگاه Titan انتخاب کنند.",
-    {
-     "t": "h",
-     "x": "کوئست‌ها و پاداش‌ها"
-    },
-    "در مجموع ۳ کوئست برای Alliance و Horde وجود دارد و یک کوئست برای بازیکنان Alliance در ورودی دانجن آغاز می‌شود.",
-    {
-     "t": "table",
-     "head": [
-      "نام کوئست",
-      "سطح",
-      "محل شروع و مختصات"
-     ],
-     "rows": [
-      [
-       "Panic at the Digsite",
-       "55",
-       "Ironforge, Hall of Explorers - Curator Thorius /way 72.8 16.8"
-      ],
-      [
-       "Mapping the Way Forward",
-       "55",
-       "Ironforge, Hall of Explorers - Curator Thorius /way 72.8 16.8"
-      ],
-      [
-       "Digestible Research",
-       "55",
-       "The Shaper's Terrace, ورودی سیاه‌چال"
-      ],
-      [
-       "Crystalline Elements",
-       "55",
-       "Skywatcher Plateau, Mulgore - Mayena Earthseeker /way 34.8 22.0"
-      ],
-      [
-       "Essence of Seeping Slimes",
-       "55",
-       "The Apothecarium, The Undercity - Chemist Fuely /way 48.0 72.2"
-      ],
-      [
-       "The Dark Crystal",
-       "55",
-       "The Apothecariumn, The Undercity - Master Apothecary Faranell /way 48.6 69.6"
-      ]
-     ]
-    },
-    "کوئست The Dark Crystal نیز پاداش‌های خود را ارائه می‌دهد.",
-    {
-     "t": "h",
-     "x": "باس‌های دانجن The Shapers' Terrace"
-    },
-    "این دانجن در مجموع ۱۰ باس دارد که احضار چهار مورد از آن‌ها نیازمند کریستال‌های قدرت Un'Goro است:",
-    {
-     "t": "ul",
-     "xs": [
-      "Titanosaur: یک تیرانوسور بزرگ و قدرتمند که در Path of the Shaper گشت می‌زند و دو توانایی Terrifying Roar و Mighty Blow دارد.",
-      "Snowtalon: نیازمند 15 عدد Blue Power Crystals؛ این باس با توانایی‌های Frost Nova و Howling Blast آسیب AoE شدید از نوع Frost وارد می‌کند.",
-      "Cinder: با نیروی آتش فعال می‌شود، به 15 عدد Red Power Crystals نیاز دارد و طلسم Conflagration را روی هدف اصلی Threat اجرا می‌کند.",
-      "Venomridge: انکانتری بسیار ساده با دو توانایی Poison Bolt Volley و Tendon Rip.",
-      "Bolt: نیازمند 15 عدد Yellow Power Crystals؛ با الکتریسیته نیرو می‌گیرد و با Chain Lightning و Thunderclap دمیج AoE می‌دهد.",
-      "Thunderhoof: دارای توانایی‌های برقی گوناگون شامل Lightning Bolt، Shock، Chain Lightning، Thunderclap و Lightning Cloud.",
-      "Vitrix: برای احضار نیاز به 15 عدد Green Power Crystals دارد و با Poison Shock دمیج مستقیم سنگین می‌زند و با Leech Poison از تانک سلامت می‌دزدد.",
-      "Izha'Rel و Tor'Rel: رویارویی دونفره که یکی مبتنی بر آتش و دیگری یخ است و باید مراقب استک‌های Fiery Talons و توانایی Frost Shock بود.",
-      "Direhorn Matriarch: شبیه به Horridon در Throne of Thunder؛ با Puncture روی تانک دمیج استک‌شونده وارد کرده و با Trihorn Charge به سمت بازیکنان حمله می‌کند.",
-      "Nanaya: محافظ The Shaper's Terrace که با چهار نوع Power Crystals انرژی می‌گیرد و بر اساس کریستال‌های دریافتی، توانایی‌های جدید به دست می‌آورد."
-     ]
-    },
-    {
-     "t": "h",
-     "x": "دشمنان عادی (Trash)"
-    },
-    "دشمنان عادی در این سیاه‌چال بسیار متراکم هستند و دمیج سنگینی به تانک وارد می‌کنند. با وجود اینکه توانایی‌های زیادی ندارند، پول کردن تعداد بیش از حد آن‌ها می‌تواند مرگبار باشد. همچنین Tyranosaurها و Devilsaurها هیولاهای فوق‌العاده قدرتمندی محسوب می‌شوند که از مکانیک کشندهٔ Terrifying Roar با پنج ثانیه AoE Fear استفاده می‌کنند."
-   ],
-   "tags_fa": [
-    "سیاهچال",
-    "Un'Goro Crater",
-    "The Shapers' Terrace",
-    "WoW Forever"
-   ],
-   "items": [],
-   "title_en": "Discover the Shapers' Terrace: New Dungeon in WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=384058",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384058-discover-the-shapers-terrace-new-dungeon-in-wow-forever.html",
-   "published_at": "2026-12-05T17:00:00Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384058/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384058/1.jpg",
      "cap": ""
     }
    ]
@@ -3804,13 +3751,6 @@
    "url": "https://www.wowhead.com/news=384119",
    "category": "Forever",
    "published_at": "2026-12-07T00:06:56Z"
-  },
-  {
-   "id": 384107,
-   "title_en": "New Knight Armor Sets Coming in Patch 12.2",
-   "url": "https://www.wowhead.com/news=384107",
-   "category": "PTR",
-   "published_at": "2026-12-06T19:00:00Z"
   },
   {
    "id": 384097,
@@ -3986,6 +3926,13 @@
    "url": "https://www.wowhead.com/news=383988",
    "category": "Forever",
    "published_at": "2026-11-25T17:04:57Z"
+  },
+  {
+   "id": 383986,
+   "title_en": "Revelation Enchant Nerfed in WoW: Forever",
+   "url": "https://www.wowhead.com/news=383986",
+   "category": "Forever",
+   "published_at": "2026-11-25T16:08:26Z"
   }
  ]
 }
