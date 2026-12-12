@@ -253,7 +253,7 @@
   ],
   "chars": 3754
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384200/1.jpg",
@@ -263,5 +263,92 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384200/1.jpg",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
  "hold_count": 1,
- "hold_at": "2026-12-12T06:17:20Z"
+ "hold_at": "2026-12-12T06:17:20Z",
+ "article_fa": {
+  "title_fa": "تغییرات تازه در مصرفی‌های WoW: Forever؛ افزایش زمان اثر و کاهش هزینهٔ گیاهان",
+  "lead_fa": "بلیزارد با هدف کاهش فشار اقتصادی ریدها، زمان اثر برخی الکسیرها را افزایش داد و مواد اولیهٔ موردنیاز برای ساخت معجون‌ها و فلاسک‌ها را کم کرد.",
+  "body_fa": [
+   "پس از بررسی مصرف آیتم‌های مصرفی و هزینه‌های آن‌ها در نخستین ۴۸ ساعت ریدها و با توجه به تغییرات اخیر باس‌ها، بلیزارد مجموعه‌ای از تنظیمات را برای آیتم‌های مصرفی در WoW: Forever اعمال کرده است. هدف این تغییرات پایین آوردن هزینهٔ ساخت مصرفی‌های اصلی رید، کم کردن دفعات نیاز به تمدید اثر الکسیرها در میانهٔ رید و بالا بردن میزان به‌دست‌آمدن متریال‌های رید از دانجن‌های اندگیم عنوان شده است.",
+   {
+    "t": "h",
+    "x": "تغییرات زمان اثر الکسیرها"
+   },
+   "مدت‌زمان تمام الکسیرهای ارتقادهندهٔ Stat که پیش از این ۳۰ دقیقه بود، اکنون به ۱ ساعت افزایش یافته است. الکسیرهایی که از قبل ۱ ساعت دوام داشتند و همچنین تمام Potionهای ابزاری یا Novelty با مدت‌زمان کوتاه بدون تغییر باقی می‌مانند. علاوه بر این، مدت‌زمان Winterfall Firewater و Distilled Firewater از ۲۰ دقیقه به ۳۰ دقیقه رسیده است.",
+   {
+    "t": "h",
+    "x": "کاهش هزینهٔ ساخت فلاسک‌ها و الکسیرها"
+   },
+   "هزینهٔ ساخت متریال‌های اصلی رید در شغل Alchemy به شکل چشمگیری کاهش یافته است:",
+   {
+    "t": "table",
+    "head": [
+     "آیتم",
+     "مواد لازم جدید",
+     "مواد لازم قبلی"
+    ],
+    "rows": [
+     [
+      "Flask of the Titans",
+      "20 Gromsblood و 6 Stonescale Oil",
+      "30 Gromsblood و 10 Stonescale Oil"
+     ],
+     [
+      "Flask of Distilled Wisdom",
+      "20 Dreamfoil و 6 Icecap",
+      "30 Dreamfoil و 10 Icecap"
+     ],
+     [
+      "Flask of Supreme Power",
+      "20 Dreamfoil و 6 Mountain Silversage",
+      "30 Dreamfoil و 10 Mountain Silversage"
+     ],
+     [
+      "Flask of Chromatic Resistance",
+      "20 Icecap و 6 Mountain Silversage",
+      "30 Icecap و 10 Mountain Silversage"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": "مواد اولیه برای ساخت شمار زیادی از الکسیرها و معجون‌ها نیز تعدیل شده است:"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "آیتم Greater Mageblood Elixir اکنون نیازمند ۲ Blindweed (قبلاً ۳) و ۱ Arthas’ Tears (قبلاً ۲) است.",
+     "آیتم Elixir of the Phalanx اکنون به ۲ Sungrass (قبلاً ۴) نیاز دارد.",
+     "آیتم‌های Elixir of Ferocity و Elixir of the Grizzly اکنون نیازمند ۲ Gromsblood (قبلاً ۳) هستند.",
+     "آیتم Elixir of Cunning اکنون نیازمند ۱ Gromsblood (قبلاً ۲) است.",
+     "آیتم Elixir of the Whale اکنون به ۲ Dreamfoil (قبلاً ۳) نیاز دارد.",
+     "آیتم‌های Elixir of Sages و Elixir of the Owl اکنون نیازمند ۳ Dreamfoil (قبلاً ۴) و یک Crystal Vial (به جای Imbued Vial) هستند.",
+     "آیتم Elixir of Shadow Power اکنون به ۲ Ghost Mushroom (قبلاً ۳) نیاز دارد.",
+     "آیتم Greater Arcane Elixir اکنون نیازمند ۲ Dreamfoil (قبلاً ۳) است.",
+     "آیتم Elixir of Nature Power اکنون به ۳ Golden Sansam (قبلاً ۴) و ۱ Sungrass (قبلاً ۲) نیاز دارد.",
+     "آیتم Elixir of Wicked Regeneration اکنون نیازمند ۱ Dreamfoil (قبلاً ۲) است."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "تغییرات پاداش جعبهٔ Damaged Undermine Supply Crate"
+   },
+   "میزان دریافت متریال از Damaged Undermine Supply Crate به‌طور قابل‌توجهی افزایش یافته و وزن بیشتری به گیاهان پرتقاضای رید داده شده است. همچنین شانس وجود یک متریال بونوس کمیاب در هر جعبه به مقدار محسوسی بالاتر رفته و اکنون حاوی Dark Rune و Death Lotus به همراه میزان بیشتری از دراپ‌های کمیاب کنونی است. در مقابل، این جعبه دیگر شامل Raw Winter Squid، Stonescale Eel، Devilsaur Leather یا Huge Emerald نمی‌شود.",
+   {
+    "t": "quote",
+    "x": "هدف ما از این تغییرات، کاهش فشار روی تنگناهای اصلی رید از هر دو سو است؛ یعنی کاهش تقاضای گیاه خام در گران‌ترین دستورهای ساخت و طولانی‌تر کردن مدت اثر الکسیرها، در حالی که راهکار بسیار بهتری در اختیار بازیکنان دانجن‌ها قرار می‌گیرد تا متریال‌های ساخت‌وساز را دوباره به چرخهٔ اقتصاد برگردانند. ما در روزهای آینده نیز قیمت مصرفی‌ها و وضعیت سلامت شغل‌ها را از نزدیک زیر نظر خواهیم داشت.",
+    "by": "Blizzard"
+   }
+  ],
+  "tags_fa": [
+   "الکمی",
+   "هاتفیکس",
+   "WoW Forever",
+   "شغل‌ها"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-12T09:59:18Z"
+ }
 }
