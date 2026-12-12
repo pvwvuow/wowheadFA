@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+# Note (12 Dec 2026): WoWFA report collection also runs inside the
+# fetch-news loop (tools/fetch_news.py), because this workflow's schedule
+# and workflow_run triggers fired unreliably and a site report sat in the
+# inbox unseen for hours. This comment also re-triggers a run via the
+# workflow's push path filter.
 """Discord news bot — wowfarsi.ir (WoW Forever فارسی)
 
 کاری که می‌کند:
