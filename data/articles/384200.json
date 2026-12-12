@@ -253,7 +253,7 @@
   ],
   "chars": 3754
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384200/1.jpg",
@@ -263,5 +263,86 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384200/1.jpg",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
  "hold_count": 1,
- "hold_at": "2026-12-12T06:17:20Z"
+ "hold_at": "2026-12-12T06:17:20Z",
+ "article_fa": {
+  "title_fa": "کاهش هزینه گیاهان و افزایش زمان ماندگاری مصرفی‌ها در WoW: Forever",
+  "lead_fa": "بلیزارد با هدف کاهش فشار بر ریدها، زمان اثر برخی الکسیرها را بیشتر و هزینه ساخت فلاسک‌ها و معجون‌ها را به میزان محسوسی کمتر کرد.",
+  "body_fa": [
+   "تیم توسعه Blizzard پس از بررسی وضعیت ۴۸ ساعت نخست ریدها و تغییرات باس‌ها، اصلاحات گسترده‌ای روی منابع مصرفی در WoW: Forever اعمال کرده است. هدف اصلی این تغییرات، کاهش هزینه‌های ساخت آیتم‌های پرمصرف، کم‌کردن دفعات تمدید الکسیر در جریان مبارزات و افزایش دسترسی به مواد اولیه از طریق سیاه‌چاله‌های لول آخر عنوان شده است.",
+   {
+    "t": "quote",
+    "x": "هدف ما از این تغییرات کاهش فشار گلوگاه‌های اصلی رید از هر دو جهت است؛ با کم کردن نیاز به گیاهان اولیه برای گران‌ترین دستورها و طولانی‌تر کردن ماندگاری الکسیرها، در کنار فراهم کردن مسیری قوی‌تر برای بازیکنان دانجن‌ها جهت تزریق مواد اولیه به اقتصاد بازی. در روزهای آینده وضعیت قیمت‌ها و سلامت شغل‌ها را زیر نظر خواهیم داشت.",
+    "by": "Blizzard"
+   },
+   {
+    "t": "h",
+    "x": "تغییرات در زمان اثر الکسیرها و نوشیدنی‌ها"
+   },
+   "مدت‌زمان تمام الکسیرهای ارتقادهنده استت که قبلاً ۳۰ دقیقه‌ای بودند، اکنون به ۱ ساعت ارتقا یافته است. الکسیرهایی که از ابتدا ۱ ساعت ماندگاری داشتند و معجون‌های کاربردی کوتاه دست‌نخورده باقی مانده‌اند. همچنین مدت‌زمان اثر دو آیتم Winterfall Firewater و Distilled Firewater از ۲۰ دقیقه به ۳۰ دقیقه افزایش پیدا کرد.",
+   {
+    "t": "h",
+    "x": "کاهش مواد اولیه فلاسک‌ها و معجون‌ها"
+   },
+   "مواد اولیه ساخت انواع Flask و Potion در شغل Alchemy دستخوش کاهش قابل‌توجهی شده است. میزان گیاهان مورد نیاز برای دستورهای اصلی به شکل زیر تنظیم شده است:",
+   {
+    "t": "table",
+    "head": [
+     "نام فلاسک",
+     "مواد اولیه جدید",
+     "مواد اولیه قبلی"
+    ],
+    "rows": [
+     [
+      "Flask of the Titans",
+      "20 Gromsblood و 6 Stonescale Oil",
+      "30 Gromsblood و 10 Stonescale Oil"
+     ],
+     [
+      "Flask of Distilled Wisdom",
+      "20 Dreamfoil و 6 Icecap",
+      "30 Dreamfoil و 10 Icecap"
+     ],
+     [
+      "Flask of Supreme Power",
+      "20 Dreamfoil و 6 Mountain Silversage",
+      "30 Dreamfoil و 10 Mountain Silversage"
+     ],
+     [
+      "Flask of Chromatic Resistance",
+      "20 Icecap و 6 Mountain Silversage",
+      "30 Icecap و 10 Mountain Silversage"
+     ]
+    ]
+   },
+   "علاوه بر فلاسک‌ها، شمار زیادی از معجون‌ها و الکسیرها نیز ارزان‌تر شده‌اند:",
+   {
+    "t": "ul",
+    "xs": [
+     "آیتم Greater Mageblood Elixir اکنون به ۲ عدد Blindweed (به‌جای ۳) و ۱ عدد Arthas' Tears (به‌جای ۲) نیاز دارد.",
+     "آیتم Elixir of the Phalanx نیازمند ۲ عدد Sungrass (به‌جای ۴) است.",
+     "آیتم‌های Elixir of Ferocity و Elixir of the Grizzly به ۲ عدد Gromsblood (به‌جای ۳) و Elixir of Cunning به ۱ عدد Gromsblood (به‌جای ۲) تغییر یافتند.",
+     "آیتم‌های Elixir of Sages و Elixir of the Owl نیازمند ۳ عدد Dreamfoil (به‌جای ۴) و به جای Imbued Vial به Crystal Vial نیاز دارند.",
+     "آیتم Major Mana Potion به ۲ عدد Dreamfoil (به‌جای ۳) و ۱ عدد Icecap (به‌جای ۲) نیاز دارد.",
+     "آیتم Mighty Rage Potion اکنون به ۲ عدد Gromsblood (به‌جای ۳) تغییر کرده است.",
+     "معجون‌های Major Mender's Potion و Major Frenzy Potion و Major Spellblasting Potion اکنون با Crystal Vial به‌جای Imbued Vial ساخته می‌شوند."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "تغییرات لوت جعبه Damaged Undermine Supply Crate"
+   },
+   "در بخش جوایز، جعبه [[item:Damaged Undermine Supply Crate]] با افزایش محسوس نرخ دریافت متریال همراه شده و سهم گیاهان پرتقاضای رید در آن بالا رفته است. شانس دریافت متریال‌های امتیازی نادر در هر جعبه بیشتر شده و آیتم‌های [[item:Dark Rune]] و [[item:Death Lotus]] به محتویات آن اضافه شده‌اند. در مقابل، آیتم‌های Raw Winter Squid، Stonescale Eel، Devilsaur Leather و Huge Emerald از این جعبه حذف شده‌اند."
+  ],
+  "tags_fa": [
+   "WoW Forever",
+   "کیمیاگری",
+   "فلاسک",
+   "هاتفیکس"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-12T09:29:58Z"
+ }
 }

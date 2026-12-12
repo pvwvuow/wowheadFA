@@ -1,8 +1,344 @@
 {
- "generated": "2026-12-12T08:18:51Z",
+ "generated": "2026-12-12T09:32:11Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
+  {
+   "id": 384207,
+   "slug": "holy-paladin-restoration-shaman-and-warrior-buffs-coming-next-week-upc",
+   "title_fa": "تغییرات و باف‌های جدید کلاس‌های Paladin، Shaman، Priest و Warrior برای هفته آینده",
+   "lead_fa": "بلیزارد از اعمال باف‌های بزرگ برای هیلرها و بهبود عملکرد کلاس Warrior هم‌زمان با نگهداری هفتگی هفته آینده خبر داد.",
+   "body_fa": [
+    "پس از اشاره بسیاری از بازیکنان به اختلاف چشمگیر در قدرت هیلینگ، بلیزارد تنظیمات کلاسی جدیدی را اعلام کرد. این تغییرات با هدف بهبود وضعیت سه کلاسی اعمال می‌شود که در محتوای گروهی سطح مکس عقب مانده بودند. علاوه بر این، تغییراتی برای تقویت کلاس Warrior به‌ویژه در بخش PvP در نظر گرفته شده است.",
+    {
+     "t": "quote",
+     "x": "با نگهداری هفتگی برنامه‌ریزی‌شده در هفته آینده، به دنبال بهبود هیلینگ سه کلاسی هستیم که در محتوای گروهی در سطح مکس عقب افتاده‌اند.",
+     "by": "Blizzard"
+    },
+    {
+     "t": "h",
+     "x": "تغییرات Paladin"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "میزان هیل پایه توانایی Holy Shock (پیش از Spell Power) به مقدار 100% افزایش می‌یابد.",
+      "بونس Oath of Light برای Holy Shock به میزان 74% افزایش می‌یابد و مقدار آن در سطح مکس به 600 می‌رسد (قبلاً 345 بود).",
+      "بونس Oath of Light برای Flash of Light به میزان 100% افزایش یافته و در سطح مکس برابر با 350 می‌شود (قبلاً 175 بود).",
+      "استعداد Oath of Light دیگر هزینه مانا نخواهد داشت.",
+      "تلنت Infusion of Light دیگر شارژ ندارد و زمان کست Holy Light را به مدت 1 ثانیه برای تمام 15 ثانیه کاهش می‌دهد.",
+      "تلنت Illumination اکنون 70% از هزینه پایه مانای اسپل‌های Flash of Light، Holy Light، Light's Vigil یا Holy Shock را بازمی‌گرداند (قبلاً 50% بازگشت مانا بود).",
+      "هزینه مانای اسپل Light's Vigil (همه رنک‌ها) به میزان 20% کاهش می‌یابد."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "تغییرات Priest"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "تخفیف مانا از تلنت Soul Warding برای اسپل Power Word: Shield به 60% افزایش می‌یابد (قبلاً 15% بود).",
+      "هیل پایه اسپل Penance به میزان 100% افزایش می‌یابد.",
+      "اسپل Power Infusion اکنون همیشه افکت خود را علاوه بر تارگت، روی خود Priest نیز اعمال می‌کند.",
+      "اسپل Power Word: Shield اکنون از مزایای Power Infusion بهره‌مند می‌شود."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "تغییرات Restoration Shaman"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "کول‌داون اسپل Riptide به 8 ثانیه کاهش می‌یابد (قبلاً 12 ثانیه بود) و میزان بهره‌مندی آن از Spell Power به 20% در هر تیک افزایش پیدا می‌کند (قبلاً 10% بود).",
+      "اسپل Riptide اکنون در زمان اعمال شدن یک تیک اولیه دارد و بونس آن برای Chain Heal به 50% افزایش می‌یابد (قبلاً 25% بود).",
+      "تلنت Purification اکنون زمان کست Healing Wave و Chain Heal را به میزان 0.1/0.2/0.3/0.4/0.5 ثانیه کاهش می‌دهد.",
+      "کاهش هزینه مانای اسپل‌های هیلینگ توسط Tidal Focus اکنون 2/4/6/8/10% است (قبلاً 1/2/3/4/5% بود).",
+      "مانای دریافتی از Mana Tide Totem به میزان 25% افزایش می‌یابد."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "تغییرات Warrior"
+    },
+    "بلیزارد در تلاش است تا عملکرد Warrior را تقویت کند، به‌خصوص در موقعیت‌های PvP که چندین اسپل ضعیف‌تر از حد انتظار عمل می‌کنند.",
+    {
+     "t": "ul",
+     "xs": [
+      "در Arms: اسپل Spearing Strike اکنون 15 خشم (Rage) تولید می‌کند (قبلاً 15 Rage هزینه داشت).",
+      "در Arms: اسپل Spearing Strike اکنون دمیج افزایشی خود را به تارگت‌هایی که دارای ابزورد دمیج فیزیکی فعال هستند (مانند Ice Barrier، Mana Shield، Power Word: Shield یا Templar's Bulwark) نیز وارد می‌کند.",
+      "در Arms: اسپل Mortal Strike اکنون 150% دمیج سلاح وارد می‌کند (قبلاً 100% بود).",
+      "در Fury: تلنت Enrage اکنون پس از هدف حمله دمیج‌زننده قرار گرفتن 30% شانس برای 2/4/6/8/10% افزایش دمیج فیزیکی، و پس از هدف قرار گرفتن توسط Critical Strike شانس 100% برای 5/10/15/20/25% افزایش دمیج فیزیکی فراهم می‌کند و 12 ثانیه باقی می‌ماند.",
+      "در Protection: تلنت Iron Will به یک تلنت 3 امتیازی تبدیل شده که 5/10/15% کاهش مدت‌زمان برای افکت‌های Fear و Stun می‌دهد (قبلاً تلنت 5 امتیازی با 3/6/9/12/15% کاهش بود)."
+     ]
+    },
+    {
+     "t": "note",
+     "x": "طبق توضیحات سازندگان، افکت Enrage ناشی از ضربه کریتیکال تنها در صورتی با Enrage ضعیف‌تر جایگزین می‌شود که مدت‌زمان باقی‌مانده آن کمتر از 3 ثانیه باشد؛ این امر مانع از جایگزینی بوف 25% با بوف 10% بلافاصله پس از فعال‌سازی می‌شود.",
+     "kind": "info"
+    },
+    "بلیزارد پس از اعمال نهایی این تغییرات، در پست به‌روزرسانی هاتفیکس‌ها آنها را تایید خواهد کرد."
+   ],
+   "tags_fa": [
+    "تیونینگ کلاس‌ها",
+    "کلاس پالادین",
+    "کلاس واریک",
+    "کلاس شمن"
+   ],
+   "items": [],
+   "title_en": "Holy Paladin, Restoration Shaman and Warrior Buffs Coming Next Week - Upcoming WoW: Forever Class Tuning Incoming",
+   "source_url": "https://www.wowhead.com/news=384207",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384207-holy-paladin-restoration-shaman-and-warrior-buffs-coming-next-week-upc.html",
+   "published_at": "2026-12-12T05:56:26Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384207/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384207/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384204,
+   "slug": "more-talebound-nerfs-on-normal-difficulty-patch-12-1-7-hotfixes-for-de",
+   "title_fa": "کاهش بیشتر درجه سختی Normal در Talebound با هاتفیکس‌های ۱۱ دسامبر",
+   "lead_fa": "بلیزارد در هاتفیکس‌های ۱۱ دسامبر ۲۰۲۶، نرف‌ها و اصلاحات بیشتری را برای درجه سختی Normal در محتوای Talebound اعمال کرد.",
+   "body_fa": [
+    "در تازه‌ترین به‌روزرسانی‌های اعمال‌شده توسط Blizzard، تغییرات توازنی متعددی با تمرکز بر نرف کردن بخش‌های گوناگون Talebound روی درجه سختی Normal اعمال شده است.",
+    {
+     "t": "h",
+     "x": "تغییرات Talebound Powers"
+    },
+    "قابلیت Glass Cannon اکنون حداکثر میزان Barrier شما را به جای مقدار ثابت ۳۰ واحد، به میزان ۵۰٪ کاهش می‌دهد.",
+    {
+     "t": "h",
+     "x": "بخش Darkhaven"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "رفع مشکلی که در آن توانایی Witch’s Coven گاهی در صورت استفاده در طول انتقال فاز ۱ به فاز ۲، باعث ریست شدن مبارزه با Alexandre Dozsenc می‌شد.",
+      "اثر کنترل جمعیت (CC) توانایی Wicked Dive از دشمن Vampire Bat اکنون به درستی توسط Guard دفع می‌شود.",
+      "اثر کنترل جمعیت توانایی Massed Push مربوط به Konrad von Sonnesheim’s Militant Phalanx دیگر توسط Guard دفع نمی‌شود."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "تغییرات Greenthistle Wood"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "اثرات کنترل جمعیت توانایی‌های Venomous Hop (از Noxious Frog و Noxious Toad) و Clobber و Charge (از Mobog) دیگر در درجه سختی Normal رخ نمی‌دهند.",
+      "توانایی Miasma از Ylska Vilefang دیگر نباید چند بار پشت سر هم و سریع به بازیکنان آسیب وارد کند.",
+      "دشمنان Ylska Wolves دیگر در درجه سختی Normal توانایی Howl را اجرا نمی‌کنند.",
+      "تعداد Spitterlings احضارشده توسط Brood Mothers در سختی Normal کاهش یافته است.",
+      "دشمن Ylska در هنگام انتقال فاز در درجه سختی Normal تعداد کمتری Familiar احضار می‌کند و همچنین سقفی برای تعداد کل Spitterlings یا Familiars حاضر در میدان نبرد روی این درجه سختی در نظر گرفته شده است.",
+      "توانایی‌های Grasping Vines و Fungal Bloom از Granny دیگر در درجه سختی Normal هم‌پوشانی نخواهند داشت.",
+      "توانایی Fungal Spores در درجه سختی Normal اسپورهای کمتری ایجاد می‌کند و Granny پس از اجرای Fungal Bloom روی این درجه سختی مکث خواهد کرد.",
+      "توانایی Grasping Vines در درجه سختی Normal اکنون به جای ۳ عدد، ۲ عدد Vine ایجاد می‌کند.",
+      "دشمن Mobog در درجه سختی Normal اکنون زمان بیشتری میان حملات خود منتظر می‌ماند."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "تغییرات Greywake’s Expedition"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "اثر کنترل جمعیت توانایی Strike از Centurion دیگر در درجه سختی Normal رخ نمی‌دهد.",
+      "توانایی Void Lash از Faceless Priest دیگر نباید چند بار متوالی و سریع به بازیکنان دمیج وارد کند.",
+      "گردباد Spiral Cyclone از باس Zzyg’th در درجه سختی Normal حذف شد و Wandering Cyclone دیگر در زمان Galeborn Echo روی این سختی ظاهر نمی‌شود.",
+      "دشمنان Anglers دیگر بخشی از Abyssal Reinforcements در درجه سختی Normal نیستند.",
+      "دشمن Chathoa اکنون به جای ۴ بار، ۳ بار از توانایی Gifts from Beyond در درجه سختی Normal استفاده می‌کند و تا زمانی که این قابلیت فعال است، Spatial Tear را اجرا نخواهد کرد."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "تغییرات Grove of the Night Court"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "مشکل حمله فوری دشمنان به بازیکنان به محض ورود به Grove of the Night Court برطرف شد.",
+      "اثرات کنترل جمعیت توانایی‌های Devouring Blast (از Drust Monster)، توانایی Rupture (از Gnoll Shaman) و توانایی Kick (از Dryad) دیگر در درجه سختی Normal رخ نمی‌دهند.",
+      "برای Maernok قدرت حملات کابوس (Nightmare) و قدرت Dread barrier در سختی Normal کاهش یافته و تعداد و دفعات ظاهر شدن گوی‌ها در طول Woe’s Embrace کمتر شده است.",
+      "برای Tilywth تعداد Faerie Courtiers و Dryads احضارشده در سختی Normal کاهش یافته و تعداد فاصله‌ها (Gaps) در طول Impending Bloom روی این درجه سختی افزایش یافته است."
+     ]
+    }
+   ],
+   "tags_fa": [
+    "هاتفیکس",
+    "Talebound",
+    "نرف"
+   ],
+   "items": [],
+   "title_en": "More Talebound Nerfs on Normal Difficulty - Patch 12.1.7 Hotfixes for December 11th",
+   "source_url": "https://www.wowhead.com/news=384204",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384204-more-talebound-nerfs-on-normal-difficulty-patch-12-1-7-hotfixes-for-de.html",
+   "published_at": "2026-12-12T02:29:25Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384204/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384204/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384201,
+   "slug": "undermine-supply-crates-now-drop-more-valuable-rewards",
+   "title_fa": "افزایش ارزش و کیفیت پاداش‌های Undermine Supply Crate",
+   "lead_fa": "بر اساس جدیدترین هاتفیکس‌های بازی، صندوق‌های Damaged Undermine Supply Crate بازطراحی شده‌اند و اکنون متریال‌های باارزش‌تری به بازیکنان پاداش می‌دهند.",
+   "body_fa": [
+    "در هاتفیکس‌های جدید Blizzard، تغییرات مهمی روی [[item:Damaged Undermine Supply Crate]] اعمال شده تا سودآوری آن برای بازیکنان به‌مراتب بیشتر شود. در این به‌روزرسانی متریال‌های ارزان‌تر حذف شده و جای خود را به آیتم‌ها و گیاهان باکیفیت‌تر داده‌اند.",
+    {
+     "t": "h",
+     "x": "جزئیات تغییرات پاداش‌ها"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "افزایش محسوس میزان متریال دریافتی، با تمرکز بیشتر روی گیاهان پرتقاضای رید",
+      "افزایش چشمگیر شانس دریافت متریال‌های بونس کمیاب در هر صندوق",
+      "اضافه شدن [[item:Dark Rune]] و [[item:Death Lotus]] به همراه افزایش مقدار لوت‌های کمیاب پیشین",
+      "حذف متریال‌های [[item:Raw Winter Squid]]، [[item:Stonescale Eel]]، [[item:Devilsaur Leather]] و [[item:Huge Emerald]] از جدول پاداش‌ها"
+     ]
+    },
+    {
+     "t": "h",
+     "x": "هزینه و نحوه خرید صندوق‌ها"
+    },
+    "بازیکنان می‌توانند هر یک از این صندوق‌ها را با پرداخت ۵ عدد [[item:Tarnished Undermine Real]] خریداری کنند. این ارز از کشتن باس‌های دانجن برای اولین بار در هر روز به دست می‌آید.",
+    {
+     "t": "note",
+     "x": "ارز Reals برای ارتقای تجهیزات نیز استفاده می‌شود، اما وقتی ارتقای دیگری از وندور نیاز نداشته باشید، می‌توانید آن را عملاً به Gold تبدیل کنید.",
+     "kind": "tip"
+    },
+    "در جریان یک بررسی برای سنجش نرخ دراپ جدید، ۲۱ صندوق باز شد. با توجه به تفاوت سرورها و تصادفی بودن پاداش‌ها، ارزش دریافتی برای هر بازیکن می‌تواند متفاوت باشد."
+   ],
+   "tags_fa": [
+    "هاتفیکس",
+    "Undermine Real",
+    "کرفتینگ"
+   ],
+   "items": [],
+   "title_en": "Undermine Supply Crates Now Drop More Valuable Rewards",
+   "source_url": "https://www.wowhead.com/news=384201",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384201-undermine-supply-crates-now-drop-more-valuable-rewards.html",
+   "published_at": "2026-12-11T23:36:28Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384201/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384201/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384200,
+   "slug": "adjustments-to-wow-forever-consumables-now-live-duration-increases-and",
+   "title_fa": "کاهش هزینه گیاهان و افزایش زمان ماندگاری مصرفی‌ها در WoW: Forever",
+   "lead_fa": "بلیزارد با هدف کاهش فشار بر ریدها، زمان اثر برخی الکسیرها را بیشتر و هزینه ساخت فلاسک‌ها و معجون‌ها را به میزان محسوسی کمتر کرد.",
+   "body_fa": [
+    "تیم توسعه Blizzard پس از بررسی وضعیت ۴۸ ساعت نخست ریدها و تغییرات باس‌ها، اصلاحات گسترده‌ای روی منابع مصرفی در WoW: Forever اعمال کرده است. هدف اصلی این تغییرات، کاهش هزینه‌های ساخت آیتم‌های پرمصرف، کم‌کردن دفعات تمدید الکسیر در جریان مبارزات و افزایش دسترسی به مواد اولیه از طریق سیاه‌چاله‌های لول آخر عنوان شده است.",
+    {
+     "t": "quote",
+     "x": "هدف ما از این تغییرات کاهش فشار گلوگاه‌های اصلی رید از هر دو جهت است؛ با کم کردن نیاز به گیاهان اولیه برای گران‌ترین دستورها و طولانی‌تر کردن ماندگاری الکسیرها، در کنار فراهم کردن مسیری قوی‌تر برای بازیکنان دانجن‌ها جهت تزریق مواد اولیه به اقتصاد بازی. در روزهای آینده وضعیت قیمت‌ها و سلامت شغل‌ها را زیر نظر خواهیم داشت.",
+     "by": "Blizzard"
+    },
+    {
+     "t": "h",
+     "x": "تغییرات در زمان اثر الکسیرها و نوشیدنی‌ها"
+    },
+    "مدت‌زمان تمام الکسیرهای ارتقادهنده استت که قبلاً ۳۰ دقیقه‌ای بودند، اکنون به ۱ ساعت ارتقا یافته است. الکسیرهایی که از ابتدا ۱ ساعت ماندگاری داشتند و معجون‌های کاربردی کوتاه دست‌نخورده باقی مانده‌اند. همچنین مدت‌زمان اثر دو آیتم Winterfall Firewater و Distilled Firewater از ۲۰ دقیقه به ۳۰ دقیقه افزایش پیدا کرد.",
+    {
+     "t": "h",
+     "x": "کاهش مواد اولیه فلاسک‌ها و معجون‌ها"
+    },
+    "مواد اولیه ساخت انواع Flask و Potion در شغل Alchemy دستخوش کاهش قابل‌توجهی شده است. میزان گیاهان مورد نیاز برای دستورهای اصلی به شکل زیر تنظیم شده است:",
+    {
+     "t": "table",
+     "head": [
+      "نام فلاسک",
+      "مواد اولیه جدید",
+      "مواد اولیه قبلی"
+     ],
+     "rows": [
+      [
+       "Flask of the Titans",
+       "20 Gromsblood و 6 Stonescale Oil",
+       "30 Gromsblood و 10 Stonescale Oil"
+      ],
+      [
+       "Flask of Distilled Wisdom",
+       "20 Dreamfoil و 6 Icecap",
+       "30 Dreamfoil و 10 Icecap"
+      ],
+      [
+       "Flask of Supreme Power",
+       "20 Dreamfoil و 6 Mountain Silversage",
+       "30 Dreamfoil و 10 Mountain Silversage"
+      ],
+      [
+       "Flask of Chromatic Resistance",
+       "20 Icecap و 6 Mountain Silversage",
+       "30 Icecap و 10 Mountain Silversage"
+      ]
+     ]
+    },
+    "علاوه بر فلاسک‌ها، شمار زیادی از معجون‌ها و الکسیرها نیز ارزان‌تر شده‌اند:",
+    {
+     "t": "ul",
+     "xs": [
+      "آیتم Greater Mageblood Elixir اکنون به ۲ عدد Blindweed (به‌جای ۳) و ۱ عدد Arthas' Tears (به‌جای ۲) نیاز دارد.",
+      "آیتم Elixir of the Phalanx نیازمند ۲ عدد Sungrass (به‌جای ۴) است.",
+      "آیتم‌های Elixir of Ferocity و Elixir of the Grizzly به ۲ عدد Gromsblood (به‌جای ۳) و Elixir of Cunning به ۱ عدد Gromsblood (به‌جای ۲) تغییر یافتند.",
+      "آیتم‌های Elixir of Sages و Elixir of the Owl نیازمند ۳ عدد Dreamfoil (به‌جای ۴) و به جای Imbued Vial به Crystal Vial نیاز دارند.",
+      "آیتم Major Mana Potion به ۲ عدد Dreamfoil (به‌جای ۳) و ۱ عدد Icecap (به‌جای ۲) نیاز دارد.",
+      "آیتم Mighty Rage Potion اکنون به ۲ عدد Gromsblood (به‌جای ۳) تغییر کرده است.",
+      "معجون‌های Major Mender's Potion و Major Frenzy Potion و Major Spellblasting Potion اکنون با Crystal Vial به‌جای Imbued Vial ساخته می‌شوند."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "تغییرات لوت جعبه Damaged Undermine Supply Crate"
+    },
+    "در بخش جوایز، جعبه [[item:Damaged Undermine Supply Crate]] با افزایش محسوس نرخ دریافت متریال همراه شده و سهم گیاهان پرتقاضای رید در آن بالا رفته است. شانس دریافت متریال‌های امتیازی نادر در هر جعبه بیشتر شده و آیتم‌های [[item:Dark Rune]] و [[item:Death Lotus]] به محتویات آن اضافه شده‌اند. در مقابل، آیتم‌های Raw Winter Squid، Stonescale Eel، Devilsaur Leather و Huge Emerald از این جعبه حذف شده‌اند."
+   ],
+   "tags_fa": [
+    "WoW Forever",
+    "کیمیاگری",
+    "فلاسک",
+    "هاتفیکس"
+   ],
+   "items": [],
+   "title_en": "Adjustments to WoW: Forever Consumables Now Live - Duration Increases and Reductions to Herb Costs",
+   "source_url": "https://www.wowhead.com/news=384200",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384200-adjustments-to-wow-forever-consumables-now-live-duration-increases-and.html",
+   "published_at": "2026-12-11T22:16:34Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384200/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384200/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
   {
    "id": 384199,
    "slug": "josh-greenfield-announces-significantly-reduction-to-consumable-cost-c",
@@ -3303,300 +3639,9 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384100,
-   "slug": "rogues-buffs-and-tank-threat-changes-upcoming-class-tuning-before-wow",
-   "title_fa": "تغییرات تعادل کلاس‌ها و Threat تانک‌ها در WoW: Forever پیش از آغاز رید",
-   "lead_fa": "بلیزارد در آستانهٔ راه‌اندازی رید WoW: Forever، موج تازه‌ای از تغییرات کلاسی را با هدف تقویت Rogue و تنظیم میزان Threat تانک‌ها اعلام کرد.",
-   "body_fa": [
-    "با افزایش شمار بازیکنانی که مسیر رسیدن به سطح ۶۰ را در WoW: Forever به پایان رسانده‌اند، داده‌های عملکرد کلاس‌ها در کنار بازخورد بازیکنان بررسی شده و دور جدیدی از تغییرات تعادل در نظر گرفته شده است. این تنظیمات در قالب دو بخش، یکی امروز و دیگری در روز دوشنبه ۷ دسامبر روی سرورها اعمال می‌شود تا فاصله میان کلاس‌های ضعیف‌تر و قوی‌تر کاهش یابد.",
-    {
-     "t": "quote",
-     "x": "طی دو هفته گذشته شاهد افزایش شمار بازیکنانی بودیم که لولینگ خود را تا ۶۰ تکمیل کردند. ما داده‌های زیادی از عملکرد کلاس‌ها به دست آوردیم که با بازخورد مستقیم بازیکنان همخوانی دارد و تصمیم گرفتیم این تنظیمات را اعمال کنیم.",
-     "by": "Blizzard"
-    },
-    {
-     "t": "h",
-     "x": "تغییرات کلاس Druid"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "افزایش بونوس Dodge تلنت Natural Reaction به ۲/۴/۶/۸/۱۰٪ (قبلاً ۱/۲/۳/۴/۵٪ بود)",
-      "افزایش Armor به ازای هر لول تلنت Thick Hide به ۱/۲/۳ (قبلاً ۰.۶۶/۱.۳۳/۲ بود)",
-      "افزایش Weapon Damage اسکیل Lacerate به ازای هر Stack به ۲۰٪ (قبلاً ۱۰٪ بود)",
-      "ضریب Threat تولیدشده توسط Maul به ۱.۲ رسید (قبلاً ۱.۷۵ بود)",
-      "ضریب Threat دمیج سلاح Lacerate به ۱.۵ رسید (قبلاً ۳.۳۳ بود)",
-      "ضریب Threat بخش DoT اسکیل Lacerate به ۲.۳ رسید (قبلاً ۳.۳۳ بود)",
-      "ضریب Threat اسکیل Primal Bite به ۲.۱ رسید (قبلاً ۳ بود)"
-     ]
-    },
-    {
-     "t": "h",
-     "x": "تغییرات کلاس Hunter"
-    },
-    {
-     "t": "note",
-     "x": "دمیج تمام اسپک‌های Hunter با هدف کاهش پتانسیل Burst در PvP کاهش یافته است.",
-     "kind": "info"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "کول‌داون مشترک Strider Kick با Aimed Shot و Multi-Shot",
-      "کاهش تقریبی دمیج تمام رنک‌های Arcane Shot به میزان ۳۰٪",
-      "کاهش بونوس Ranged Attack Power اسکیل Hunter’s Mark در بالاترین رنک به ۹۰ (قبلاً ۱۴۳ بود) با کاهش متناسب در رنک‌های پایین‌تر",
-      "کاهش بونوس Ranged Attack Power اسکیل Trueshot Aura در بالاترین رنک به ۹۰ (قبلاً ۱۰۰ بود) با کاهش متناسب در رنک‌های پایین‌تر",
-      "کاهش دمیج Lone Wolf در نبود پت به ۱۵٪ (قبلاً ۲۰٪ بود)",
-      "اضافه شدن کول‌داون ۳۰ ثانیه‌ای برای Volley",
-      "کاهش دمیج Summon Hawk به میزان تقریبی ۲۵٪ به دلیل افزایش ناخواسته دمیج پت در فیکس قبلی"
-     ]
-    },
-    {
-     "t": "h",
-     "x": "تغییرات کلاس Paladin"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "افزایش بونوس Righteous Fury به تمام Threat تولیدی تا ۸۰٪ (قبلاً ۳۳٪ بود)",
-      "کاهش حدود ۱۸٪ دمیج حاصل از Seal of Fury، Judgement of Fury و Holy Shield",
-      "تبدیل ۱۰۰٪ دمیج به جذب (Absorb) در Seal of Fury (قبلاً ۵۰٪ بود)",
-      "کاهش دمیج دریافتی با Improved Righteous Fury به میزان ۴/۸/۱۲٪ (قبلاً ۳/۶/۹٪ بود)",
-      "افزایش هیل پایه Holy Shock پیش از مودیفایرها به میزان ۲۰٪ در اسپک Holy",
-      "افزایش مزایای Oath of Light به میزان تقریبی ۵۰٪"
-     ]
-    },
-    {
-     "t": "h",
-     "x": "تغییرات Priest و Shaman"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "افزایش Shadow Damage با تلنت Shadow Weaving به ۳٪ به ازای هر Stack (قبلاً ۲٪ بود)",
-      "افزایش دمیج هر تیک بعدی Mind Flay با Improved Mind Flay به ۱۸/۲۵٪ (قبلاً ۱۰/۲۰٪ بود)",
-      "کاهش ۵۰ درصدی مانا کاست Lightning Bolt و Chain Lightning توسط تلنت Call of Thunder در اسپک Elemental",
-      "کاهش کول‌داون Lightning Mastery به ۲ دقیقه (قبلاً ۳ دقیقه بود)",
-      "افزایش شانس Spell Hit به میزان ۱/۳/۵/۷/۹٪ و افزایش دمیج Lightning Bolt به ازای هر استک Maelstrom به میزان ۳/۶/۹/۱۲/۱۵٪ توسط Maelstrom Weapon در اسپک Enhancement"
-     ]
-    },
-    {
-     "t": "h",
-     "x": "باف‌های گسترده کلاس Rogue"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "افزایش دمیج Eviscerate به میزان ۱۱٪",
-      "افزایش دمیج Deadly Poison به میزان ۳۵٪",
-      "افزایش دمیج Instant Poison به میزان ۲۰٪",
-      "افزایش دمیج Rupture به میزان ۱۸٪",
-      "افزایش دمیج Garrote به میزان ۱۸٪",
-      "افزایش دمیج Mutilate به ۱۰۰٪ دمیج سلاح (قبلاً ۹۰٪ بود) و دمیج ۵۰٪ بیشتر به هدف‌های سمی (قبلاً ۲۰٪ بود)",
-      "افزایش دمیج Eviscerate و Sinister Strike با تلنت Aggression به میزان ۱۰/۲۰/۳۰٪ (قبلاً ۵/۱۰/۱۵٪ بود)",
-      "رسیدن دمیج Hemorrhage به ۱۴۵٪ دمیج سلاح (قبلاً ۱۰۰٪ بود) و افزایش به ۲۱۰٪ در صورت تجهیز خنجر (قبلاً ۱۴۵٪ بود)، به همراه افزایش ۴۰ درصدی دمیج Rupture و Garrote (قبلاً ۱۵٪ بود)",
-      "کاهش ۱۰ انرژی برای Finishing Move بعدی با فعال شدن Boot Knife",
-      "افزایش سقف دمیج ذخیره‌شده با Death Mark به میزان ۵۰٪"
-     ]
-    },
-    "بلیزارد اعلام کرده که با رسیدن بازیکنان بیشتر به لول ۶۰ و دریافت تجهیزات قوی‌تر از منابع گوناگون، احتمالاً تغییرات تعادل بیشتری نیز در آینده اعمال خواهد شد."
-   ],
-   "tags_fa": [
-    "WoW Forever",
-    "تیونینگ کلاس‌ها",
-    "هاتفیکس",
-    "کلاس Rogue"
-   ],
-   "items": [],
-   "title_en": "Rogues Buffs and Tank Threat Changes - Upcoming Class Tuning Before WoW: Forever Raid Launch",
-   "source_url": "https://www.wowhead.com/news=384100",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384100-rogues-buffs-and-tank-threat-changes-upcoming-class-tuning-before-wow.html",
-   "published_at": "2026-12-04T19:39:58Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384100/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384100/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384099,
-   "slug": "hunter-nerfed-in-wow-forever-hotfixes",
-   "title_fa": "کلاس Hunter در هاتفیکس‌های جدید WoW: Forever تضعیف شد",
-   "lead_fa": "به‌دنبال گزارش بازیکنان درباره قدرت بیش از حد Hunter به‌ویژه در بخش PvP، چندین تغییر کاهشی برای این کلاس روی سرورهای لایو اعمال شد.",
-   "body_fa": [
-    "با اعمال هاتفیکس‌های جدید روی سرورهای لایو، تغییراتی کاهشی برای کلاس Hunter در نظر گرفته شده است. بسیاری از بازیکنان اعلام کرده بودند که این کلاس در بازی WoW: Forever به‌ویژه در بخش PvP بیش از حد قدرتمند احساس می‌شد.",
-    {
-     "t": "h",
-     "x": "جزئیات تغییرات و تضعیف قابلیت‌ها"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "باف آسیب Lone Wolf از ۲۰٪ به ۱۵٪ کاهش یافت.",
-      "میزان آسیب Arcane Shot از ۲۸۰ به ۱۹۶ کاهش پیدا کرد.",
-      "میزان Attack Power قابلیت Hunter's Mark در بالاترین رنک از ۱۴۳ به ۹۰ رسید.",
-      "میزان آسیب Summon Hawk در بالاترین رنک از ۱۰۸ به ۸۱ و ضریب Attack Power آن از 0.05 به 0.04 کاهش یافت.",
-      "میزان Attack Power قابلیت Trueshot Aura از ۱۰۰ به ۹۰ کاهش یافت.",
-      "قابلیت Volley اکنون دارای ۳۰ ثانیه Cooldown است.",
-      "قابلیت Strider Kick اکنون Cooldown مشترک با Aimed Shot و Multi-Shot دارد."
-     ]
-    },
-    "این هاتفیکس‌ها توانایی‌های آسیب‌رسان و ویژگی‌های تقویتی کلاس Hunter را هدف قرار داده و زمان بازیابی جدیدی را نیز برای برخی مهارت‌ها تعیین کرده است."
-   ],
-   "tags_fa": [
-    "هاتفیکس",
-    "WoW Forever",
-    "هانتر",
-    "تغییرات کلاسی"
-   ],
-   "items": [],
-   "title_en": "Hunter Nerfed in WoW: Forever Hotfixes",
-   "source_url": "https://www.wowhead.com/news=384099",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384099-hunter-nerfed-in-wow-forever-hotfixes.html",
-   "published_at": "2026-12-04T19:35:20Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384099/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384099/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384096,
-   "slug": "mage-and-warlock-nerfs-in-latest-patch-12-2-ptr-class-tuning",
-   "title_fa": "تضعیف Mage و Warlock در جدیدترین تغییرات تعادل کلاس‌ها روی PTR پچ 12.2",
-   "lead_fa": "بلیزارد با انتشار هات‌فیکسی روی سرور PTR پچ 12.2، تغییراتی را برای برطرف کردن عملکرد بیش از حد انتظار برخی کلاس‌ها اعمال کرد.",
-   "body_fa": [
-    "سازندگان پیش از آزمون‌های Raid، اصلاحاتی را برای کلاس‌ها روی سرور آزمایشی پچ 12.2 فعال کرده‌اند تا موارد غیرعادی شناسایی‌شده در تست‌های اخیر را تعدیل کنند.",
-    {
-     "t": "quote",
-     "x": "ما امروز صبح پیش از تست‌های Raid امروز، چند تنظیم کلاسی را از طریق هات‌فیکس روی محیط PTR اعمال می‌کنیم. هدف این تغییرات برطرف کردن موارد غیرعادی است که طی تست Raid دیروز شناسایی شدند. از بازخوردها و تلاش‌های شما در تست سپاسگزاریم!",
-     "by": "Blizzard"
-    },
-    {
-     "t": "h",
-     "x": "جزئیات تغییرات کلاس‌ها"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "کلاس Hunter در تخصص BeastMastery: اصلاح مشکلی در Midnight Season 3 4-Set Bonus که طی آن افکت Void Nova به جای فعال شدن فقط در زمان اثر Void Claws، با هر بار زدن Kill Command اجرا می‌شد.",
-      "کلاس Mage در تخصص Frost: آسیب Comet احضارشده توسط Midnight Season 3 4-Set Bonus به میزان 50% کاهش یافت و همچنین دفعات احضار آن کمتر شد.",
-      "کلاس Warlock در تخصص Affliction و هیرو تلنت Hellcaller: میزان آسیب Blackened Soul معادل 35% کاهش یافت.",
-      "کلاس Warlock در تخصص Affliction و هیرو تلنت Hellcaller: میزان آسیب Dark Harvest به میزان 40% کاهش یافت.",
-      "کلاس Warlock در تخصص Affliction: آسیب Unstable Affliction معادل 25% کاهش پیدا کرد."
-     ]
-    },
-    {
-     "t": "quote",
-     "x": "ما بازدهی فراتر از حد انتظار Affliction را تعدیل می‌کنیم تا میزان آسیب آن به دیگر تخصص‌های Damage نزدیک‌تر شود. عملکرد آن را زیر نظر خواهیم داشت و در صورت نیاز تنظیمات بیشتری انجام می‌دهیم.",
-     "by": "Blizzard"
-    }
-   ],
-   "tags_fa": [
-    "پچ 12.2",
-    "سرور PTR",
-    "کلاس‌های وارکرفت",
-    "هات‌فیکس"
-   ],
-   "items": [],
-   "title_en": "Mage and Warlock Nerfs in Latest Patch 12.2 PTR Class Tuning",
-   "source_url": "https://www.wowhead.com/news=384096",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384096-mage-and-warlock-nerfs-in-latest-patch-12-2-ptr-class-tuning.html",
-   "published_at": "2026-12-04T18:02:59Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384096/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384096/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384095,
-   "slug": "myth-9-6-loot-returns-on-last-two-mythic-bosses-on-patch-12-2-ptr",
-   "title_fa": "بازگشت لوت Myth 9/6 روی دو باس پایانی درجه سختی Mythic در PTR پچ 12.2",
-   "lead_fa": "در سرور آزمایشی پچ 12.2، لوت Myth 9/6 دوباره ظاهر شده است و از دو باس آخر رید در درجه سختی Mythic به دست می‌آید.",
-   "body_fa": [
-    "در سرور PTR پچ 12.2، لوت Myth 9/6 بازگشته است و از دو باس پایانی حالت Mythic دراپ می‌شود. شرکت Blizzard اخیراً پستی منتشر کرده بود که در آن به تغییرات سیستم ارتقا و کسب آیتم در Season 3 پرداخته شد؛ مواردی مانند تغییرات Bonus Rolls، آیتم‌های Ascendant Mantlestones، سیستم Raid Itemization و Fabled Items مورد بحث قرار گرفت، اما هیچ اشاره‌ای به آیتم‌های Myth 9/6 نشده بود.",
-    "این آیتم‌ها در جامعه بازیکنان موضوعی بحث‌برانگیز بودند، چرا که بسیاری از بازیکنان احساس می‌کردند امکان دستیابی به بهترین آیتم‌ها را ندارند؛ به‌ویژه افرادی که در ریدهای Mythic شرکت نمی‌کردند و قصد داشتند در محتوای Mythic+ پیشروی کنند.",
-    {
-     "t": "h",
-     "x": "سطح آیتم باس‌های پایانی"
-    },
-    "در سرور PTR پچ 12.2، لوت Myth 9/6 از دو باس پایانی درجه سختی Mythic یعنی Echo of Archaedas و Xal'atath به دست می‌آید. در حالی که باقی رید در حالت Mythic آیتم‌هایی بین Myth 1/6 یعنی 363 تا Myth 3/6 یعنی 370 دراپ می‌کنند، دو باس آخر تجهیزاتی با سطح 389 دراپ خواهند کرد.",
-    {
-     "t": "h",
-     "x": "فهرست لوت باس‌های نهایی"
-    },
-    "آیتم‌های دراپ‌شده از این دو باس شامل این موارد هستند:",
-    {
-     "t": "ul",
-     "xs": [
-      "[[item:Ulvenar, the Stellar Locus]] و [[item:Gavel of Titanic Verdicts]] و [[item:Umbra, the Devouring Maw]]",
-      "[[item:Resonating Particle Accelerator]] و [[item:Archaedic Stone Bulwark]] و [[item:Functional Overload Loop]]",
-      "[[item:Shoulderguards of Containment]] و [[item:Warden's Titanplate Grips]] و [[item:Directive Denier's Clasp]]",
-      "[[item:Footwraps of the Ceaseless Eclipse]] و [[item:Cosmic Communicator]] و [[item:Keeper's Forgebeacon]]",
-      "[[item:Overloaded Titancore]] و [[item:Kor'golar, the Celestial Earthshaper]] و [[item:Greatblade of Dark Eternities]]",
-      "[[item:Penumbra, the Cosmic Reaver]] و [[item:Eternity Fracturer's Scepter]] و [[item:Stiletto of Ravening Shadows]]",
-      "[[item:Crown of the Harbinger]] و [[item:Memory-Devouring Lamellar]] و [[item:Shifting Spacetime Cuirass]]",
-      "[[item:Greaves of Voidborn Spite]] و [[item:Band of Scheming Whispers]] و [[item:Harbinger's Eclipsing Onyx]]",
-      "[[item:Prism of the Endless Cosmos]] و [[item:Echoes of Midnight]]"
-     ]
-    }
-   ],
-   "tags_fa": [
-    "پچ 12.2",
-    "لوت Mythic",
-    "تجهیزات رید",
-    "PTR"
-   ],
-   "items": [],
-   "title_en": "Myth 9/6 Loot Returns on Last Two Mythic Bosses on Patch 12.2 PTR",
-   "source_url": "https://www.wowhead.com/news=384095",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384095-myth-9-6-loot-returns-on-last-two-mythic-bosses-on-patch-12-2-ptr.html",
-   "published_at": "2026-12-04T16:00:00Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384095/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384095/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
-  {
-   "id": 384207,
-   "title_en": "Holy Paladin, Restoration Shaman and Warrior Buffs Coming Next Week - Upcoming WoW: Forever Class Tuning Incoming",
-   "url": "https://www.wowhead.com/news=384207",
-   "category": "Forever",
-   "published_at": "2026-12-12T05:56:26Z"
-  },
-  {
-   "id": 384204,
-   "title_en": "More Talebound Nerfs on Normal Difficulty - Patch 12.1.7 Hotfixes for December 11th",
-   "url": "https://www.wowhead.com/news=384204",
-   "category": "Live",
-   "published_at": "2026-12-12T02:29:25Z"
-  },
   {
    "id": 384203,
    "title_en": "More Changes to Anara Chillwind in Hyjal Summit - WoW: Forever Hotfixes for December 11th",
@@ -3610,20 +3655,6 @@
    "url": "https://www.wowhead.com/news=384202",
    "category": "Forever",
    "published_at": "2026-12-12T01:37:25Z"
-  },
-  {
-   "id": 384201,
-   "title_en": "Undermine Supply Crates Now Drop More Valuable Rewards",
-   "url": "https://www.wowhead.com/news=384201",
-   "category": "Forever",
-   "published_at": "2026-12-11T23:36:28Z"
-  },
-  {
-   "id": 384200,
-   "title_en": "Adjustments to WoW: Forever Consumables Now Live - Duration Increases and Reductions to Herb Costs",
-   "url": "https://www.wowhead.com/news=384200",
-   "category": "Forever",
-   "published_at": "2026-12-11T22:16:34Z"
   },
   {
    "id": 384197,
@@ -3862,6 +3893,34 @@
    "url": "https://www.wowhead.com/news=384036",
    "category": "Forever",
    "published_at": "2026-12-01T18:20:52Z"
+  },
+  {
+   "id": 384033,
+   "title_en": "Midnight Season 3 Tier Set Appearances Revealed in Blizzard Video",
+   "url": "https://www.wowhead.com/news=384033",
+   "category": "Live",
+   "published_at": "2026-12-01T18:01:40Z"
+  },
+  {
+   "id": 384031,
+   "title_en": "Blizzard Introduces New \"Fabled\" Gear with Brand New Stats - Midnight Season 3 Gearing Changes",
+   "url": "https://www.wowhead.com/news=384031",
+   "category": "Live",
+   "published_at": "2026-12-01T17:04:19Z"
+  },
+  {
+   "id": 384013,
+   "title_en": "Patch 12.1.7 Guide Compendium: Every Guide You’ll Need",
+   "url": "https://www.wowhead.com/news=384013",
+   "category": "Live",
+   "published_at": "2026-12-01T17:00:00Z"
+  },
+  {
+   "id": 384030,
+   "title_en": "Same Weekly Max-Level Gold Quest as Last Week in WoW: Forever",
+   "url": "https://www.wowhead.com/news=384030",
+   "category": "Forever",
+   "published_at": "2026-12-01T16:59:18Z"
   }
  ]
 }
