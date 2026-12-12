@@ -25,6 +25,7 @@
   ],
   "entities": [
    "a",
+   "ability",
    "able",
    "about",
    "abyss",
@@ -37,9 +38,11 @@
    "act",
    "actions",
    "activating",
+   "activity",
    "actually",
    "ad-free",
    "add",
+   "additionally",
    "address.subscribe",
    "aditional",
    "admit",
@@ -48,6 +51,7 @@
    "adult",
    "advertising",
    "adverts",
+   "affect",
    "affected",
    "after",
    "aggregated",
@@ -61,6 +65,7 @@
    "already",
    "amount",
    "an",
+   "analytics",
    "anara",
    "and",
    "animal",
@@ -125,6 +130,7 @@
    "choice",
    "choke",
    "choose",
+   "clarification",
    "class",
    "classes",
    "classestrending",
@@ -149,9 +155,11 @@
    "consumable",
    "consumables",
    "consumer",
+   "contact",
    "contains",
    "content",
    "controller",
+   "controls",
    "cookie",
    "cookies",
    "cost",
@@ -159,6 +167,7 @@
    "could",
    "count",
    "covers",
+   "cpra",
    "crates",
    "crazy",
    "curious",
@@ -174,6 +183,7 @@
    "def",
    "default",
    "delves",
+   "department",
    "deployed",
    "desktop",
    "destiny",
@@ -218,6 +228,7 @@
    "even",
    "everyone",
    "evoker",
+   "exercise",
    "expansion",
    "expect",
    "expected",
@@ -252,6 +263,7 @@
    "fun",
    "function",
    "functioning",
+   "further",
    "gain",
    "game",
    "game's",
@@ -278,6 +290,7 @@
    "had",
    "hadjustments",
    "haha",
+   "hand",
    "handed",
    "happening",
    "hard",
@@ -366,6 +379,7 @@
    "latest",
    "layout",
    "least",
+   "legal",
    "legit",
    "lemistio",
    "less",
@@ -374,6 +388,7 @@
    "like",
    "lingering",
    "link",
+   "link.if",
    "listsplayer",
    "live",
    "log",
@@ -471,6 +486,7 @@
    "pain",
    "paladin",
    "pandaria",
+   "parties",
    "partners",
    "parts",
    "party",
@@ -480,6 +496,7 @@
    "per",
    "performance",
    "personal",
+   "personalize",
    "personalized",
    "personally",
    "pet",
@@ -493,6 +510,7 @@
    "playing",
    "plays",
    "please",
+   "plugin",
    "podcast",
    "policy",
    "popular",
@@ -573,6 +591,7 @@
    "selected",
    "selection",
    "selections",
+   "sell",
    "service",
    "services",
    "set",
@@ -581,6 +600,7 @@
    "setup",
    "several",
    "shaman",
+   "share",
    "sharing",
    "shields",
    "should",
@@ -636,6 +656,7 @@
    "system",
    "systems",
    "t",
+   "take",
    "talebound",
    "talent",
    "targeted",
@@ -683,6 +704,7 @@
    "typing",
    "ui",
    "ula'tek",
+   "under",
    "uniquely",
    "united",
    "unleashed",
@@ -703,6 +725,7 @@
    "usworld",
    "uswow",
    "utah",
+   "valid",
    "valuable",
    "vantus",
    "variable",
@@ -766,7 +789,7 @@
    "your",
    "yourself"
   ],
-  "chars": 11747
+  "chars": 11979
  },
  "status": "new",
  "images": [
@@ -780,59 +803,40 @@
  "hold_count": 2,
  "hold_at": "2026-12-10T03:19:46Z",
  "last_rejected": {
-  "title_fa": "هاتفیکس‌های ۷ دسامبر پچ 12.1.7: پشتیبانی پیش‌فرض از کنترلر و رفع باگ‌ها",
-  "lead_fa": "بلیزارد مجموعه‌ای از هاتفیکس‌های جدید را برای پچ 12.1.7 اکسپنشن Midnight منتشر کرد که شامل فعال‌سازی پیش‌فرض پشتیبانی از Gamepad و رفع چندین باگ است.",
+  "title_fa": "هاتفیکس‌های ۷ دسامبر پچ 12.1.7 بازی Midnight",
+  "lead_fa": "بلیزارد با انتشار هاتفیکس‌های جدید، مشکل Omnium Folio را برطرف کرد و قابلیت پشتیبانی از گیم‌پد در Talebound را به‌طور پیش‌فرض فعال ساخت.",
   "body_fa": [
-   "مجموعه تغییرات و اصلاحات فنی جدیدی در تاریخ ۷ دسامبر 2026 در قالب هاتفیکس پچ 12.1.7 روی سرورها اعمال شده است که به رفع باگ‌های گیم‌پلی، انیمیشن‌ها و رابط کاربری می‌پردازد.",
+   "شرکت Blizzard هاتفیکس‌های تازه‌ای را برای پچ 12.1.7 منتشر کرده است که به رفع باگ‌های مختلف و بهبود قابلیت‌های بازی اختصاص دارد.",
    {
     "t": "h",
-    "x": "تغییرات رابط کاربری و کنترلر"
+    "x": "فهرست تغییرات و رفع باگ‌ها"
    },
    {
     "t": "ul",
     "xs": [
-     "گزینه GamePadEnabled اکنون به‌صورت پیش‌فرض فعال است.",
-     "رفع باگی که در آن تایپ کردن «lol» باعث مشت زدن کاراکتر به هوا می‌شد.",
-     "کلاس Hunter با تلنت Animal Companion اکنون باید به اسلات پت اضافی خود در بخش رابط کاربری Stable UI دسترسی داشته باشد.",
-     "رفع مشکلی که مانع از استفاده مجدد بازیکنان از Vantus Runes پس از حذف باف آن می‌شد."
-    ]
-   },
-   {
-    "t": "h",
-    "x": "اصلاحات سیستم‌ها و مبارزات"
-   },
-   {
-    "t": "ul",
-    "xs": [
-     "در طول تعمیرات هفتگی ریلم‌ها، مشکلی که در آن Blightscale Spawn در Stage 02 پس از حذف Hardened روی درجه سختی Mythic برداشته نمی‌شد، برطرف می‌شود.",
-     "رفع مشکلی که مانع از فعال شدن Rune of Unleashed Fire روی اهدافی می‌شد که از قبل تحت تأثیر Rune of Lingering بودند.",
-     "رفع مشکلی که در آن Procهای ناموفق روی اهداف نامعتبر روی Real Procs Per Minute (RPPM) مورد نظر Rune of Unleashed Fire تأثیر منفی می‌گذاشت و رخدادهای کمتری ایجاد می‌کرد.",
-     "رفع مشکلی که در آن برخی از معجون‌های Talebound XP برای مصرف شدن به معجون دیگری نیاز داشتند."
-    ]
-   },
-   {
-    "t": "h",
-    "x": "کوئست‌ها و گرافیک"
-   },
-   {
-    "t": "ul",
-    "xs": [
-     "رفع مشکلی که مانع از گفتگوی بازیکنان با NPC به نام Vereesa در یکی از مراحل سناریوی Bombing of Theramore می‌شد.",
-     "رفع یک ایراد تکسچر روی مانت Primeval Skyfriend.",
-     "رفع اشکال تصویری مربوط به زمان انتخاب هم‌زمان تنظیمات گرافیکی DirectX 11 و Multisampling Anti-Aliasing."
+     "رفع مشکلی که تایپ کلمه lol باعث می‌شد شخصیت شما به هوا مشت بزند.",
+     "شخصیت‌های Hunter که استعداد Animal Companion را دارند اکنون باید به اسلات پت اضافی خود در Stable UI دسترسی داشته باشند.",
+     "همراه با نگهداری هفتگی ریلم‌ها: رفع مشکلی در درجه سختی Mythic که Blightscale Spawn در Stage 02 پس از حذف Hardened قابل برداشتن نبود.",
+     "رفع مشکلی که مانع از استفاده مجدد بازیکنان از Vantus Runes پس از اتمام باف آن‌ها می‌شد.",
+     "رفع یک ایراد بافت گرافیکی روی مانت Primeval Skyfriend.",
+     "رفع مشکلی که مانع از گفتگوی بازیکنان با Vereesa در یکی از مراحل سناریوی Bombing of Theramore می‌شد.",
+     "رفع اشکالی که مانع از فعال‌سازی Rune of Unleashed Fire روی اهدافی که از پیش تحت تأثیر Rune of Lingering بودند می‌شد.",
+     "رفع باگی که در آن پروک‌های ناموفق به‌خاطر اهداف نامعتبر، با Real Procs Per Minute (RPPM) مورد انتظار برای Rune of Unleashed Fire تداخل ایجاد می‌کردند و باعث کاهش تعداد پروک‌ها می‌شدند.",
+     "تنظیم GamePadEnabled اکنون به‌صورت پیش‌فرض فعال است.",
+     "رفع مشکلی که در آن برخی از معجون‌های Talebound XP برای استفاده، نیازمند فعال بودن معجون دیگری بودند.",
+     "رفع ایراد بصری که هنگام انتخاب هم‌زمان گزینه‌های گرافیکی Multisampling Anti-Aliasing و DirectX 11 رخ می‌داد."
     ]
    },
    {
     "t": "note",
-    "x": "گزارش تغییرات اخیر در پست شماره 384136 منعکس شده است؛ در گفت‌وگوهای پیرامون وضعیت پچ‌های 12.1.0، 12.2 و 12.7.5 و بازه‌های زمانی 11، 12، 13 و 16 دسامبر به این اصلاحات اشاره شده و ۱۳ دیدگاه اولیه پیرامون تنظیمات مختلف از جمله متغیرهای رندرینگ به ثبت رسیده است. شمارش رخدادها پس از بررسی وضعیت 10 مورد اصلی اعمال گردید و ۳۲ گزارش اولیه پیگیری شد.",
+    "x": "این هاتفیکس‌ها به‌طور رسمی در تاریخ December 7 روی سرورها اعمال شده‌اند.",
     "kind": "info"
    }
   ],
   "tags_fa": [
    "هاتفیکس",
    "Midnight",
-   "پچ 12.1.7",
-   "بلیزارد"
+   "پچ 12.1.7"
   ]
  }
 }
