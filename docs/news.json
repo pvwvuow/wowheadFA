@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T12:32:20Z",
+ "generated": "2026-12-12T13:41:42Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -187,6 +187,99 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384204/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384203,
+   "slug": "more-changes-to-anara-chillwind-in-hyjal-summit-wow-forever-hotfixes-f",
+   "title_fa": "هاتفیکس‌های ۱۱ دسامبر WoW Forever: تغییرات باس Anara Chillwind و کاهش هزینه Consumableها",
+   "lead_fa": "بلیزارد در به‌روزرسانی ۱۱ دسامبر، تغییرات جدیدی را روی باس Anara Chillwind، اسپل‌های محافظتی کلاس‌ها و هزینه ساخت آیتم‌های Alchemy اعمال کرد.",
+   "body_fa": [
+    "هاتفیکس‌های تازه‌ای برای سرورهای پروژه اختصاص داده شده است که تمرکز اصلی آن روی نبرد Anara Chillwind در Hyjal Summit، تنظیم قدرت اسپل‌های تدافعی در لول‌های پایین‌تر و تسهیل دسترسی به Consumableهای رید است.",
+    {
+     "t": "h",
+     "x": "تغییرات اسپل‌های کلاس‌ها در لول‌آپ"
+    },
+    {
+     "t": "quote",
+     "x": "میزان اثربخشی چندین اسپل جذب آسیب و Drain Life در رنک‌های پایین‌تر افزایش یافته تا با محاسبات فعلی سلامت کاراکترها هماهنگ‌تر شود. هدف ما بهبود گیم‌پلی در زمان لول‌آپ است بدون اینکه قدرت بازیکنان در لول 60 دستخوش تغییر شود.",
+     "by": "Blizzard"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "کلاس Mage: اسپل Ice Barrier برای رنک‌های 1 و 2 به میزان 20% و رنک 3 به میزان 10% افزایش یافت (رنک 4 بدون تغییر). اسپل Mana Shield برای رنک‌های 1 تا 4 به میزان 20% و رنک 5 به میزان 8% افزایش یافت (رنک 6 بدون تغییر). اسپل‌های Fire Ward و Frost Ward برای رنک‌های 1 تا 3 به میزان 30% و رنک 4 به میزان 15% افزایش یافتند (رنک 5 بدون تغییر).",
+      "کلاس Priest: اسپل Power Word: Shield برای رنک‌های 1 تا 6 به میزان 30%، رنک 7 به میزان 20%، رنک 8 به میزان 15% و رنک 9 به میزان 7% افزایش یافت (رنک 10 بدون تغییر).",
+      "کلاس Warlock: اسپل Drain Life برای رنک‌های 1 تا 4 به میزان 20% و رنک 5 به میزان 9% افزایش یافت (رنک 6 بدون تغییر)."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "سیاه‌چاله‌ها و ریدها"
+    },
+    "در رید Hyjal Summit، باس Anara Chillwind دستخوش تغییرات متعددی شده است: آسیب Singularity به میزان 35% کاهش یافته و اکنون قابل مقاومت است. آسیب Starfall نیز 35% کاهش داشته، قابلیت مقاومت پیدا کرده و کول‌دان اولیه آن 2 ثانیه افزایش یافته است. کول‌دان Lunar Mark به میزان 7 ثانیه افزایش یافته، آسیب آن 4% کم شده و حالا به جای 6 هدف، روی 5 تارگت اعمال می‌شود. همچنین کول‌دان Lunar Fire به میزان 2 ثانیه کاهش یافته و آسیب Lunar Venting به اندازه 35% کمتر شده است. در بخش محیطی نیز دو دشمن که دقیقاً بیرون پورتال اینستنس Barrow Deeps در Winterspring اسپاون می‌شدند، حذف شدند.",
+    {
+     "t": "h",
+     "x": "تنظیمات Professions و ساخت معجون‌ها"
+    },
+    "مدت‌زمان تمام Elixirهایی که اثر افزایش استت داشتند و قبلاً 30 دقیقه بودند به 1 ساعت افزایش پیدا کرده است. همچنین آیتم‌های Winterfall Firewater و Distilled Firewater حالا به جای 20 دقیقه، به مدت 30 دقیقه دوام دارند. هزینه ساخت فلاسک‌ها نیز کاهش چشمگیری یافته است:",
+    {
+     "t": "table",
+     "head": [
+      "نام فلاسک",
+      "متریال جدید",
+      "متریال پیشین"
+     ],
+     "rows": [
+      [
+       "Flask of the Titans",
+       "20 عدد Gromsblood و 6 عدد Stonescale Oil",
+       "30 عدد Gromsblood و 10 عدد Stonescale Oil"
+      ],
+      [
+       "Flask of Distilled Wisdom",
+       "20 عدد Dreamfoil و 6 عدد Icecap",
+       "30 عدد Dreamfoil و 10 عدد Icecap"
+      ],
+      [
+       "Flask of Supreme Power",
+       "20 عدد Dreamfoil و 6 عدد Mountain Silversage",
+       "30 عدد Dreamfoil و 10 عدد Mountain Silversage"
+      ],
+      [
+       "Flask of Chromatic Resistance",
+       "20 عدد Icecap و 6 عدد Mountain Silversage",
+       "30 عدد Icecap و 10 عدد Mountain Silversage"
+      ]
+     ]
+    },
+    "در بخش الکسیرها و پوشن‌ها، مقدار گیاهان مورد نیاز کمتر شده و در مواردی مثل Elixir of Sages، Elixir of the Owl، Major Mender’s Potion، Major Frenzy Potion و Major Spellblasting Potion ظرف مورد نیاز از Imbued Vial به Crystal Vial تغییر کرده است.",
+    {
+     "t": "note",
+     "x": "جعبه Damaged Undermine Supply Crate بازطراحی شده است؛ خروجی متریال‌ها به‌ویژه گیاهان پرتقاضای رید بالا رفته، شانس دریافت متریال‌های نادر افزایش یافته و آیتم‌های Dark Rune و Death Lotus به آن اضافه شده‌اند، در حالی که دراپ ماهی‌ها، Devilsaur Leather و Huge Emerald از آن حذف گردید.",
+     "kind": "info"
+    }
+   ],
+   "tags_fa": [
+    "هاتفیکس",
+    "Hyjal Summit",
+    "کلاس‌ها",
+    "Alchemy"
+   ],
+   "items": [],
+   "title_en": "More Changes to Anara Chillwind in Hyjal Summit - WoW: Forever Hotfixes for December 11th",
+   "source_url": "https://www.wowhead.com/news=384203",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384203-more-changes-to-anara-chillwind-in-hyjal-summit-wow-forever-hotfixes-f.html",
+   "published_at": "2026-12-12T02:24:00Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384203/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384203/1.jpg",
      "cap": ""
     }
    ]
@@ -3258,6 +3351,172 @@
    ]
   },
   {
+   "id": 384127,
+   "slug": "watch-the-wow-forever-short-story-the-road-to-eternity",
+   "title_fa": "انتشار داستان کوتاه The Road to Eternity برای WoW: Forever با محوریت Wild King Blackthorne",
+   "lead_fa": "شرکت Blizzard داستان کوتاه صوتی تازه‌ای تحت عنوان The Road to Eternity برای حالت WoW: Forever منتشر کرده است که به روایت سرگذشت کاراکتر Blackthorne می‌پردازد.",
+   "body_fa": [
+    "شرکت Blizzard با انتشار داستان کوتاه تازه‌ای تحت عنوان The Road to Eternity برای حالت WoW: Forever، به سرگذشت شخصیتی موسوم به Wild King Blackthorne پرداخته است. این داستان روایتی پیرامون اهداف و جاه‌طلبی‌های این رهبر کاریزماتیک ارائه می‌دهد.",
+    {
+     "t": "h",
+     "x": "ماجرای داستان The Road to Eternity"
+    },
+    "وقایع این داستان در پهنهٔ Mount Hyjal رقم می‌خورد؛ جایی که Blackthorne پیروان خود را با وعده‌هایی نظیر سرنوشت، آزادی و حیات ابدی گرد هم می‌آورد. با عمیق‌تر شدن باور هواداران نسبت به دیدگاه او، پرسش‌هایی دربارهٔ بهای واقعی قدرت و ملزومات دست‌یافتن به جایگاه Wild King نیز مطرح می‌شود.",
+    {
+     "t": "h",
+     "x": "جزییات صداپیشگی و عوامل"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "عنوان اثر: The Road to Eternity",
+      "راوی و صداپیشهٔ نقش Blackthorne: هنرمند Robbie Daymond",
+      "بستر انتشار: اخبار رسمی پایگاه وب World of Warcraft"
+     ]
+    },
+    {
+     "t": "note",
+     "x": "کاربران برای گوش‌دادن به این قرائت ویژه می‌توانند به بخش اخبار رسمی وب‌سایت بلیزارد سر بزنند. همچنین شناسهٔ خبری این اعلامیه در سایت واوهد 384127 ثبت شده است و بحث‌های شکل‌گرفته ذیل آن در نسخهٔ Patch 1.60.1 جریان دارد. هم‌زمان اخبار دیگری مانند تغییرات ریدهای لول 60، پچ‌های هاتفیکس 10 و 11 دسامبر 2026، تیونینگ کلس‌ها برای 15 دسامبر، ۱۲ دیدگاه ثبت‌شده کاربران و اشاره به آمار 1.6 میلیون به چشم می‌خورد.",
+     "kind": "info"
+    }
+   ],
+   "tags_fa": [
+    "داستان کوتاه",
+    "بلیزارد",
+    "WoW Forever"
+   ],
+   "items": [],
+   "title_en": "Watch the WoW: Forever Short Story, “The Road to Eternity”",
+   "source_url": "https://www.wowhead.com/news=384127",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384127-watch-the-wow-forever-short-story-the-road-to-eternity.html",
+   "published_at": "2026-12-07T18:05:56Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384127/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384127/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384115,
+   "slug": "how-consumables-stack-in-wow-forever",
+   "title_fa": "راهنمای سازوکار اثرات آیتم‌های مصرفی در WoW: Forever",
+   "lead_fa": "سازوکار هم‌پوشانی و استفادهٔ هم‌زمان از آیتم‌های مصرفی در WoW: Forever ممکن است پیچیده باشد؛ راهنمای جامع منتشرشده محدودیت‌ها و موارد قابل استفاده در کنار یکدیگر را مشخص کرده است.",
+   "body_fa": [
+    "چه به مدت ۲۰ سال مشغول تجربهٔ بازی باشید و چه برای نخستین بار وارد سرورهای Forever شده باشید، قوانین ترکیب و بر روی هم قرار گرفتن بوف‌های آیتم‌های مصرفی پیچیدگی‌های خاص خود را دارد. راهنمای منتشرشده توسط Serenal در مطلب شمارهٔ 384115 تمامی دسته‌ها را با جزییات بررسی کرده است تا بازیکنان در آماده‌سازی ریدها طلای خود را برای افکت‌های ناسازگار هدر ندهند.",
+    {
+     "t": "h",
+     "x": "جدول قوانین هم‌پوشانی آیتم‌های مصرفی"
+    },
+    {
+     "t": "table",
+     "head": [
+      "دسته",
+      "محدودیت",
+      "قابل استفاده در کنار (Stacks With)",
+      "عدم هم‌پوشانی (Does Not Stack With)"
+     ],
+     "rows": [
+      [
+       "Flask",
+       "۱ در مجموع",
+       "تمامی دسته‌های دیگر",
+       "سایر Flaskها"
+      ],
+      [
+       "Elixirs and Juju",
+       "۱ به ازای هر Stat",
+       "دسته‌های Flasks، غذای Well Fed، نوشیدنی الکلی و اکسیرهایی با Stat متفاوت",
+       "اکسیرهایی با همان Stat (فقط بالاترین مقدار محاسبه می‌شود) و باف‌های کلاس با همان مولفه (مشخصاً Spirit، Fortitude و Intellect)"
+      ],
+      [
+       "Well Fed food",
+       "۱ در مجموع",
+       "غذاهای Dragonbreath Chili، نوشیدنی الکلی، اکسیرها و Flaskها",
+       "سایر غذاهای Well Fed"
+      ],
+      [
+       "Dragonbreath Chili",
+       "-",
+       "هرگونه باف Well Fed",
+       "-"
+      ],
+      [
+       "Alcohol",
+       "۱ در مجموع",
+       "غذای Well Fed به‌همراه اکسیرها و باف‌های رید با همان مولفه",
+       "سایر باف‌های الکلی"
+      ],
+      [
+       "Weapon Imbue",
+       "۱ به ازای هر سلاح",
+       "توتِم Windfury Totem و انواع Oil/Stones",
+       "سایر افکت‌های Imbue"
+      ],
+      [
+       "Weapon Oil/Stone",
+       "۱ به ازای هر سلاح",
+       "افکت‌های Weapon Imbue",
+       "سایر روغن‌ها، سنگ‌ها و Weightstoneها روی همان سلاح"
+      ],
+      [
+       "Blasted Lands buff",
+       "۱ در مجموع",
+       "تمامی دسته‌های دیگر",
+       "سایر باف‌های Blasted Lands"
+      ],
+      [
+       "Potions",
+       "نامحدود",
+       "کول‌داون ۲ دقیقه‌ای به اشتراک گذاشته می‌شود",
+       "-"
+      ],
+      [
+       "Runes, Healthstones & Other Regen Items",
+       "نامحدود",
+       "آیتم‌های Runes، انواع Healthstone، مانای Mana Gems و Thistle Tea کول‌داون مشترک دارند",
+       "-"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "x": "در WoW: Forever اکسیرها به دو دستهٔ Battle و Guardian تفکیک نشده‌اند. بازیکنان اجباری برای پر کردن تمامی این دسته‌ها ندارند و هدف اصلی جلوگیری از خرید آیتم‌های ناسازگار است.",
+     "kind": "info"
+    },
+    {
+     "t": "h",
+     "x": "سایر اخبار و تغییرات هم‌زمان سرورها"
+    },
+    "در پچ 1.60.1 و در خلال اخبار مرتبط در دسامبر 2026، تغییرات گوناگونی برای بازی گزارش شده است. تیونینگ کلاس‌ها برای ریجن‌های آمریکا و اروپا در تاریخ‌های 15 و 16 دسامبر برنامه‌ریزی شده و همچنین هاتفیکس‌های متعددی در 10 و 11 دسامبر منتشر شدند که شامل اصلاحات Hyjal Summit و Barrow Deeps است. افزون بر این، برای پچ‌های آینده محتوای جدیدی ویژهٔ لول 60 در نظر گرفته شده است و نویسندهٔ این راهنما نیز با دارا بودن عناوینی نظیر Celestial Defender، بیش از 75 راهنما منتشر کرده و سابقهٔ قرارگیری در جمع 100 رید برتر را در کارنامه دارد."
+   ],
+   "tags_fa": [
+    "Forever",
+    "آیتم‌های مصرفی",
+    "راهنما",
+    "هاتفیکس"
+   ],
+   "items": [],
+   "title_en": "How Consumables Stack in WoW: Forever",
+   "source_url": "https://www.wowhead.com/news=384115",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384115-how-consumables-stack-in-wow-forever.html",
+   "published_at": "2026-12-07T16:00:00Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384115/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384115/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
    "id": 384111,
    "slug": "weapon-models-in-patch-12-2-azerite-void-and-legendary",
    "title_fa": "مدل سلاح‌های Patch 12.2: از تم‌های Azerite و Void تا خنجر Legendary",
@@ -3445,253 +3704,9 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384113,
-   "slug": "all-returning-pvp-elite-transmog-sets-on-patch-12-2-ptr",
-   "title_fa": "بازگشت ست‌های Elite ترنسموگ PvP در پچ 12.2",
-   "lead_fa": "داده‌کاوی‌های پچ 12.2 روی سرور PTR از بازگشت مجموعه‌ای از ست‌های ترنسموگ قدیمی PvP Elite در قالب مسیر جدید خبر می‌دهد.",
-   "body_fa": [
-    "شرکت Blizzard اخیراً اعلام کرد که با اضافه شدن یک مسیر پیشرفت جدید تحت عنوان PvP Journey در پچ 12.2، مجموعه‌ای منتخب از ست‌های ترنسموگ قدیمی PvP Elite بار دیگر در دسترس بازیکنان قرار خواهد گرفت.",
-    "در جریان بررسی فایل‌های سرور آزمایشی PTR، آیتم‌های متعددی در قالب Arsenal، Ensemble و Regalia کشف شده‌اند که گمان می‌رود همان ست‌های بازگشتی اعلام‌شده باشند.",
-    {
-     "t": "h",
-     "x": "اکسپنشن‌های شامل ست‌های بازگشتی"
-    },
-    "این آیتم‌های استخراج‌شده طیف گسترده‌ای از بسته‌های الحاقی بازی از دوره‌های گذشته تا کنونی را در بر می‌گیرند:",
-    {
-     "t": "ul",
-     "xs": [
-      "بسته‌های قدیمی‌تر نظیر Wrath of the Lich King، Cataclysm و Mists of Pandaria شامل فصل‌هایی مانند Season 15",
-      "اکسپنشن‌های Warlords of Draenor، Legion و Battle for Azeroth",
-      "محتوای مربوط به Shadowlands، Dragonflight، The War Within و حتی ست‌های تدارک‌دیده‌شده برای Midnight"
-     ]
-    },
-    {
-     "t": "note",
-     "x": "این پاداش‌ها شامل انواع سلاح‌ها، زره‌های کامل برای کلاس‌ها و جنس‌های مختلف و همچنین Tabard و Cloak مربوط به گلادیاتورهای هر فصل است.",
-     "kind": "info"
-    },
-    "برخی از نمونه‌های مهم دیتاماین‌شده در این پچ شامل مواردی مثل [[item:147630]] و مجموعه‌های سلاح فصل‌های گوناگون هستند که مسیر PvP Journey بازیکنان را پر خواهند کرد."
-   ],
-   "tags_fa": [
-    "پی‌وی‌پی",
-    "ترنسموگ",
-    "PTR",
-    "پچ 12.2"
-   ],
-   "items": [
-    {
-     "item": {
-      "name": "MIDNIGHT",
-      "rows": [],
-      "spec": [
-       "Season 1",
-       "Season 2",
-       "Season 3"
-      ],
-      "quality": ""
-     }
-    },
-    {
-     "item": {
-      "name": "Remove All Ads",
-      "rows": [],
-      "spec": [
-       "Season 1",
-       "Season 2",
-       "Season 3"
-      ],
-      "quality": ""
-     }
-    },
-    {
-     "item": {
-      "name": "BATTLE FOR AZEROTH",
-      "rows": [],
-      "spec": [
-       "Season 1",
-       "Season 2",
-       "Season 3",
-       "Season 4"
-      ],
-      "quality": ""
-     }
-    },
-    {
-     "item": {
-      "name": "MISTS OF PANDARIA",
-      "rows": [],
-      "spec": [
-       "Season 1",
-       "Season 2",
-       "Season 3",
-       "Season 15"
-      ],
-      "quality": ""
-     }
-    },
-    {
-     "item": {
-      "name": "CATACLYSM",
-      "rows": [],
-      "spec": [
-       "Season 1",
-       "Season 2",
-       "Season 3"
-      ],
-      "quality": ""
-     }
-    }
-   ],
-   "title_en": "All Returning PvP Elite Transmog Sets on Patch 12.2 PTR",
-   "source_url": "https://www.wowhead.com/news=384113",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384113-all-returning-pvp-elite-transmog-sets-on-patch-12-2-ptr.html",
-   "published_at": "2026-12-05T15:00:00Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384113/1.png",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384113/1.png",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384112,
-   "slug": "omnium-folio-ninja-pulling-fixed-midnight-hotfixes-for-december-4th",
-   "title_fa": "رفع مشکل پول ناخواسته با Omnium Folio در هاتفیکس‌های ۴ دسامبر Midnight",
-   "lead_fa": "بلیزارد در تازه‌ترین هاتفیکس‌های بازی، ایراد هدف‌گیری ناخواسته با Omnium Folio و چند مشکل در کوئست‌ها، رابط کاربری و سیستم‌های دیگر را برطرف کرد.",
-   "body_fa": [
-    "بلیزارد فهرستی از هاتفیکس‌های جدید را به تاریخ ۴ دسامبر 2026 منتشر کرده است که یکی از تغییرات برجستهٔ آن، برطرف شدن مشکل هدف‌گیری ناخواسته دشمنان خارج از مبارزه توسط [[item:Omnium Folio]] است.",
-    {
-     "t": "h",
-     "x": "آیتم‌ها و مسکن (Housing)"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "دکور Winter Veil Pine Tree اکنون می‌تواند به کاتالوگ Housing اضافه شود.",
-      "ایرادی که در آن با ایمیون شدن هدف اصلی به هر دلیل، رون‌های [[item:Omnium Folio]] دشمنانی را هدف می‌گرفتند که خارج از مبارزه بودند، برطرف شد."
-     ]
-    },
-    {
-     "t": "h",
-     "x": "کوئست‌ها و اعتبارات (Reputation)"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "مشکل دیده شدن Turalyon در طول خط داستانی The Coreway Advance در حالتی که شخصیت بازیکن در کمپین The War Within در حال پیشروی بود، اصلاح شد.",
-      "ایراد قطع شدن صحنه‌ها با حضور Tyr یا Brinthe در مأموریت‌های Access Granted و Family Road Trip برطرف گردید.",
-      "مشکلی که باعث می‌شد هنگام ورود به محتواهای قدیمی‌تر برخی Reputationها ریست شوند، رفع شد."
-     ]
-    },
-    {
-     "t": "h",
-     "x": "رابط کاربری و دسترسی‌پذیری"
-    },
-    "در بخش رابط کاربری، ایرادی که می‌توانست منجر به از دست رفتن ماکروها، تنظیمات UI یا کلیدهای میانبر (Keybinds) شود رفع شده است.",
-    {
-     "t": "quote",
-     "x": "ما همچنان در حال بررسی این موضوع هستیم که آیا تنظیماتی که پیش‌تر از دست رفته‌اند قابلیت بازیابی دارند یا خیر.",
-     "by": "تیم توسعه‌دهندگان بلیزارد"
-    }
-   ],
-   "tags_fa": [
-    "هاتفیکس",
-    "Midnight",
-    "رابط کاربری",
-    "Housing"
-   ],
-   "items": [],
-   "title_en": "Omnium Folio Ninja-Pulling Fixed - Midnight Hotfixes for December 4th",
-   "source_url": "https://www.wowhead.com/news=384112",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384112-omnium-folio-ninja-pulling-fixed-midnight-hotfixes-for-december-4th.html",
-   "published_at": "2026-12-05T02:51:39Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384112/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384112/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384110,
-   "slug": "hunter-nerfs-and-blackmaw-hold-purge-change-wow-forever-hotfixes-for-d",
-   "title_fa": "کاهش قدرت Hunter و تغییرات Blackmaw Hold در هاتفیکس‌های ۴ دسامبر",
-   "lead_fa": "بلیزارد در هاتفیکس‌های ۴ دسامبر ۲۰۲۶ از تضعیف تمام اسپک‌های Hunter و اصلاح دانجن Blackmaw Hold خبر داد.",
-   "body_fa": [
-    "شرکت Blizzard مجموعه هاتفیکس‌های جدیدی منتشر کرده است که شامل تضعیف کلاس Hunter و یک تغییر کوچک برای Blackmaw Hold می‌شود.",
-    {
-     "t": "quote",
-     "x": "ما میزان Damage تمام اسپک‌های Hunter را کاهش می‌دهیم. این کار پتانسیل برست آن‌ها را در PvP نیز کاهش خواهد داد.",
-     "by": "Blizzard"
-    },
-    {
-     "t": "h",
-     "x": "تغییرات کلس Hunter"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "قابلیت Strider Kick اکنون زمان Cooldown مشترک با Aimed Shot و Multi-Shot دارد؛ تولتیپ این توانایی‌ها در هاتفیکس‌های بعدی به‌روزرسانی خواهد شد.",
-      "میزان Damage تمامی رنک‌های Arcane Shot تقریباً ۳۰٪ کاهش یافته است.",
-      "تلنت Hunter's Mark در بالاترین رنک اکنون ۹۰ واحد Ranged Attack Power می‌دهد (پیش از این ۱۴۳ واحد بود) و رنک‌های پایین‌تر نیز به همین نسبت کاهش یافته‌اند.",
-      "توانایی Trueshot Aura در بالاترین رنک اکنون ۹۰ واحد Ranged Attack Power اعطا می‌کند (پیش از این ۱۰۰ بود) و رنک‌های پایین‌تر نیز به تناسب کاهش یافته‌اند.",
-      "تلنت Lone Wolf اکنون هنگامی که Hunter پتی ندارد میزان Damage را ۱۵٪ افزایش می‌دهد (پیش از این ۲۰٪ بود).",
-      "قابلیت Volley اکنون ۳۰ ثانیه Cooldown دارد.",
-      "میزان Damage توانایی Summon Hawk تقریباً ۲۵٪ کاهش یافته است."
-     ]
-    },
-    {
-     "t": "quote",
-     "x": "این تغییر برای جبران افزایش ناخواسته آسیب پت لحاظ شده است که بخشی از یک اصلاح قبلی بود.",
-     "by": "Blizzard"
-    },
-    {
-     "t": "h",
-     "x": "سایر بخش‌ها: دانجن و کوئست"
-    },
-    "در دانجن Blackmaw Hold، اسپل Purge متعلق به Elder Bloodmane دیگر نمی‌تواند باف‌های بازیکنان را حذف کند.",
-    "در بخش کوئست‌ها نیز Reginald Windsor در جریان کوئست The Great Masquerade در برابر Sap و سایر اثرات مشابه مصون شده است."
-   ],
-   "tags_fa": [
-    "هاتفیکس",
-    "کلاس Hunter",
-    "دانجن"
-   ],
-   "items": [],
-   "title_en": "Hunter Nerfs and Blackmaw Hold Purge Change - WoW: Forever Hotfixes for December 4th",
-   "source_url": "https://www.wowhead.com/news=384110",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384110-hunter-nerfs-and-blackmaw-hold-purge-change-wow-forever-hotfixes-for-d.html",
-   "published_at": "2026-12-05T02:16:01Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384110/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384110/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
-  {
-   "id": 384203,
-   "title_en": "More Changes to Anara Chillwind in Hyjal Summit - WoW: Forever Hotfixes for December 11th",
-   "url": "https://www.wowhead.com/news=384203",
-   "category": "Forever",
-   "published_at": "2026-12-12T02:24:00Z"
-  },
   {
    "id": 384197,
    "title_en": "WoW: Forever Raids, Forever Podcast, Midnight Season 3 Delves - WoW Weekly",
@@ -3763,25 +3778,11 @@
    "published_at": "2026-12-07T22:22:00Z"
   },
   {
-   "id": 384127,
-   "title_en": "Watch the WoW: Forever Short Story, “The Road to Eternity”",
-   "url": "https://www.wowhead.com/news=384127",
-   "category": "Forever",
-   "published_at": "2026-12-07T18:05:56Z"
-  },
-  {
    "id": 384126,
    "title_en": "BlizzCon Returns on November 18th and 19th, 2028",
    "url": "https://www.wowhead.com/news=384126",
    "category": "Blizzard",
    "published_at": "2026-12-07T18:01:56Z"
-  },
-  {
-   "id": 384115,
-   "title_en": "How Consumables Stack in WoW: Forever",
-   "url": "https://www.wowhead.com/news=384115",
-   "category": "Forever",
-   "published_at": "2026-12-07T16:00:00Z"
   },
   {
    "id": 384104,
@@ -3964,6 +3965,27 @@
    "url": "https://www.wowhead.com/news=384020",
    "category": "Live",
    "published_at": "2026-11-30T18:34:27Z"
+  },
+  {
+   "id": 383263,
+   "title_en": "Black Friday Sale Goodies: Review of Gear Store Merch for the Holidays",
+   "url": "https://www.wowhead.com/news=383263",
+   "category": "Sponsored",
+   "published_at": "2026-11-30T15:00:00Z"
+  },
+  {
+   "id": 383988,
+   "title_en": "Night Watchman's Torch Can Be Used While Mounted Again in WoW: Forever",
+   "url": "https://www.wowhead.com/news=383988",
+   "category": "Forever",
+   "published_at": "2026-11-25T17:04:57Z"
+  },
+  {
+   "id": 383986,
+   "title_en": "Revelation Enchant Nerfed in WoW: Forever",
+   "url": "https://www.wowhead.com/news=383986",
+   "category": "Forever",
+   "published_at": "2026-11-25T16:08:26Z"
   }
  ]
 }
