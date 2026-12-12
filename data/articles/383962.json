@@ -482,66 +482,239 @@
  ],
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383962/1.jpg",
  "last_rejected": {
-  "title_fa": "راهنمای دریافت ست Tier 0.5 در سرورهای WoW: Forever",
-  "lead_fa": "هم‌زمان با آماده‌شدن بازیکنان برای ورود به رید، زنجیره‌کوئست طولانی و پرهزینه ست‌های Dungeon Set 2 یا همان Tier 0.5 در دسترس قرار گرفته است.",
+  "title_fa": "راهنمای کامل دریافت ست Tier 0.5 در سرورهای WoW Forever",
+  "lead_fa": "زنجیره‌کوئست طولانی و پرهزینه Dungeon Set 2 یا همان Tier 0.5 در نسخه Forever با چالش‌ها و تغییراتی همراه است که روند آماده‌سازی بازیکنان برای ورود به رید را مشخص می‌کند.",
   "body_fa": [
-   "با نزدیک‌شدن به زمان بازگشایی ریدها، جمع‌آوری تجهیزات Tier 0.5 که با نام Dungeon Set 2 نیز شناخته می‌شود به یکی از اهداف اصلی بازیکنان تبدیل شده است. دستیابی به این ست شامل یک زنجیره‌کوئست طولانی، پرهزینه و دشوار است که در سرورهای Forever تغییراتی داشته و برای شروع آن به قطعات Dungeon Set 1 نیاز خواهید داشت.",
+   "در آستانه بازگشایی ریدها، بسیاری از بازیکنان به دنبال ارتقای تجهیزات خود هستند و ست Tier 0.5 را که با نام Dungeon Set 2 نیز شناخته می‌شود هدف قرار داده‌اند. دریافت این مجموعه نیازمند تکمیل Dungeon Set 1 است که قطعات آن لوت می‌شوند و بخش‌های اندکی از آن قابل معامله هستند.",
    {
     "t": "note",
-    "x": "فرایند کامل ساخت این ست زمان‌بر است؛ اگر کار را تازه شروع کرده‌اید بعید است تمام ست پیش از آغاز رید آماده شود، اما با توجه به کند بودن روند لوت رید، آغاز هرچه سریع‌تر آن ارزشمند است.",
+    "x": "فرایند کامل ارتقای ست زمان‌بر است؛ اگر کار را امروز آغاز کنید بعید است تا آغاز رید در فردا ست کامل را در اختیار داشته باشید، اما با توجه به زمان‌بر بودن لوت ریدها، شروع هرچه سریع‌تر آن ارزشمند است. (شناسه راهنما: 383962)",
     "kind": "warn"
    },
    {
     "t": "h",
-    "x": "بخش اول: دریافت کمربند و دستکش"
+    "x": "مرحله اول: دریافت دستکش و کمربند"
    },
-   "مراحل اولیه برای تحویل Belt و Gloves شامل جمع‌آوری متریال و استفاده از وسیله مخصوص در مناطق مختلف است:",
    {
-    "t": "ul",
-    "xs": [
-     "تحویل Delicate Arcanite Converter به تعداد ۱، Greater Eternal Essence به تعداد ۴، Stonescale Oil به تعداد 10 و Volcanic Ash به تعداد 25 به همراه ۴۰ سکه طلا",
-     "جمع‌آوری ۱۲ مورد Scorched Ectoplasm، ۱۲ مورد Frozen Ectoplasm و ۱۲ مورد Stable Ectoplasm به کمک Goblin Rocket Fuel در Silithus، Winterspring و Eastern Plaguelands",
-     "لوت کردن Magma Core از Magma Lord Bokk در Burning Steppes",
-     "خرید Fel Elemental Rod از Vi'el در Darkwhisper Gorge به قیمت ۴۰ سکه طلا و بازگشت به Ironforge"
+    "t": "table",
+    "head": [
+     "مرحله",
+     "ماموریت",
+     "اقدام مورد نیاز",
+     "منطقه"
+    ],
+    "rows": [
+     [
+      "۱",
+      "A Supernatural Device",
+      "گفتگو با NPC در Tanaris",
+      "Tanaris"
+     ],
+     [
+      "۲",
+      "The Ectoplasmic Distiller",
+      "تحویل ۱ عدد Delicate Arcanite Converter، ۴ عدد Greater Eternal Essence، ۱۰ عدد Stonescale Oil، ۲۵ عدد Volcanic Ash و ۴۰ گلد",
+      "Burning Steppes"
+     ],
+     [
+      "۳",
+      "Hunting for Ectoplasm",
+      "جمع‌آوری ۱۲ عدد از هر یک از Scorched Ectoplasm، Frozen Ectoplasm و Stable Ectoplasm",
+      "Silithus, Winterspring, Eastern Plaguelands"
+     ],
+     [
+      "۴",
+      "A Portable Power Source",
+      "لوت کردن Magma Core از Magma Lord Bokk",
+      "Burning Steppes"
+     ],
+     [
+      "۵",
+      "A Shifty Merchant",
+      "خرید Fel Elemental Rod از Vi'el به قیمت ۴۰ گلد",
+      "Winterspring"
+     ],
+     [
+      "۶",
+      "Return to Mokvar",
+      "بازگرداندن Extra-Dimensional Ghost Revealer به Deliana یا Mokvar",
+      "Ironforge"
+     ],
+     [
+      "۷",
+      "Just Compensation",
+      "تحویل کوئست و دریافت Belt و Gloves ست D2",
+      "Ironforge"
+     ]
     ]
    },
    {
     "t": "h",
-    "x": "بخش دوم: دریافت چکمه، شلوار و شانه"
+    "x": "مرحله دوم: دریافت چکمه، شلوار و شانه"
    },
-   "در مرحله بعد برای آزاد کردن Boots، Leggings و Shoulders باید مأموریت‌های متعددی را در سیاه‌چاله‌ها پشت سر بگذارید:",
    {
-    "t": "ul",
-    "xs": [
-     "نجات Ysida Harmon با شروع نبرد Baron Rivendare ظرف ۴۵ دقیقه در Undead Stratholme",
-     "تحویل Dark Iron Bar به تعداد ۳، Enchanted Leather به تعداد 20، Mooncloth به تعداد ۳ و Cured Rugged Hide به تعداد ۴",
-     "پیدا کردن Falrin Treeshaper در کتابخانه Dire Maul North با استفاده از Crescent Key",
-     "جمع‌آوری 25 عدد Ogre Warbeads از اگرها در Dire Maul یا Blackrock Spire",
-     "تحویل Jeering Spectre's Essence به تعداد ۱، Large Brilliant Shard به تعداد ۸ و Dark Rune به تعداد ۴ از Dire Maul West",
-     "قرار دادن Banner of Provocation در Ring of the Law داخل Blackrock Depths و شکست Theldren برای لوت بخش بالای Lord Valthalak's Amulet"
+    "t": "table",
+    "head": [
+     "مرحله",
+     "ماموریت",
+     "اقدام مورد نیاز",
+     "منطقه"
+    ],
+    "rows": [
+     [
+      "۱",
+      "In Search of Anthion",
+      "یافتن Anthion Harmon با ابزار Extra-Dimensional Ghost Revealer",
+      "Eastern Plaguelands"
+     ],
+     [
+      "۲",
+      "Dead Man's Plea",
+      "نجات Ysida Harmon با شروع نبرد با Baron Rivendare در کمتر از ۴۵ دقیقه",
+      "Undead Stratholme"
+     ],
+     [
+      "۳",
+      "Proof of Life",
+      "بردن مدالیون Ysida نزد Anthion",
+      "Eastern Plaguelands"
+     ],
+     [
+      "۴",
+      "Anthion's Strange Request",
+      "تحویل ۳ عدد Dark Iron Bar، ۲۰ عدد Enchanted Leather، ۳ عدد Mooncloth و ۴ عدد Cured Rugged Hide",
+      "Eastern Plaguelands"
+     ],
+     [
+      "۵",
+      "Anthion's Old Friend",
+      "یافتن Falrin Treeshaper در کتابخانه با استفاده از Crescent Key",
+      "Dire Maul North"
+     ],
+     [
+      "۶",
+      "Falrin's Vendetta",
+      "جمع‌آوری ۲۵ عدد Ogre Warbeads از اوگرها",
+      "Dire Maul یا Blackrock Spire"
+     ],
+     [
+      "۷",
+      "The Instigator's Enchantment",
+      "آوردن ۱ عدد Jeering Spectre's Essence، ۸ عدد Large Brilliant Shard و ۴ عدد Dark Rune",
+      "Dire Maul West"
+     ],
+     [
+      "۸",
+      "The Challenge",
+      "قرار دادن Banner of Provocation برای احضار Theldren و لوت تکه بالای Amulet",
+      "Blackrock Depths"
+     ],
+     [
+      "۹",
+      "Anthion's Parting Words",
+      "تحویل ماموریت و دریافت Boots، Legss و Shoulders ست D2",
+      "Ironforge"
+     ]
     ]
    },
    {
     "t": "h",
-    "x": "بخش سوم: دریافت کلاهخود و زره سینه"
+    "x": "مرحله سوم: دریافت کلاه‌خود و زره سینه"
    },
-   "آخرین بخش زنجیره برای تحویل قطعات Helm و Chest نیازمند جمع‌آوری آیتم‌های باس‌ها و رویارویی نهایی است:",
    {
-    "t": "ul",
-    "xs": [
-     "جمع‌آوری اجزای آتشی از Lord Incendius، Pyroguard Emberseer و Executor Asharell به همراه Hallowed Brazier در Blackrock Depths و Upper Blackrock Spire",
-     "پیدا کردن تصادفی یکی از آثار در Winterspring، Silithus، Hillsbrad Foothills یا Eastern Plaguelands و شکست باس سیاه‌چاله مربوطه در Live Stratholme، Scholomance، Lower Blackrock Spire یا Dire Maul East برای تکه چپ Amulet",
-     "جمع‌آوری 20 مورد Bloodkelp از ناگاهای Alcaz Island در Dustwallow Marsh و تکرار مرحله تکه دوم برای دستیابی به تکه راست Amulet",
-     "تحویل Flask of Supreme Power به تعداد ۱ و Blackrock Bracer به تعداد 40 از اورک‌های Blackrock Spire",
-     "احضار و شکست Lord Valthalak در اتاق The Beast در Upper Blackrock Spire با استفاده از Brazier of Beckoning و استفاده از Amulet روی جسد او برای دریافت Brazier of Invocation"
+    "t": "table",
+    "head": [
+     "مرحله",
+     "ماموریت",
+     "اقدام مورد نیاز",
+     "منطقه"
+    ],
+    "rows": [
+     [
+      "۱",
+      "Bodley's Unfortunate Fate",
+      "یافتن Bodley در ورودی دانجن",
+      "Blackrock Spire"
+     ],
+     [
+      "۲",
+      "Three Kings of Flame",
+      "جمع‌آوری شعله‌های Incendius، Emberseer و Ash of Asharell به همراه Hallowed Brazier",
+      "BRD, UBRS, Burning Steppes"
+     ],
+     [
+      "۳",
+      "بخش اول تندیس",
+      "جمع‌آوری یکی از ۴ آیتم تصادفی عتیقه",
+      "مناطق گوناگون"
+     ],
+     [
+      "۴",
+      "Left Piece",
+      "احضار و شکست دادن باس تعیین‌شده در دانجن",
+      "دانجن‌های مربوطه"
+     ],
+     [
+      "۵",
+      "I See Alcaz Island In Your Future...",
+      "جمع‌آوری ۲۰ عدد Bloodkelp از ناگاها",
+      "Dustwallow Marsh"
+     ],
+     [
+      "۶",
+      "بخش دوم تندیس",
+      "جمع‌آوری مجدد یکی از همان ۴ آیتم تصادفی",
+      "مناطق گوناگون"
+     ],
+     [
+      "۷",
+      "Right Piece",
+      "احضار و شکست دادن دومین باس مشخص‌شده",
+      "دانجن‌های مربوطه"
+     ],
+     [
+      "۸",
+      "Final Preparations",
+      "تحویل ۱ عدد Flask of Supreme Power و ۴۰ عدد Blackrock Bracer",
+      "Blackrock Spire"
+     ],
+     [
+      "۹",
+      "Mea Culpa, Lord Valthalak",
+      "احضار و شکست دادن Lord Valthalak در اتاق The Beast",
+      "UBRS"
+     ],
+     [
+      "۱۰",
+      "Return to Bodley",
+      "استفاده از Amulet روی جسد و بازگشت نزد Bodley در مرحله ۱۰",
+      "UBRS"
+     ],
+     [
+      "۱۱",
+      "Back to the Beginning",
+      "بازگشت به سوی Deliana یا Mokvar",
+      "Ironforge"
+     ],
+     [
+      "۱۲",
+      "Saving the Best for Last",
+      "دریافت پاداش پایانی یعنی Helm و Chest ست D2",
+      "Ironforge"
+     ]
     ]
    },
-   "در پایان با بازگشت به Deliana یا Mokvar در Ironforge می‌توانید قطعات نهایی ست را دریافت کنید. همچنین کوئست‌های تحویل نهایی بر اساس هر کلاس نسخه‌های اختصاصی خود را دارند."
+   {
+    "t": "note",
+    "x": "ماموریت‌های تحویل نهایی پاداش بر اساس هر کلاس نسخه متفاوتی دارند، در حالی که مسیر کلی ارتقای ست برای تمام کلاس‌ها مشترک است. این راهنما با تکیه بر نسخه Hunter تدوین شده است. در صورت نیاز به ۱۵ دقیقه زمان اضافه در برخی مراحل گروهی، حتما پیش از شروع هماهنگی کنید.",
+    "kind": "info"
+   }
   ],
   "tags_fa": [
-   "تجهیزات",
-   "Forever",
-   "راهنما"
+   "Tier 0.5",
+   "WoW Forever",
+   "Dungeon Set 2",
+   "راهنمای بازی"
   ]
  }
 }
