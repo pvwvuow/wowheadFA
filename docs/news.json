@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T11:33:17Z",
+ "generated": "2026-12-12T11:35:31Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -2961,6 +2961,54 @@
    ]
   },
   {
+   "id": 384108,
+   "slug": "new-azerite-themed-outdoor-armor-sets-in-patch-12-2",
+   "title_fa": "استخراج مدل‌های ست‌های زره جهان باز با تم Azerite در پچ 12.2",
+   "lead_fa": "دیتاماین پچ 12.2 از ست‌های زرهی جدید جهان باز رونمایی کرده است که همگی با تم Azerite طراحی شده‌اند.",
+   "body_fa": [
+    "مدل‌های مربوط به ست‌های زره جدید جهان باز (outdoor) برای Patch 12.2 استخراج شده‌اند و تمام این زره‌ها از تم Azerite بهره می‌برند.",
+    {
+     "t": "h",
+     "x": "نحوه دستیابی به رنگ‌بندی‌های مختلف"
+    },
+    "همانند پچ‌های پیشین، منابع دریافت این تجهیزات بر اساس رنگ‌بندی آن‌ها تفاوت خواهد داشت.",
+    {
+     "t": "ul",
+     "xs": [
+      "احتمال دریافت یک رنگ از طریق دراپ‌های Rare",
+      "به دست آوردن رنگی دیگر از طریق انجام کوئست‌ها",
+      "کسب ست از مسیر Crafting و موارد دیگر"
+     ]
+    },
+    {
+     "t": "note",
+     "x": "گزارش این ست‌های دیتاماین‌شده در تاریخ 2026-12-08 و در مطلب شماره 384108 ثبت شده است. کاربران بازی در Patch 12.1.7 نیز درباره ترکیب‌های رنگی این تجهیزات و احتمال ترکیب ظاهر آن‌ها در پچ‌هایی نظیر 12.2.5 تبادل نظر کرده‌اند. اخبار جانبی دیگر بازی شامل پچ‌های 11، 12، 15 و 16 دسامبر و نظرات تا 20 دیدگاه اول، پیرامون تغییرات جاری بحث می‌کنند.",
+     "kind": "info"
+    }
+   ],
+   "tags_fa": [
+    "پچ 12.2",
+    "دیتاماین",
+    "ست زره",
+    "Azerite"
+   ],
+   "items": [],
+   "title_en": "New Azerite-Themed Outdoor Armor Sets in Patch 12.2",
+   "source_url": "https://www.wowhead.com/news=384108",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384108-new-azerite-themed-outdoor-armor-sets-in-patch-12-2.html",
+   "published_at": "2026-12-08T14:00:00Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384108/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384108/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
    "id": 384137,
    "slug": "save-your-ui-now-blizzard-rolling-back-ui-of-all-players-on-wednesday",
    "title_fa": "بازگردانی تنظیمات رابط کاربری تمام بازیکنان توسط Blizzard در ۹ دسامبر",
@@ -3634,46 +3682,6 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384109,
-   "slug": "blizzard-fixed-game-time-purchasing-issue",
-   "title_fa": "رفع مشکل تأخیر در خرید Game Time در WoW: Forever",
-   "lead_fa": "بلیزارد اعلام کرد مشکل ایجاد شده در فرایند خرید Game Time برای World of Warcraft: Forever برطرف شده است.",
-   "body_fa": [
-    "طبق اعلام بلیزارد، اختلالی که اخیراً در فرایند خرید Game Time در WoW: Forever ایجاد شده بود برطرف شده است.",
-    "چند ساعت قبل، برخی بازیکنان هنگام اقدام برای خرید Game Time در World of Warcraft: Forever با مشکلی مواجه شدند که موجب ایجاد تأخیر بسیار طولانی میان تکمیل خرید و اعمال زمان بازی روی اکانت می‌شد.",
-    {
-     "t": "quote",
-     "x": "ما این مشکل را برطرف کرده‌ایم و مشاهده کرده‌ایم که بازیکنان دیگر با این تأخیرها مواجه نمی‌شوند. بابت این مشکل پیش‌آمده پوزش می‌طلبیم.",
-     "by": "Blizzard"
-    },
-    {
-     "t": "note",
-     "x": "بر اساس بررسی‌های بلیزارد، وضعیت خریدها به حالت عادی بازگشته و زمان بازی بلافاصله پس از پرداخت فعال می‌شود.",
-     "kind": "info"
-    }
-   ],
-   "tags_fa": [
-    "بلیزارد",
-    "مشکلات فنی",
-    "خرید Game Time"
-   ],
-   "items": [],
-   "title_en": "Blizzard Fixed Game Time Purchasing Issue",
-   "source_url": "https://www.wowhead.com/news=384109",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384109-blizzard-fixed-game-time-purchasing-issue.html",
-   "published_at": "2026-12-05T02:07:51Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384109/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384109/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
@@ -3725,13 +3733,6 @@
    "url": "https://www.wowhead.com/news=383962",
    "category": "Forever",
    "published_at": "2026-12-08T16:00:00Z"
-  },
-  {
-   "id": 384108,
-   "title_en": "New Azerite-Themed Outdoor Armor Sets in Patch 12.2",
-   "url": "https://www.wowhead.com/news=384108",
-   "category": "PTR",
-   "published_at": "2026-12-08T14:00:00Z"
   },
   {
    "id": 384136,
@@ -3956,6 +3957,13 @@
    "url": "https://www.wowhead.com/news=384026",
    "category": "WoW",
    "published_at": "2026-11-30T21:18:18Z"
+  },
+  {
+   "id": 384020,
+   "title_en": "New Talebound Teaser Trailer for Patch 12.1.7",
+   "url": "https://www.wowhead.com/news=384020",
+   "category": "Live",
+   "published_at": "2026-11-30T18:34:27Z"
   }
  ]
 }
