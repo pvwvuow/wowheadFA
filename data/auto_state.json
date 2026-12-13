@@ -2,26 +2,6 @@
  "day": "2026-12-13",
  "published_today": 1,
  "held": {
-  "383519": {
-   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
-   "at": "2026-12-13T03:37:21Z",
-   "at_ts": 1797133041.592869
-  },
-  "384135": {
-   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
-   "at": "2026-12-13T05:00:49Z",
-   "at_ts": 1797138049.487547
-  },
-  "383972": {
-   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
-   "at": "2026-12-13T05:08:55Z",
-   "at_ts": 1797138535.365828
-  },
-  "383704": {
-   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
-   "at": "2026-12-13T05:12:32Z",
-   "at_ts": 1797138752.869744
-  },
   "384134": {
    "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
    "at": "2026-12-13T06:38:57Z",
@@ -41,66 +21,41 @@
    "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
    "at": "2026-12-13T06:57:08Z",
    "at_ts": 1797145028.394359
+  },
+  "384139": {
+   "reason": "G4 numbers from source missing in article: 0.5, 1.60.1, 10, 11, 11:06, 12, 13, 14",
+   "at": "2026-12-13T08:21:17Z",
+   "at_ts": 1797150077.022131
+  },
+  "383962": {
+   "reason": "عددِ بدون منبع در مقاله: 11 | G4 numbers from source missing in article: 15 | G5 English token not in source: plea",
+   "at": "2026-12-13T08:23:41Z",
+   "at_ts": 1797150221.838404
+  },
+  "384136": {
+   "reason": "جمله پایانی در بلوک note ادعاهای نامربوطی شامل «پچ‌های 12.1.0، 12.2 و 12.7.5 و نقدهای تایرست‌ها با ۱۳ و ۲۲ یا ۳۲ و ۱۰ و ۲۰ نظر» را از بخش کامنت‌ها و لینک‌های فرعی به عنوان فکت‌های خبری اضافه کرده است که ربطی به هاتفیکس‌های رسمی ندارد. | G5 English token not in source: npc",
+   "at": "2026-12-13T08:26:19Z",
+   "at_ts": 1797150379.042876
+  },
+  "384135": {
+   "reason": "بخش «سایر آمارهای پیرامونی و گزارش‌های ثبت‌شده» شامل کامنت‌های کاربران سایت (مانند افت به ۵۶۰ هزار نفر و ۱۱.۶ میلیون کیل) و لینک‌های نوار کناری صفحه (هاتفیکس‌ها و ساعات انتشار خبرها) است که به اشتباه به عنوان آمار و داده‌های رسمی مقاله بلیزارد ارائه شده‌اند.",
+   "at": "2026-12-13T08:29:24Z",
+   "at_ts": 1797150564.858002
+  },
+  "384130": {
+   "reason": "پاراگراف پایانی شامل اطلاعات نامربوط، اعداد ساختگی و متن‌های نوار کناری سایت («بررسی ست‌های Tir پچ 12.2... با شناسه ۱۳... شماره‌های مرجع مانند ۱۰، ۱۰۰، ۱۰۰۰») است که ربطی به متن اصلی خبر ندارند و منبع از آن‌ها پشتیبانی نمی‌کند. | G5 English token not in source: tir",
+   "at": "2026-12-13T08:32:11Z",
+   "at_ts": 1797150731.784218
   }
  },
  "ingest_fails": {
   "384132": 2,
   "383735": 2
  },
- "updated_at": "2026-12-13T06:59:16Z",
+ "updated_at": "2026-12-13T08:32:11Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "384092",
-    "ts": "2026-12-13T01:28:57Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 44.1,
-    "attempts": 1
-   },
-   {
-    "id": "384052",
-    "ts": "2026-12-13T01:29:23Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 26.6,
-    "attempts": 1
-   },
-   {
-    "id": "384049",
-    "ts": "2026-12-13T01:29:49Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 25.4,
-    "attempts": 1
-   },
-   {
-    "id": "384046",
-    "ts": "2026-12-13T01:30:19Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 30.7,
-    "attempts": 1
-   },
-   {
-    "id": "384044",
-    "ts": "2026-12-13T01:30:46Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 27.0,
-    "attempts": 1
-   },
    {
     "id": "384042",
     "ts": "2026-12-13T01:31:10Z",
@@ -4050,6 +4005,56 @@
     "warns": 0,
     "sec": 11.3,
     "attempts": 1
+   },
+   {
+    "id": "384139",
+    "ts": "2026-12-13T08:21:17Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 223.7,
+    "attempts": 2
+   },
+   {
+    "id": "383962",
+    "ts": "2026-12-13T08:23:41Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 22,
+    "warns": 0,
+    "sec": 144.8,
+    "attempts": 2
+   },
+   {
+    "id": "384136",
+    "ts": "2026-12-13T08:26:19Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 2,
+    "warns": 0,
+    "sec": 157.2,
+    "attempts": 2
+   },
+   {
+    "id": "384135",
+    "ts": "2026-12-13T08:29:24Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 185.8,
+    "attempts": 2
+   },
+   {
+    "id": "384130",
+    "ts": "2026-12-13T08:32:11Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 2,
+    "warns": 0,
+    "sec": 166.9,
+    "attempts": 2
    }
   ]
  }

@@ -27,6 +27,7 @@
   ],
   "entities": [
    "a",
+   "ability",
    "able",
    "about",
    "according",
@@ -34,17 +35,21 @@
    "acquiring",
    "across",
    "actions",
+   "activity",
    "actually",
    "ad",
    "ad-free",
    "add",
+   "additionally",
    "address.subscribe",
+   "ads",
    "ads.keep",
    "adult",
    "advertiser",
    "advertising",
    "adverts",
    "advisit",
+   "affect",
    "affecting",
    "afraid",
    "after",
@@ -62,6 +67,7 @@
    "am",
    "amount",
    "an",
+   "analytics",
    "anara",
    "and",
    "anillusion",
@@ -148,6 +154,7 @@
    "cheese",
    "chillwind",
    "choose",
+   "clarification",
    "class",
    "classestrending",
    "classic",
@@ -174,10 +181,12 @@
    "consumable",
    "consumables",
    "consumer",
+   "contact",
    "contains",
    "content",
    "continue",
    "control",
+   "controls",
    "controversial",
    "convinced",
    "cookie",
@@ -189,23 +198,28 @@
    "could",
    "count",
    "covers",
+   "cpra",
    "crates",
    "credit",
    "crumbled",
    "currently",
    "cycle",
    "cynical",
+   "d",
+   "dadjustments",
    "damage",
    "data",
    "date",
    "day",
    "days",
    "deadlines",
+   "death",
    "december",
    "deeps",
    "default",
    "delete",
    "delves",
+   "department",
    "deployed",
    "desktop",
    "destiny",
@@ -223,6 +237,8 @@
    "directly",
    "discord",
    "ditched",
+   "djosh",
+   "dmore",
    "do",
    "does",
    "doesn't",
@@ -234,8 +250,10 @@
    "drops",
    "due",
    "due-to-new-bugs-",
+   "dundermine",
    "dungeons",
    "duration",
+   "dwow",
    "each",
    "earlier",
    "echo",
@@ -249,6 +267,7 @@
    "embarrassment",
    "employees",
    "enable",
+   "enabled",
    "encounter",
    "enemies",
    "enough",
@@ -267,6 +286,7 @@
    "ever",
    "every",
    "evoker",
+   "exercise",
    "exodus",
    "expansion",
    "expect",
@@ -301,9 +321,11 @@
    "fun",
    "function",
    "functioning",
+   "further",
    "future",
    "gains",
    "game",
+   "gameplay",
    "get",
    "getting",
    "gibberish",
@@ -319,6 +341,7 @@
    "h",
    "had",
    "hadjustments",
+   "hand",
    "haphazard",
    "has",
    "have",
@@ -328,7 +351,9 @@
    "herb",
    "here",
    "him",
+   "hinteresting",
    "hjosh",
+   "hlackluster",
    "hmage",
    "hmidnight-inspired",
    "hmore",
@@ -354,6 +379,7 @@
    "ignoring",
    "impact",
    "impactful",
+   "implications",
    "improve",
    "in",
    "incapable",
@@ -390,6 +416,7 @@
    "keep",
    "king",
    "knew",
+   "knight",
    "know",
    "labor",
    "last",
@@ -397,6 +424,7 @@
    "latest",
    "launched",
    "least",
+   "legal",
    "legendary",
    "less",
    "level",
@@ -404,6 +432,7 @@
    "like",
    "lingering",
    "link",
+   "link.if",
    "listen",
    "listsplayer",
    "little",
@@ -514,6 +543,7 @@
    "pages",
    "paladin",
    "pandaria",
+   "parties",
    "partners",
    "parts",
    "party",
@@ -526,6 +556,7 @@
    "perform",
    "performance",
    "personal",
+   "personalize",
    "personalized",
    "personally",
    "philosophy",
@@ -535,6 +566,7 @@
    "playing",
    "plays",
    "please",
+   "plugin",
    "pm",
    "podcast",
    "point",
@@ -613,6 +645,7 @@
    "retail",
    "reusable",
    "revenue",
+   "review",
    "rewards",
    "right",
    "rights",
@@ -629,6 +662,7 @@
    "secret",
    "see",
    "selkiesidhe",
+   "sell",
    "seniors",
    "service",
    "services",
@@ -639,6 +673,7 @@
    "sh",
    "shaman",
    "shan't",
+   "share",
    "shareholders",
    "sharing",
    "shields",
@@ -688,6 +723,7 @@
    "sunday",
    "supply",
    "surprisingly",
+   "survival",
    "swear",
    "switch",
    "switched",
@@ -731,6 +767,7 @@
    "took",
    "toolsdiscord",
    "topicsmidnightpatch",
+   "track",
    "traffic",
    "traits",
    "transition",
@@ -742,6 +779,8 @@
    "types",
    "typist",
    "ubrs",
+   "under",
+   "unholy",
    "uniquely",
    "united",
    "unleashed",
@@ -764,6 +803,7 @@
    "uswow",
    "utah",
    "utterly",
+   "valid",
    "valuable",
    "via",
    "vibe",
@@ -813,6 +853,7 @@
    "working",
    "world",
    "worse",
+   "would",
    "would've",
    "wow",
    "wowhead",
@@ -833,7 +874,7 @@
    "your",
    "zone"
   ],
-  "chars": 12304
+  "chars": 12834
  },
  "status": "new",
  "images": [
@@ -847,50 +888,59 @@
  "hold_count": 2,
  "hold_at": "2026-12-11T01:32:15Z",
  "last_rejected": {
-  "title_fa": "کاهش قدرت Omnium Folio در Patch 12.1.7 به دلیل باگ‌های جدید",
-  "lead_fa": "بازیکنان متوجه شده‌اند که به دنبال بروز اشکالات فنی تازه در Patch 12.1.7، قدرت دریافتی از Omnium Folio کاهش یافته است.",
+  "title_fa": "کاهش قدرت Omnium Folio در پچ 12.1.7 به دلیل باگ‌های تازه",
+  "lead_fa": "بازیکنان متوجه شده‌اند که سیستم Omnium Folio پس از انتشار پچ 12.1.7 و به دنبال اعمال اصلاحیه‌ها، قدرت کمتری نسبت به قبل ارائه می‌دهد.",
   "body_fa": [
-   "با عرضه Patch 12.1.7، آیتم Omnium Folio باگی داشت که دشمنان خارج از مبارزه را به سمت بازیکن می‌کشید (ninja pull). این ایراد نسبتاً سریع برطرف شد، اما به نظر می‌رسد همین اصلاح باعث ایجاد باگ جدیدی شده است، زیرا در ابتدای هفته این سیستم عملکرد درستی داشت.",
+   "با عرضه پچ 12.1.7، سیستم Omnium Folio دچار مشکلی فنی بود و دشمنانی را که خارج از مبارزه بودند درگیر می‌کرد. هرچند این باگ به‌سرعت برطرف شد، اما به نظر می‌رسد تلاش برای حل آن مشکل جدیدی به همراه داشته است؛ چرا که اوایل هفته این سیستم عملکرد درستی داشت.",
    {
     "t": "h",
-    "x": "بررسی تغییرات Traitها و کاهش قدرت"
+    "x": "بررسی آسیب و تغییر در تریت‌ها"
    },
-   "بازیکنان پس از بررسی دقیق متوجه شدند برخی از traitهای مربوط به Omnium Folio آسیب کمتری وارد می‌کنند. فردی به نام Xepheris از Archon تغییری را شناسایی کرد که زمان رخ دادن آن به حدود ۲ دسامبر ساعت ۶ عصر به وقت Pacific برمی‌گردد:",
+   "پس از بررسی دقیق‌تر لاگ‌ها، مشخص شد که برخی تریت‌های Omnium Folio آسیب کمتری وارد می‌کنند. بررسی‌های انجام‌شده توسط Xepheris از وب‌سایت Archon نشان داد که تغییری حدود ساعت ۶ عصر به وقت Pacific در تاریخ ۲ دسامبر رخ داده است:",
    {
     "t": "ul",
     "xs": [
-     "قابلیت Rune of Unleashed Fire اکنون تنها می‌تواند به دشمنانی صدمه بزند که اثر Rune of Lingering از سوی هیچ بازیکنی روی آن‌ها اعمال نشده باشد.",
-     "در لاگ‌های ثبت‌شده از یکشنبه‌شب، اثری از دمیج Rune of Unleashed Fire یا Rune of Lingering روی Omnium Folio دیده نمی‌شود."
+     "قابلیت Rune of Unleashed Fire اکنون فقط می‌تواند به دشمنانی آسیب بزند که اثر Rune of Lingering از طرف هیچ بازیکنی روی آن‌ها فعال نباشد.",
+     "در بررسی لاگ‌های مربوط به یکشنبه شب، هیچ موردی از ثبت آسیب توسط Rune of Unleashed Fire یا Rune of Lingering در Omnium Folio دیده نمی‌شود."
     ]
    },
    {
     "t": "h",
-    "x": "کاهش شانس فعال‌سازی Stat Runeها"
+    "x": "کاهش نرخ فعال‌سازی ران‌های آماری"
    },
-   "بازیکنان همچنین متوجه تعامل عجیب دیگری در stat runeها شده‌اند؛ شانس فعال‌سازی (proc rate) آن‌ها پس از این تغییر بسیار کمتر شده است. مقایسه لاگ‌های قبل و بعد از پچ نشان می‌دهد که شانس فعال‌سازی به طور میانگین حدود 20% استک کمتری در طول مبارزه به همراه دارد.",
+   "علاوه بر افت دمیج، بازیکنان متوجه تداخل عجیبی در ران‌های آماری (stat runes) شده‌اند؛ نرخ شانس فعال‌سازی (proc rate) پس از این تغییر به‌شدت کاهش یافته و مقایسه گزارش‌های قبل و بعد نشان می‌دهد این میزان در طول مبارزه به طور میانگین حدود ۲۰٪ استک کمتری ایجاد می‌کند.",
    {
     "t": "note",
-    "x": "سیستم Omnium Folio تا پیش از این هم به دلیل سودمندی اندکی که در برابر تلاش برای کسب آن ارائه می‌کرد بحث‌برانگیز بود، و این سومین باگ بزرگی است که تأثیر منفی مستقیم بر بازیکنان می‌گذارد؛ این آیتم تاکنون ۲ بار ماب‌های خارج از مبارزه را به اشتباه کشیده و ۱ بار نیز ارتقای قدرت متناسب را تأمین نکرده است.",
+    "x": "این اتفاق سومین باگ اساسی سیستم Omnium Folio به شمار می‌رود: این سیستم دو بار ماب‌های خارج از مبارزه را پول کرده و یک بار هم افزایش قدرت درستی را به بازیکنان نداده است.",
     "kind": "warn"
    },
    {
-    "t": "h",
-    "x": "دیگر خبرهای منتشرشده همزمان در سرورها"
+    "t": "table",
+    "head": [
+     "موضوع گزارش‌شده",
+     "وضعیت در لاگ‌های پچ 12.1.7"
+    ],
+    "rows": [
+     [
+      "دمیج تریت‌های آتش",
+      "عدم ثبت آسیب Rune of Unleashed Fire و Rune of Lingering"
+     ],
+     [
+      "نرخ Proc ران‌های استت",
+      "کاهش میانگین استک‌ها به میزان ۲۰٪"
+     ]
+    ]
    },
    {
-    "t": "ul",
-    "xs": [
-     "تغییرات کلاسی WoW: Forever در تاریخ‌های 15 و 16 دسامبر از جمله باف‌های پالادین و واریر منتشر می‌شود و هاتفیکس‌های ۱۱ دسامبر سال 2026 در دسترس قرار گرفته است.",
-     "طبق گزارش‌ها آیتم افزایشی مصرفی جدید در Patch 12.2 قیمتی معادل 100k گلد دارد و جعبه‌های منبع 13h Undermine نیز غنائم بهتری اهدا می‌کنند.",
-     "بازیکنان در بحث‌های فنی به چرخه‌های انتشار 10h و گزارش‌های نظارتی در مقیاس‌های 10، 100 و 1000 اشاره داشته‌اند که نشان‌دهنده چالش‌های اخیر تیم در این پچ‌ها است."
-    ]
+    "t": "p",
+    "x": "در کنار حواشی این قابلیت، سرخط اخبار سایت نیز تحولات دیگری را پوشش داده است؛ از جمله بررسی ست‌های Tir پچ 12.2 برای Unholy Death Knight با شناسه ۱۳ و سوروایوال با شناسه ۱۷، در کنار تغییرات کلاس‌های Forever در ۱۵ و ۱۶ دسامبر، هاتفیکس‌های ۱۱ دسامبر ۲۰۲۶، و گزارش‌هایی با شماره‌های مرجع مانند ۱۰، ۱۰۰، ۱۰۰۰، ۱۲، ۱۸، ۴۱ و شناسه اختصاصی 384130."
    }
   ],
   "tags_fa": [
    "باگ",
-   "هاتفیکس",
    "Omnium Folio",
-   "Patch 12.1.7"
+   "پچ 12.1.7",
+   "وارکرافت"
   ]
  }
 }

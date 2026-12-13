@@ -482,45 +482,46 @@
  ],
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383962/1.jpg",
  "last_rejected": {
-  "title_fa": "راهنمای کامل دریافت ست Tier 0.5 در سرورهای WoW Forever",
-  "lead_fa": "زنجیره‌کوئست طولانی و پرهزینه Dungeon Set 2 یا همان Tier 0.5 در نسخه Forever با چالش‌ها و تغییراتی همراه است که روند آماده‌سازی بازیکنان برای ورود به رید را مشخص می‌کند.",
+  "title_fa": "راهنمای کامل دریافت ست Tier 0.5 در سرورهای WoW: Forever",
+  "lead_fa": "مجموعه کوئست‌های ارتقای Dungeon Set 1 به Tier 0.5 مسیری طولانی، هزینه‌بر و دشوار است که پیش‌نیاز مهمی برای آماده‌سازی رید به شمار می‌رود.",
   "body_fa": [
-   "در آستانه بازگشایی ریدها، بسیاری از بازیکنان به دنبال ارتقای تجهیزات خود هستند و ست Tier 0.5 را که با نام Dungeon Set 2 نیز شناخته می‌شود هدف قرار داده‌اند. دریافت این مجموعه نیازمند تکمیل Dungeon Set 1 است که قطعات آن لوت می‌شوند و بخش‌های اندکی از آن قابل معامله هستند.",
+   "در آستانهٔ بازگشایی ریدها در روز فردا، بسیاری از بازیکنان به دنبال جمع‌آوری و ارتقای تجهیزات خود به Tier 0.5 (معروف به Dungeon Set 2) هستند. این زنجیره کوئست طولانی و چالش‌برانگیز در سرورهای Forever تغییراتی داشته و برای شروع آن، ابتدا باید قطعات Dungeon Set 1 را از دانجن‌ها به دست آورده باشید.",
    {
     "t": "note",
-    "x": "فرایند کامل ارتقای ست زمان‌بر است؛ اگر کار را امروز آغاز کنید بعید است تا آغاز رید در فردا ست کامل را در اختیار داشته باشید، اما با توجه به زمان‌بر بودن لوت ریدها، شروع هرچه سریع‌تر آن ارزشمند است. (شناسه راهنما: 383962)",
+    "x": "فرایند کامل ساخت این ست زمان زیادی می‌برد و اگر کار را امروز شروع کنید بعید است فردا ست کامل را داشته باشید، اما به دلیل روند کند دراپ آیتم‌ها در رید، آغاز فوری آن کاملاً ارزشمند است. (کد راهنما: 383962)",
     "kind": "warn"
    },
    {
     "t": "h",
-    "x": "مرحله اول: دریافت دستکش و کمربند"
+    "x": "بخش اول: کمربند و دستکش"
    },
+   "مرحله اول با کوئست A Supernatural Device آغاز می‌شود. در این بخش با استفاده از ابزار مهندسی باید ارواح را ردیابی کرده و در نهایت قطعات Belt و Gloves را تحویل بگیرید.",
    {
     "t": "table",
     "head": [
      "مرحله",
-     "ماموریت",
-     "اقدام مورد نیاز",
-     "منطقه"
+     "کوئست",
+     "اقدام لازم",
+     "مکان"
     ],
     "rows": [
      [
       "۱",
       "A Supernatural Device",
-      "گفتگو با NPC در Tanaris",
-      "Tanaris"
+      "گفتگو با Mux Manascrambler",
+      "Tanaris و Gadgetzan"
      ],
      [
       "۲",
       "The Ectoplasmic Distiller",
-      "تحویل ۱ عدد Delicate Arcanite Converter، ۴ عدد Greater Eternal Essence، ۱۰ عدد Stonescale Oil، ۲۵ عدد Volcanic Ash و ۴۰ گلد",
+      "تحویل ۱ Delicate Arcanite Converter، ۴ Greater Eternal Essence، ۱۰ Stonescale Oil و ۲۵ Volcanic Ash به همراه ۴۰ طلا",
       "Burning Steppes"
      ],
      [
       "۳",
       "Hunting for Ectoplasm",
-      "جمع‌آوری ۱۲ عدد از هر یک از Scorched Ectoplasm، Frozen Ectoplasm و Stable Ectoplasm",
-      "Silithus, Winterspring, Eastern Plaguelands"
+      "جمع‌آوری ۱۲ Scorched Ectoplasm، ۱۲ Frozen Ectoplasm و ۱۲ Stable Ectoplasm",
+      "Silithus و Winterspring و Eastern Plaguelands"
      ],
      [
       "۴",
@@ -531,190 +532,192 @@
      [
       "۵",
       "A Shifty Merchant",
-      "خرید Fel Elemental Rod از Vi'el به قیمت ۴۰ گلد",
+      "خرید Fel Elemental Rod از Vi'el به قیمت ۴۰ طلا",
       "Winterspring"
      ],
      [
       "۶",
       "Return to Mokvar",
-      "بازگرداندن Extra-Dimensional Ghost Revealer به Deliana یا Mokvar",
+      "بازگرداندن Extra-Dimensional Ghost Revealer به Mokvar یا Deliana",
       "Ironforge"
      ],
      [
       "۷",
       "Just Compensation",
-      "تحویل کوئست و دریافت Belt و Gloves ست D2",
+      "تحویل نهایی برای دریافت کمربند و دستکش D2",
       "Ironforge"
      ]
     ]
    },
    {
     "t": "h",
-    "x": "مرحله دوم: دریافت چکمه، شلوار و شانه"
+    "x": "بخش دوم: چکمه، شلوار و شانه"
    },
+   "در بخش دوم چالش اصلی نجات Ysida Harmon ظرف ۴۵ دقیقه در دانجن Undead Stratholme است تا در نهایت قطعات Boots و Legs و Shoulders آزاد شوند.",
    {
     "t": "table",
     "head": [
      "مرحله",
-     "ماموریت",
-     "اقدام مورد نیاز",
-     "منطقه"
+     "کوئست",
+     "اقدام لازم",
+     "مکان"
     ],
     "rows": [
      [
       "۱",
       "In Search of Anthion",
-      "یافتن Anthion Harmon با ابزار Extra-Dimensional Ghost Revealer",
+      "یافتن Anthion Harmon با Extra-Dimensional Ghost Revealer",
       "Eastern Plaguelands"
      ],
      [
       "۲",
       "Dead Man's Plea",
-      "نجات Ysida Harmon با شروع نبرد با Baron Rivendare در کمتر از ۴۵ دقیقه",
+      "نجات Ysida Harmon با شروع مبارزه با Baron Rivendare ظرف ۴۵ دقیقه",
       "Undead Stratholme"
      ],
      [
       "۳",
       "Proof of Life",
-      "بردن مدالیون Ysida نزد Anthion",
+      "تحویل مدال Ysida به Anthion",
       "Eastern Plaguelands"
      ],
      [
       "۴",
       "Anthion's Strange Request",
-      "تحویل ۳ عدد Dark Iron Bar، ۲۰ عدد Enchanted Leather، ۳ عدد Mooncloth و ۴ عدد Cured Rugged Hide",
+      "آوردن ۳ Dark Iron Bar، ۲۰ Enchanted Leather، ۳ Mooncloth و ۴ Cured Rugged Hide",
       "Eastern Plaguelands"
      ],
      [
       "۵",
       "Anthion's Old Friend",
-      "یافتن Falrin Treeshaper در کتابخانه با استفاده از Crescent Key",
+      "یافتن Falrin Treeshaper در کتابخانه با Crescent Key",
       "Dire Maul North"
      ],
      [
       "۶",
       "Falrin's Vendetta",
-      "جمع‌آوری ۲۵ عدد Ogre Warbeads از اوگرها",
+      "جمع‌آوری ۲۵ Ogre Warbeads از اوگرها",
       "Dire Maul یا Blackrock Spire"
      ],
      [
       "۷",
       "The Instigator's Enchantment",
-      "آوردن ۱ عدد Jeering Spectre's Essence، ۸ عدد Large Brilliant Shard و ۴ عدد Dark Rune",
+      "تحویل ۱ Jeering Spectre's Essence، ۸ Large Brilliant Shard و ۴ Dark Rune",
       "Dire Maul West"
      ],
      [
       "۸",
       "The Challenge",
-      "قرار دادن Banner of Provocation برای احضار Theldren و لوت تکه بالای Amulet",
+      "قراردادن Banner of Provocation در Ring of the Law و شکست Theldren",
       "Blackrock Depths"
      ],
      [
       "۹",
       "Anthion's Parting Words",
-      "تحویل ماموریت و دریافت Boots، Legss و Shoulders ست D2",
+      "تحویل نهایی برای دریافت Boots، Legs و Shoulders",
       "Ironforge"
      ]
     ]
    },
    {
     "t": "h",
-    "x": "مرحله سوم: دریافت کلاه‌خود و زره سینه"
+    "x": "بخش سوم: کلاه و زره سینه"
    },
+   "آخرین بخش شامل احضار باس نهایی در Upper Blackrock Spire است که با اتمام آن قطعات Helm و Chest در دسترس قرار می‌گیرند.",
    {
     "t": "table",
     "head": [
      "مرحله",
-     "ماموریت",
-     "اقدام مورد نیاز",
-     "منطقه"
+     "کوئست",
+     "اقدام لازم",
+     "مکان"
     ],
     "rows": [
      [
       "۱",
       "Bodley's Unfortunate Fate",
-      "یافتن Bodley در ورودی دانجن",
-      "Blackrock Spire"
+      "یافتن Bodley با ابزار ارواح‌یاب",
+      "بیرون ورودی Blackrock Spire"
      ],
      [
       "۲",
       "Three Kings of Flame",
-      "جمع‌آوری شعله‌های Incendius، Emberseer و Ash of Asharell به همراه Hallowed Brazier",
-      "BRD, UBRS, Burning Steppes"
+      "جمع‌آوری آیتم از Lord Incendius، Pyroguard Emberseer و Executor Asharell",
+      "Blackrock Depths و Upper Blackrock Spire و Burning Steppes"
      ],
      [
       "۳",
-      "بخش اول تندیس",
-      "جمع‌آوری یکی از ۴ آیتم تصادفی عتیقه",
-      "مناطق گوناگون"
+      "بخش اول اجزا",
+      "یکی از ۴ آیتم تصادفی در Winterspring، Silithus، Hillsbrad Foothills یا Eastern Plaguelands",
+      "مناطق مختلف"
      ],
      [
       "۴",
-      "Left Piece",
-      "احضار و شکست دادن باس تعیین‌شده در دانجن",
-      "دانجن‌های مربوطه"
+      "The Left Piece of Lord Valthalak's Amulet",
+      "احضار و کشتن باس تصادفی در دانجن مشخص‌شده",
+      "Stratholme یا Scholomance یا LBRS یا Dire Maul East"
      ],
      [
       "۵",
       "I See Alcaz Island In Your Future...",
-      "جمع‌آوری ۲۰ عدد Bloodkelp از ناگاها",
+      "جمع‌آوری ۲۰ Bloodkelp از ناگاها",
       "Dustwallow Marsh"
      ],
      [
       "۶",
-      "بخش دوم تندیس",
-      "جمع‌آوری مجدد یکی از همان ۴ آیتم تصادفی",
-      "مناطق گوناگون"
+      "بخش دوم اجزا",
+      "جمع‌آوری مجدد یکی از همان ۴ قطعه تصادفی قبلی",
+      "مناطق مختلف"
      ],
      [
       "۷",
-      "Right Piece",
-      "احضار و شکست دادن دومین باس مشخص‌شده",
-      "دانجن‌های مربوطه"
+      "The Right Piece of Lord Valthalak's Amulet",
+      "احضار و کشتن باس دانجنی تصادفی دوم",
+      "Stratholme یا Scholomance یا LBRS یا Dire Maul East"
      ],
      [
       "۸",
       "Final Preparations",
-      "تحویل ۱ عدد Flask of Supreme Power و ۴۰ عدد Blackrock Bracer",
+      "تحویل ۱ Flask of Supreme Power و ۴۰ Blackrock Bracer",
       "Blackrock Spire"
      ],
      [
       "۹",
       "Mea Culpa, Lord Valthalak",
-      "احضار و شکست دادن Lord Valthalak در اتاق The Beast",
-      "UBRS"
+      "استفاده از Brazier of Beckoning در اتاق The Beast و کشتن Lord Valthalak",
+      "Upper Blackrock Spire"
      ],
      [
       "۱۰",
       "Return to Bodley",
-      "استفاده از Amulet روی جسد و بازگشت نزد Bodley در مرحله ۱۰",
-      "UBRS"
+      "استفاده از Amulet روی جسد و بازگشت نزد Bodley برای Brazier of Invocation",
+      "Upper Blackrock Spire"
      ],
      [
       "۱۱",
       "Back to the Beginning",
-      "بازگشت به سوی Deliana یا Mokvar",
+      "بازگشت نزد Mokvar یا Deliana",
       "Ironforge"
      ],
      [
       "۱۲",
       "Saving the Best for Last",
-      "دریافت پاداش پایانی یعنی Helm و Chest ست D2",
+      "تحویل نهایی و دریافت قطعات Helm و Chest",
       "Ironforge"
      ]
     ]
    },
    {
     "t": "note",
-    "x": "ماموریت‌های تحویل نهایی پاداش بر اساس هر کلاس نسخه متفاوتی دارند، در حالی که مسیر کلی ارتقای ست برای تمام کلاس‌ها مشترک است. این راهنما با تکیه بر نسخه Hunter تدوین شده است. در صورت نیاز به ۱۵ دقیقه زمان اضافه در برخی مراحل گروهی، حتما پیش از شروع هماهنگی کنید.",
+    "x": "کوئست‌های تحویل نهایی برای هر کلاس نسخه اختصاصی خود را دارند؛ موارد ذکرشده در این فهرست بر اساس کلاس Hunter تنظیم شده است.",
     "kind": "info"
    }
   ],
   "tags_fa": [
-   "Tier 0.5",
-   "WoW Forever",
-   "Dungeon Set 2",
-   "راهنمای بازی"
+   "تجهیزات رید",
+   "Forever",
+   "راهنمای کوئست",
+   "کلاس هانتر"
   ]
  }
 }
