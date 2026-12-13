@@ -2,11 +2,6 @@
  "day": "2026-12-13",
  "published_today": 11,
  "held": {
-  "384031": {
-   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
-   "at": "2026-12-13T16:22:49Z",
-   "at_ts": 1797178969.951993
-  },
   "384136": {
    "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 401 UNAUTHENTICATED: The bound service account is deleted or disabled. The service account bound to the API key must be active.)",
    "at": "2026-12-13T17:06:41Z",
@@ -51,6 +46,31 @@
    "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
    "at": "2026-12-13T19:03:44Z",
    "at_ts": 1797188624.178561
+  },
+  "384135": {
+   "reason": "بخش note نظرات و گمانه‌زنی‌های کاربران در بخش کامنت‌ها (مانند افت به ۵۶۰ هزار کاربر و ۴۰۰ نفر) و پیوندهای متفرقهٔ سایدبار را به عنوان فکت رسمی گزارش کرده است که در متن اصلی خبر بلیزارد وجود ندارد.",
+   "at": "2026-12-13T19:44:05Z",
+   "at_ts": 1797191045.411727
+  },
+  "384130": {
+   "reason": "جمله پایانی در بلوک note («در کنار این موضوع، جامعه بازی همچنین به بررسی تایرست‌های پچ 12.2 و مقایسه آن با دوره‌هایی نظیر بازه‌های 8 و 16 هفته‌ای و مواردی چون 10، 11، 12، 13، 15، 16، 18، 20، 41، 100، 1000 یا گزارش 384130 در سال 2026 پرداخته‌اند») توهم و ادعایی ساختگی بر اساس داده‌های حاشیه‌ای و کامنت‌های صفحه است و در متن خبر وجود ندارد.",
+   "at": "2026-12-13T19:45:31Z",
+   "at_ts": 1797191131.663016
+  },
+  "384052": {
+   "reason": "جمله «طبق جدول زمانی انتشارات و بازخوردهای پیشین از 11.0 تا به‌روزرسانی‌های آتی نظیر 12.2 و 12.2.7 یا حتی 13 و 13.1...» نظرات و طنزهای بخش کامنت‌های کاربران را به عنوان فکت‌های خبری و برنامه‌های رسمی به متن اضافه کرده که در بدنهٔ خبر اصلی وجود ندارد. | G4 numbers from source missing in article: 02, 10, 15, 16, 18, 2.0, 2.5, 20",
+   "at": "2026-12-13T19:47:05Z",
+   "at_ts": 1797191225.842963
+  },
+  "384044": {
+   "reason": "بخش آخر مقاله با استناد به تیترهای نوار کناری و نظرات کاربران، اطلاعات فرعی نامربوط (شناسه خبر ۳۸۴۰۴۴، بازه دسامبر ۲۰۲۶ و سایر اخبار نوار جانبی) را به‌عنوان زمینهٔ خبری ادغام کرده است که جزو موضوع اصلی نیست.",
+   "at": "2026-12-13T19:47:55Z",
+   "at_ts": 1797191275.970023
+  },
+  "384042": {
+   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 401 UNAUTHENTICATED: The bound service account is deleted or disabled. The service account bound to the API key must be active.)",
+   "at": "2026-12-13T19:48:28Z",
+   "at_ts": 1797191308.919609
   }
  },
  "ingest_fails": {
@@ -58,60 +78,10 @@
   "383735": 5,
   "384126": 1
  },
- "updated_at": "2026-12-13T19:13:25Z",
+ "updated_at": "2026-12-13T19:48:28Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "383962",
-    "ts": "2026-12-13T05:40:16Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 33.2,
-    "attempts": 1
-   },
-   {
-    "id": "384136",
-    "ts": "2026-12-13T05:40:56Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 39.7,
-    "attempts": 1
-   },
-   {
-    "id": "384134",
-    "ts": "2026-12-13T05:41:26Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 30.1,
-    "attempts": 1
-   },
-   {
-    "id": "384130",
-    "ts": "2026-12-13T05:41:43Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 16.8,
-    "attempts": 1
-   },
-   {
-    "id": "384126",
-    "ts": "2026-12-13T05:42:15Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 32.2,
-    "attempts": 1
-   },
    {
     "id": "384104",
     "ts": "2026-12-13T05:42:51Z",
@@ -4061,6 +4031,56 @@
     "warns": 0,
     "sec": 22.0,
     "attempts": 1
+   },
+   {
+    "id": "384135",
+    "ts": "2026-12-13T19:44:05Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 202.4,
+    "attempts": 2
+   },
+   {
+    "id": "384130",
+    "ts": "2026-12-13T19:45:31Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 86.2,
+    "attempts": 2
+   },
+   {
+    "id": "384052",
+    "ts": "2026-12-13T19:47:05Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 2,
+    "warns": 0,
+    "sec": 94.2,
+    "attempts": 2
+   },
+   {
+    "id": "384044",
+    "ts": "2026-12-13T19:47:55Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 50.1,
+    "attempts": 2
+   },
+   {
+    "id": "384042",
+    "ts": "2026-12-13T19:48:28Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 32.9,
+    "attempts": 2
    }
   ]
  }
