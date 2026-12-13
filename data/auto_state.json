@@ -1,12 +1,7 @@
 {
  "day": "2026-12-13",
- "published_today": 2,
+ "published_today": 4,
  "held": {
-  "383630": {
-   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
-   "at": "2026-12-13T06:57:08Z",
-   "at_ts": 1797145028.394359
-  },
   "384139": {
    "reason": "G4 numbers from source missing in article: 0.5, 1.60.1, 10, 11, 11:06, 12, 13, 14",
    "at": "2026-12-13T08:21:17Z",
@@ -51,66 +46,31 @@
    "reason": "G4 numbers from source missing in article: 23 | هشدار: 1",
    "at": "2026-12-13T10:01:25Z",
    "at_ts": 1797156085.399403
+  },
+  "384044": {
+   "reason": "G4 numbers from source missing in article: 17 | G5 English token not in source: rollback | هشدار: 1",
+   "at": "2026-12-13T11:17:48Z",
+   "at_ts": 1797160668.062924
+  },
+  "384042": {
+   "reason": "جملهٔ «مباحث مربوط به تیونینگ 11 و 12 و 16 دسامبر، دانجن‌های +18، بررسی‌های پچ 12.2 و نمایش 20 کامنت اول بازخوردهای زیادی ثبت کرده‌اند» تیترهای متفرقهٔ سایدبار و متن صفحه‌بندی سایت را به عنوان بازخوردهای مرتبط به خبر نسبت داده که ادعایی نادرست و ساختگی است.",
+   "at": "2026-12-13T11:20:08Z",
+   "at_ts": 1797160808.487569
+  },
+  "384039": {
+   "reason": "G4 numbers from source missing in article: 1.60.1, 11, 12, 13, 16, 2.0, 2026, 22",
+   "at": "2026-12-13T11:22:49Z",
+   "at_ts": 1797160969.183638
   }
  },
  "ingest_fails": {
   "384132": 2,
   "383735": 2
  },
- "updated_at": "2026-12-13T10:01:25Z",
+ "updated_at": "2026-12-13T11:22:49Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "384031",
-    "ts": "2026-12-13T01:33:35Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 35.4,
-    "attempts": 1
-   },
-   {
-    "id": "384013",
-    "ts": "2026-12-13T01:34:05Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 30.2,
-    "attempts": 1
-   },
-   {
-    "id": "384030",
-    "ts": "2026-12-13T01:34:43Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 38.1,
-    "attempts": 1
-   },
-   {
-    "id": "384028",
-    "ts": "2026-12-13T01:35:06Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 22.6,
-    "attempts": 1
-   },
-   {
-    "id": "384011",
-    "ts": "2026-12-13T01:35:08Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 2.3,
-    "attempts": 1
-   },
    {
     "id": "384026",
     "ts": "2026-12-13T01:35:30Z",
@@ -4059,6 +4019,56 @@
     "blocks": 1,
     "warns": 1,
     "sec": 220.5,
+    "attempts": 2
+   },
+   {
+    "id": "384049",
+    "ts": "2026-12-13T11:10:56Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 1,
+    "sec": 279.7,
+    "attempts": 2
+   },
+   {
+    "id": "384046",
+    "ts": "2026-12-13T11:13:39Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 1,
+    "sec": 163.1,
+    "attempts": 2
+   },
+   {
+    "id": "384044",
+    "ts": "2026-12-13T11:17:48Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 2,
+    "warns": 1,
+    "sec": 248.8,
+    "attempts": 2
+   },
+   {
+    "id": "384042",
+    "ts": "2026-12-13T11:20:08Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 140.4,
+    "attempts": 2
+   },
+   {
+    "id": "384039",
+    "ts": "2026-12-13T11:22:49Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 160.7,
     "attempts": 2
    }
   ]
