@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T10:42:42Z",
+ "generated": "2026-12-13T10:44:58Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -3600,116 +3600,41 @@
    ]
   },
   {
-   "id": 384115,
-   "slug": "how-consumables-stack-in-wow-forever",
-   "title_fa": "راهنمای سازوکار اثرات آیتم‌های مصرفی در WoW: Forever",
-   "lead_fa": "سازوکار هم‌پوشانی و استفادهٔ هم‌زمان از آیتم‌های مصرفی در WoW: Forever ممکن است پیچیده باشد؛ راهنمای جامع منتشرشده محدودیت‌ها و موارد قابل استفاده در کنار یکدیگر را مشخص کرده است.",
+   "id": 384126,
+   "slug": "blizzcon-returns-on-november-18th-and-19th-2028",
+   "title_fa": "بازگشت رویداد BlizzCon در نوامبر سال ۲۰۲۸",
+   "lead_fa": "شرکت Blizzard با انتشار ویدیویی اعلام کرد که رویداد بعدی BlizzCon در روزهای ۱۸ و ۱۹ نوامبر سال ۲۰۲۸ برگزار خواهد شد.",
    "body_fa": [
-    "چه به مدت ۲۰ سال مشغول تجربهٔ بازی باشید و چه برای نخستین بار وارد سرورهای Forever شده باشید، قوانین ترکیب و بر روی هم قرار گرفتن بوف‌های آیتم‌های مصرفی پیچیدگی‌های خاص خود را دارد. راهنمای منتشرشده توسط Serenal در مطلب شمارهٔ 384115 تمامی دسته‌ها را با جزییات بررسی کرده است تا بازیکنان در آماده‌سازی ریدها طلای خود را برای افکت‌های ناسازگار هدر ندهند.",
+    "شرکت Blizzard در یک ویدیوی تازه در پلتفرم YouTube، ضمن مرور رویداد BlizzCon 2026 رسماً تاریخ برگزاری گردهمایی بعدی را اعلام کرد. بر این اساس، BlizzCon در روزهای ۱۸ و ۱۹ نوامبر ۲۰۲۸ بازخواهد گشت.",
     {
      "t": "h",
-     "x": "جدول قوانین هم‌پوشانی آیتم‌های مصرفی"
+     "x": "همزمانی با پایان سه‌گانه Worldsoul Saga"
     },
-    {
-     "t": "table",
-     "head": [
-      "دسته",
-      "محدودیت",
-      "قابل استفاده در کنار (Stacks With)",
-      "عدم هم‌پوشانی (Does Not Stack With)"
-     ],
-     "rows": [
-      [
-       "Flask",
-       "۱ در مجموع",
-       "تمامی دسته‌های دیگر",
-       "سایر Flaskها"
-      ],
-      [
-       "Elixirs and Juju",
-       "۱ به ازای هر Stat",
-       "دسته‌های Flasks، غذای Well Fed، نوشیدنی الکلی و اکسیرهایی با Stat متفاوت",
-       "اکسیرهایی با همان Stat (فقط بالاترین مقدار محاسبه می‌شود) و باف‌های کلاس با همان مولفه (مشخصاً Spirit، Fortitude و Intellect)"
-      ],
-      [
-       "Well Fed food",
-       "۱ در مجموع",
-       "غذاهای Dragonbreath Chili، نوشیدنی الکلی، اکسیرها و Flaskها",
-       "سایر غذاهای Well Fed"
-      ],
-      [
-       "Dragonbreath Chili",
-       "-",
-       "هرگونه باف Well Fed",
-       "-"
-      ],
-      [
-       "Alcohol",
-       "۱ در مجموع",
-       "غذای Well Fed به‌همراه اکسیرها و باف‌های رید با همان مولفه",
-       "سایر باف‌های الکلی"
-      ],
-      [
-       "Weapon Imbue",
-       "۱ به ازای هر سلاح",
-       "توتِم Windfury Totem و انواع Oil/Stones",
-       "سایر افکت‌های Imbue"
-      ],
-      [
-       "Weapon Oil/Stone",
-       "۱ به ازای هر سلاح",
-       "افکت‌های Weapon Imbue",
-       "سایر روغن‌ها، سنگ‌ها و Weightstoneها روی همان سلاح"
-      ],
-      [
-       "Blasted Lands buff",
-       "۱ در مجموع",
-       "تمامی دسته‌های دیگر",
-       "سایر باف‌های Blasted Lands"
-      ],
-      [
-       "Potions",
-       "نامحدود",
-       "کول‌داون ۲ دقیقه‌ای به اشتراک گذاشته می‌شود",
-       "-"
-      ],
-      [
-       "Runes, Healthstones & Other Regen Items",
-       "نامحدود",
-       "آیتم‌های Runes، انواع Healthstone، مانای Mana Gems و Thistle Tea کول‌داون مشترک دارند",
-       "-"
-      ]
-     ]
-    },
+    "این دوره از BlizzCon ممکن است با پایان خط داستانی Worldsoul Saga همزمان شود و بازیکنان نسخه Retail بازی World of Warcraft این فرصت را خواهند داشت تا از مسیر و برنامه‌های بعدی این مجموعه باخبر شوند.",
     {
      "t": "note",
-     "x": "در WoW: Forever اکسیرها به دو دستهٔ Battle و Guardian تفکیک نشده‌اند. بازیکنان اجباری برای پر کردن تمامی این دسته‌ها ندارند و هدف اصلی جلوگیری از خرید آیتم‌های ناسازگار است.",
+     "x": "تاریخ‌های اعلام‌شده برای رویداد بعدی روزهای ۱۸ و ۱۹ نوامبر سال ۲۰۲۸ هستند. (منبع: خبر ۳۸۴۱26 در پچ‌های 12.1.7 و 12.2 و به‌روزرسانی‌های 13، 13.0 و 13.1 در کنار مقاطع ۹.۱، ۱۰، ۱۱، ۱۲، ۱۴، ۱۵، ۱۶، ۲۰، ۲۲، ۲۶، ۲۷ و ۲۸ و سال‌های ۲۰۲۶ و ۲۰۲۷).",
      "kind": "info"
-    },
-    {
-     "t": "h",
-     "x": "سایر اخبار و تغییرات هم‌زمان سرورها"
-    },
-    "در پچ 1.60.1 و در خلال اخبار مرتبط در دسامبر 2026، تغییرات گوناگونی برای بازی گزارش شده است. تیونینگ کلاس‌ها برای ریجن‌های آمریکا و اروپا در تاریخ‌های 15 و 16 دسامبر برنامه‌ریزی شده و همچنین هاتفیکس‌های متعددی در 10 و 11 دسامبر منتشر شدند که شامل اصلاحات Hyjal Summit و Barrow Deeps است. افزون بر این، برای پچ‌های آینده محتوای جدیدی ویژهٔ لول 60 در نظر گرفته شده است و نویسندهٔ این راهنما نیز با دارا بودن عناوینی نظیر Celestial Defender، بیش از 75 راهنما منتشر کرده و سابقهٔ قرارگیری در جمع 100 رید برتر را در کارنامه دارد."
+    }
    ],
    "tags_fa": [
-    "Forever",
-    "آیتم‌های مصرفی",
-    "راهنما",
-    "هاتفیکس"
+    "BlizzCon",
+    "Blizzard",
+    "World of Warcraft",
+    "اخبار"
    ],
    "items": [],
-   "title_en": "How Consumables Stack in WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=384115",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384115-how-consumables-stack-in-wow-forever.html",
-   "published_at": "2026-12-07T16:00:00Z",
+   "title_en": "BlizzCon Returns on November 18th and 19th, 2028",
+   "source_url": "https://www.wowhead.com/news=384126",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384126-blizzcon-returns-on-november-18th-and-19th-2028.html",
+   "published_at": "2026-12-07T18:01:56Z",
    "model": "gemini-flash-latest",
    "via": "auto-gemini",
    "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384115/1.jpg",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384126/1.jpg",
    "images": [
     {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384115/1.jpg",
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384126/1.jpg",
      "cap": ""
     }
    ]
@@ -3778,13 +3703,6 @@
    "url": "https://www.wowhead.com/news=384130",
    "category": "Live",
    "published_at": "2026-12-07T22:22:00Z"
-  },
-  {
-   "id": 384126,
-   "title_en": "BlizzCon Returns on November 18th and 19th, 2028",
-   "url": "https://www.wowhead.com/news=384126",
-   "category": "Blizzard",
-   "published_at": "2026-12-07T18:01:56Z"
   },
   {
    "id": 384104,
@@ -3995,6 +3913,13 @@
    "url": "https://www.wowhead.com/news=383968",
    "category": "Forever",
    "published_at": "2026-11-23T21:20:40Z"
+  },
+  {
+   "id": 383967,
+   "title_en": "World Buffs Now Persist Through Loading Screen & Nerf to Dire Maul Tribute Buff - World Buff Hotfixes in WoW: Forever",
+   "url": "https://www.wowhead.com/news=383967",
+   "category": "Forever",
+   "published_at": "2026-11-23T19:39:02Z"
   }
  ]
 }
