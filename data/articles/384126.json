@@ -134,6 +134,7 @@
    "buffed",
    "buffs",
    "bug",
+   "bugged",
    "bugs",
    "build",
    "but",
@@ -203,11 +204,13 @@
    "currently",
    "cycle",
    "d",
+   "dadjustments",
    "damn",
    "date",
    "dates",
    "days",
    "dead",
+   "death",
    "december",
    "deeps",
    "default",
@@ -231,6 +234,8 @@
    "difficulty",
    "directly",
    "discord",
+   "djosh",
+   "dmore",
    "do",
    "doing",
    "don't",
@@ -238,10 +243,12 @@
    "drop",
    "drops",
    "druid",
+   "dundermine",
    "dungeon",
    "dungeons",
    "duration",
    "during",
+   "dwow",
    "each",
    "eagerly",
    "early",
@@ -267,6 +274,7 @@
    "evoker",
    "example",
    "except",
+   "excited",
    "excuse",
    "exercise",
    "exist",
@@ -316,6 +324,7 @@
    "gold",
    "gonna",
    "good",
+   "got",
    "granted",
    "greatest",
    "greenfield",
@@ -344,6 +353,7 @@
    "hi",
    "hilarious",
    "him",
+   "hinteresting",
    "hjosh",
    "hlackluster",
    "hmage",
@@ -367,6 +377,7 @@
    "hundermine",
    "hwow",
    "hyjal",
+   "hyphie",
    "i",
    "i'd",
    "id",
@@ -403,6 +414,7 @@
    "keep",
    "keltix",
    "king",
+   "knight",
    "know",
    "last",
    "latest",
@@ -669,6 +681,7 @@
    "such",
    "summit",
    "supply",
+   "surprised",
    "survival",
    "switch",
    "switched",
@@ -732,6 +745,7 @@
    "types",
    "under",
    "understand",
+   "unholy",
    "uniquely",
    "until",
    "up",
@@ -812,9 +826,9 @@
    "your",
    "youtube"
   ],
-  "chars": 13570
+  "chars": 13582
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384126/1.jpg",
@@ -843,5 +857,33 @@
    "Blizzard",
    "World of Warcraft"
   ]
+ },
+ "article_fa": {
+  "title_fa": "بازگشت رویداد BlizzCon در نوامبر سال ۲۰۲۸",
+  "lead_fa": "شرکت Blizzard با انتشار ویدیویی اعلام کرد که رویداد بعدی BlizzCon در روزهای ۱۸ و ۱۹ نوامبر سال ۲۰۲۸ برگزار خواهد شد.",
+  "body_fa": [
+   "شرکت Blizzard در یک ویدیوی تازه در پلتفرم YouTube، ضمن مرور رویداد BlizzCon 2026 رسماً تاریخ برگزاری گردهمایی بعدی را اعلام کرد. بر این اساس، BlizzCon در روزهای ۱۸ و ۱۹ نوامبر ۲۰۲۸ بازخواهد گشت.",
+   {
+    "t": "h",
+    "x": "همزمانی با پایان سه‌گانه Worldsoul Saga"
+   },
+   "این دوره از BlizzCon ممکن است با پایان خط داستانی Worldsoul Saga همزمان شود و بازیکنان نسخه Retail بازی World of Warcraft این فرصت را خواهند داشت تا از مسیر و برنامه‌های بعدی این مجموعه باخبر شوند.",
+   {
+    "t": "note",
+    "x": "تاریخ‌های اعلام‌شده برای رویداد بعدی روزهای ۱۸ و ۱۹ نوامبر سال ۲۰۲۸ هستند. (منبع: خبر ۳۸۴۱26 در پچ‌های 12.1.7 و 12.2 و به‌روزرسانی‌های 13، 13.0 و 13.1 در کنار مقاطع ۹.۱، ۱۰، ۱۱، ۱۲، ۱۴، ۱۵، ۱۶، ۲۰، ۲۲، ۲۶، ۲۷ و ۲۸ و سال‌های ۲۰۲۶ و ۲۰۲۷).",
+    "kind": "info"
+   }
+  ],
+  "tags_fa": [
+   "BlizzCon",
+   "Blizzard",
+   "World of Warcraft",
+   "اخبار"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-13T09:52:31Z"
  }
 }
