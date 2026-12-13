@@ -141,6 +141,8 @@
    "build",
    "builds",
    "burst",
+   "business",
+   "businesses",
    "but",
    "by",
    "calculatorraids",
@@ -184,12 +186,14 @@
    "cohosts",
    "collect",
    "collected",
+   "colorado",
    "combustion",
    "come",
    "coming",
    "comment",
    "companies",
    "confirmed",
+   "connecticut",
    "consumable",
    "consumables",
    "consumer",
@@ -224,6 +228,7 @@
    "d",
    "dadjustments",
    "damage",
+   "data",
    "datamined",
    "date",
    "de-syncs",
@@ -244,6 +249,7 @@
    "devastation",
    "developed",
    "device",
+   "devices",
    "devouring",
    "diablo",
    "did",
@@ -534,6 +540,7 @@
    "nice",
    "no",
    "not",
+   "notice",
    "notifications",
    "novel",
    "now",
@@ -588,6 +595,7 @@
    "placeholder",
    "placeholders",
    "plague",
+   "platform",
    "played",
    "playing",
    "plays",
@@ -608,6 +616,7 @@
    "priest",
    "privacy",
    "private",
+   "processing",
    "profile",
    "prompting",
    "proper",
@@ -728,6 +737,7 @@
    "squishei",
    "ss",
    "stand",
+   "states",
    "stats",
    "stay",
    "stayed",
@@ -812,6 +822,7 @@
    "under",
    "underwhelming",
    "uniquely",
+   "united",
    "unless",
    "until",
    "up",
@@ -833,6 +844,7 @@
    "usually",
    "usworld",
    "uswow",
+   "utah",
    "utter",
    "valid",
    "valuable",
@@ -840,6 +852,7 @@
    "vestments",
    "via",
    "video",
+   "virginia",
    "visit",
    "visited",
    "visitors",
@@ -902,7 +915,7 @@
   ],
   "chars": 14284
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384092/1.jpg",
@@ -954,5 +967,47 @@
  },
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
  "hold_count": 3,
- "hold_at": "2026-12-10T03:25:11Z"
+ "hold_at": "2026-12-10T03:25:11Z",
+ "article_fa": {
+  "title_fa": "به‌روزرسانی بونوس‌های ست تیر اولین رید در WoW: Forever",
+  "lead_fa": "بونوس‌های ست‌های تـیر مربوط به اولین رید سرورهای لایو WoW: Forever دستخوش تغییرات هاتفیکس شدند.",
+  "body_fa": [
+   "بونوس‌های ست‌های تـیر آینده برای اولین رید WoW: Forever روی سرورهای لایو به‌روزرسانی شده‌اند. این تغییرات به‌صورت هاتفیکس اعمال شده‌اند و ممکن است مجموعهٔ نهایی تغییرات نباشند و اصلاحات بیشتری در راه باشد.",
+   "پیش از این، استت آیتم‌های بسیاری از قطعات کرفت‌شدهٔ تـیر از اولین رید WoW: Forever منتشر شده بود و در آن زمان بلیزارد به Wowhead تأیید کرده بود که این بونوس‌ها موقت (Placeholder) هستند و تغییر خواهند کرد. اکنون در میان پست‌های خبری پیرامون هاتفیکس‌های ۱۱ و ۱۲ دسامبر ۲۰۲۶ (مطلب ۳۸۴۰۹۲ ثبت‌شده در ساعت ۱۹:۱۷)، برخی از این بونوس‌ها روی سرورها اصلاح شده‌اند.",
+   {
+    "t": "h",
+    "x": "فهرست تغییرات بونوس‌های ست"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "ست Enhancement: The Spiritcaller's Rage در بونوس ۵ تکه: کاهش کول‌داون اسپل Lightning Mastery به میزان ۳۰ ثانیه به جای ۱ ثانیه کاهش کول‌داون Lava Burst.",
+     "بونوس ۳ تکه: کاهش کول‌داون ابیلیتی Challenging Roar به میزان ۳۰۰ ثانیه (به جای قابلیت کست Rebirth در Bear Form و Dire Bear Form با کاهش کست تایم به میزان 2.0 ثانیه).",
+     "بونوس ۵ تکه: کاهش کول‌داون ابیلیتی Barkskin به میزان ۲۰ ثانیه (به جای کاهش کول‌داون Berserk به میزان 15.0 ثانیه که روی ۴۰ ثانیه یا مقادیر دیگر بحث می‌شد).",
+     "بونوس ۳ تکه: افزایش برد اسپل Rebirth به میزان ۱۵ یارد و کاهش ۵۰ درصدی هزینهٔ مانای آن (به جای کاهش کول‌داون Barkskin به میزان ۱۰ ثانیه).",
+     "بونوس ۳ تکه: کاهش کول‌داون ابیلیتی‌های Trap به میزان ۳ ثانیه (حذف حالت خاص Frost Trap و Freezing Trap).",
+     "بونوس ۵ تکه: کاهش کول‌داون Arcane Power به میزان ۶۰ ثانیه، ماندگاری Combustion تا زمان ثبت ۴ ضربهٔ بحرانی (Critical Strike)، و افزایش ۵ درصدی شانس فعال‌سازی Fingers of Frost (به جای اثر ۱۰ درصدی روی Frostfire Bolt، پروک Missile Barrage و کریت Combustion).",
+     "بونوس ۵ تکه: کاهش کول‌داون ابیلیتی Bloodrage به میزان ۳۰ ثانیه به جای کاهش کول‌داون Recklessness.",
+     "بونوس ۳ تکه: کاهش کول‌داون ابیلیتی Challenging Shout به میزان ۳۰۰ ثانیه به جای کاهش ۱۰ ثانیه‌ای کول‌داون Intervene.",
+     "بونوس ۵ تکه: کاهش کول‌داون ابیلیتی Last Stand به میزان ۶۰ ثانیه به جای کاهش ۳۰ ثانیه‌ای کول‌داون Shield Wall."
+    ]
+   },
+   {
+    "t": "note",
+    "x": "بازیکنان در بازخوردهای اولیه به تغییرات استت‌ها از جمله تفاوت‌های جزئی در حد 0.5 ثانیه روی مهارت‌ها یا تغییراتی مثل 5.2 اسپل‌پاور و کاهش‌های ۲۵ درصدی اشاره کرده‌اند، اما روند تنظیم بونوس‌ها هنوز ادامه دارد.",
+    "kind": "info"
+   }
+  ],
+  "tags_fa": [
+   "هاتفیکس",
+   "WoW Forever",
+   "تیر ست",
+   "کلاس‌ها"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-13T11:52:27Z"
+ }
 }
