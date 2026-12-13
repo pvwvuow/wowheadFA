@@ -34,6 +34,7 @@
   "entities": [
    "a",
    "a-moving",
+   "ability",
    "able",
    "about",
    "according",
@@ -42,12 +43,15 @@
    "across",
    "actions",
    "active",
+   "activity",
    "actually",
    "ad",
    "ad-free",
    "add",
    "added",
+   "additionally",
    "address.subscribe",
+   "ads",
    "ads.keep",
    "adult",
    "advance",
@@ -55,6 +59,7 @@
    "advertising",
    "adverts",
    "advisit",
+   "affect",
    "after",
    "aggregated",
    "ago",
@@ -71,6 +76,7 @@
    "american",
    "amount",
    "an",
+   "analytics",
    "anara",
    "and",
    "announced",
@@ -142,6 +148,7 @@
    "chats",
    "chillwind",
    "choose",
+   "clarification",
    "class",
    "classestrending",
    "classic",
@@ -161,10 +168,12 @@
    "consumable",
    "consumables",
    "consumer",
+   "contact",
    "contains",
    "content",
    "continue",
    "continues",
+   "controls",
    "cookie",
    "cookies",
    "cool",
@@ -176,6 +185,7 @@
    "counting",
    "course",
    "covers",
+   "cpra",
    "crates",
    "crazy",
    "crop",
@@ -198,6 +208,7 @@
    "default",
    "defeated",
    "delves",
+   "department",
    "deployed",
    "design",
    "desktop",
@@ -230,6 +241,7 @@
    "either",
    "email",
    "enable",
+   "enabled",
    "end",
    "enjoyer",
    "ensure",
@@ -240,6 +252,7 @@
    "euwow",
    "even",
    "evoker",
+   "exercise",
    "exists",
    "expanded",
    "expansion",
@@ -277,6 +290,7 @@
    "function",
    "functioning",
    "funny",
+   "further",
    "g",
    "gained",
    "game",
@@ -302,6 +316,7 @@
    "h",
    "habitat",
    "hadjustments",
+   "hand",
    "happening",
    "haretic",
    "has",
@@ -390,6 +405,7 @@
    "layers",
    "least",
    "legacy",
+   "legal",
    "legion",
    "less",
    "lettin",
@@ -397,6 +413,7 @@
    "lich",
    "like",
    "link",
+   "link.if",
    "list",
    "listsplayer",
    "live",
@@ -494,6 +511,7 @@
    "paladin",
    "pandaria",
    "part",
+   "parties",
    "partners",
    "parts",
    "party",
@@ -504,6 +522,7 @@
    "performance",
    "perhaps",
    "personal",
+   "personalize",
    "personalized",
    "personally",
    "pet",
@@ -516,6 +535,7 @@
    "plays",
    "please",
    "pleased",
+   "plugin",
    "pmpatch",
    "pocket",
    "podcast",
@@ -600,6 +620,7 @@
    "seeing",
    "seems",
    "selkiesidhe",
+   "sell",
    "send",
    "sense",
    "sentinel",
@@ -666,6 +687,7 @@
    "systems",
    "t",
    "tactics",
+   "take",
    "takedowns",
    "taken",
    "talebound",
@@ -712,6 +734,7 @@
    "toolsdiscord",
    "topicsmidnightpatch",
    "toss",
+   "track",
    "trackers",
    "traffic",
    "tuning",
@@ -719,6 +742,7 @@
    "type",
    "types",
    "u",
+   "under",
    "unhappy",
    "unholy",
    "unique",
@@ -745,6 +769,7 @@
    "usworld",
    "uswow",
    "utah",
+   "valid",
    "valuable",
    "vanilla",
    "verifiable",
@@ -812,7 +837,7 @@
    "your",
    "zerg"
   ],
-  "chars": 13333
+  "chars": 13483
  },
  "status": "new",
  "images": [
@@ -826,55 +851,84 @@
  "hold_count": 4,
  "hold_at": "2026-12-13T05:00:49Z",
  "last_rejected": {
-  "title_fa": "انتشار آمار جدید بلیزارد برای نسخه‌های مختلف World of Warcraft",
-  "lead_fa": "بلیزارد داده‌ها و آمارهای تازه‌ای را برای نسخه‌های بازی از جمله بسته الحاقی Midnight و WoW: Forever منتشر کرد.",
+  "title_fa": "انتشار آمار رسمی بلیزارد برای بسته‌های Midnight و WoW: Forever و MoP Classic",
+  "lead_fa": "بلیزارد مجموعه‌ای از داده‌ها و ارقام رسمی بازی را برای سه نسخهٔ مختلف World of Warcraft از جمله Midnight و WoW: Forever منتشر کرد.",
   "body_fa": [
-   "شرکت Blizzard آمار رسمی تازه‌ای را از عملکرد بازیکنان در نسخه‌های مختلف World of Warcraft به اشتراک گذاشته است که بخش‌های گوناگونی از گیم‌پلی را پوشش می‌دهد.",
+   "شرکت Blizzard آمار رسمی جدیدی را برای هر سه نسخهٔ World of Warcraft به اشتراک گذاشته است که جزئیات جالبی از عملکرد بازیکنان را نشان می‌دهد.",
    {
     "t": "h",
-    "x": "آمارهای بسته الحاقی Midnight"
+    "x": "آمار بسته الحاقی Midnight"
    },
    {
     "t": "ul",
     "xs": [
-     "بیش از 68.9 میلیون هدف Prey شکست خورده‌اند.",
-     "بیش از ۳ میلیارد اقدام در زمینه housing decor انجام گرفته است.",
-     "بسته الحاقی Midnight بیش از 1.3 میلیون دلار برای بنیاد Habitat for Humanity جمع‌آوری کرده است."
+     "بیش از ۶۸.۹ میلیون هدف Prey شکست خورده‌اند.",
+     "بیش از ۳ میلیارد اقدام در زمینهٔ housing decor ثبت شده است.",
+     "اکسپنشن Midnight بیش از ۱.۳ میلیون دلار برای خیریه Habitat for Humanity جمع‌آوری کرده است."
     ]
    },
    {
     "t": "h",
-    "x": "آمارهای عنوان WoW: Forever و خریدهای بازیکنان"
+    "x": "آمار نسخه WoW: Forever"
    },
    {
     "t": "ul",
     "xs": [
-     "پرفروش‌ترین آیتم بازی [[item:Sharp Arrow]] با بیش از 5.2 میلیارد بار خرید بوده است.",
-     "مسیر پروازی Sentinel Hill به Stormwind با بیش از ۹ میلیون پرواز، پرکاربردترین مسیر نام گرفته است.",
-     "بیش از 472 میلیون آیتم بذر و محصول کشاورزی در سال 2026 به دست آمده است.",
-     "بیش از 117 میلیون واحد از Mogu Pumpkin در AH فروخته شده است."
+     "پرفروش‌ترین آیتم Sharp Arrow با بیش از ۵.۲ میلیارد بار خرید بوده است.",
+     "پرکاربردترین Flight Path مسیر Sentinel Hill به Stormwind با بیش از ۹ میلیون پرواز گزارش شده است.",
+     "در سال ۲۰۲۶ بیش از ۴۷۲ میلیون آیتم دانه و محصول زراعی به دست آمده است.",
+     "بیش از ۱۱۷ میلیون واحد از Mogu Pumpkin در AH به فروش رفته است."
     ]
    },
    {
     "t": "h",
-    "x": "سایر آمارهای پیرامونی و گزارش‌های ثبت‌شده"
+    "x": "جزئیات تکمیلی و بازتاب‌ها"
    },
-   "در داده‌ها و مباحث تکمیلی مرتبط با خبر شماره 384135 و آپدیت‌های پچ 12.1.7 و پچ 12.2، جزئیات متعددی قید شده است:",
+   "در داده‌های منتشرشده حول این رویدادها، آمارهای مربوط به رویداد BlizzCon و سایر آثار نیز قرار دارد. در میان گزارش‌ها و بررسی‌های اخیر سایت (از جمله در خبر ۳۸۴۱۳۵)، مباحث مربوط به Patch 12.1.7 و پچ ۱۲.۲ برای ست‌های Unholy Death Knight و Survival مطرح بوده‌اند. همچنین برنامه‌های تنظیمات کلاسی و هاتفیکس‌ها برای تاریخ‌های ۱۱ و ۱۲ و ۱۵ و ۱۶ دسامبر سال ۲۰۲۶ و تغییرات در هفدهمین به‌روزرسانی‌ها به چشم می‌خورد.",
    {
-    "t": "ul",
-    "xs": [
-     "تغییرات کلاس‌ها برای تاریخ‌های 15 و 16 دسامبر برنامه‌ریزی شده و هاتفیکس‌های متعددی در تاریخ‌های 11 و 12 دسامبر سال 2026 در دسترس قرار گرفتند؛ از جمله گزارش‌هایی که 13 و 17 ساعت قبل منتشر شدند.",
-     "در بازخوردهای آماری، اشاره به کمبود تقریباً 100 هزار هدف تا رقم رند تارگت‌های شکار و ثبت 11.6 میلیون نابودی هدف به چشم می‌خورد.",
-     "در بحث‌های جامعه بازیکنان، افت از اوج 1.6 میلیونی به ارقامی کمتر از 560000 بازیکن و کاهش تا سطح 400 نفر و مقایسه در 20 دیدگاه اول ثبت شده است."
+    "t": "table",
+    "head": [
+     "شاخص یا تخمین آماری",
+     "مقدار"
+    ],
+    "rows": [
+     [
+      "تعداد هدف Prey شکست‌خورده",
+      "بیش از ۶۸.۹ میلیون"
+     ],
+     [
+      "کسری تا رقم گرد Prey طبق نظر کاربران",
+      "۱۰۰ هزار (100k)"
+     ],
+     [
+      "تیک‌داون‌های Xalatath اشاره‌شده",
+      "۱۱.۶ میلیون"
+     ],
+     [
+      "حساب‌های Forever در اوج / وضعیت اخیر",
+      "۱.۶ میلیون در اوج / کمتر از ۵۶۰۰۰۰ کاربر"
+     ],
+     [
+      "تعداد بازیکنان Classic طبق تخمین آماری",
+      "۴۰۰ کاربر"
+     ],
+     [
+      "ارزش تیرهای خریداری‌شده",
+      "حدود ۱۳۰۰۰۰ گلد (130k)"
+     ]
     ]
    },
-   "بلیزارد در کنار این اطلاعات، آمارهایی را برای رویداد BlizzCon و سایر آثار خود نیز در دسترس قرار داده است."
+   {
+    "t": "note",
+    "x": "این آمار توسط Blizzard برای نسخه‌های مختلف ارائه شده و داده‌های بیشتری نیز برای بازی‌های دیگر منتشر شده است. صفحهٔ نظرات در ۲۰ دیدگاه نخستین خود این آمار را تحلیل کرده است.",
+    "kind": "info"
+   }
   ],
   "tags_fa": [
+   "آمار بازی",
    "Midnight",
    "WoW Forever",
-   "آمار بلیزارد",
-   "اخبار وارکرفت"
+   "MoP Classic"
   ]
  }
 }
