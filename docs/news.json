@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T09:27:11Z",
+ "generated": "2026-12-13T10:42:42Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -3310,6 +3310,81 @@
    ]
   },
   {
+   "id": 384134,
+   "slug": "off-screen-talents-fixed-class-tuning-now-live-wow-forever-hotfixes-fo",
+   "title_fa": "رفع باگ تلنت‌های مخفی و اعمال تغییرات تعادل کلاس‌ها در WoW: Forever",
+   "lead_fa": "بلیزارد در هاتفیکس‌های جدید WoW: Forever باگ تلنت‌های خارج از صفحه را برطرف کرد و موج جدیدی از تغییرات تعادل کلاس‌ها و اصلاحات مأموریت‌ها را به مرحله اجرا درآورد.",
+   "body_fa": [
+    "در به‌روزرسانی اخیر WoW: Forever در تاریخ ۷ دسامبر 2026 با شناسه خبر 384134 در پچ 1.60.1، مشکل دسترسی ناخواسته به برخی از تلنت‌های مراحل اولیه توسعه برای کلاس‌های Priest و Hunter برطرف شده و امتیازهای تلنت صرف‌شده روی آن‌ها بازگردانده شده است.",
+    {
+     "t": "quote",
+     "x": "طی چند هفته گذشته شاهد بودیم که تعداد فزاینده‌ای از بازیکنان WoW: Forever مسیر لول‌آپ خود را تا لول 60 به پایان رسانده‌اند. ما داده‌های زیادی در مورد نحوه عملکرد کلاس‌ها به دست آورده‌ایم و بازخورد مستقیم بازیکنان نیز با این داده‌ها همخوانی دارد. به این نتیجه رسیده‌ایم که یک دور تنظیمات تعادلی برای کلاس‌ها لازم است تا عملکرد کلاس‌هایی که ضعیف‌تر یا قوی‌تر ظاهر شده‌اند به یکدیگر نزدیک‌تر شود. تغییرات اعلام‌شده قبلی Hunter هفته گذشته فعال شد و مابقی تغییرات نیز پس از آن به بازی آمدند.",
+     "by": "یادداشت سازندگان بلیزارد"
+    },
+    {
+     "t": "h",
+     "x": "تغییرات تعادل کلاس‌ها"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "کلاس Druid: بونوس Dodge تلنت Natural Reaction به ۲/۴/۶/۸/10% افزایش یافت (قبلاً ۱/۲/۳/۴/۵٪ بود). مقدار Armor به ازای هر لول در Thick Hide به ۱/۲/۳ رسید (قبلاً 0.66/1.33/۲ بود). دمیج اسلحه به ازای هر استک Lacerate به 20% افزایش یافت (قبلاً 10% بود). مولتی‌پلیر ترت تولیدی Maul به 1.2 (قبلاً 1.75)، ترت دمیج اسلحه Lacerate به 1.5 (قبلاً 3.33)، ترت دمیج در طول زمان Lacerate به 2.3 (قبلاً 3.33) و ترت Primal Bite به 2.1 (قبلاً ۳) تغییر کرد.",
+      "کلاس Paladin: بونوس Righteous Fury برای تمام ترت تولیدی به 80% رسید (قبلاً 33% بود). دمیج مهارت‌های Seal of Fury و Judgement of Fury و Holy Shield تقریباً 18% کاهش یافت. توانایی Seal of Fury اکنون 100% دمیج واردشده را به جذب دمیج (absorb) تبدیل می‌کند (قبلاً 50% بود). تلنت Improved Righteous Fury میزان دمیج دریافتی را در زمان فعال بودن ۴/۸/12% کاهش می‌دهد (قبلاً ۳/۶/۹٪ بود). هیل پایه Holy Shock قبل از مادیفایرها 20% افزایش یافته و مزایای Oath of Light تقریباً 50% بیشتر شده است.",
+      "کلاس Priest: تلنت Shadow Weaving اکنون به ازای هر استک دمیج Shadow را ۳٪ افزایش می‌دهد (قبلاً ۲٪ بود). تلنت Improved Mind Flay دمیج تیک‌های بعدی Mind Flay را به میزان ۱۸/25% افزایش می‌دهد (قبلاً 10/20% بود).",
+      "کلاس Rogue: دمیج Deadly Poison به میزان ۳۵٪ و Instant Poison به میزان 20% افزایش یافت. دمیج Mutilate به 100% دمیج اسلحه رسید (قبلاً ۹۰٪ بود) و دمیج آن به اهداف مسموم 50% افزایش یافته است (قبلاً 20% بود). تلنت Aggression دمیج Eviscerate و Sinister Strike را ۱۰/۲۰/30% افزایش می‌دهد (قبلاً ۵/۱۰/15% بود). مهارت Hemorrhage اکنون 145% دمیج اسلحه وارد می‌کند (قبلاً 100% بود) و با دگر به 210% می‌رسد (قبلاً 145% بود) و دمیج Rupture و Garrote را ۴۰٪ بالا می‌برد (قبلاً 15% بود). فعال شدن Boot Knife هزینه انرژی فینیشر بعدی را 10 واحد کاهش می‌دهد. سقف دمیج ذخیره‌شده Death Mark نیز 50% افزایش یافته است.",
+      "کلاس Shaman: تلنت Call of Thunder اکنون هزینه مانای مهارت‌های Lightning Bolt و Chain Lightning را 50% کاهش می‌دهد. کول‌داون مهارت Lightning Mastery به ۲ دقیقه کاهش یافت (قبلاً ۳ دقیقه بود). همچنین Maelstrom Weapon شانس Spell Hit را ۱/۳/۵/۷/۹٪ افزایش می‌دهد و دمیج Lightning Bolt را به ازای هر استک ۳/۶/۹/۱۲/15% بیشتر می‌کند."
+     ]
+    },
+    {
+     "t": "quote",
+     "x": "ما پیش‌بینی می‌کنیم که با رسیدن بازیکنان بیشتر به لول 60 و دستیابی به ابزارها و تجهیزات قوی‌تر از منابع مختلف، تنظیمات بیشتری را در آینده اعمال کنیم. زمان اعمال این تغییرات را اطلاع‌رسانی خواهیم کرد.",
+     "by": "یادداشت سازندگان بلیزارد"
+    },
+    {
+     "t": "h",
+     "x": "اصلاحات سیستم لوت، آیتم‌ها و مأموریت‌ها"
+    },
+    "پاداش‌های Bind-on-Pickup از باس‌ها اکنون تنها به بازیکنانی تعلق می‌گیرد که هنگام شکست باس حضور داشته‌اند؛ این قاعده صندوقچه Tribute در انتهای دانجن Dire Maul را نیز شامل می‌شود.",
+    {
+     "t": "ul",
+     "xs": [
+      "مشکل عدم اعطای Ranged Attack Power در معجون‌های [[item:Potion of Demon Slaying]] و [[item:Potion of Beast Slaying]] برطرف شد.",
+      "اشکال ظاهری عدم نمایش تخصص (Expertise) روی برخی آیتم‌ها از جمله بونوس ۵ تکه ست Deathbone برطرف شد.",
+      "آیتم [[item:Draconic Infused Emblem]] دیگر روی انتقال دمیج صفر از طریق Soul Link فعال نمی‌شود.",
+      "آیتم [[item:Whitemane's Chapeau]] اکنون به درستی زمان کست اسپل Revive مربوط به دروید را کاهش می‌دهد.",
+      "مشکل عدم نمایش دستور ساخت [[item:Pattern: Cenarion Herb Bag]] نزد فروشنده Mishta برطرف شد.",
+      "در منطقه Burning Steppes آیتم کوئست The Black Dragonflight Molt از Frenzied Black Drake برای مأموریت A Taste of Flame برای همه اعضای پارتی دراپ می‌شود.",
+      "در منطقه Badlands برای مأموریت Badlands Reagent Run مکان کرکس‌های بیشتری جهت دریافت Buzzard Gizzards مشخص شده و تعداد کرکس‌ها در این ناحیه افزایش یافته است."
+     ]
+    },
+    {
+     "t": "note",
+     "x": "در جدول زمانی هاتفیکس‌ها تاریخ‌های ۱۱ و 13 و 14 و 16 دسامبر دیده می‌شود؛ همچنین در بحث‌های کامیونیتی درباره تراز قدرت در PvP به مواردی مثل ضریب 0.25 برای Assa و 2.89 برای Shadow Priest، تمام شدن مانا ظرف 19 ثانیه، پرداخت مبالغی مثل 200 گلد، سطح لول 21 و 23 اشاره شده است.",
+     "kind": "info"
+    }
+   ],
+   "tags_fa": [
+    "هاتفیکس",
+    "WoW Forever",
+    "تیونینگ کلاس‌ها"
+   ],
+   "items": [],
+   "title_en": "Off-Screen Talents Fixed, Class Tuning Now Live - WoW: Forever Hotfixes for December 7, 2026",
+   "source_url": "https://www.wowhead.com/news=384134",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384134-off-screen-talents-fixed-class-tuning-now-live-wow-forever-hotfixes-fo.html",
+   "published_at": "2026-12-08T01:23:29Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384134/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384134/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
    "id": 384132,
    "slug": "vendor-price-nerfed-on-some-end-game-dungeon-crafting-materials-in-wow",
    "title_fa": "کاهش ۸۰ درصدی قیمت فروش متریال دانجن‌های پایانی در WoW: Forever",
@@ -3638,54 +3713,6 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384107,
-   "slug": "new-knight-armor-sets-coming-in-patch-12-2",
-   "title_fa": "کشف ست‌های جدید زره شوالیه در PTR پچ 12.2",
-   "lead_fa": "در جدیدترین بررسی‌های سرور آزمایشی PTR پچ 12.2، ست‌های زره شوالیه به همراه سلاح‌های هماهنگ شناسایی شده‌اند.",
-   "body_fa": [
-    "در جریان کاوش داده‌های سرور PTR پچ 12.2 و گزارش شماره 384107 منتشرشده در تاریخ 2026-12-06، ست‌های جدیدی موسوم به Filigreed Knight به همراه سلاح‌های هماهنگ با آن‌ها کشف شده‌اند که پس از به‌روزرسانی 12.1.7 توجه بازیکنان را جلب کرده است.",
-    {
-     "t": "h",
-     "x": "نحوه دسترسی و منابع زره‌ها"
-    },
-    "طبق اطلاعات فعلی استخراج‌شده از این نسخه آزمایشی، روش‌های متفاوتی برای به دست آوردن رنگ‌بندی‌های گوناگون این ست‌ها وجود دارد:",
-    {
-     "t": "ul",
-     "xs": [
-      "منبع دسترسی چندین مدل از این ست‌ها بخش Trading Post مشخص شده است.",
-      "مدل‌های Brass و Platinum در حال حاضر منبع مشخصی درون فایل‌های بازی ندارند."
-     ]
-    },
-    {
-     "t": "note",
-     "x": "این مجموعه‌ها شامل ست‌های کامل به همراه سلاح‌های متناسب با طراحی آن‌ها هستند.",
-     "kind": "info"
-    },
-    "در کنار این زره‌ها، گزارش‌های دیگری از تغییرات اخیر در بازه ۱۱ تا ۲۲ ساعت گذشته از جمله تنظیمات روزهای 11 و 12 و 15 دسامبر سال 2026 در پچ‌های جاری منتشر شده بود، و اکنون این ست‌های شوالیه نیز بخشی از محتوای کشف‌شده برای آینده محسوب می‌شوند و ۲۰ دیدگاه اولیه پیرامون ظاهر آن‌ها به ثبت رسیده است."
-   ],
-   "tags_fa": [
-    "پچ 12.2",
-    "PTR",
-    "زره",
-    "تراسموگ"
-   ],
-   "items": [],
-   "title_en": "New Knight Armor Sets Coming in Patch 12.2",
-   "source_url": "https://www.wowhead.com/news=384107",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384107-new-knight-armor-sets-coming-in-patch-12-2.html",
-   "published_at": "2026-12-06T19:00:00Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384107/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384107/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
@@ -3744,13 +3771,6 @@
    "url": "https://www.wowhead.com/news=384135",
    "category": "WoW",
    "published_at": "2026-12-08T02:37:10Z"
-  },
-  {
-   "id": 384134,
-   "title_en": "Off-Screen Talents Fixed, Class Tuning Now Live - WoW: Forever Hotfixes for December 7, 2026",
-   "url": "https://www.wowhead.com/news=384134",
-   "category": "Forever",
-   "published_at": "2026-12-08T01:23:29Z"
   },
   {
    "id": 384130,
@@ -3968,6 +3988,13 @@
    "url": "https://www.wowhead.com/news=383972",
    "category": "Forever",
    "published_at": "2026-11-24T02:10:52Z"
+  },
+  {
+   "id": 383968,
+   "title_en": "Uldaman Boss Drops Loot Again But Item Vendor Price Nerfed",
+   "url": "https://www.wowhead.com/news=383968",
+   "category": "Forever",
+   "published_at": "2026-11-23T21:20:40Z"
   }
  ]
 }

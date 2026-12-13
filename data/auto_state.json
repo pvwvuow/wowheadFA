@@ -1,27 +1,7 @@
 {
  "day": "2026-12-13",
- "published_today": 4,
+ "published_today": 5,
  "held": {
-  "384134": {
-   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
-   "at": "2026-12-13T06:38:57Z",
-   "at_ts": 1797143937.126967
-  },
-  "384052": {
-   "reason": "جدول انتهای متن شامل اطلاعات ساختگی، بی‌معنی یا نامربوط از بخش کامنت‌های کاربران است (نظیر «ساعت‌های 10، 11، 12...» و «احتمال WoW 2.0») که در محتوای خبری اصلی وجود ندارد.",
-   "at": "2026-12-13T06:42:54Z",
-   "at_ts": 1797144174.075553
-  },
-  "384039": {
-   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
-   "at": "2026-12-13T06:45:45Z",
-   "at_ts": 1797144345.320541
-  },
-  "383630": {
-   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
-   "at": "2026-12-13T06:57:08Z",
-   "at_ts": 1797145028.394359
-  },
   "383962": {
    "reason": "جملهٔ پایانی شامل «شناسه ثبت‌شده برای خبر ۳۸۳۹۶۲ در نشانی منبع قابل مشاهده است» ادعایی اضافه و ناموجود در متن منبع است. | هشدار: 1",
    "at": "2026-12-13T09:00:32Z",
@@ -31,15 +11,31 @@
    "reason": "G4 numbers from source missing in article: 120, 99",
    "at": "2026-12-13T09:14:19Z",
    "at_ts": 1797153259.128405
+  },
+  "384139": {
+   "reason": "G4 numbers from source missing in article: 0.5, 1.60.1, 10, 11, 11:06, 12, 13, 14",
+   "at": "2026-12-13T10:28:23Z",
+   "at_ts": 1797157703.635223
+  },
+  "384136": {
+   "reason": "G4 numbers from source missing in article: 10, 12.1.0, 12.2, 12.7.5, 13, 15, 16, 22",
+   "at": "2026-12-13T10:33:19Z",
+   "at_ts": 1797157999.419518
+  },
+  "384135": {
+   "reason": "جدول مقاله ادعاها و حدسیات کاربران در بخش نظرات (مانند ۱.۶ میلیون کاربر Forever در اوج، افت به زیر ۵۶۰۰۰۰ کاربر، ۴۰۰ پلیر Classic و ۱۱.۶ میلیون تیک‌داون Xalatath) را به عنوان داده و تخمین آماری موثق مطرح کرده، در حالی که این‌ها صرفاً کامنت‌های غیررسمی کاربران بوده و آمار رسمی بلیزارد نیستند. | جمله مربوط به «تاریخ‌های ۱۱ و ۱۲ و ۱۵ و ۱۶ دسامبر سال ۲۰۲۶ و تغییرات در هفدهمین به‌روزرسانی‌ها» برگرفته ا",
+   "at": "2026-12-13T10:38:35Z",
+   "at_ts": 1797158315.583352
+  },
+  "384130": {
+   "reason": "جدول انتهای مقاله با عنوان «تیتر اخبار جانبی سایت» حاوی اطلاعات نامربوط سایدبار، بخش نظرات و متادیتای صفحه است که ارتباطی با موضوع خبر ندارد و نباید در متن مقاله آورده شود.",
+   "at": "2026-12-13T10:40:29Z",
+   "at_ts": 1797158429.647519
   }
  },
  "ingest_fails": {
   "384132": 2,
   "383735": 3,
-  "384139": 1,
-  "384136": 1,
-  "384135": 1,
-  "384130": 1,
   "384126": 1,
   "384104": 1,
   "384092": 1,
@@ -56,60 +52,10 @@
   "384011": 1,
   "383263": 1
  },
- "updated_at": "2026-12-13T09:22:59Z",
+ "updated_at": "2026-12-13T10:40:29Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "384020",
-    "ts": "2026-12-13T02:17:19Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 48.7,
-    "attempts": 1
-   },
-   {
-    "id": "383263",
-    "ts": "2026-12-13T02:17:44Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 24.3,
-    "attempts": 1
-   },
-   {
-    "id": "383988",
-    "ts": "2026-12-13T02:18:09Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 25.5,
-    "attempts": 1
-   },
-   {
-    "id": "383986",
-    "ts": "2026-12-13T02:18:31Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 21.8,
-    "attempts": 1
-   },
-   {
-    "id": "383812",
-    "ts": "2026-12-13T02:18:56Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 25.1,
-    "attempts": 1
-   },
    {
     "id": "383978",
     "ts": "2026-12-13T02:19:21Z",
@@ -4059,6 +4005,56 @@
     "warns": 0,
     "sec": 97.8,
     "attempts": 1
+   },
+   {
+    "id": "384139",
+    "ts": "2026-12-13T10:28:23Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 144.3,
+    "attempts": 2
+   },
+   {
+    "id": "384136",
+    "ts": "2026-12-13T10:33:19Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 295.8,
+    "attempts": 2
+   },
+   {
+    "id": "384135",
+    "ts": "2026-12-13T10:38:35Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 3,
+    "warns": 0,
+    "sec": 316.2,
+    "attempts": 2
+   },
+   {
+    "id": "384134",
+    "ts": "2026-12-13T10:39:37Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 1,
+    "sec": 62.1,
+    "attempts": 2
+   },
+   {
+    "id": "384130",
+    "ts": "2026-12-13T10:40:29Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 51.9,
+    "attempts": 2
    }
   ]
  }
