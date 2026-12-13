@@ -1,22 +1,7 @@
 {
  "day": "2026-12-13",
- "published_today": 1,
+ "published_today": 2,
  "held": {
-  "384134": {
-   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
-   "at": "2026-12-13T06:38:57Z",
-   "at_ts": 1797143937.126967
-  },
-  "384052": {
-   "reason": "جدول انتهای متن شامل اطلاعات ساختگی، بی‌معنی یا نامربوط از بخش کامنت‌های کاربران است (نظیر «ساعت‌های 10، 11، 12...» و «احتمال WoW 2.0») که در محتوای خبری اصلی وجود ندارد.",
-   "at": "2026-12-13T06:42:54Z",
-   "at_ts": 1797144174.075553
-  },
-  "384039": {
-   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
-   "at": "2026-12-13T06:45:45Z",
-   "at_ts": 1797144345.320541
-  },
   "383630": {
    "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
    "at": "2026-12-13T06:57:08Z",
@@ -46,66 +31,36 @@
    "reason": "پاراگراف پایانی شامل اطلاعات نامربوط، اعداد ساختگی و متن‌های نوار کناری سایت («بررسی ست‌های Tir پچ 12.2... با شناسه ۱۳... شماره‌های مرجع مانند ۱۰، ۱۰۰، ۱۰۰۰») است که ربطی به متن اصلی خبر ندارند و منبع از آن‌ها پشتیبانی نمی‌کند. | G5 English token not in source: tir",
    "at": "2026-12-13T08:32:11Z",
    "at_ts": 1797150731.784218
+  },
+  "384134": {
+   "reason": "G6 space before punctuation",
+   "at": "2026-12-13T09:50:18Z",
+   "at_ts": 1797155418.969459
+  },
+  "384104": {
+   "reason": "بند پایانی متن با ترکیب تیترهای سایدبار خبری سایت («تغییرات کلاسی ۱۵ و ۱۶ دسامبر»، «هات‌فیکس‌های ۱۰، ۱۱ و ۱۲ دسامبر» و اشاره به شمار کامنت‌ها) ادعاهای نامربوط به موضوع خبر اضافه کرده است در حالی که متن اصلی درباره آیتم‌های وندور Timewalking در پچ 12.2 است.",
+   "at": "2026-12-13T09:55:24Z",
+   "at_ts": 1797155724.362451
+  },
+  "384092": {
+   "reason": "ادعای «در برنامه زمانی هاتفیکس‌های 11 و 12 دسامبر و ساعت 17 اخبار بیشتری پیگیری می‌شود» در متن خبر وجود ندارد و تاریخ‌ها و ساعت ۱۷ ساختگی هستند. | عبارت «که کول‌داون را از 60 به 40 ثانیه می‌رساند و فاصله‌ای معادل 25 ثانیه ایجاد می‌کند» تحلیل یک کاربر در بخش نظرات است و در خود تغییرات رسمی هاتفیکس وجود ندارد. | هشدار: 1",
+   "at": "2026-12-13T09:57:44Z",
+   "at_ts": 1797155864.932553
+  },
+  "384052": {
+   "reason": "G4 numbers from source missing in article: 23 | هشدار: 1",
+   "at": "2026-12-13T10:01:25Z",
+   "at_ts": 1797156085.399403
   }
  },
  "ingest_fails": {
   "384132": 2,
   "383735": 2
  },
- "updated_at": "2026-12-13T08:32:11Z",
+ "updated_at": "2026-12-13T10:01:25Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "384042",
-    "ts": "2026-12-13T01:31:10Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 23.3,
-    "attempts": 1
-   },
-   {
-    "id": "384039",
-    "ts": "2026-12-13T01:31:45Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 34.9,
-    "attempts": 1
-   },
-   {
-    "id": "384037",
-    "ts": "2026-12-13T01:32:19Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 34.7,
-    "attempts": 1
-   },
-   {
-    "id": "384038",
-    "ts": "2026-12-13T01:32:32Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 12.2,
-    "attempts": 1
-   },
-   {
-    "id": "384036",
-    "ts": "2026-12-13T01:32:59Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 27.7,
-    "attempts": 1
-   },
    {
     "id": "384031",
     "ts": "2026-12-13T01:33:35Z",
@@ -4054,6 +4009,56 @@
     "blocks": 2,
     "warns": 0,
     "sec": 166.9,
+    "attempts": 2
+   },
+   {
+    "id": "384134",
+    "ts": "2026-12-13T09:50:18Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 118.0,
+    "attempts": 2
+   },
+   {
+    "id": "384126",
+    "ts": "2026-12-13T09:52:31Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 1,
+    "sec": 132.1,
+    "attempts": 2
+   },
+   {
+    "id": "384104",
+    "ts": "2026-12-13T09:55:24Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 173.3,
+    "attempts": 2
+   },
+   {
+    "id": "384092",
+    "ts": "2026-12-13T09:57:44Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 2,
+    "warns": 1,
+    "sec": 140.6,
+    "attempts": 2
+   },
+   {
+    "id": "384052",
+    "ts": "2026-12-13T10:01:25Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 1,
+    "sec": 220.5,
     "attempts": 2
    }
   ]
