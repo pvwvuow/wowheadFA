@@ -1,76 +1,42 @@
 {
  "day": "2026-12-14",
  "published_today": 0,
- "held": {},
+ "held": {
+  "384136": {
+   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
+   "at": "2026-12-14T07:59:41Z",
+   "at_ts": 1797235181.601632
+  },
+  "384135": {
+   "reason": "بخش note با وارد کردن اطلاعات نوار کناری و نظرات کاربران (مانند تاریخ‌های 12 و 13 دسامبر، شناسه خبر و آمار غیررسمی کاربران درباره جمعیت) ادعاهای ساختگی و نامربوط به متن اصلی خبر اضافه کرده است.",
+   "at": "2026-12-14T08:05:45Z",
+   "at_ts": 1797235545.633261
+  },
+  "384130": {
+   "reason": "G4 numbers from source missing in article: 10, 100, 1000, 11, 12.2, 13, 15, 16",
+   "at": "2026-12-14T08:12:03Z",
+   "at_ts": 1797235923.816261
+  },
+  "384052": {
+   "reason": "G4 numbers from source missing in article: 10, 18, 2.5, 23 | هشدار: 1",
+   "at": "2026-12-14T08:18:31Z",
+   "at_ts": 1797236311.375375
+  },
+  "384044": {
+   "reason": "در بخش یادداشت، تاریخ‌های هاتفیکس «۱۲، ۱۳، ۱۷ و ۲۰ دسامبر ۲۰۲۶» ادعا شده‌اند که اصلاً در منبع وجود ندارند و از روی سرفصل‌های سایدبار به اشتباه ساخته شده‌اند.",
+   "at": "2026-12-14T08:23:37Z",
+   "at_ts": 1797236617.583658
+  }
+ },
  "ingest_fails": {
   "384132": 2,
   "383735": 5,
   "384126": 1
  },
- "updated_at": "2026-12-14T07:32:24Z",
+ "updated_at": "2026-12-14T08:23:37Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "383978",
-    "ts": "2026-12-13T21:01:55Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 15.3,
-    "attempts": 1
-   },
-   {
-    "id": "383972",
-    "ts": "2026-12-13T21:02:07Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 11.5,
-    "attempts": 1
-   },
-   {
-    "id": "383968",
-    "ts": "2026-12-13T21:02:21Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 13.9,
-    "attempts": 1
-   },
-   {
-    "id": "383959",
-    "ts": "2026-12-13T21:02:42Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 21.7,
-    "attempts": 1
-   },
-   {
-    "id": "383954",
-    "ts": "2026-12-13T21:03:06Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 23.3,
-    "attempts": 1
-   },
-   {
-    "id": "383940",
-    "ts": "2026-12-13T21:03:27Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 21.9,
-    "attempts": 1
-   },
    {
     "id": "383907",
     "ts": "2026-12-13T21:03:50Z",
@@ -4010,6 +3976,66 @@
     "warns": 0,
     "sec": 24.4,
     "attempts": 1
+   },
+   {
+    "id": "384139",
+    "ts": "2026-12-14T07:57:06Z",
+    "path": "primary",
+    "result": "skip",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 56.3,
+    "attempts": 1
+   },
+   {
+    "id": "384136",
+    "ts": "2026-12-14T07:59:41Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 155.2,
+    "attempts": 2
+   },
+   {
+    "id": "384135",
+    "ts": "2026-12-14T08:05:45Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 364.0,
+    "attempts": 2
+   },
+   {
+    "id": "384130",
+    "ts": "2026-12-14T08:12:03Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 378.2,
+    "attempts": 2
+   },
+   {
+    "id": "384052",
+    "ts": "2026-12-14T08:18:31Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 1,
+    "sec": 387.6,
+    "attempts": 2
+   },
+   {
+    "id": "384044",
+    "ts": "2026-12-14T08:23:37Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 306.2,
+    "attempts": 2
    }
   ]
  }
