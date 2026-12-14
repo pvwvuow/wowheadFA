@@ -88,12 +88,47 @@
   ],
   "chars": 761
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384219/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384219/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384219/1.jpg",
+ "article_fa": {
+  "title_fa": "نظرسنجی Midnight برای برخی بازیکنان در لانچر Battle.net در دسترس قرار گرفت",
+  "lead_fa": "بلیزارد نظرسنجی جدیدی دربارهٔ World of Warcraft: Midnight را برای گروهی از بازیکنان در لانچر Battle.net فعال کرده است.",
+  "body_fa": [
+   "اگر می‌خواهید بازخورد خود را دربارهٔ Midnight ثبت کنید، بخش‌های لانچر Battle.net را بررسی نمایید. برخی از بازیکنان برای شرکت در یک نظرسنجی پیرامون World of Warcraft: Midnight انتخاب شده‌اند.",
+   "پس از اعلام به تعویق افتادن Patch 12.2 در روز جاری، این اقدام نشان می‌دهد که بلیزارد به بازخوردها توجه می‌کند.",
+   {
+    "t": "h",
+    "x": "نحوه دسترسی و شرایط نظرسنجی"
+   },
+   "اگر برای این نظرسنجی انتخاب شده باشید، آن را در بخش Featured لانچر و در سمت چپ پست مربوط به World of Warcraft Celebration Bundle مشاهده خواهید کرد.",
+   {
+    "t": "ul",
+    "xs": [
+     "برخی بازیکنان گزارش داده‌اند که این نظرسنجی پس از چند بار راه‌اندازی مجدد لانچر نمایان می‌شود.",
+     "سایر بازیکنان موفق به مشاهده یا بازتولید آن نشده‌اند."
+    ]
+   },
+   {
+    "t": "note",
+    "x": "این نظرسنجی به بازیکنان یادآوری می‌کند که محتوای آن را به اشتراک نگذارند؛ بنابراین باید جزییات آن را نزد خود محرمانه نگه دارید.",
+    "kind": "warn"
+   }
+  ],
+  "tags_fa": [
+   "نظرسنجی",
+   "Midnight",
+   "Battle.net"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-14T21:43:57Z"
+ }
 }
