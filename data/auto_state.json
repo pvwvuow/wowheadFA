@@ -1,27 +1,7 @@
 {
  "day": "2026-12-14",
- "published_today": 5,
+ "published_today": 6,
  "held": {
-  "384136": {
-   "reason": "در بخش note ادعا شده است که «تاریخ‌های اعلامی 10، 11، 12، 15 و 16 دسامبر و بازه‌های زمانی 20 و 32 ساعت گذشته» در بازخوردها یا منبع مطرح شده که ناشی از ترکیب اشتباه تیترهای سایدبار اخبار با متن خبر است و در منبع به این شکل وجود ندارد. | هشدار: 1",
-   "at": "2026-12-14T11:49:48Z",
-   "at_ts": 1797248988.818705
-  },
-  "384130": {
-   "reason": "پاراگراف آخر با استناد به تیترهای نوار کناری (سایدبار) و شناسه خبر، تاریخ‌های نامربوط ۱۲، ۱۳ و شناسه خبر (384130) را به عنوان اخبار اصلاحات و نیاز مکانیک‌ها جعل کرده است. | عددِ بدون منبع در مقاله: 3841.30 | G4 numbers from source missing in article: 18 | هشدار: 1",
-   "at": "2026-12-14T12:00:06Z",
-   "at_ts": 1797249606.325035
-  },
-  "384052": {
-   "reason": "پاراگراف ششم مقاله کامنت‌های کاربران و متادیتای صفحه (مانند شماره تاپیک فروم ۲۱، تعداد نظرات صفحه، و تاریخ‌های ستون اخبار جانبی) را به شکلی ساختگی و بی‌ربط به عنوان فکت‌های خبری سرهم کرده و ادعاهای نامربوط اضافه نموده است. | هشدار: 1",
-   "at": "2026-12-14T12:09:41Z",
-   "at_ts": 1797250181.506112
-  },
-  "384044": {
-   "reason": "بخش «سایر اخبار و عناوین ثبت‌شده در بازه ۱۱ تا ۲۱ دسامبر 2026» و فهرست مرتبط با آن بر اساس سرفصل‌های نوار کناری و لینک‌های ناوبری عمومی وب‌سایت ایجاد شده و بخشی از متن خبر اصلی نیستند.",
-   "at": "2026-12-14T12:12:28Z",
-   "at_ts": 1797250348.419186
-  },
   "384039": {
    "reason": "G4 numbers from source missing in article: 1.60.1, 11, 12, 13, 16, 2.0, 2026, 22",
    "at": "2026-12-14T13:53:51Z",
@@ -36,157 +16,40 @@
    "reason": "عبارت «به‌روزرسانی‌های نسخه 1.60.1» در متن منبع وجود ندارد و نسخهٔ ساختگی است. | ادغام نظرات کاربران بخش کامنت‌ها (مانند آمار ۲.۶ درصد بازیکنان لول ۶۰ و بحث‌های فروم) و تیترهای سایدبار با خبر اصلی بلیزارد صورت گرفته که ادعای متن رسمی نیست.",
    "at": "2026-12-14T14:21:18Z",
    "at_ts": 1797258078.707731
+  },
+  "384130": {
+   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 401 UNAUTHENTICATED: The bound service account is deleted or disabled. The service account bound to the API key must be active.)",
+   "at": "2026-12-14T16:46:06Z",
+   "at_ts": 1797266766.177033
+  },
+  "384011": {
+   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. * Quota exceeded for metric: generativelanguage.goog)",
+   "at": "2026-12-14T16:58:17Z",
+   "at_ts": 1797267497.661987
+  },
+  "383986": {
+   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. * Quota exceeded for metric: generativelanguage.goog)",
+   "at": "2026-12-14T17:03:18Z",
+   "at_ts": 1797267798.799809
+  },
+  "383954": {
+   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. * Quota exceeded for metric: generativelanguage.goog)",
+   "at": "2026-12-14T17:08:14Z",
+   "at_ts": 1797268094.335306
   }
  },
  "ingest_fails": {
   "384132": 2,
   "383735": 5,
   "384126": 1,
-  "384013": 1,
   "384030": 1,
-  "384028": 1,
-  "383986": 1,
-  "383978": 1,
-  "383972": 1,
-  "383968": 1,
-  "383967": 1,
   "383940": 1,
   "383907": 1
  },
- "updated_at": "2026-12-14T14:23:40Z",
+ "updated_at": "2026-12-14T17:08:14Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "384011",
-    "ts": "2026-12-13T21:38:42Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 44.2,
-    "attempts": 1
-   },
-   {
-    "id": "383986",
-    "ts": "2026-12-13T21:39:05Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 23.1,
-    "attempts": 1
-   },
-   {
-    "id": "383812",
-    "ts": "2026-12-13T21:40:05Z",
-    "path": "primary",
-    "result": "held",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 60.4,
-    "attempts": 2
-   },
-   {
-    "id": "383978",
-    "ts": "2026-12-13T21:40:35Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 29.4,
-    "attempts": 1
-   },
-   {
-    "id": "383972",
-    "ts": "2026-12-13T21:41:14Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 39.0,
-    "attempts": 1
-   },
-   {
-    "id": "383968",
-    "ts": "2026-12-13T21:41:50Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 36.4,
-    "attempts": 1
-   },
-   {
-    "id": "383959",
-    "ts": "2026-12-13T21:42:26Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 36.2,
-    "attempts": 1
-   },
-   {
-    "id": "383954",
-    "ts": "2026-12-13T21:43:06Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 39.6,
-    "attempts": 1
-   },
-   {
-    "id": "383940",
-    "ts": "2026-12-13T21:43:41Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 35.3,
-    "attempts": 1
-   },
-   {
-    "id": "383907",
-    "ts": "2026-12-13T21:44:21Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 39.8,
-    "attempts": 1
-   },
-   {
-    "id": "383903",
-    "ts": "2026-12-13T21:44:38Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 17.6,
-    "attempts": 1
-   },
-   {
-    "id": "383824",
-    "ts": "2026-12-13T21:45:17Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 38.8,
-    "attempts": 1
-   },
-   {
-    "id": "383741",
-    "ts": "2026-12-13T21:45:17Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 0.0,
-    "attempts": 0
-   },
    {
     "id": "383725",
     "ts": "2026-12-13T21:45:51Z",
@@ -4056,6 +3919,136 @@
     "warns": 1,
     "sec": 141.8,
     "attempts": 0
+   },
+   {
+    "id": "384136",
+    "ts": "2026-12-14T16:37:17Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 1,
+    "sec": 1491.1,
+    "attempts": 2
+   },
+   {
+    "id": "384130",
+    "ts": "2026-12-14T16:46:06Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 529.1,
+    "attempts": 2
+   },
+   {
+    "id": "384044",
+    "ts": "2026-12-14T16:51:23Z",
+    "path": "primary",
+    "result": "skip",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 317.4,
+    "attempts": 1
+   },
+   {
+    "id": "384013",
+    "ts": "2026-12-14T16:52:18Z",
+    "path": "primary",
+    "result": "skip",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 55.2,
+    "attempts": 1
+   },
+   {
+    "id": "384028",
+    "ts": "2026-12-14T16:55:16Z",
+    "path": "primary",
+    "result": "skip",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 177.3,
+    "attempts": 1
+   },
+   {
+    "id": "384011",
+    "ts": "2026-12-14T16:58:17Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 181.6,
+    "attempts": 2
+   },
+   {
+    "id": "383986",
+    "ts": "2026-12-14T17:03:18Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 301.1,
+    "attempts": 2
+   },
+   {
+    "id": "383978",
+    "ts": "2026-12-14T17:03:38Z",
+    "path": "primary",
+    "result": "skip",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 19.2,
+    "attempts": 1
+   },
+   {
+    "id": "383972",
+    "ts": "2026-12-14T17:04:34Z",
+    "path": "primary",
+    "result": "skip",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 56.5,
+    "attempts": 1
+   },
+   {
+    "id": "383968",
+    "ts": "2026-12-14T17:05:12Z",
+    "path": "primary",
+    "result": "skip",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 37.6,
+    "attempts": 1
+   },
+   {
+    "id": "383967",
+    "ts": "2026-12-14T17:05:58Z",
+    "path": "primary",
+    "result": "skip",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 46.1,
+    "attempts": 1
+   },
+   {
+    "id": "383959",
+    "ts": "2026-12-14T17:06:35Z",
+    "path": "primary",
+    "result": "skip",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 37.1,
+    "attempts": 1
+   },
+   {
+    "id": "383954",
+    "ts": "2026-12-14T17:08:14Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 99.0,
+    "attempts": 2
    }
   ]
  }
