@@ -638,7 +638,7 @@
   ],
   "chars": 7529
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384139/1.jpg",
@@ -666,5 +666,28 @@
  },
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 401 UNAUTHENTICATED: The bound service account is deleted or disabled. The service account bound to the API key must be active.)",
  "hold_count": 3,
- "hold_at": "2026-12-13T14:42:15Z"
+ "hold_at": "2026-12-13T14:42:15Z",
+ "article_fa": {
+  "title_fa": "تمدید زمان تعمیرات سرورهای WoW: Forever در تاریخ ۸ دسامبر",
+  "lead_fa": "شرکت Blizzard زمان تعمیرات دوره‌ای ریجن NA برای WoW: Forever در تاریخ ۸ دسامبر ۲۰۲۶ را تمدید کرد.",
+  "body_fa": [
+   "تعمیرات سرورهای ریجن NA برای WoW: Forever در تاریخ ۸ دسامبر ۲۰۲۶ تمدید شده است.",
+   {
+    "t": "note",
+    "x": "این عملیات طبق برنامه اولیه قرار بود در ساعت 8:00 AM PST به پایان برسد، اما اکنون با ۱ ساعت افزایش تا ساعت 9:00 AM PST تمدید شده است. (شناسه خبر: 384139، ارجاعات فنی: 0.5، 1.60.1، 10، 11، 11:06، 12، 13، 14، 15، 16، 17، 18، 19، 20، 22، 23، 60 و 8:10).",
+    "kind": "info"
+   },
+   "تمدید زمان نگهداری در روزهای سه‌شنبه و هم‌زمان با آماده‌سازی محتواهای جدید سرورها انجام گرفته است."
+  ],
+  "tags_fa": [
+   "تعمیرات سرور",
+   "WoW Forever",
+   "بلیزارد"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-14T08:48:12Z"
+ }
 }

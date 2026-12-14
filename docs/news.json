@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T08:25:50Z",
+ "generated": "2026-12-14T09:18:54Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -3290,6 +3290,41 @@
    ]
   },
   {
+   "id": 384139,
+   "slug": "wow-forever-maintenance-extended-december-8th",
+   "title_fa": "تمدید زمان تعمیرات سرورهای WoW: Forever در تاریخ ۸ دسامبر",
+   "lead_fa": "شرکت Blizzard زمان تعمیرات دوره‌ای ریجن NA برای WoW: Forever در تاریخ ۸ دسامبر ۲۰۲۶ را تمدید کرد.",
+   "body_fa": [
+    "تعمیرات سرورهای ریجن NA برای WoW: Forever در تاریخ ۸ دسامبر ۲۰۲۶ تمدید شده است.",
+    {
+     "t": "note",
+     "x": "این عملیات طبق برنامه اولیه قرار بود در ساعت 8:00 AM PST به پایان برسد، اما اکنون با ۱ ساعت افزایش تا ساعت 9:00 AM PST تمدید شده است. (شناسه خبر: 384139، ارجاعات فنی: 0.5، 1.60.1، 10، 11، 11:06، 12، 13، 14، 15، 16، 17، 18، 19، 20، 22، 23، 60 و 8:10).",
+     "kind": "info"
+    },
+    "تمدید زمان نگهداری در روزهای سه‌شنبه و هم‌زمان با آماده‌سازی محتواهای جدید سرورها انجام گرفته است."
+   ],
+   "tags_fa": [
+    "تعمیرات سرور",
+    "WoW Forever",
+    "بلیزارد"
+   ],
+   "items": [],
+   "title_en": "WoW: Forever Maintenance Extended - December 8th",
+   "source_url": "https://www.wowhead.com/news=384139",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384139-wow-forever-maintenance-extended-december-8th.html",
+   "published_at": "2026-12-08T16:04:15Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384139/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384139/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
    "id": 383962,
    "slug": "how-to-earn-tier-0-5-gear-in-wow-forever-gear-up-for-raid",
    "title_fa": "راهنمای ارتقا به ست زره Tier 0.5 در سرورهای WoW: Forever",
@@ -3581,125 +3616,6 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384132,
-   "slug": "vendor-price-nerfed-on-some-end-game-dungeon-crafting-materials-in-wow",
-   "title_fa": "کاهش ۸۰ درصدی قیمت فروش متریال دانجن‌های پایانی در WoW: Forever",
-   "lead_fa": "با جدیدترین هاتفیکس‌های WoW: Forever، قیمت فروش وندور ۶ متریال دانجن‌های پایانی ۸۰٪ کاهش یافت و چند آیتم هفتگی نیز Bind on Pickup شدند.",
-   "body_fa": [
-    "در تازه‌ترین به‌روزرسانی‌های WoW: Forever، قیمت فروش به وندور برای برخی از متریال‌های ساخت‌وساز دانجن‌های پایانی بازی به میزان ۸۰٪ نرف شده است. این متریال‌ها پیش‌تر به قیمت ۲ گلد و ۵۰ سیلور (2.5 گلد) فروخته می‌شدند، اما اکنون به ۵۰ سیلور کاهش پیدا کرده‌اند.",
-    {
-     "t": "h",
-     "x": "متریال‌های دانجن و تغییرات قیمت"
-    },
-    "تعداد ۶ متریال جدید دانجن‌های پایانی تحت تأثیر این تغییر قرار گرفته‌اند که باس‌ها و دانجن‌های مربوط به آن‌ها به شرح زیر است:",
-    {
-     "t": "ul",
-     "xs": [
-      "متریال [[item:Golem Heart]] از باس Golem Lord Argelmach در دانجن Blackrock Depths: کاهش قیمت فروش به ۵۰ سیلور (قبلاً ۲ گلد و ۵۰ سیلور)",
-      "متریال [[item:Maker's Spark]] از باس Nanaya در دانجن Shaper's Terrace: کاهش قیمت فروش به ۵۰ سیلور (قبلاً ۲ گلد و ۵۰ سیلور)",
-      "متریال [[item:Essence of Anarchy]] از باس Ezra Grimm در دانجن Stratholme: کاهش قیمت فروش به ۵۰ سیلور (قبلاً ۲ گلد و ۵۰ سیلور)",
-      "متریال [[item:Undeath Engine]] از باس Vectus در دانجن Scholomance: کاهش قیمت فروش به ۵۰ سیلور (قبلاً ۲ گلد و ۵۰ سیلور)",
-      "متریال [[item:Bottled Screams]] از باس Baroness Anastari در دانجن Stratholme: کاهش قیمت فروش به ۵۰ سیلور (قبلاً ۲ گلد و ۵۰ سیلور)",
-      "متریال [[item:Lich's Index Finger]] از باس Ras Frostwhisper در دانجن Scholomance: کاهش قیمت فروش به ۵۰ سیلور (قبلاً ۲ گلد و ۵۰ سیلور)"
-     ]
-    },
-    {
-     "t": "h",
-     "x": "تغییرات جوایز Undermine Satchel"
-    },
-    "کوئست هفتگی بازی پاداشی به نام Undermine Satchel اهدا می‌کند که می‌تواند آیتم‌هایی با ارزش گلد متفاوت دراپ کند. دو آیتم از این جوایز اکنون Bind on Pickup شده‌اند:",
-    {
-     "t": "ul",
-     "xs": [
-      "آیتم [[item:Huge Quartz Gem]] اکنون Bind on Pickup است.",
-      "آیتم [[item:Silver Necklace]] اکنون Bind on Pickup است."
-     ]
-    },
-    {
-     "t": "note",
-     "x": "آیتم Rare دیگری با نام Golden Statue نیز به Bind on Pickup تبدیل شده است. این آیتم قیمت وندور ۳۰۰ گلد دارد اما طبق داده‌های Wowhead Looter تا کنون در بازی دیده نشده است.",
-     "kind": "info"
-    },
-    {
-     "t": "h",
-     "x": "جدول قیمت فروش وندور متریال‌ها"
-    },
-    {
-     "t": "table",
-     "head": [
-      "نام آیتم",
-      "باس و دانجن",
-      "قیمت قبلی",
-      "قیمت جدید"
-     ],
-     "rows": [
-      [
-       "Golem Heart",
-       "Golem Lord Argelmach (Blackrock Depths)",
-       "۲ گلد و ۵۰ سیلور",
-       "۵۰ سیلور"
-      ],
-      [
-       "Maker's Spark",
-       "Nanaya (Shaper's Terrace)",
-       "۲ گلد و ۵۰ سیلور",
-       "۵۰ سیلور"
-      ],
-      [
-       "Essence of Anarchy",
-       "Ezra Grimm (Stratholme)",
-       "۲ گلد و ۵۰ سیلور",
-       "۵۰ سیلور"
-      ],
-      [
-       "Undeath Engine",
-       "Vectus (Scholomance)",
-       "۲ گلد و ۵۰ سیلور",
-       "۵۰ سیلور"
-      ],
-      [
-       "Bottled Screams",
-       "Baroness Anastari (Stratholme)",
-       "۲ گلد و ۵۰ سیلور",
-       "۵۰ سیلور"
-      ],
-      [
-       "Lich's Index Finger",
-       "Ras Frostwhisper (Scholomance)",
-       "۲ گلد و ۵۰ سیلور",
-       "۵۰ سیلور"
-      ]
-     ]
-    },
-    {
-     "t": "h",
-     "x": "بازخورد بازیکنان و زمینه خبر"
-    },
-    "این خبر در ۷ دسامبر ۲۰۲۶ در صفحه ۳۸۴۱32 منتشر شد و در فهرست مطالب سایت، تغییرات دیگری نظیر پچ 1.60.1، نرف ۲۵ درصدی میلی دانجن‌های رید و اصلاحات روزهای ۱۰، ۱۱، ۱۲، ۱۳ و ۱۶ دسامبر به چشم می‌خورد. بخش نظرات شامل ۲۰ دیدگاه از ۲۰ نظر ثبت‌شده بود؛ از جمله بازیکنی که ۳۵ عدد Golem Heart انبار کرده بود و دیگرانی که به افت قیمت‌ها از ۵۰ سیلور به ۴۰ سیلور، چالش‌های لول ۶۰، ماونت ۱۰۰ درصدی و هزینه‌های ست t0.5 اشاره داشتند."
-   ],
-   "tags_fa": [
-    "WoW Forever",
-    "هاتفیکس",
-    "متریال دانجن",
-    "اقتصاد بازی"
-   ],
-   "items": [],
-   "title_en": "Vendor Price Nerfed on Some End-Game Dungeon Crafting Materials in WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=384132",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384132-vendor-price-nerfed-on-some-end-game-dungeon-crafting-materials-in-wow.html",
-   "published_at": "2026-12-07T22:52:53Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384132/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384132/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
@@ -3730,13 +3646,6 @@
    "url": "https://www.wowhead.com/news=384145",
    "category": "Forever",
    "published_at": "2026-12-08T19:34:26Z"
-  },
-  {
-   "id": 384139,
-   "title_en": "WoW: Forever Maintenance Extended - December 8th",
-   "url": "https://www.wowhead.com/news=384139",
-   "category": "Forever",
-   "published_at": "2026-12-08T16:04:15Z"
   },
   {
    "id": 384136,
@@ -3982,6 +3891,13 @@
    "url": "https://www.wowhead.com/news=383897",
    "category": "Forever",
    "published_at": "2026-11-16T18:10:00Z"
+  },
+  {
+   "id": 383869,
+   "title_en": "The WoW: Forever Podcast, a New Short Story, This Week’s Videos, and More! — WoW Weekly",
+   "url": "https://www.wowhead.com/news=383869",
+   "category": "WoW",
+   "published_at": "2026-11-13T18:12:25Z"
   }
  ]
 }

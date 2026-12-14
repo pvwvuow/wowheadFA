@@ -1,6 +1,6 @@
 {
  "day": "2026-12-14",
- "published_today": 0,
+ "published_today": 1,
  "held": {
   "384136": {
    "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/ge)",
@@ -26,6 +26,26 @@
    "reason": "در بخش یادداشت، تاریخ‌های هاتفیکس «۱۲، ۱۳، ۱۷ و ۲۰ دسامبر ۲۰۲۶» ادعا شده‌اند که اصلاً در منبع وجود ندارند و از روی سرفصل‌های سایدبار به اشتباه ساخته شده‌اند.",
    "at": "2026-12-14T08:23:37Z",
    "at_ts": 1797236617.583658
+  },
+  "384042": {
+   "reason": "بخش «بازخوردها و زمینه انتشار» اطلاعات بخش نظرات کاربران و ویجت‌های کناری صفحه (مثل شماره خبر، کامنت‌های کاربران درباره 0.2 درصد DPS، و مقالات دیگر در بازه دسامبر) را به عنوان فکت‌های خبری اصلی مقاله آورده است که در متن اصلی خبر وجود ندارند. | هشدار: 1",
+   "at": "2026-12-14T08:54:01Z",
+   "at_ts": 1797238441.098607
+  },
+  "384039": {
+   "reason": "G4 numbers from source missing in article: 1.60.1, 11, 12, 13, 16, 2.0, 2026, 22",
+   "at": "2026-12-14T09:03:49Z",
+   "at_ts": 1797239029.402624
+  },
+  "384038": {
+   "reason": "G4 numbers from source missing in article: 0.1, 0.60, 11, 12, 12.1.7, 12.2, 13, 15",
+   "at": "2026-12-14T09:09:27Z",
+   "at_ts": 1797239367.609078
+  },
+  "384036": {
+   "reason": "در بخش note ادعای «پچ 1.60.1 و تغییرات هات‌فیکس‌های 11 و 12 و 13 دسامبر» مطرح شده که نام این پچ در متن منبع وجود ندارد و تاریخ‌های کامنت‌ها نیز تحریف شده است. | هشدار: 1",
+   "at": "2026-12-14T09:16:40Z",
+   "at_ts": 1797239800.076928
   }
  },
  "ingest_fails": {
@@ -33,60 +53,10 @@
   "383735": 5,
   "384126": 1
  },
- "updated_at": "2026-12-14T08:23:37Z",
+ "updated_at": "2026-12-14T09:16:40Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "383907",
-    "ts": "2026-12-13T21:03:50Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 23.0,
-    "attempts": 1
-   },
-   {
-    "id": "383903",
-    "ts": "2026-12-13T21:03:53Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 2.7,
-    "attempts": 1
-   },
-   {
-    "id": "383824",
-    "ts": "2026-12-13T21:04:16Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 23.0,
-    "attempts": 1
-   },
-   {
-    "id": "383741",
-    "ts": "2026-12-13T21:04:16Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 0.0,
-    "attempts": 0
-   },
-   {
-    "id": "383725",
-    "ts": "2026-12-13T21:04:38Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 22.0,
-    "attempts": 1
-   },
    {
     "id": "383735",
     "ts": "2026-12-13T21:04:38Z",
@@ -4035,6 +4005,56 @@
     "blocks": 1,
     "warns": 0,
     "sec": 306.2,
+    "attempts": 2
+   },
+   {
+    "id": "384139",
+    "ts": "2026-12-14T08:48:12Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 1,
+    "sec": 85.0,
+    "attempts": 0
+   },
+   {
+    "id": "384042",
+    "ts": "2026-12-14T08:54:01Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 1,
+    "sec": 348.4,
+    "attempts": 2
+   },
+   {
+    "id": "384039",
+    "ts": "2026-12-14T09:03:49Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 588.3,
+    "attempts": 2
+   },
+   {
+    "id": "384038",
+    "ts": "2026-12-14T09:09:27Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 338.2,
+    "attempts": 2
+   },
+   {
+    "id": "384036",
+    "ts": "2026-12-14T09:16:40Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 1,
+    "sec": 432.5,
     "attempts": 2
    }
   ]
