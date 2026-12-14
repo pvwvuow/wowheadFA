@@ -1,8 +1,69 @@
 {
- "generated": "2026-12-14T05:17:10Z",
+ "generated": "2026-12-14T05:19:26Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
+  {
+   "id": 384215,
+   "slug": "fun-but-needs-tweaks-holy-paladin-patch-12-2-tier-set-review",
+   "title_fa": "بررسی ست تایر هولی پالادین در پچ 12.2: پتانسیل بالا در کنار یک باگ بزرگ",
+   "lead_fa": "بررسی اولیهٔ ست تایر Stand of the Wrathful Judicator برای Holy Paladin در سرور تست پچ 12.2، از مکانیزم‌های جذاب بونوس ۴ تکه و اورهیل شدید و باگ نجومی بونوس ۲ تکه حکایت دارد.",
+   "body_fa": [
+    "با آغاز سرور تست پچ 12.2 برای آخرین به‌روزرسانی بزرگ محتوایی Midnight، عملکرد ست تایر جدید Holy Paladin با نام Stand of the Wrathful Judicator که مربوط به فصل سوم است، توسط Clarius تحلیل شده است.",
+    {
+     "t": "h",
+     "x": "نحوه کارکرد بونوس‌های ۲ و ۴ تکه"
+    },
+    "بونوس ۲ تکه با هر بار استفاده از Holy Shock، معادل ۲۵٪ از هیل یا دمیج موثر آن را ذخیره می‌کند؛ بنابراین اورهیل محاسبه نمی‌شود. سقف این ذخیره‌سازی ۳۳٪ از حداکثر نوار سلامت خود بازیکن است. با کست کردن Word of Glory یا Eternal Flame (در تلنت Herald of the Sun)، تمام مقدار هیل ذخیره‌شده به هدف منتقل می‌شود و هر میزان اورهیل ناشی از این آزادسازی، به‌طور کامل به باف ذخیره بازمی‌گردد. البته این اثر به Beaconها منتقل نمی‌شود.",
+    "بونوس ۴ تکه روی هدفی که برای آن Beacon of Virtue کست می‌کنید، دو بار توانایی Holy Shock اجرا می‌کند. این شاک‌ها استاندارد هستند؛ یعنی هولی پاور می‌دهند، شانس پروک Infusion of Light دارند و از تلنت‌های مربوط به Holy Shock سود می‌برند. از آنجا که افکت بیکن پیش از فرود آمدن این دو اسپل فعال می‌شود، هیل حاصل به ۴ بازیکن دیگر تحت پوشش بیکن هم منتقل خواهد شد.",
+    {
+     "t": "note",
+     "x": "اگر Beacon of Virtue را روی خودتان کست کنید، هیل این دو Holy Shock به سایر اهداف منتقل نمی‌شود. برای بهره‌مندی کامل حتماً آن را روی بازیکنی دیگر کست کنید.",
+     "kind": "warn"
+    },
+    {
+     "t": "h",
+     "x": "نقاط قوت و چالش‌های طراحی"
+    },
+    "بونوس ۴ تکه حس بازی بسیار روانی ایجاد می‌کند؛ به‌ویژه با کاهش مانا کاست اسپل Beacon of Virtue در سرور تست از 4.5% به ۲٪، مشکلات اصلی این توانایی برطرف شده و دیگر حس یک گلوبال هدررفته را ندارد. البته این موضوع تلنت Beacon of Faith را کاملاً از دور رقابت خارج می‌کند.",
+    "در سوی دیگر، بونوس ۲ تکه عملاً با چالش اورهیل مواجه است؛ چون دقیقاً همان هدف Eternal Flame را هیل می‌کند و معمولاً خودِ Eternal Flame برای پر کردن جان هدف کافی است. همچنین برتری درمانی Herald of the Sun نسبت به Lightsmith با این ست تایر افزایش یافته و با حذف ست سیزن ۲، پیش‌بینی می‌شود Herald به متای رید و Mythic+ تبدیل شود.",
+    {
+     "t": "h",
+     "x": "باگ نجومی در انباشت بونوس ۲ تکه"
+    },
+    "سقف ذخیره بونوس ۲ تکه باید ۳۳٪ باشد، اما به دلیل اسکیل شدن هیل با مادیفایرهای دریافت هیل (مانند اثر Guardian Spirit) و بازگشت کامل اورهیل به مخزن ذخیره، این عدد می‌تواند رشد تصاعدی داشته باشد.",
+    {
+     "t": "ul",
+     "xs": [
+      "ثبت رسیدن مقدار باف به ۲۳.۸ میلیون در تست انجام‌شده",
+      "امکان انباشت تا حد محدودیت ۳۲ بیتی اعداد در حدود ۲.۱ میلیارد و ریست شدن به صفر",
+      "امکان ایجاد افکتی مانند Lay on Hands با هر کست Eternal Flame در شروع درگیری‌ها"
+     ]
+    },
+    "راه‌حل برطرف کردن این اشکال، ممانعت از تاثیر مادیفایرهای Healing Taken روی هیل Void Orb است تا از اسکیل مضاعف جلوگیری شود."
+   ],
+   "tags_fa": [
+    "پچ 12.2",
+    "ست تایر",
+    "پالادین",
+    "پی‌تی‌آر"
+   ],
+   "items": [],
+   "title_en": "Fun, but Needs Tweaks: Holy Paladin Patch 12.2 Tier Set Review",
+   "source_url": "https://www.wowhead.com/news=384215",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384215-fun-but-needs-tweaks-holy-paladin-patch-12-2-tier-set-review.html",
+   "published_at": "2026-12-13T19:00:00Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384215/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384215/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
   {
    "id": 384214,
    "slug": "strong-but-not-rotationally-impactful-devourer-demon-hunter-patch-12-2",
@@ -3639,61 +3700,9 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384125,
-   "slug": "updated-mythic-page-features-seasonal-goals-and-in-game-leaderboard-on",
-   "title_fa": "به‌روزرسانی صفحه Mythic+ در سرور آزمایشی پچ 12.2 و نمایش لیدربورد درون بازی",
-   "lead_fa": "صفحه فصلی Mythic+ در سرور آزمایشی پچ 12.2 به‌روزرسانی شده و هدف‌های فصلی آینده و لیدربورد درون بازی را نمایش می‌دهد.",
-   "body_fa": [
-    "صفحه مربوط به فصل Mythic+ در سرور آزمایشی پچ 12.2 تغییراتی دریافت کرده است تا هدف‌های فصلی آینده و یک لیدربورد درون بازی را به نمایش بگذارد. در Season 3، عناوین برتر ۱٪ و ۵٪ در Mythic+ به جای کل بازیکنان، بر اساس رتبه‌بندی در هر spec محاسبه خواهند شد و این به‌روزرسانی رابط کاربری برای پشتیبانی از همین تغییرات و تعیین اهداف جدید طراحی شده است.",
-    "برای بازیکنانی که به دنبال کسب عناوین ۱٪ یا ۵٪ هستند، بردن نشانگر ماوس روی بخش Current Highest Rating اکنون مقدار Mythic+ rating مربوط به هر spec را به نمایش درمی‌آورد. علاوه بر این، برای افرادی که به دنبال اچیومنت بعدی خود در این بخش هستند، تولتیپ جدیدی اضافه شده که آستانه امتیاز مورد نیاز برای پاداش‌های بعدی را نشان می‌دهد.",
-    {
-     "t": "h",
-     "x": "دکمه لیدربورد فصلی و رشته‌های داده‌کاوی‌شده"
-    },
-    "در این صفحه به‌روزشده، دکمه جدیدی به نام Seasonal Leaderboard Rewards قرار گرفته است که در حال حاضر در سرور آزمایشی پچ 12.2 کاری انجام نمی‌دهد. با این حال، بر اساس رشته‌های متنی استخراج‌شده از فایل‌های بازی، می‌توان پیش‌بینی کرد که چه مواردی در این بخش نمایش داده خواهد شد:",
-    {
-     "t": "ul",
-     "xs": [
-      "رتبه بازیکن در میان کل جمعیت بازیکنان",
-      "موقعیت تقریبی فعلی در لیدربورد برای spec فعال بازیکن",
-      "آستانه‌های تخمینی rating برای پایان فصل"
-     ]
-    },
-    "با اجرای کامل این قابلیت‌ها، بازیکنان قادر خواهند بود رتبه لحظه‌ای و حد نصاب‌های تخمینی cutoff را مستقیماً از داخل بازی مشاهده کنند."
-   ],
-   "tags_fa": [
-    "Mythic+",
-    "پچ 12.2",
-    "PTR",
-    "رابط کاربری"
-   ],
-   "items": [],
-   "title_en": "Updated Mythic+ Page Features Seasonal Goals and In-Game Leaderboard on Patch 12.2 PTR",
-   "source_url": "https://www.wowhead.com/news=384125",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384125-updated-mythic-page-features-seasonal-goals-and-in-game-leaderboard-on.html",
-   "published_at": "2026-12-07T20:38:53Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384125/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384125/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
-  {
-   "id": 384215,
-   "title_en": "Fun, but Needs Tweaks: Holy Paladin Patch 12.2 Tier Set Review",
-   "url": "https://www.wowhead.com/news=384215",
-   "category": "PTR",
-   "published_at": "2026-12-13T19:00:00Z"
-  },
   {
    "id": 384197,
    "title_en": "WoW: Forever Raids, Forever Podcast, Midnight Season 3 Delves - WoW Weekly",
@@ -3884,13 +3893,6 @@
    "published_at": "2026-11-25T16:08:26Z"
   },
   {
-   "id": 383812,
-   "title_en": "Dawn Waker Secret Brings Players to a Cataclysm Boss Cameo in WoW: Forever",
-   "url": "https://www.wowhead.com/news=383812",
-   "category": "Forever",
-   "published_at": "2026-11-25T15:00:00Z"
-  },
-  {
    "id": 383978,
    "title_en": "Earn 10% Reputation Bonus During Pilgrim's Bounty",
    "url": "https://www.wowhead.com/news=383978",
@@ -3966,6 +3968,20 @@
    "url": "https://www.wowhead.com/news=383907",
    "category": "Live",
    "published_at": "2026-11-17T18:01:45Z"
+  },
+  {
+   "id": 383903,
+   "title_en": "World of Warcraft's 22nd Anniversary Celebration Now Live",
+   "url": "https://www.wowhead.com/news=383903",
+   "category": "Live",
+   "published_at": "2026-11-17T13:20:59Z"
+  },
+  {
+   "id": 383897,
+   "title_en": "Forever 101: Blizzard Releases New Player Overview Video for WoW: Forever",
+   "url": "https://www.wowhead.com/news=383897",
+   "category": "Forever",
+   "published_at": "2026-11-16T18:10:00Z"
   }
  ]
 }
