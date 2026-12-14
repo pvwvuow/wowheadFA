@@ -194,6 +194,7 @@
    "def",
    "default",
    "delves",
+   "demon",
    "department",
    "deployed",
    "desktop",
@@ -202,15 +203,18 @@
    "devastation",
    "device",
    "devices",
+   "devourer",
    "dialogue",
    "different",
    "difficulty",
+   "dinteresting",
    "directly",
    "directx",
    "disabled",
    "discord",
    "displayed",
    "djosh",
+   "dlackluster",
    "dmore",
    "do",
    "does",
@@ -322,6 +326,7 @@
    "headings",
    "help",
    "herb",
+   "hfun",
    "him",
    "hinteresting",
    "hit",
@@ -340,6 +345,7 @@
    "housing",
    "how",
    "however",
+   "hstrong",
    "htext",
    "https",
    "hundermine",
@@ -354,6 +360,7 @@
    "if",
    "imagine",
    "impact",
+   "impactful",
    "implications",
    "improve",
    "in",
@@ -461,6 +468,7 @@
    "nahela",
    "nebulous",
    "necessary",
+   "needs",
    "nerfs",
    "news",
    "newshousing",
@@ -599,6 +607,7 @@
    "right",
    "rights",
    "rolls",
+   "rotationally",
    "rppm",
    "rune",
    "runes",
@@ -723,6 +732,7 @@
    "tried",
    "triggering",
    "tuning",
+   "tweaks",
    "types",
    "typing",
    "ui",
@@ -830,40 +840,41 @@
  "hold_count": 5,
  "hold_at": "2026-12-14T07:59:41Z",
  "last_rejected": {
-  "title_fa": "هاتفیکس‌های ۷ دسامبر پچ 12.1.7 بازی Midnight منتشر شد",
-  "lead_fa": "بلیزارد در به‌روزرسانی اخیر، ضمن اصلاح باگ‌های مختلف و رفع ایراد Omnium Folio، پشتیبانی پیش‌فرض از گیم‌پد را فعال کرده است.",
+  "title_fa": "هاتفیکس‌های ۷ دسامبر پچ 12.1.7 اکسپنشن Midnight",
+  "lead_fa": "شرکت Blizzard با انتشار هاتفیکس‌های جدیدی برای پچ 12.1.7، مشکل Omnium Folio را برطرف کرد و پشتیبانی از گیم‌پد را به‌صورت پیش‌فرض در دسترس قرار داد.",
   "body_fa": [
-   "بلیزارد هاتفیکس‌های جدیدی را برای تاریخ ۷ دسامبر 2026 در پچ 12.1.7 بسته الحاقی Midnight منتشر کرده است که شامل مواردی چون اصلاح Omnium Folio و فعال‌سازی قابلیت GamePadEnabled به شکل پیش‌فرض می‌شود.",
+   "در تازه‌ترین به‌روزرسانی زنده برای پچ 12.1.7 در تاریخ ۷ دسامبر ۲۰۲۶، شرکت Blizzard اصلاحاتی را روی بخش‌های مختلف بازی اعمال کرده است. مهم‌ترین این موارد شامل رفع اشکال Omnium Folio و همچنین فعال‌سازی پیش‌فرض قابلیت GamePadEnabled برای محتوای Talebound است.",
    {
     "t": "h",
-    "x": "جزئیات تغییرات و رفع باگ‌ها"
+    "x": "فهرست تغییرات و اصلاحات پچ 12.1.7"
    },
    {
     "t": "ul",
     "xs": [
-     "رفع مشکلی که نوشتن lol در چت باعث می‌شد شخصیت به هوا مشت بزند.",
-     "دسترسی هانترهای دارای تلنت Animal Companion به اسلات اضافه پت در رابط کاربری Stable.",
-     "رفع اشکال عدم امکان برداشتن Blightscale Spawn در مرحله 02 بعد از حذف Hardened در درجه سختی Mythic (همراه با نگهداری هفتگی ریلم‌ها).",
-     "حل باگ استفاده دوباره از Vantus Runes پس از اتمام باف آن.",
-     "رفع ایراد بافت گرافیکی مانت Primeval Skyfriend.",
-     "رفع مشکل صحبت با Vereesa در سناریوی Bombing of Theramore.",
-     "اصلاح باگ تریگر نشدن Rune of Unleashed Fire روی اهدافی که اثر Rune of Lingering داشتند.",
-     "رفع تداخل پرواک‌های ناموفق با نرخ RPPM توانایی Rune of Unleashed Fire.",
-     "فعال شدن گزینه GamePadEnabled به عنوان حالت پیش‌فرض برای گیم‌پد.",
-     "رفع پیش‌نیاز نادرست برخی از Talebound XP potions به پوشن‌های دیگر.",
-     "برطرف شدن نقص بصری مرتبط با تنظیمات گرافیکی Multisampling Anti-Aliasing و DirectX 11."
+     "رفع مشکلی که در آن تایپ عبارت lol باعث می‌شد کاراکتر به هوا مشت بزند.",
+     "شخصیت‌های Hunter با داشتن تلنت Animal Companion اکنون باید در رابط کاربری Stable UI به اسلات پت اضافی خود دسترسی داشته باشند.",
+     "رفع مشکلی در درجه سختی Mythic که مانع از برداشتن Blightscale Spawn در Stage 02 پس از حذف Hardened می‌شد (همراه با نگهداری هفتگی سرورها).",
+     "رفع مشکلی که مانع از استفاده مجدد بازیکنان از Vantus Runes پس از اتمام باف آن می‌شد.",
+     "اصلاح مشکل بافت گرافیکی روی مانت Primeval Skyfriend.",
+     "رفع اشکالی که مانع از صحبت با Vereesa در یکی از مراحل سناریوی Bombing of Theramore می‌شد.",
+     "رفع مشکلی که مانع از فعال شدن Rune of Unleashed Fire روی اهداف تحت تأثیر Rune of Lingering می‌شد.",
+     "رفع مشکلی که در آن Procهای ناموفق روی اهداف نامعتبر باعث اختلال در نرخ Real Procs Per Minute (RPPM) افکت Rune of Unleashed Fire می‌شد و Procهای کمتری ایجاد می‌کرد.",
+     "گزینه GamePadEnabled اکنون به‌صورت پیش‌فرض فعال است.",
+     "رفع ایرادی که به موجب آن استفاده از برخی معجون‌های Talebound XP به معجون دیگری نیاز داشت.",
+     "برطرف شدن مشکل بصری هنگام انتخاب گزینه‌های گرافیکی Multisampling Anti-Aliasing و DirectX 11."
     ]
    },
    {
     "t": "note",
-    "x": "اصلاح مربوط به Blightscale Spawn در استیج 02 در ریست هفتگی اعمال خواهد شد.",
+    "x": "این هاتفیکس با شناسه 384136 ثبت شده و بخشی از اصلاحات دوره 12.1.7 به شمار می‌رود. در بازخوردهای کاربران به وضعیت آپدیت‌های زنجیره‌ای از پچ 12.1.0 تا نسخه فرضی 12.7.5، بررسی‌های ست تایر پچ 12.2، هزینه اشتراک ماهانه 13 دلاری بازی و تجربه ۲۲ ساله ساختار کدنویسی در کنار تاریخ‌های اعلامی 10، 11، 12، 15 و 16 دسامبر و بازه‌های زمانی 20 و 32 ساعت گذشته اشاره شده است.",
     "kind": "info"
    }
   ],
   "tags_fa": [
    "هاتفیکس",
    "Midnight",
-   "پچ 12.1.7"
+   "پچ 12.1.7",
+   "بلیزارد"
   ]
  }
 }
