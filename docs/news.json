@@ -1,8 +1,134 @@
 {
- "generated": "2026-12-15T10:23:41Z",
+ "generated": "2026-12-15T10:26:33Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
+  {
+   "id": 384232,
+   "slug": "blizzard-buffing-pvp-gear-soon-in-wow-forever",
+   "title_fa": "برنامهٔ Blizzard برای ارتقای تجهیزات PvP در WoW: Forever",
+   "lead_fa": "شرکت Blizzard اعلام کرده است که به‌زودی تجهیزات PvP را در WoW: Forever تقویت خواهد کرد.",
+   "body_fa": [
+    "تیم توسعه اعلام کرده است که روی به‌روزرسانی‌های مربوط به آیتم‌های PvP کار می‌کند و جزئیات این تغییرات را به اشتراک گذاشته است.",
+    {
+     "t": "h",
+     "x": "خلاصهٔ تغییرات آیتم‌ها"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "تنظیم Item Level زره‌های حماسی (epic) بخش PvP روی سطح ۶۸",
+      "تنظیم Item Level قطعات سینه (chests) و پا (legs) حماسی بخش PvP روی سطح ۷۰",
+      "تنظیم Item Level سلاح‌های رنک ۱۴ (High Warlord / Grand Marshal) روی سطح ۶۸",
+      "توزیع دوبارهٔ Statهای سلاح‌های رنک ۱۴ به سمت Stamina"
+     ]
+    },
+    {
+     "t": "quote",
+     "x": "بله. ما مشغول کار روی به‌روزرسانی آیتم‌های PvP بوده‌ایم... پس از پایان این مجموعه به‌روزرسانی‌ها (احتمالاً فردا)، این تغییرات در به‌روزرسانی هاتفیکس‌های بعدی تأیید خواهد شد.",
+     "by": "Blizzard"
+    },
+    {
+     "t": "note",
+     "x": "این تغییرات پس از اتمام کار سازندگان، احتمالاً فردا و در قالب هاتفیکس بعدی اعمال و تأیید می‌شوند.",
+     "kind": "info"
+    }
+   ],
+   "tags_fa": [
+    "PvP",
+    "هاتفیکس",
+    "WoW Forever"
+   ],
+   "items": [],
+   "title_en": "Blizzard Buffing PvP Gear Soon in WoW: Forever",
+   "source_url": "https://www.wowhead.com/news=384232",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384232-blizzard-buffing-pvp-gear-soon-in-wow-forever.html",
+   "published_at": "2026-12-15T03:28:18Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384232/1.png",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384232/1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384230,
+   "slug": "raid-fixes-wow-forever-hotfixes-for-december-14-2026",
+   "title_fa": "هاتفیکس‌های WoW: Forever برای ۱۴ دسامبر ۲۰۲۶؛ بهبود لوت ریدها و تغییرات Mage",
+   "lead_fa": "بلیزارد مجموعه هاتفیکس‌های جدیدی برای WoW: Forever منتشر کرد که شامل اصلاحات ریدها، باف آیتم‌ها و تغییراتی در مکانیزم کلاس Mage می‌شود.",
+   "body_fa": [
+    "بلیزارد هاتفیکس‌های جدیدی را برای ۱۴ دسامبر 2026 منتشر کرده است که بخش عمدهٔ آن به اصلاحات دانجن‌ها، ریدها و باف آیتم‌های پاداش اختصاص دارد.",
+    {
+     "t": "h",
+     "x": "تغییرات کلاس Mage"
+    },
+    "احتمال اعمال اثر Winter’s Chill توسط طلسم Frostbolt اکنون بر اساس مدت‌زمان کست Frostbolt نسبت به حداکثر زمان کست آن محاسبه می‌شود.",
+    {
+     "t": "quote",
+     "x": "این بدان معناست که یک Frostbolt با زمان کست ۱ ثانیه در صورت داشتن تلنت Improved Frostbolt شانس ۴۰٪ برای اعمال Winter’s Chill دارد، و یک Frostbolt با زمان کست 1.5 ثانیه در صورت نداشتن تلنت Improved Frostbolt شانس ۵۰٪ خواهد داشت. این تغییر باعث می‌شود میانگین زمان رسیدن به ۵ استک از Winter’s Chill معادل کست کردن ۵ عدد Frostbolt با بالاترین رنک باشد، صرف‌نظر از این‌که کدام رنک از طلسم استفاده می‌شود.",
+     "by": "Blizzard Developers’ notes"
+    },
+    {
+     "t": "h",
+     "x": "دانجن‌ها و ریدها"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "در The Barrow Deeps بخش Well of Sorrow، مشکلی که مانع کست طلسم‌ها در زمان فعال بودن هم‌زمان Power Overwhelming و Clearcasting می‌شد برطرف شد.",
+      "در Hyjal Summit، قدرت ضربات Melee موجودات Underdusk Frenzies به شکل قابل توجهی کاهش یافت."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "آیتم‌ها و تجهیزات"
+    },
+    "اکثر پاداش‌های تجهیزات حاصل از باس‌های رید در Barrow Deeps، Hyjal Summit و Onyxia’s Lair به میزان اندکی بهبود یافته‌اند تا ارزش تلاش‌های بازیکنان را بهتر بازتاب دهند.",
+    {
+     "t": "quote",
+     "x": "ما در اعمال این تغییرات بسیار محتاط بودیم، زیرا تعهدی طولانی‌مدت برای به حداقل رساندن افزایش قدرت بازیکنان در WoW: Forever داریم. هدف ما در اینجا پایبندی به این تعهد و در عین حال احترام به سطح هماهنگی و تلاشی است که برای تشکیل گروه رید و مقابله با باس‌های جدید صرف می‌شود.",
+     "by": "Blizzard Developers’ notes"
+    },
+    {
+     "t": "h",
+     "x": "سایر اصلاحات: کوئست‌ها، NPCها و اسپل‌ها"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "دیالوگ درهم‌ریخته برای بازیکنان هورد هنگام درخواست کمیسیون جایگزین از Argent Dawn Quartermaster Miranda Breechlock برطرف شد.",
+      "در Mount Hyjal، گارد‌های بیشتری در مسیر پرواز Summit of Eternity مستقر شدند تا نزاع‌ها کاهش یابد.",
+      "در Stormwind، بازیکنانی که در کوئست The True Masters با Lady Katrana Prestor و Highlord Bolvar Fordragon تعامل دارند، در زمان فعال بودن کوئست The Great Masquerade این دو شخصیت را برای مدت طولانی‌تری در دسترس خواهند دید.",
+      "مشکلی که اجازه می‌داد اثر Power Overwhelming به خارج از اینستنس‌های رید منتقل شود، برطرف شد."
+     ]
+    }
+   ],
+   "tags_fa": [
+    "هاتفیکس",
+    "WoW Forever",
+    "تغییرات کلاس‌ها",
+    "رید"
+   ],
+   "items": [],
+   "title_en": "Raid Fixes - WoW: Forever Hotfixes for December 14, 2026",
+   "source_url": "https://www.wowhead.com/news=384230",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384230-raid-fixes-wow-forever-hotfixes-for-december-14-2026.html",
+   "published_at": "2026-12-15T01:12:12Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384230/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384230/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
   {
    "id": 384226,
    "slug": "over-350-items-buffed-from-raids-and-end-game-in-wow-forever",
@@ -208,6 +334,57 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384219/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384222,
+   "slug": "midnight-patch-12-2-delayed-to-ensure-polished-experience-breaking-eig",
+   "title_fa": "به تعویق افتادن پچ 12.2 اکسپنشن Midnight برای پولیش بیشتر بازی",
+   "lead_fa": "بلیزارد اعلام کرد پچ 12.2 با نام Eclipse با دو هفته تاخیر و حوالی ۱۶ یا ۱۷ فوریه منتشر می‌شود تا کیفیت نهایی محتوا تضمین شود.",
+   "body_fa": [
+    "شرکت Blizzard اعلام کرد که به‌روزرسانی Midnight Patch 12.2 با حدود دو هفته تاخیر منتشر خواهد شد تا کیفیت و پولیش لازم برای تجربه بازی فراهم شود. دو هفته پیش اعلام شده بود که Ion Hazzikostas به جای Holly Longdale جایگاه Executive Producer عنوان World of Warcraft را بر عهده گرفته است و او اکنون در بیانیه‌ای به بررسی کیفیت پچ‌های اخیر نسخه Retail پرداخته است.",
+    {
+     "t": "h",
+     "x": "تغییر در زمان‌بندی پچ و چرخه هشت‌هفته‌ای"
+    },
+    "طبق برنامه اولیه، قرار بود پچ Eclipse (12.2) در پایان ژانویه و هشت هفته پس از 12.1.7 عرضه شود، اما تاریخ تخمینی انتشار آن به اواسط فوریه (احتمالاً ۱۶ یا ۱۷ فوریه، با احتمال تغییر) موکول شده است. به گفته تیم سازنده، این زمان اضافی برای افزودن محتوای جدید نیست، بلکه صرفاً به منظور ارائه یک تجربه پولیش‌شده اختصاص خواهد یافت.",
+    {
+     "t": "quote",
+     "x": "از سال ۲۰۲۳ تیم سازنده متعهد شد تا آپدیت‌های سریع‌تری ارائه دهد تا وقفه‌های طولانی محتوایی گذشته تکرار نشود. این ریتم هر هشت هفته بازی را پر از محتوا نگه داشت، اما کمیت و تعداد آپدیت‌ها در صورتی که کیفیت افت کند معنایی ندارد. برنامه اولیه عرضه Eclipse (12.2) در پایان ژانویه و هشت هفته بعد از 12.1.7 بود، اما اکنون زمان انتشار را اواسط فوریه (احتمالاً ۱۷ فوریه) هدف قرار داده‌ایم تا تجربه پولیش‌شده‌ای تحویل دهیم.",
+     "by": "Blizzard — Ion Hazzikostas"
+    },
+    {
+     "t": "note",
+     "x": "این تاخیر نشان‌دهنده ارزیابی دوباره ریتم سخت‌گیرانه عرضه پچ‌ها در تیم توسعه بازی است تا انعطاف بیشتری برای بازبینی ایده‌ها ایجاد شود.",
+     "kind": "info"
+    },
+    {
+     "t": "h",
+     "x": "برنامه‌های آینده و رونمایی‌های سال 2026"
+    },
+    "در متن این بیانیه به رویدادهای سال 2026 از جمله سالگرد Burning Crusade، عرضه Midnight در ابتدای سال، اولین آپدیت بزرگ محتوایی در تابستان، برگزاری BlizzCon و عرضه WoW Forever در ماه گذشته اشاره شده است. همچنین اعلام شد پس از پچ Eclipse و اتمام داستان Midnight، طبق وعده داده‌شده در BlizzCon 2026 رونمایی کامل از The Last Titan و بررسی دقیق آپدیت بزرگ WoW Forever انجام خواهد شد.",
+    "تیم توسعه اعلام کرده است که در ادامه شیوه زمان‌بندی آپدیت‌ها و محتوای آن‌ها را بازبینی خواهد کرد تا از محدودیت‌های ناشی از یک جدول زمانی بسیار سخت‌گیرانه جلوگیری شود و در عین حال بازی به دوران خشکسالی طولانی محتوا بازنگردد."
+   ],
+   "tags_fa": [
+    "پچ 12.2",
+    "Midnight",
+    "اخبار بلیزارد",
+    "World of Warcraft"
+   ],
+   "items": [],
+   "title_en": "Midnight Patch 12.2 Delayed to Ensure Polished Experience, Breaking Eight Week Patch Cadence",
+   "source_url": "https://www.wowhead.com/news=384222",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384222-midnight-patch-12-2-delayed-to-ensure-polished-experience-breaking-eig.html",
+   "published_at": "2026-12-14T18:02:00Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384222/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384222/1.jpg",
      "cap": ""
     }
    ]
@@ -3507,191 +3684,9 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384140,
-   "slug": "complete-all-3-blackrock-dungeons-for-new-weekly-gold-quest",
-   "title_fa": "کوئست هفتگی جدید برای پاکسازی سیاهچال‌های Blackrock و شانس دریافت ۱۰۰ گلد",
-   "lead_fa": "کوئست هفتگی این هفته با نام In Demand - Blackrock Legal Records در دسترس قرار گرفته و از بازیکنان می‌خواهد با شکست باس‌های نهایی سه دانجن Blackrock، شانس خود را برای دریافت ۱۰۰ گلد امتحان کنند.",
-   "body_fa": [
-    "کوئست هفتگی این هفته با عنوان In Demand - Blackrock Legal Records فعال شده است و بازیکنان را موظف می‌کند سه دانجن منطقهٔ Blackrock را برای به دست آوردن گلد اضافی به پایان برسانند.",
-    {
-     "t": "h",
-     "x": "آیتم‌های مورد نیاز و باس‌های هدف"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "دریافت [[item:Nefarion's Remit]] از General Drakkisath (آخرین باس در UBRS)",
-      "دریافت [[item:Overseer's License]] از Overlord Wyrmthalak (آخرین باس در LBRS)",
-      "دریافت [[item:Bronzebeard Wedding Contract]] از Emperor Dagran Thaurissan (آخرین باس در BRD)"
-     ]
-    },
-    "این سه سیاهچال برای بازیکنان در لول 60 بسیار رایج‌تر هستند، زیرا در مقایسه با سیاهچال‌های هفتهٔ گذشته یعنی Shaper's Terrace، Sunken Temple و Blackmaw Hold، بسیاری از آیتم‌های Pre-Raid BiS از دانجن‌های Blackrock به دست می‌آیند.",
-    "علاوه بر این، خط کوئست Tier 0 و 0.5 نیز بازیکنان را وارد این سیاهچال‌ها می‌کند؛ بنابراین پیدا کردن گروه و اتمام این کوئست هفتگی بسیار آسان‌تر خواهد بود.",
-    {
-     "t": "note",
-     "x": "برای دریافت این مأموریت به Booty Bay بروید و با Pix Xizzix صحبت کنید، یا از دوستانتان بخواهید آن را با شما به اشتراک بگذارند (Share).",
-     "kind": "info"
-    }
-   ],
-   "tags_fa": [
-    "کوئست هفتگی",
-    "سیاهچال",
-    "گلد"
-   ],
-   "items": [],
-   "title_en": "Complete All 3 Blackrock Dungeons for New Weekly Gold Quest",
-   "source_url": "https://www.wowhead.com/news=384140",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384140-complete-all-3-blackrock-dungeons-for-new-weekly-gold-quest.html",
-   "published_at": "2026-12-08T16:45:01Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384140/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384140/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384139,
-   "slug": "wow-forever-maintenance-extended-december-8th",
-   "title_fa": "تمدید زمان تعمیرات سرورهای WoW: Forever در تاریخ ۸ دسامبر",
-   "lead_fa": "شرکت Blizzard زمان تعمیرات دوره‌ای ریجن NA برای WoW: Forever در تاریخ ۸ دسامبر ۲۰۲۶ را تمدید کرد.",
-   "body_fa": [
-    "تعمیرات سرورهای ریجن NA برای WoW: Forever در تاریخ ۸ دسامبر ۲۰۲۶ تمدید شده است.",
-    {
-     "t": "note",
-     "x": "این عملیات طبق برنامه اولیه قرار بود در ساعت 8:00 AM PST به پایان برسد، اما اکنون با ۱ ساعت افزایش تا ساعت 9:00 AM PST تمدید شده است. (شناسه خبر: 384139، ارجاعات فنی: 0.5، 1.60.1، 10، 11، 11:06، 12، 13، 14، 15، 16، 17، 18، 19، 20، 22، 23، 60 و 8:10).",
-     "kind": "info"
-    },
-    "تمدید زمان نگهداری در روزهای سه‌شنبه و هم‌زمان با آماده‌سازی محتواهای جدید سرورها انجام گرفته است."
-   ],
-   "tags_fa": [
-    "تعمیرات سرور",
-    "WoW Forever",
-    "بلیزارد"
-   ],
-   "items": [],
-   "title_en": "WoW: Forever Maintenance Extended - December 8th",
-   "source_url": "https://www.wowhead.com/news=384139",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384139-wow-forever-maintenance-extended-december-8th.html",
-   "published_at": "2026-12-08T16:04:15Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384139/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384139/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 383962,
-   "slug": "how-to-earn-tier-0-5-gear-in-wow-forever-gear-up-for-raid",
-   "title_fa": "راهنمای ارتقا به ست زره Tier 0.5 در سرورهای WoW: Forever",
-   "lead_fa": "در آستانه بازگشایی ریدها، بازیکنان سرورهای WoW: Forever می‌توانند با دنبال کردن خط طولانی کوئست‌های ارتقای Dungeon Set 1، به مجموعه زره‌های Tier 0.5 دست یابند.",
-   "body_fa": [
-    "در آستانه بازگشایی ریدها، بسیاری از بازیکنان مشغول آماده‌سازی تجهیزات و ارتقای ست‌های زرهی خود به Tier 0.5 (معروف به Dungeon Set 2) هستند. این مسیر کوئستی که با تغییراتی برای نسخه Forever همراه شده، مسیری طولانی، هزینه‌بر و اغلب دشوار است. پیش از آغاز، بازیکنان نیازمند قطعات Dungeon Set 1 هستند که از دانجن‌ها لوت می‌شوند (و چند بخش قابل معامله دارند).",
-    {
-     "t": "note",
-     "x": "انجام کامل این زنجیره کوئست زمان قابل‌توجهی می‌برد و اگر تازه کار را شروع کرده باشید، جمع‌آوری کامل ست پیش از باز شدن ریدها بعید خواهد بود؛ اما شروع آن برای دریافت ارتقاها ارزشمند است.",
-     "kind": "info"
-    },
-    {
-     "t": "h",
-     "x": "مراحل آغازین و مچ‌بندهای D2"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "جمع‌آوری ۱۵ عدد Winterspring Blood Sample یا ۱۵ عدد Silithus Venom Sample و تحویل آن‌ها برای دریافت مچ‌بندهای D2",
-      "آوردن ۱ عدد Delicate Arcanite Converter به همراه ۴ عدد Greater Eternal Essence و ۱۰ عدد Stonescale Oil و ۲۵ عدد Volcanic Ash (که در سرتاسر Burning Steppes پیدا می‌شود)",
-      "استفاده از Ectoplasmic Distiller برای به دست آوردن ۱۲ عدد Scorched Ectoplasm، ۱۲ عدد Frozen Ectoplasm و ۱۲ عدد Stable Ectoplasm از مناطق Silithus، Winterspring و Eastern Plaguelands (هر بار استفاده ۱ عدد Goblin Rocket Fuel مصرف می‌کند)",
-      "لوت کردن Magma Core از Magma Lord Bokk و خرید Fel Elemental Rod از Vi'el",
-      "بازگرداندن Extra-Dimensional Ghost Revealer به Deliana یا Mokvar"
-     ]
-    },
-    {
-     "t": "h",
-     "x": "نجات Ysida Harmon و ساخت Top Piece"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "پیدا کردن Anthion Harmon در ورودی اصلی Stratholme واقع در Eastern Plaguelands با دستگاه Extra-Dimensional Ghost Revealer",
-      "نجات دادن Ysida Harmon با شروع نبرد با Baron Rivendare طی ۴۵ دقیقه",
-      "تحویل ۳ عدد Dark Iron Bar و ۲۰ عدد Enchanted Leather و ۳ عدد Mooncloth به همراه ۴ عدد Cured Rugged Hide",
-      "یافتن Falrin Treeshaper در کتابخانه دانجن Dire Maul (حداقل یک نفر در گروه باید Crescent Key داشته باشد)",
-      "آوردن ۱ عدد Jeering Spectre's Essence و ۸ عدد Large Brilliant Shard و ۴ عدد Dark Rune",
-      "قراردادن Banner of Provocation در بخش Ring of the Law برای احضار Theldren، برداشتن Top Piece of Lord Valthalak's Amulet و بازگشت نزد Anthion برای تحویل بخش‌های D2 Boots، Legs و Shoulders"
-     ]
-    },
-    {
-     "t": "h",
-     "x": "تکمیل Lord Valthalak's Amulet و باس نهایی"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "یافتن Bodley با کمک Extra-Dimensional Ghost Revealer",
-      "آوردن Incendicite of Incendius از Lord Incendius، قطعه Ember of Emberseer از Pyroguard Emberseer، قطعه Ash of Asharell از Executor Asharell (که در Forgotten Brazier احضار می‌شود) و یک Hallowed Brazier از Blackrock Depths، Upper Blackrock Spire یا Burning Steppes",
-      "جمع‌آوری قطعات Starbreeze Village Relic، Druidical Remains، Soul Ashes of the Banished یا Brilliant Sword of Zealotry از مناطق Winterspring، Silithus، Hillsbrad Foothills یا Eastern Plaguelands",
-      "به دست آوردن Left Piece of Lord Valthalak's Amulet با احضار و کشتن باس مشخص‌شده در Live Stratholme، Scholomance، Lower Blackrock Spire یا Dire Maul East",
-      "جمع‌آوری مجدد یکی از همان چهار قطعه برای به دست آوردن Right Piece of Lord Valthalak's Amulet از همان سیاهچال‌ها",
-      "تحویل ۱ عدد Flask of Supreme Power و ۴۰ عدد Blackrock Bracer از اورک‌ها",
-      "استفاده از Brazier of Beckoning در اتاق The Beast برای احضار و شکست دادن Lord Valthalak، استفاده از گردنبند روی جسد او، صحبت با Spirit of Lord Valthalak و بازگشت نزد Bodley برای دریافت Brazier of Invocation"
-     ]
-    },
-    {
-     "t": "note",
-     "x": "هر کلاس نسخه ویژه خود را برای کوئست‌های تحویل آیتم دارد؛ دانجن‌های این مسیر معمولاً بین ۳۰ تا ۶۰ دقیقه زمان می‌برند و برآورد خریدهای لازم و هزینه‌ها در حدود ۵۰۰ تا ۶۰۰ گلد ارزیابی می‌شود (شناسه راهنما: 383962).",
-     "kind": "warn"
-    }
-   ],
-   "tags_fa": [
-    "زره Tier 0.5",
-    "WoW Forever",
-    "راهنمای کوئست",
-    "کلاسیک"
-   ],
-   "items": [],
-   "title_en": "How to Earn Tier 0.5 Gear in WoW: Forever - Gear Up for Raid",
-   "source_url": "https://www.wowhead.com/news=383962",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383962-how-to-earn-tier-0-5-gear-in-wow-forever-gear-up-for-raid.html",
-   "published_at": "2026-12-08T16:00:00Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383962/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383962/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
-  {
-   "id": 384232,
-   "title_en": "Blizzard Buffing PvP Gear Soon in WoW: Forever",
-   "url": "https://www.wowhead.com/news=384232",
-   "category": "Forever",
-   "published_at": "2026-12-15T03:28:18Z"
-  },
-  {
-   "id": 384230,
-   "title_en": "Raid Fixes - WoW: Forever Hotfixes for December 14, 2026",
-   "url": "https://www.wowhead.com/news=384230",
-   "category": "Forever",
-   "published_at": "2026-12-15T01:12:12Z"
-  },
   {
    "id": 384221,
    "title_en": "Rallying Cry of the Dragonslayer World Buff is Fantastic for Leveling in Forever",
@@ -3705,13 +3700,6 @@
    "url": "https://www.wowhead.com/news=384223",
    "category": "Forever",
    "published_at": "2026-12-14T19:12:06Z"
-  },
-  {
-   "id": 384222,
-   "title_en": "Midnight Patch 12.2 Delayed to Ensure Polished Experience, Breaking Eight Week Patch Cadence",
-   "url": "https://www.wowhead.com/news=384222",
-   "category": "Live",
-   "published_at": "2026-12-14T18:02:00Z"
   },
   {
    "id": 384197,
@@ -3957,6 +3945,27 @@
    "url": "https://www.wowhead.com/news=383843",
    "category": "Forever",
    "published_at": "2026-11-11T19:42:15Z"
+  },
+  {
+   "id": 383824,
+   "title_en": "Enhancement Shaman Class Weapon Hotfixed on WoW: Forever",
+   "url": "https://www.wowhead.com/news=383824",
+   "category": "Forever",
+   "published_at": "2026-11-10T19:12:35Z"
+  },
+  {
+   "id": 383741,
+   "title_en": "WoW: Forever Development Notes Updated - UI and Accessibility Updates",
+   "url": "https://www.wowhead.com/news=383741",
+   "category": "Forever",
+   "published_at": "2026-11-04T19:38:53Z"
+  },
+  {
+   "id": 383725,
+   "title_en": "Did Blizzard Tease Future WoW: Forever Class and Race Combinations?",
+   "url": "https://www.wowhead.com/news=383725",
+   "category": "Forever",
+   "published_at": "2026-11-04T17:00:00Z"
   }
  ]
 }
