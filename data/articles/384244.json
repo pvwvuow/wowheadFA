@@ -96,12 +96,37 @@
   ],
   "chars": 696
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384244/1.png",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384244/1.png"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384244/1.png",
+ "article_fa": {
+  "title_fa": "ثبت نخستین پاک‌سازی کامل ۲۲/۲۲ رید در WoW: Forever توسط گیلد Ice Bear",
+  "lead_fa": "گیلد Ice Bear موفق شد با ثبت رکورد پاک‌سازی کامل ۲۲/۲۲ باس در رید تیر اول WoW: Forever، عنوان World First را از آن خود کند.",
+  "body_fa": [
+   "بر اساس اطلاعات ثبت‌شده در Warcraft Logs، گیلد Ice Bear تقریباً ۲.۵ ساعت پس از ریست هفتگی منطقه NA موفق شد عنوان World First پاک‌سازی Barrow Deeps را به نام خود ثبت کند.",
+   "این گیلد که پیش‌تر ریدهای Hyjal Summit و Onyxia را نیز به پایان رسانده بود، اکنون نخستین گیلدی است که موفق به اتمام تیر اول با رکورد ۲۲/۲۲ باس می‌شود.",
+   {
+    "t": "note",
+    "x": "سه باس پایانی رید طی هفته گذشته به دلیل نیاز به Reputation قفل بودند، اما با انجام ریست هفتگی، امکان کسب اعتبار کافی برای باز کردن در ورودی فراهم شده است.",
+    "kind": "info"
+   },
+   "در حال حاضر هیچ ویدیویی از لحظه شکست این باس‌ها در دسترس نیست، اما با پیشروی گیلدهای بیشتر در این رید، به‌زودی ویدیوهای مرتبط منتشر خواهد شد."
+  ],
+  "tags_fa": [
+   "WoW Forever",
+   "World First",
+   "رید",
+   "Barrow Deeps"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-15T21:04:23Z"
+ }
 }
