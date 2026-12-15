@@ -103,12 +103,49 @@
   ],
   "chars": 951
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384221/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384221/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384221/1.jpg",
+ "article_fa": {
+  "title_fa": "قدرت بالای باف جهانی Rallying Cry of the Dragonslayer برای لول‌آپ در سرورهای Forever",
+  "lead_fa": "باف جهانی Rallying Cry of the Dragonslayer در سرورهای WoW: Forever آمارهای بیشتری نسبت به نسخهٔ کلاسیک ارائه می‌دهد و سرعت لول‌آپ را به‌طور چشمگیری بالا می‌برد.",
+  "body_fa": [
+   "با در دسترس قرار گرفتن Onyxia در سرورهای WoW: Forever، بازیکنان آیتم [[item:Head of Onyxia]] را به دست می‌آورند که تحویل آن پاداش‌های ارزنده‌ای به همراه دارد. علاوه بر این پاداش‌ها، هربار که این آیتم تحویل داده می‌شود، تمامی بازیکنان حاضر در هر پایتخت باف Rallying Cry of the Dragonslayer را به مدت ۲ ساعت دریافت می‌کنند.",
+   {
+    "t": "h",
+    "x": "آمارهای باف و تفاوت با نسخهٔ کلاسیک"
+   },
+   "این باف حتی از نسخهٔ حاضر در WoW: Classic نیز قوی‌تر است و ویژگی‌های زیر را در اختیار بازیکنان می‌گذارد:",
+   {
+    "t": "ul",
+    "xs": [
+     "۱۰٪ Crit",
+     "۱۴۰ Attack Power",
+     "۸۰ Spell Power"
+    ]
+   },
+   {
+    "t": "note",
+    "x": "این باف درون ریدهای سرور WoW: Forever کار نمی‌کند، اما در دانجن‌ها و دنیای آزاد (Open World) فعال است.",
+    "kind": "info"
+   },
+   "به لطف مگاسرورهای WoW: Forever، معمولاً نیازی به انتظار طولانی در شهرها برای فعال شدن این باف نیست، به‌ویژه در ساعات شب. این باف برای تمام بازیکنان بسیار کارآمد است، اما بازیکنان با لول پایین‌تر افزایش فوق‌العاده‌ای در دمیج خود مشاهده خواهند کرد که روند لول‌آپ را به شکل چشمگیری سریع‌تر می‌کند."
+  ],
+  "tags_fa": [
+   "Forever",
+   "لول‌آپ",
+   "ورد باف",
+   "Onyxia"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-15T10:57:42Z"
+ }
 }

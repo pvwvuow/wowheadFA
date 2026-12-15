@@ -76,12 +76,53 @@
   ],
   "chars": 491
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384232/1.png",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384232/1.png"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384232/1.png",
+ "article_fa": {
+  "title_fa": "برنامه‌ریزی بلیزارد برای ارتقای قدرت تجهیزات PvP در WoW: Forever",
+  "lead_fa": "بلیزارد اعلام کرده است که به‌زودی قدرت تجهیزات PvP در WoW: Forever را با افزایش Item Level و تغییر وضعیت ویژگی‌ها تقویت خواهد کرد.",
+  "body_fa": [
+   "شرکت Blizzard اعلام کرده است که مشغول کار روی به‌روزرسانی آیتم‌های PvP است و این تجهیزات به‌زودی در WoW: Forever با تغییرات تقویتی همراه خواهند شد.",
+   {
+    "t": "h",
+    "x": "جزئیات تغییرات آیتم‌های PvP"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "تنظیم Item Level زره‌های اپیک PvP به ۶۸",
+     "تنظیم Item Level قطعات اپیک سینه (chests) و پا (legs) در بخش PvP به ۷۰",
+     "تنظیم Item Level سلاح‌های Rank 14 مربوط به High Warlord و Grand Marshal به ۶۸",
+     "بازتوزیع آمار و ویژگی‌های سلاح‌های Rank 14 با تمرکز بیشتر روی Stamina"
+    ]
+   },
+   {
+    "t": "quote",
+    "x": "بله. ما در حال کار روی به‌روزرسانی‌هایی برای آیتم‌های PvP بوده‌ایم. پس از اتمام این مجموعه از تغییرات (احتمالاً فردا)، این موارد در به‌روزرسانی بعدی هاتفیکس‌ها تایید و تثبیت خواهند شد.",
+    "by": "Blizzard"
+   },
+   {
+    "t": "note",
+    "x": "طبق اعلام سازندگان، پس از پایان مراحل این تغییرات که احتمالاً فردا خواهد بود، موارد اعمال‌شده در قالب آپدیت هاتفیکس بعدی تایید می‌شوند.",
+    "kind": "info"
+   }
+  ],
+  "tags_fa": [
+   "WoW Forever",
+   "پی‌وی‌پی",
+   "هاتفیکس",
+   "تجهیزات PvP"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-15T10:38:38Z"
+ }
 }
