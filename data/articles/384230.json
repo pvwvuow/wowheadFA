@@ -194,12 +194,74 @@
   ],
   "chars": 2008
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384230/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384230/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384230/1.jpg",
+ "article_fa": {
+  "title_fa": "هاتفیکس‌های WoW: Forever برای ۱۴ دسامبر ۲۰۲۶؛ بهبود لوت ریدها و تغییرات Mage",
+  "lead_fa": "بلیزارد مجموعه هاتفیکس‌های جدیدی برای WoW: Forever منتشر کرد که شامل اصلاحات ریدها، باف آیتم‌ها و تغییراتی در مکانیزم کلاس Mage می‌شود.",
+  "body_fa": [
+   "بلیزارد هاتفیکس‌های جدیدی را برای ۱۴ دسامبر 2026 منتشر کرده است که بخش عمدهٔ آن به اصلاحات دانجن‌ها، ریدها و باف آیتم‌های پاداش اختصاص دارد.",
+   {
+    "t": "h",
+    "x": "تغییرات کلاس Mage"
+   },
+   "احتمال اعمال اثر Winter’s Chill توسط طلسم Frostbolt اکنون بر اساس مدت‌زمان کست Frostbolt نسبت به حداکثر زمان کست آن محاسبه می‌شود.",
+   {
+    "t": "quote",
+    "x": "این بدان معناست که یک Frostbolt با زمان کست ۱ ثانیه در صورت داشتن تلنت Improved Frostbolt شانس ۴۰٪ برای اعمال Winter’s Chill دارد، و یک Frostbolt با زمان کست 1.5 ثانیه در صورت نداشتن تلنت Improved Frostbolt شانس ۵۰٪ خواهد داشت. این تغییر باعث می‌شود میانگین زمان رسیدن به ۵ استک از Winter’s Chill معادل کست کردن ۵ عدد Frostbolt با بالاترین رنک باشد، صرف‌نظر از این‌که کدام رنک از طلسم استفاده می‌شود.",
+    "by": "Blizzard Developers’ notes"
+   },
+   {
+    "t": "h",
+    "x": "دانجن‌ها و ریدها"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "در The Barrow Deeps بخش Well of Sorrow، مشکلی که مانع کست طلسم‌ها در زمان فعال بودن هم‌زمان Power Overwhelming و Clearcasting می‌شد برطرف شد.",
+     "در Hyjal Summit، قدرت ضربات Melee موجودات Underdusk Frenzies به شکل قابل توجهی کاهش یافت."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "آیتم‌ها و تجهیزات"
+   },
+   "اکثر پاداش‌های تجهیزات حاصل از باس‌های رید در Barrow Deeps، Hyjal Summit و Onyxia’s Lair به میزان اندکی بهبود یافته‌اند تا ارزش تلاش‌های بازیکنان را بهتر بازتاب دهند.",
+   {
+    "t": "quote",
+    "x": "ما در اعمال این تغییرات بسیار محتاط بودیم، زیرا تعهدی طولانی‌مدت برای به حداقل رساندن افزایش قدرت بازیکنان در WoW: Forever داریم. هدف ما در اینجا پایبندی به این تعهد و در عین حال احترام به سطح هماهنگی و تلاشی است که برای تشکیل گروه رید و مقابله با باس‌های جدید صرف می‌شود.",
+    "by": "Blizzard Developers’ notes"
+   },
+   {
+    "t": "h",
+    "x": "سایر اصلاحات: کوئست‌ها، NPCها و اسپل‌ها"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "دیالوگ درهم‌ریخته برای بازیکنان هورد هنگام درخواست کمیسیون جایگزین از Argent Dawn Quartermaster Miranda Breechlock برطرف شد.",
+     "در Mount Hyjal، گارد‌های بیشتری در مسیر پرواز Summit of Eternity مستقر شدند تا نزاع‌ها کاهش یابد.",
+     "در Stormwind، بازیکنانی که در کوئست The True Masters با Lady Katrana Prestor و Highlord Bolvar Fordragon تعامل دارند، در زمان فعال بودن کوئست The Great Masquerade این دو شخصیت را برای مدت طولانی‌تری در دسترس خواهند دید.",
+     "مشکلی که اجازه می‌داد اثر Power Overwhelming به خارج از اینستنس‌های رید منتقل شود، برطرف شد."
+    ]
+   }
+  ],
+  "tags_fa": [
+   "هاتفیکس",
+   "WoW Forever",
+   "تغییرات کلاس‌ها",
+   "رید"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-15T09:35:21Z"
+ }
 }

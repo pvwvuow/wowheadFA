@@ -76,12 +76,52 @@
   ],
   "chars": 491
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384232/1.png",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384232/1.png"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384232/1.png",
+ "article_fa": {
+  "title_fa": "برنامهٔ Blizzard برای ارتقای تجهیزات PvP در WoW: Forever",
+  "lead_fa": "شرکت Blizzard اعلام کرده است که به‌زودی تجهیزات PvP را در WoW: Forever تقویت خواهد کرد.",
+  "body_fa": [
+   "تیم توسعه اعلام کرده است که روی به‌روزرسانی‌های مربوط به آیتم‌های PvP کار می‌کند و جزئیات این تغییرات را به اشتراک گذاشته است.",
+   {
+    "t": "h",
+    "x": "خلاصهٔ تغییرات آیتم‌ها"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "تنظیم Item Level زره‌های حماسی (epic) بخش PvP روی سطح ۶۸",
+     "تنظیم Item Level قطعات سینه (chests) و پا (legs) حماسی بخش PvP روی سطح ۷۰",
+     "تنظیم Item Level سلاح‌های رنک ۱۴ (High Warlord / Grand Marshal) روی سطح ۶۸",
+     "توزیع دوبارهٔ Statهای سلاح‌های رنک ۱۴ به سمت Stamina"
+    ]
+   },
+   {
+    "t": "quote",
+    "x": "بله. ما مشغول کار روی به‌روزرسانی آیتم‌های PvP بوده‌ایم... پس از پایان این مجموعه به‌روزرسانی‌ها (احتمالاً فردا)، این تغییرات در به‌روزرسانی هاتفیکس‌های بعدی تأیید خواهد شد.",
+    "by": "Blizzard"
+   },
+   {
+    "t": "note",
+    "x": "این تغییرات پس از اتمام کار سازندگان، احتمالاً فردا و در قالب هاتفیکس بعدی اعمال و تأیید می‌شوند.",
+    "kind": "info"
+   }
+  ],
+  "tags_fa": [
+   "PvP",
+   "هاتفیکس",
+   "WoW Forever"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-15T09:23:03Z"
+ }
 }
