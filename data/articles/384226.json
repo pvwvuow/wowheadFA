@@ -14,6 +14,7 @@
    "12",
    "123",
    "13",
+   "134",
    "136",
    "14",
    "141",
@@ -30,6 +31,7 @@
    "23",
    "24",
    "2468",
+   "25",
    "26",
    "2645",
    "27",
@@ -44,7 +46,9 @@
    "34",
    "350",
    "36",
+   "39",
    "416",
+   "42",
    "45",
    "458",
    "50",
@@ -52,6 +56,7 @@
    "58",
    "59",
    "599",
+   "60",
    "61",
    "626",
    "646",
@@ -61,6 +66,7 @@
    "70",
    "72",
    "81",
+   "85",
    "90",
    "94",
    "98"
@@ -71,6 +77,7 @@
    "against",
    "ala'ro",
    "all",
+   "amulet",
    "ancient",
    "and",
    "antlers",
@@ -82,6 +89,7 @@
    "astral",
    "attack",
    "attackpower",
+   "auroral",
    "authority",
    "bands",
    "barrow",
@@ -91,8 +99,10 @@
    "bindings",
    "bitter",
    "black",
+   "blackmaw",
    "blizzard",
    "bloom",
+   "bonus",
    "boots",
    "borrowed",
    "boughs",
@@ -111,6 +121,7 @@
    "check",
    "chestguard",
    "chestpiece",
+   "chopper",
    "cincture",
    "claw",
    "cloak",
@@ -126,6 +137,7 @@
    "crescent",
    "criticalstrikerating",
    "crown",
+   "crystalline",
    "crystalstring",
    "cuirass",
    "damage",
@@ -144,6 +156,7 @@
    "dragonkin",
    "drape",
    "dreadmother",
+   "dreamsap",
    "drowned",
    "duty",
    "dynastic",
@@ -178,15 +191,18 @@
    "from",
    "frostresistance",
    "froststride",
+   "frozen",
    "gales",
    "garb",
    "gauntlets",
+   "giants",
    "girdle",
    "gleam",
    "gloomhide",
    "glory",
    "gloves",
    "god",
+   "gorget",
    "grace",
    "granite",
    "gravesilk",
@@ -255,10 +271,12 @@
    "mitts",
    "moon",
    "moonwake",
+   "mortal",
    "mourning",
    "natureresistance",
    "oath",
    "of",
+   "omenfur",
    "onyxia",
    "other",
    "out",
@@ -277,11 +295,15 @@
    "predatory",
    "price",
    "priestess",
+   "proc",
+   "pulsewalker",
    "queen",
    "quel'serrar",
    "raids",
+   "rampart",
    "reckoning",
    "regret",
+   "remorse",
    "resistance",
    "restorative",
    "reverie",
@@ -299,11 +321,13 @@
    "seed",
    "sell",
    "sentinel",
+   "serenity",
    "service",
    "shadowresistance",
    "shapes",
    "shard",
    "shattering",
+   "shockseed",
    "shoulderpads",
    "shoulders",
    "signet",
@@ -332,9 +356,12 @@
    "stolen",
    "stone",
    "stormroot",
+   "stormwraith's",
    "strength",
    "summit",
    "sword",
+   "talon",
+   "talusguard",
    "temerabor",
    "terror",
    "thaloruun",
@@ -347,6 +374,7 @@
    "totem",
    "tracks",
    "treads",
+   "twin",
    "unbound",
    "unbreakable",
    "undead",
@@ -371,6 +399,7 @@
    "wild",
    "wildlord",
    "wildstalker's",
+   "wildweave",
    "wind",
    "winds",
    "winter's",
@@ -380,14 +409,164 @@
    "wyr'raendor",
    "yjn'raathma"
   ],
-  "chars": 8508
+  "chars": 9527
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384226/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384226/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384226/1.jpg",
+ "article_fa": {
+  "title_fa": "تقویت بیش از ۳۵۰ آیتم ریدها و اندگیم در WoW: Forever توسط بلیزارد",
+  "lead_fa": "بلیزارد در به‌روزرسانی جدید WoW: Forever بیش از ۳۵۰ آیتم مربوط به ریدهای Barrow Deeps، Hyjal Summit و Onyxia را تقویت کرد.",
+  "body_fa": [
+   "شرکت Blizzard بیش از ۳۵۰ آیتم متعلق به ریدهای اندگیم شامل Onyxia، Hyjal Summit و Barrow Deeps را در سرور WoW: Forever دستخوش تغییرات و ارتقای آماری کرده است.",
+   {
+    "t": "h",
+    "x": "تغییرات آیتم‌های رید Onyxia"
+   },
+   "در میان لوت‌های رید Onyxia تغییرات متعددی روی مشخصات دفاعی، تهاجمی و مقاومت‌ها اعمال شده است:",
+   {
+    "t": "ul",
+    "xs": [
+     "آیتم Shard of the Scale: میزان Spell Damage علیه Dragonkin از 0 به ۳۳ رسیده است.",
+     "آیتم Ancient Cornerstone Grimoire: میزان Attack Power در برابر Humanoids از 0 به ۲۷ افزایش یافت.",
+     "آیتم Ring of Binding: مقدار Attack Power در برابر Dragonkin از ۱۲ به ۲۷ تغییر پیدا کرد.",
+     "آیتم Key to the Kingdom: آمار Damagespell از ۹۴ به ۹۸ رسید.",
+     "آیتم Sash of the Broodmother: مقدار Armor از ۵۶ به ۵۹ ارتقا یافت.",
+     "آیتم Bracers of Royal Authority: میزان Fireresistance از ۱۵ به ۱۰ کاهش یافت.",
+     "آیتم‌های Corrupted Helm of the Warden و Corrupted Helm of the Sentinel و Corrupted Helm of the Harbinger: مقدار Item Level آن‌ها از ۶۵ به ۶۸ ارتقا پیدا کرده است."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "به‌روزرسانی آیتم‌های Barrow Deeps"
+   },
+   "بخش بزرگی از تجهیزات رید Barrow Deeps نیز با تغییراتی در مقادیر Armor، مقاومت‌ها و میزان اتک‌پاور روبرو شده‌اند:",
+   {
+    "t": "table",
+    "head": [
+     "نام آیتم",
+     "مشخصه تغییریافته",
+     "مقدار پیشین ➞ مقدار جدید"
+    ],
+    "rows": [
+     [
+      "Eskhandar's Pelt",
+      "Attack Power vs Humanoids",
+      "0 ➞ 15"
+     ],
+     [
+      "Deepscar Knucklebreaker",
+      "Attack Power vs Humanoids",
+      "15 ➞ 42"
+     ],
+     [
+      "Auroral Epaulets",
+      "Hitrating",
+      "10 ➞ 21"
+     ],
+     [
+      "Crown of the Hollow Queen",
+      "Criticalstrikerating",
+      "0 ➞ 14"
+     ],
+     [
+      "Deepwell Armguards",
+      "Manaregeneration",
+      "4 ➞ 0"
+     ],
+     [
+      "Crystalstring Hornbow",
+      "Armor",
+      "136 ➞ 141"
+     ],
+     [
+      "Breastplate of the Drowned Moon",
+      "Frostresistance",
+      "10 ➞ 7"
+     ],
+     [
+      "Leggings of Overwhelming Power",
+      "Attack Power vs Giants",
+      "21 ➞ 42"
+     ],
+     [
+      "Crystalline Rampart",
+      "Armor",
+      "2468 ➞ 2645"
+     ],
+     [
+      "Garb of Endless Gleam",
+      "Arcaneresistance",
+      "12 ➞ 18"
+     ],
+     [
+      "Cabochon-Stitched Leggings",
+      "Attack Power vs Elementals",
+      "18 ➞ 33"
+     ],
+     [
+      "Pulsewalker Boots",
+      "Attack Power vs Elementals",
+      "18 ➞ 39"
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "تنظیمات آماری در Hyjal Summit و سایر آیتم‌ها"
+   },
+   "در رید Hyjal Summit و دسته‌بندی Other Items نیز ده‌ها قطعه تجهیزات بازبینی شده‌اند:",
+   {
+    "t": "ul",
+    "xs": [
+     "آیتم Eskhandar's Left Claw: اسپل‌دمیج علیه Demons از ۱۸ به ۲۶ افزایش یافت.",
+     "آیتم Moonwake Bands: هیت‌ریتینگ از 0 به ۱۰ رسید.",
+     "آیتم Mantle of the Greatstag: دفنس‌ریتینگ از ۷ به ۱۱ تغییر کرد.",
+     "آیتم Stormroot Bindings: مقاومت Natureresistance از ۱۱ به ۱۰ رسید.",
+     "آیتم Drape of the Black Thorn: استمینا از ۱۹ به ۱۰ رسید.",
+     "آیتم Vest of the Lightless Sky: کریتیکال‌استرایک‌ریتینگ از ۱۴ به ۲۱ افزایش یافت.",
+     "آیتم Bulwark of Lost Seasons: آرمور از ۲۴۶۸ به ۲۶۴۵ رسید.",
+     "آیتم Wyr'raendor, the Rotcleaver: استمینا از ۲۳ به ۲۴ رسید.",
+     "آیتم Robe of Withered Boughs: هیت‌ریتینگ از 0 به ۲۰ ارتقا یافت.",
+     "آیتم Mask of Festering Madness: هیلینگ‌اسپل از 0 به ۱۹ رسید."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "تغییرات سایر تجهیزات و ست‌های مقاومتی"
+   },
+   "در دسته Other Items نیز سلاح‌ها و قطعات معروفی دستخوش تغییر شده‌اند:",
+   {
+    "t": "ul",
+    "xs": [
+     "سلاح معروف Quel'Serrar و Spiritcaller Grips: کریتیکال‌استرایک‌ریتینگ از 0 به ۱۴ رسید.",
+     "سلاح Fang of the Forlorn: دمیج‌اسپل از ۵۸ به ۶۱ رسید.",
+     "سلاح Yjn'raathma, Sword of the Still Wind: اسپل‌پنیتریشن از ۶ به 0 رسید.",
+     "آیتم Froststride Sabatons: اسپل‌دمیج علیه Demons از ۱۲ به ۲۸ رسید.",
+     "آیتم Legplates of Predatory Instinct: آرمور از ۶۴۶ به ۶۹۳ رسید.",
+     "آیتم Boots of Emerald Lightning: آرمور از ۲۸۶ به ۳۱۵ رسید.",
+     "آیتم Cloak of the Verdant Conclave: بونوس Strength از ۸ به ۱۰ رسید.",
+     "سلاح Secare'alas, Edge of Shattering Skies: اسپل‌دمیج علیه Dragonkin از 0 به ۳۳ رسید.",
+     "سلاح Temerabor, Greatsword of Reckoning: اتک‌پاور علیه Humanoids از ۲۷ به ۶۰ رسید.",
+     "آیتم Mortal King Legguards: آرمور از ۶۴۶ به ۷۱۲ رسید."
+    ]
+   }
+  ],
+  "tags_fa": [
+   "WoW Forever",
+   "تغییرات آیتم‌ها",
+   "هاتفیکس",
+   "رید"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-15T01:18:25Z"
+ }
 }
