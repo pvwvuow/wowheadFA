@@ -933,7 +933,7 @@
    "Forever PTR"
   ]
  },
- "hold_reason": "خطای مدل در بازنویسی: Gemini request failed: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
- "hold_count": 1,
- "hold_at": "2026-12-16T12:41:38Z"
+ "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 401 UNAUTHENTICATED: The bound service account is deleted or disabled. The service account bound to the API key must be active.)",
+ "hold_count": 2,
+ "hold_at": "2026-12-16T16:26:12Z"
 }
