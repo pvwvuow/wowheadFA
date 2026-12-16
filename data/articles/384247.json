@@ -142,12 +142,46 @@
   ],
   "chars": 1138
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384247/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384247/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384247/1.jpg",
+ "article_fa": {
+  "title_fa": "کشف نهمین باس مخفی در رید Barrow Deeps",
+  "lead_fa": "بازیکنان پس از شکست دادن Sonya Darkhollow موفق به کشف نهمین باس مخفی در رید Barrow Deeps شدند که باس پایانی واقعی این منطقه به شمار می‌رود.",
+  "body_fa": [
+   "با اینکه اچیومنت Legacy Point برای رید Barrow Deeps تنها هشت باس را فهرست کرده است، یک نهمین باس مخفی برای افرادی که به دنبال چالش بیشتری هستند در دسترس قرار دارد. طبق توضیحات R37r0، این باس با زنده کردن Sonya Darkhollow پس از شکست دادنش در مبارزه احضار می‌شود. او پس از احیا شدن، باس پایانی واقعی رید یعنی Umbrinoth را آزاد می‌کند.",
+   "گیلد Ice Bear نخستین گروهی بود که موفق به پاکسازی ۸/۸ این رید شد، اما با پیدا شدن این باس مخفی، برای پاکسازی کامل رید هنوز یک نبرد دیگر باقی مانده است. در حال حاضر استریمی از این مبارزه در دسترس نیست، اما لاگ آن ثبت شده و Warcraft Logs نیز این نهمین باس را به صفحه رتبه‌بندی‌های خود اضافه کرده است.",
+   {
+    "t": "h",
+    "x": "جزئیات مبارزه و توانایی‌ها"
+   },
+   "در لاگ ثبت‌شده، باس در زمان 8:34 با استفاده از Berserk وارد حالت enrage شد. این باس که در گزارش Umbranoth نیز نامیده شده، از توانایی‌های متعددی استفاده می‌کند:",
+   {
+    "t": "ul",
+    "xs": [
+     "توانایی‌های باس: Infernal Slash، Mark of Chaos، Mark of Doom، Marks of the Legion، Rain of Chaos و Nether Tear",
+     "توانایی Impها: کست Fel Blast و Phase Explosion",
+     "توانایی Infernalها: کست Hellfire",
+     "توانایی Enraged Felguard: کست Stun"
+    ]
+   },
+   "این نبرد طبق معیارهای Classic بسیار طولانی است، اما گیلد Ice Bear به پیروزی نزدیک شده و در زمان نگارش این گزارش موفق شده است باس را در زمان انریج به 23% برساند."
+  ],
+  "tags_fa": [
+   "Barrow Deeps",
+   "WoW Forever",
+   "رید",
+   "باس مخفی"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-16T09:30:39Z"
+ }
 }
