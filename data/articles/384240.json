@@ -95,12 +95,46 @@
   ],
   "chars": 1056
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384240/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384240/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384240/1.jpg",
+ "article_fa": {
+  "title_fa": "افزایش چشمگیر میزان Damage و Healing آیتم Omnium Folio در ریست هفتگی",
+  "lead_fa": "با اعمال ریست هفتگی، افکت‌های درمانی و دمیج Omnium Folio به‌طور قابل‌توجهی تقویت شده و میزان استت‌های ثانویه دریافتی آن نیز افزایش یافته است.",
+  "body_fa": [
+   "در Patch 12.1.7 آیتم [[item:Omnium Folio]] دو Trait جدید دریافت کرد، اما بازخورد بازیکنان حاکی از آن بود که این قابلیت بسیار ضعیف است و ارزش وقت گذاشتن ندارد. بر اساس لاگ‌ها، [[item:Omnium Folio]] در مبارزات اندگیم کمتر از ۱٪ دمیج را شامل می‌شد که برای یک سیستم مربوط به قدرت کاراکتر تأثیرگذار به نظر نمی‌رسید.",
+   "با ریست هفتگی، بسیاری از افکت‌های دمیج و هیلینگ ثابت سه برابر شده‌اند و بازیکنان اکنون ۲۵٪ استت ثانویه (Secondary Stats) بیشتری دریافت می‌کنند.",
+   {
+    "t": "h",
+    "x": "فهرست تغییرات و باف‌های اعمال‌شده"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "میزان Damage و Healing قابلیت Rune of Critical Mass به میزان ۲۰۰٪ افزایش یافت.",
+     "میزان Damage و Shield قابلیت Rune of Void-Tainted Shell به میزان ۲۰۰٪ افزایش یافت.",
+     "میزان Healing قابلیت Rune of Self-Mending به میزان ۲۰۰٪ افزایش یافت.",
+     "میزان Damage و Healing قابلیت Rune of Unleashed Fire به میزان ۲۰۰٪ افزایش یافت.",
+     "میزان Damage و Healing قابلیت Rune of Lingering به میزان ۲۰۰٪ افزایش یافت.",
+     "میزان Damage و Healing قابلیت Rune of Void-Touched Orbs به میزان ۲۰۰٪ افزایش یافت.",
+     "قابلیت Rune of Empowerment اکنون ۵۰٪ استت بیشتر اعطا می‌کند (قبلاً ۲۰٪ بود)."
+    ]
+   }
+  ],
+  "tags_fa": [
+   "باف",
+   "هاتفیکس",
+   "ریست هفتگی"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-16T11:38:36Z"
+ }
 }
