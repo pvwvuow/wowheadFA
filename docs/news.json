@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T10:42:42Z",
+ "generated": "2026-12-16T12:55:52Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -462,6 +462,151 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384244/1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384243,
+   "slug": "final-boss-nerfed-barrow-deeps-and-hyjal-summit-raid-nerfs-in-wow-fore",
+   "title_fa": "تضعیف باس‌های رید در WoW: Forever؛ کاهش آسیب در Hyjal Summit و Barrow Deeps",
+   "lead_fa": "با ریست هفتگی اخیر، تغییراتی برای کاهش آسیب و نیازمندی‌های هیل در ریدهای Hyjal Summit و Barrow Deeps اعمال شده است.",
+   "body_fa": [
+    "با ریست هفتگی، تضعیف‌هایی در ریدهای جدید WoW: Forever اعمال شده که شامل باس نهایی Hyjal Summit و همچنین کاهش Health در این رید است. این تغییرات برای پایین آوردن فشار Healing اعمال شده‌اند؛ زیرا با وجود تغییرات هفته گذشته، هیلرها به دلیل تیونینگ بالای آسیب دریافتی ناچار به استفاده مکرر از Dark Rune و Mana Potion برای پیشروی بودند.",
+    {
+     "t": "h",
+     "x": "تغییرات رید Hyjal Summit"
+    },
+    "اگرچه تغییری برای Council of Thorns اعمال نشده، اما این به‌روزرسانی فشار وارده در باس‌های سنگین رید Hyjal Summit را کاهش می‌دهد. باس اول به دلیل Thorns Aura فشار شدیدی به بازیکنان Melee وارد می‌کرد و اکنون دوباره ضعیف شده است.",
+    {
+     "t": "ul",
+     "xs": [
+      "کاهش ۱۵٪ دیگر در میزان Damage توانایی Thorns Aura",
+      "کاهش ۱۰٪ در Damage توانایی Collapsing Star",
+      "کاهش دوباره تعداد اهداف Collapsing Star به ۴ هدف (قبلاً ۵ بود)",
+      "کاهش ۱۰٪ در Damage توانایی Umbral Collapse",
+      "کاهش ۱۵٪ در Damage توانایی Dreamfall"
+     ]
+    },
+    {
+     "t": "h",
+     "x": "تغییرات رید Barrow Deeps"
+    },
+    "رید Barrow Deeps نیز تضعیف‌های بیشتری در بخش آسیب ورودی دریافت کرده است. باس Broodweaver Arrax در نبود Poison dispel فشار بالایی به تیم وارد می‌کرد که تغییرات جدید کار هیلرها را راحت‌تر می‌کند. علاوه بر این، تضعیف توتم آتش در Elder Tangleclaw باعث می‌شود شکست دادن یک توتم دیگر در اولویت ساده‌تر شود.",
+    {
+     "t": "ul",
+     "xs": [
+      "کاهش ۲۰٪ در Damage توانایی Stalagmite Upheaval",
+      "کاهش ۲۰٪ در Periodic Damage توانایی Ruinous Blight",
+      "کاهش ۹٪ در Damage توانایی Flame Nova"
+     ]
+    }
+   ],
+   "tags_fa": [
+    "WoW Forever",
+    "نرف",
+    "رید",
+    "هاتفیکس"
+   ],
+   "items": [],
+   "title_en": "Final Boss Nerfed - Barrow Deeps and Hyjal Summit Raid Nerfs in WoW: Forever",
+   "source_url": "https://www.wowhead.com/news=384243",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384243-final-boss-nerfed-barrow-deeps-and-hyjal-summit-raid-nerfs-in-wow-fore.html",
+   "published_at": "2026-12-15T18:45:28Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384243/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384243/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384242,
+   "slug": "backpedal-as-fast-as-a-mount-with-new-trinket-initial-items-from-final",
+   "title_fa": "آیتم‌های جدید باس‌های پایانی Barrow Deeps و ترینکتی با سرعت حرکت به عقب",
+   "lead_fa": "با در دسترس قرار گرفتن باس‌های پایانی رید Barrow Deeps، لوت‌های جدیدی از جمله یک ترینکت با قابلیت افزایش سرعت حرکت به عقب مشخص شده است.",
+   "body_fa": [
+    "با باز شدن مسیر دسترسی به باس‌های پایانی Barrow Deeps، آیتم‌های جدیدی در دسترس قرار گرفته است. در حال حاضر روند بررسی لوت‌ها در مراحل ابتدایی قرار دارد، زیرا باس‌ها در حالت 10 نفره تنها ۱ آیتم به ازای هر باس دراپ می‌کنند.",
+    {
+     "t": "h",
+     "x": "ترینکت جدید و افزایش سرعت Backpedal"
+    },
+    "این ترینکت جدید سرعت اتک و کست اسپل‌ها را ۱٫۵٪ افزایش می‌دهد، اما افکت ویژه و منحصر‌به‌فردی دارد که سرعت حرکت به عقب (Backpedaling) را بیشتر می‌کند.",
+    "بازیکنان به‌صورت عادی با سرعتی در حدود ۶۴٪ به سمت عقب حرکت می‌کنند. بنابراین افزایش ۲۰۰٪ سرعت حرکت، این مقدار را به ۱۹۲٪ سرعت حرکت می‌رساند که تقریباً دو برابر سرعت دویدن معمولی و نزدیک به سرعت یک Epic Mount است.",
+    {
+     "t": "note",
+     "x": "این افکت تنها ۱۲ ثانیه فعال می‌ماند و کول‌داون آن ۵ دقیقه است، اما برای فرار در شرایط بحرانی یا فارم سریع‌تر کاربرد دارد.",
+     "kind": "info"
+    },
+    {
+     "t": "h",
+     "x": "سایر آیتم‌ها و Idol جدید برای Feral Druid"
+    },
+    "طبق راهنمای BiS برای Feral Druid، بازیکنان برای داشتن بهترین Cat DPS Idol باید حرفهٔ Enchanting را انتخاب می‌کردند، چرا که سایر گزینه‌ها به آن اندازه خوب نبودند؛ اما اکنون یک Idol جدید مخصوص Cat DPS به بازی اضافه شده است.",
+    "علاوه بر این موارد، لوت‌های دیگری شامل انواع سلاح‌ها، آرمورها و جواهرات نیز در میان این آیتم‌ها دیده می‌شود."
+   ],
+   "tags_fa": [
+    "Barrow Deeps",
+    "آیتم‌ها",
+    "رید",
+    "ترینکت"
+   ],
+   "items": [],
+   "title_en": "Backpedal as Fast as a Mount with New Trinket - Initial Items from Final Bosses of Barrow Deeps Raid",
+   "source_url": "https://www.wowhead.com/news=384242",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384242-backpedal-as-fast-as-a-mount-with-new-trinket-initial-items-from-final.html",
+   "published_at": "2026-12-15T17:59:55Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384242/1.png",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384242/1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384224,
+   "slug": "new-mount-new-pet-and-transmogs-for-winter-veil-2026",
+   "title_fa": "جوایز جدید رویداد Winter Veil برای سال ۲۰۲۶",
+   "lead_fa": "رویداد زمستانه با مانت، پت، آیتم‌های ظاهری و وسایل تزئینی جدید برای فصل ۲۰۲۶ آغاز شد.",
+   "body_fa": [
+    "رویداد Feast of Winter Veil از تاریخ ۱۵ دسامبر تا ۲ ژانویه فعال است و در فصل ۲۰۲۶ جوایز متعددی را در اختیار ماجراجویان قرار می‌دهد. بازیکنان می‌توانند در این دوره یک مانت، پت و ست‌های جدید کسب کنند.",
+    {
+     "t": "h",
+     "x": "پاداش‌های فصلی و تزئینات مسکن"
+    },
+    "برای بخش Housing بخشی از وسایل دکوری از قبل فعال بودند، اما موارد تازه‌ای به مناسبت این تعطیلات به بازی افزوده می‌شوند تا فضای خانه‌ها حال‌وهوای این جشن را به خود بگیرد.",
+    {
+     "t": "h",
+     "x": "هدایای ویژه جشن"
+    },
+    "بازیکنان باید برای تاریخ ۲۵ دسامبر آماده باشند؛ در این روز می‌توان با سفر به شهرهای Orgrimmar یا Ironforge بسته‌های هدیه را باز کرد. یکی از این بسته‌ها حاوی هدیه سال ۲۰۲۶ و اچیومنت مرتبط با آن خواهد بود.",
+    "کادوی ویژه سال ۲۰۲۶ اسباب‌بازی Throw Bow است. با دریافت این آیتم اچیومنت Bow Go ثبت می‌شود و استفاده ۵ بار از این وسیله اچیومنت Let's Put A Bow On It را تکمیل خواهد کرد."
+   ],
+   "tags_fa": [
+    "رویداد",
+    "پاداش",
+    "تعطیلات"
+   ],
+   "items": [],
+   "title_en": "New Mount, New Pet, and Transmogs for Winter Veil 2026",
+   "source_url": "https://www.wowhead.com/news=384224",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384224-new-mount-new-pet-and-transmogs-for-winter-veil-2026.html",
+   "published_at": "2026-12-15T17:04:59Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384224/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384224/1.jpg",
      "cap": ""
     }
    ]
@@ -3388,187 +3533,6 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384155,
-   "slug": "stormshroud-pants-now-available-in-wow-forever",
-   "title_fa": "دستور ساخت Stormshroud Pants به فروشندگان WoW: Forever بازگشت",
-   "lead_fa": "پس از بیش از یک ماه جست‌وجو، دستور دوخت Stormshroud Pants دوباره نزد فروشندگان اصلی نسخه Classic در دسترس قرار گرفت.",
-   "body_fa": [
-    "آیتم [[item:Stormshroud Pants]] یکی از بهترین شلوارهای پیش از راید برای Rogueها و احتمالاً Feral Druidها محسوب می‌شود. همچنین ست Stormshroud Armor یک ست‌بونس ۴ تکهٔ قدرتمند دارد که برای کلاس‌های دارای نوار energy بسیار مناسب است.",
-    "در شرایطی که سه دستور دیگر از این مجموعهٔ چهار تکه از طریق دراپ‌های نادر فارم می‌شوند، قطعهٔ چهارم [[item:Pattern: Stormshroud Pants]] است. این دستور ساخت در نسخه Classic از فروشنده خریداری می‌شد، اما از زمان انتشار WoW: Forever مفقود شده بود و بسیاری از بازیکنان تصور می‌کردند به جدول لوت دشمنان منتقل شده باشد، هرچند هرگز پیدا نشد.",
-    {
-     "t": "h",
-     "x": "محل حضور فروشندگان در هر دو فکشن"
-    },
-    "از امشب، دستور ساخت این شلوار به فروشندگان اصلی بازگشته است و بازیکنان می‌توانند با مراجعه به مختصات زیر آن را تهیه کنند:",
-    {
-     "t": "ul",
-     "xs": [
-      "برای فکشن Horde: شخصیت Werg Thickblade در مختصات /way #1420 83.2 69.6",
-      "برای فکشن Alliance: شخصیت Leonard Porter در مختصات /way #1422 43.0 84.2"
-     ]
-    },
-    {
-     "t": "note",
-     "x": "به نظر می‌رسد موجودی فروشنده دیگر محدود نیست و هر بازیکنی که به آن نیاز دارد می‌تواند دستور را بخرد.",
-     "kind": "info"
-    },
-    "اگر برای جمع‌آوری این ست پیش از ورود به راید منتظر بوده‌اید، هنوز برای تهیه آن فرصت دارید."
-   ],
-   "tags_fa": [
-    "WoW Forever",
-    "دستور ساخت",
-    "کلاسیک",
-    "شغل‌ها"
-   ],
-   "items": [],
-   "title_en": "Stormshroud Pants Now Available in WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=384155",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384155-stormshroud-pants-now-available-in-wow-forever.html",
-   "published_at": "2026-12-09T04:10:38Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384155/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384155/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384156,
-   "slug": "massive-crafting-cost-nerfs-in-wow-forever",
-   "title_fa": "کاهش چشمگیر هزینه ساخت بیش از ۱۵۰ دستور در WoW: Forever",
-   "lead_fa": "در جدیدترین هاتفیکس‌های اعمال‌شده بر سرورهای لایو، میزان متریال مورد نیاز برای ساخت بیش از ۱۵۰ دستور کرفتینگ به شکل محسوسی کاهش یافت.",
-   "body_fa": [
-    "طبق آخرین هاتفیکس‌های سرورهای لایو WoW: Forever، هزینه ساخت بیش از ۱۵۰ دستور کرفتینگ کاهش یافته و مقادیر بسیاری از مواد اولیه (Reagents) دستخوش بازبینی شده است.",
-    {
-     "t": "h",
-     "x": "تغییرات مواد اولیه فلزکاری و پارچه‌ها"
-    },
-    "تعداد مورد نیاز برای شمش‌ها و پارچه‌های مختلف کاهش پیدا کرده است؛ از جمله [[item:Thorium Bar]] در دستورهای مختلف از ۲۴ به ۱۶، از ۲۰ به ۱۲، از ۱۶ به ۱۰، از ۳۰ به ۱۸ و از ۸ به ۶ عدد کاهش یافت. همچنین [[item:Heavy Thorium Bar]] از ۲۴ به ۱۶، از ۲۰ به ۱۲، از ۱۶ به ۱۰ و از ۸ به ۶ کاهش یافته است. میزان [[item:Mithril Bar]] نیز در دستورهای گوناگون از ۲۰ به ۱۲ تقلیل یافت.",
-    "در بخش پارچه‌ها، [[item:Bolt of Mageweave]] در موارد متعددی از ۲۸ به ۸، از ۱۸ به ۱۰، از ۱۶ به ۸، از ۱۲ به ۶ و از ۴ به ۲ کاهش یافته است. میزان [[item:Bolt of Runecloth]] نیز از ۱۰ به ۶ و از ۸ به ۴ عدد رسیده و [[item:Bolt of Silk Cloth]] در چندین دستور از ۱۴ به ۸، از ۱۲ به ۶، از ۱۰ به ۶ و از ۸ به ۴ کاهش پیدا کرده است.",
-    {
-     "t": "h",
-     "x": "مرواریدها و متریال‌های جادویی"
-    },
-    "مرواریدها نیز کاهش تیراژ چشمگیری تجربه کرده‌اند؛ [[item:Golden Pearl]] در مواردی از ۱۴ به ۲، از ۱۲ به ۱، از ۱۰ به ۱، از ۸ به ۱، از ۶ به ۱، از ۴ به ۱ و از ۲ به ۱ تقلیل یافته است. همچنین [[item:Black Pearl]] از ۱۴ به ۶، از ۱۲ به ۶، از ۱۰ به ۵، از ۸ به ۴، از ۶ به ۳ و از ۴ به ۲ کاهش یافته است.",
-    "در بخش کریستال‌ها و شاردها، [[item:Large Radiant Shard]] در دستورهای مختلف از ۱۴ به ۲، از ۱۲ به ۲، از ۱۰ به ۲، از ۸ به ۲، از ۶ به ۴، از ۵ به ۲، از ۴ به ۲ و از ۳ به ۲ کاهش یافته و در یک مورد از ۴ به ۱ رسیده است. در مقابل، [[item:Small Radiant Shard]] در یک دستور از ۱ به ۲ افزایش یافته و در دستور دیگری از ۴ به ۲ کاهش داشته است. همچنین متریال [[item:Nexus Crystal]] و [[item:Fel Crystal]] هر دو از ۴ به ۲ کاهش یافته‌اند.",
-    {
-     "t": "h",
-     "x": "انچنت‌ها و آیتم‌های خاص"
-    },
-    "برخی انچنت‌ها نیز شامل این تغییرات شده‌اند؛ انچنت دائمی سلاح دوردست دوستی (two-handed melee weapon) که آسیب و هیل را تا ۵۵ واحد افزایش می‌دهد، با کاهش متریال همراه بوده است. همچنین انچنت‌های دستکش شامل افزایش Arcane damage تا ۲۰ واحد، افزایش Holy damage تا ۲۰ واحد و افزایش Strength به میزان ۱۵ واحد دستخوش تنظیم هزینه شده‌اند. برای گردنبندها نیز مواردی چون افزایش Agility به میزان ۵ واحد، افزایش Defense skill به میزان ۵ واحد، افزایش Strength به میزان ۵ واحد، افزایش هیل تا ۱۱ و اسپل دمیج تا ۴، و افزایش اسپل دمیج و هیل تا ۶ با کاهش مواد اولیه همراه بوده‌اند.",
-    {
-     "t": "note",
-     "x": "انچنت سلاح Melee که با عدم ثبت کریتیکال اسپل‌های غیردوره‌ای شانس فعال‌سازی Revelation (افزایش ۱۰۰٪ شانس کریتیکال اسپل بعدی) را دارد نیز کاهش هزینه دریافت کرده است.",
-     "kind": "info"
-    },
-    {
-     "t": "h",
-     "x": "حذف و اضافه شدن متریال‌ها"
-    },
-    "در کنار کاهش مقادیر متریال‌هایی نظیر [[item:Elemental Water]]، [[item:Elemental Earth]]، [[item:Elemental Air]]، [[item:Globe of Water]]، [[item:Heart of Fire]]، [[item:Sulfuric Acid]]، [[item:Cerulean Dye]] و [[item:Magenta Dye]]، برخی مواد اولیه به‌طور کامل حذف یا اضافه شده‌اند:",
-    {
-     "t": "ul",
-     "xs": [
-      "حذف کامل Greater Astral Essence و Greater Nether Essence از چندین دستور ساخت",
-      "حذف Reagentهایی مانند Essence of Air و Enchanted Thorium Bar از برخی دستورها",
-      "اضافه شدن متریال‌های جدید شامل Dense Blasting Powder به تعداد ۲، Thorium Widget به تعداد ۲ و Thorium Bar به تعداد ۱"
-     ]
-    }
-   ],
-   "tags_fa": [
-    "هاتفیکس",
-    "WoW Forever",
-    "کرفتینگ",
-    "شغل‌ها"
-   ],
-   "items": [],
-   "title_en": "Massive Crafting Cost Nerfs in WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=384156",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384156-massive-crafting-cost-nerfs-in-wow-forever.html",
-   "published_at": "2026-12-09T02:53:23Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384156/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384156/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384154,
-   "slug": "another-omnium-folio-fix-midnight-hotfixes-for-december-8th",
-   "title_fa": "هاتفیکس‌های ۸ دسامبر؛ رفع باگ‌های Omnium Folio و دانجن‌ها",
-   "lead_fa": "بلیزارد در به‌روزرسانی ۸ دسامبر ۲۰۲۶، اصلاحات جدیدی را برای آیتم Omnium Folio، سیستم مسکن و بخش‌های مختلف سیاه‌چاله‌ها اعمال کرد.",
-   "body_fa": [
-    "شرکت Blizzard هاتفیکس‌های جدیدی برای تاریخ ۸ دسامبر ۲۰۲۶ منتشر کرده است که شامل بهبودها و اصلاحاتی برای سیستم‌های مختلف بازی و به‌ویژه Omnium Folio می‌شود.",
-    {
-     "t": "h",
-     "x": "اصلاحات Omnium Folio"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "مشکلی که در آن Rune of Critical Mass با فعال‌شدن Rune of Unleashed Fire روی دشمنی دیگر باعث ورود یک دشمن هدف‌گذاری‌شده به مبارزه می‌شد، برطرف شد.",
-      "باگی که باعث می‌شد نقش‌های Damage dealer نسبت به Tankها و Healerها کمتر شاهد فعال‌شدن اثرهای Omnium Folio باشند، رفع شد."
-     ]
-    },
-    {
-     "t": "h",
-     "x": "دانجن‌ها و ریدها"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "The Nighthold (مبارزه Gul’dan): مشکلی که طی آن The Demon Within ممکن بود توانایی Will of the Demon Within را اجرا نکند و مانع پیشروی در نبرد شود، برطرف شد.",
-      "Darkhaven: ان‌پی‌سی Konrad von Sonnesheim در صورتی که بازیکن پشت Phalanx گیر کند، اکنون او را به داخل نبرد می‌کشد.",
-      "Greywake’s Expedition: مشکلی که در آن Zzyg’th پس از تکمیل Naga Shrines غیرقابل‌حمله باقی می‌ماند، رفع شد.",
-      "Grove of the Night Court: مشکلی که در آن Fear of Heights پرها را برای همه بازیکنان گروه روشن نمی‌کرد، برطرف گردید."
-     ]
-    },
-    {
-     "t": "h",
-     "x": "بخش Housing و محتوای Talebound"
-    },
-    "در بخش Housing، گزینه‌های The Runed Night Fae Font و Valdrakken Walkway Arch اکنون دارای زیردسته‌بندی (دسته‌های خالی و fences) شده‌اند تا پیدا کردن آن‌ها بر اساس نوع آسان‌تر شود.",
-    {
-     "t": "ul",
-     "xs": [
-      "مشکلی که در آن پورتال‌های انتهای یک داستان گاهی داستان فعلی را تکرار کرده یا به‌درستی ظاهر نمی‌شدند، برطرف شد.",
-      "کتاب‌های موجود در کتابخانه Quillgrave که امکان تجربه دوباره داستان‌های Storyteller را می‌دهند، اکنون جلوه‌های بصری خود را بر اساس تعداد داستان‌های جمع‌آوری‌شده در هر قصه به درستی نشان می‌دهند.",
-      "آموزش Arcanist در Quillgrave دیگر نیازی به کلیک روی آنلاک Alkahest برای برداشتن Arcanist’s Potion از روی میز کار ندارد."
-     ]
-    }
-   ],
-   "tags_fa": [
-    "هاتفیکس",
-    "Midnight",
-    "دانجن",
-    "Housing"
-   ],
-   "items": [],
-   "title_en": "Another Omnium Folio Fix - Midnight Hotfixes for December 8th",
-   "source_url": "https://www.wowhead.com/news=384154",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384154-another-omnium-folio-fix-midnight-hotfixes-for-december-8th.html",
-   "published_at": "2026-12-09T01:21:13Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384154/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384154/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
@@ -3594,32 +3558,11 @@
    "published_at": "2026-12-15T22:35:00Z"
   },
   {
-   "id": 384243,
-   "title_en": "Final Boss Nerfed - Barrow Deeps and Hyjal Summit Raid Nerfs in WoW: Forever",
-   "url": "https://www.wowhead.com/news=384243",
-   "category": "Forever",
-   "published_at": "2026-12-15T18:45:28Z"
-  },
-  {
-   "id": 384242,
-   "title_en": "Backpedal as Fast as a Mount with New Trinket - Initial Items from Final Bosses of Barrow Deeps Raid",
-   "url": "https://www.wowhead.com/news=384242",
-   "category": "Forever",
-   "published_at": "2026-12-15T17:59:55Z"
-  },
-  {
    "id": 384240,
    "title_en": "Omnium Folio Damage and Healing Massively Buffed with Weekly Reset",
    "url": "https://www.wowhead.com/news=384240",
    "category": "Live",
    "published_at": "2026-12-15T17:53:47Z"
-  },
-  {
-   "id": 384224,
-   "title_en": "New Mount, New Pet, and Transmogs for Winter Veil 2026",
-   "url": "https://www.wowhead.com/news=384224",
-   "category": "Live",
-   "published_at": "2026-12-15T17:04:59Z"
   },
   {
    "id": 384237,
@@ -3851,6 +3794,27 @@
    "url": "https://www.wowhead.com/news=383903",
    "category": "Live",
    "published_at": "2026-11-17T13:20:59Z"
+  },
+  {
+   "id": 383897,
+   "title_en": "Forever 101: Blizzard Releases New Player Overview Video for WoW: Forever",
+   "url": "https://www.wowhead.com/news=383897",
+   "category": "Forever",
+   "published_at": "2026-11-16T18:10:00Z"
+  },
+  {
+   "id": 383869,
+   "title_en": "The WoW: Forever Podcast, a New Short Story, This Week’s Videos, and More! — WoW Weekly",
+   "url": "https://www.wowhead.com/news=383869",
+   "category": "WoW",
+   "published_at": "2026-11-13T18:12:25Z"
+  },
+  {
+   "id": 383853,
+   "title_en": "The WoW: Forever Podcast Episode 7 Now Available - Lore Episode",
+   "url": "https://www.wowhead.com/news=383853",
+   "category": "Forever",
+   "published_at": "2026-11-12T17:37:38Z"
   }
  ]
 }

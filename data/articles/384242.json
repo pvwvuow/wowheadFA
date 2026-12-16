@@ -130,7 +130,7 @@
   ],
   "chars": 1089
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384242/1.png",
@@ -140,5 +140,40 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384242/1.png",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. * Quota exceeded for metric: generativelanguage.goog)",
  "hold_count": 1,
- "hold_at": "2026-12-15T21:07:56Z"
+ "hold_at": "2026-12-15T21:07:56Z",
+ "article_fa": {
+  "title_fa": "آیتم‌های جدید باس‌های پایانی Barrow Deeps و ترینکتی با سرعت حرکت به عقب",
+  "lead_fa": "با در دسترس قرار گرفتن باس‌های پایانی رید Barrow Deeps، لوت‌های جدیدی از جمله یک ترینکت با قابلیت افزایش سرعت حرکت به عقب مشخص شده است.",
+  "body_fa": [
+   "با باز شدن مسیر دسترسی به باس‌های پایانی Barrow Deeps، آیتم‌های جدیدی در دسترس قرار گرفته است. در حال حاضر روند بررسی لوت‌ها در مراحل ابتدایی قرار دارد، زیرا باس‌ها در حالت 10 نفره تنها ۱ آیتم به ازای هر باس دراپ می‌کنند.",
+   {
+    "t": "h",
+    "x": "ترینکت جدید و افزایش سرعت Backpedal"
+   },
+   "این ترینکت جدید سرعت اتک و کست اسپل‌ها را ۱٫۵٪ افزایش می‌دهد، اما افکت ویژه و منحصر‌به‌فردی دارد که سرعت حرکت به عقب (Backpedaling) را بیشتر می‌کند.",
+   "بازیکنان به‌صورت عادی با سرعتی در حدود ۶۴٪ به سمت عقب حرکت می‌کنند. بنابراین افزایش ۲۰۰٪ سرعت حرکت، این مقدار را به ۱۹۲٪ سرعت حرکت می‌رساند که تقریباً دو برابر سرعت دویدن معمولی و نزدیک به سرعت یک Epic Mount است.",
+   {
+    "t": "note",
+    "x": "این افکت تنها ۱۲ ثانیه فعال می‌ماند و کول‌داون آن ۵ دقیقه است، اما برای فرار در شرایط بحرانی یا فارم سریع‌تر کاربرد دارد.",
+    "kind": "info"
+   },
+   {
+    "t": "h",
+    "x": "سایر آیتم‌ها و Idol جدید برای Feral Druid"
+   },
+   "طبق راهنمای BiS برای Feral Druid، بازیکنان برای داشتن بهترین Cat DPS Idol باید حرفهٔ Enchanting را انتخاب می‌کردند، چرا که سایر گزینه‌ها به آن اندازه خوب نبودند؛ اما اکنون یک Idol جدید مخصوص Cat DPS به بازی اضافه شده است.",
+   "علاوه بر این موارد، لوت‌های دیگری شامل انواع سلاح‌ها، آرمورها و جواهرات نیز در میان این آیتم‌ها دیده می‌شود."
+  ],
+  "tags_fa": [
+   "Barrow Deeps",
+   "آیتم‌ها",
+   "رید",
+   "ترینکت"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-16T12:43:34Z"
+ }
 }

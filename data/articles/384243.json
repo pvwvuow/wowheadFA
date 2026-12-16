@@ -26,6 +26,7 @@
    "at",
    "aura",
    "barrow",
+   "been",
    "blight",
    "boss",
    "broodweaver",
@@ -65,6 +66,7 @@
    "healers",
    "healing",
    "healing-intensive",
+   "health",
    "high",
    "his",
    "hit",
@@ -86,13 +88,16 @@
    "nerfs",
    "new",
    "no",
+   "notes",
    "nova",
    "number",
    "of",
+   "official",
    "on",
    "outgoing",
    "periodic",
    "poison",
+   "posted",
    "potion",
    "progression",
    "punishing",
@@ -143,14 +148,60 @@
    "wow",
    "you"
   ],
-  "chars": 1346
+  "chars": 1428
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384243/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384243/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384243/1.jpg",
+ "article_fa": {
+  "title_fa": "تضعیف باس‌های رید در WoW: Forever؛ کاهش آسیب در Hyjal Summit و Barrow Deeps",
+  "lead_fa": "با ریست هفتگی اخیر، تغییراتی برای کاهش آسیب و نیازمندی‌های هیل در ریدهای Hyjal Summit و Barrow Deeps اعمال شده است.",
+  "body_fa": [
+   "با ریست هفتگی، تضعیف‌هایی در ریدهای جدید WoW: Forever اعمال شده که شامل باس نهایی Hyjal Summit و همچنین کاهش Health در این رید است. این تغییرات برای پایین آوردن فشار Healing اعمال شده‌اند؛ زیرا با وجود تغییرات هفته گذشته، هیلرها به دلیل تیونینگ بالای آسیب دریافتی ناچار به استفاده مکرر از Dark Rune و Mana Potion برای پیشروی بودند.",
+   {
+    "t": "h",
+    "x": "تغییرات رید Hyjal Summit"
+   },
+   "اگرچه تغییری برای Council of Thorns اعمال نشده، اما این به‌روزرسانی فشار وارده در باس‌های سنگین رید Hyjal Summit را کاهش می‌دهد. باس اول به دلیل Thorns Aura فشار شدیدی به بازیکنان Melee وارد می‌کرد و اکنون دوباره ضعیف شده است.",
+   {
+    "t": "ul",
+    "xs": [
+     "کاهش ۱۵٪ دیگر در میزان Damage توانایی Thorns Aura",
+     "کاهش ۱۰٪ در Damage توانایی Collapsing Star",
+     "کاهش دوباره تعداد اهداف Collapsing Star به ۴ هدف (قبلاً ۵ بود)",
+     "کاهش ۱۰٪ در Damage توانایی Umbral Collapse",
+     "کاهش ۱۵٪ در Damage توانایی Dreamfall"
+    ]
+   },
+   {
+    "t": "h",
+    "x": "تغییرات رید Barrow Deeps"
+   },
+   "رید Barrow Deeps نیز تضعیف‌های بیشتری در بخش آسیب ورودی دریافت کرده است. باس Broodweaver Arrax در نبود Poison dispel فشار بالایی به تیم وارد می‌کرد که تغییرات جدید کار هیلرها را راحت‌تر می‌کند. علاوه بر این، تضعیف توتم آتش در Elder Tangleclaw باعث می‌شود شکست دادن یک توتم دیگر در اولویت ساده‌تر شود.",
+   {
+    "t": "ul",
+    "xs": [
+     "کاهش ۲۰٪ در Damage توانایی Stalagmite Upheaval",
+     "کاهش ۲۰٪ در Periodic Damage توانایی Ruinous Blight",
+     "کاهش ۹٪ در Damage توانایی Flame Nova"
+    ]
+   }
+  ],
+  "tags_fa": [
+   "WoW Forever",
+   "نرف",
+   "رید",
+   "هاتفیکس"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-16T12:43:01Z"
+ }
 }
