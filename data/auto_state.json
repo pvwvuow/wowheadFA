@@ -1,21 +1,21 @@
 {
  "day": "2026-12-16",
- "published_today": 10,
+ "published_today": 12,
  "held": {
-  "384250": {
-   "reason": "G5 English token not in source: revert",
-   "at": "2026-12-16T10:20:47Z",
-   "at_ts": 1797416447.076407
-  },
   "384255": {
-   "reason": "G4 numbers from source missing in article: 100, 107, 111, 115, 123, 128, 136, 141",
-   "at": "2026-12-16T12:37:25Z",
-   "at_ts": 1797424645.132535
+   "reason": "G1 Persian ratio 38% < 45%",
+   "at": "2026-12-16T17:37:13Z",
+   "at_ts": 1797442633.517976
   },
   "384253": {
-   "reason": "خطای مدل در بازنویسی: Gemini request failed: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-   "at": "2026-12-16T12:41:38Z",
-   "at_ts": 1797424898.202394
+   "reason": "بازبین پاسخ معتبر نداد: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. * Quota exceeded for metric: generativelanguage.goog)",
+   "at": "2026-12-16T17:42:19Z",
+   "at_ts": 1797442939.298907
+  },
+  "384250": {
+   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 401 UNAUTHENTICATED: The bound service account is deleted or disabled. The service account bound to the API key must be active.)",
+   "at": "2026-12-16T17:45:41Z",
+   "at_ts": 1797443141.749939
   }
  },
  "ingest_fails": {
@@ -57,70 +57,10 @@
   "383713": 1,
   "383712": 1
  },
- "updated_at": "2026-12-16T12:53:58Z",
+ "updated_at": "2026-12-16T17:48:51Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "383940",
-    "ts": "2026-12-15T20:18:08Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 0.0,
-    "attempts": 0
-   },
-   {
-    "id": "383907",
-    "ts": "2026-12-15T20:18:37Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 29.5,
-    "attempts": 1
-   },
-   {
-    "id": "383903",
-    "ts": "2026-12-15T20:18:53Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 16.1,
-    "attempts": 1
-   },
-   {
-    "id": "383824",
-    "ts": "2026-12-15T20:19:31Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 38.3,
-    "attempts": 1
-   },
-   {
-    "id": "383741",
-    "ts": "2026-12-15T20:19:31Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 0.0,
-    "attempts": 0
-   },
-   {
-    "id": "383725",
-    "ts": "2026-12-15T20:19:31Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 0.0,
-    "attempts": 0
-   },
    {
     "id": "383735",
     "ts": "2026-12-15T20:19:31Z",
@@ -4060,6 +4000,66 @@
     "warns": 0,
     "sec": 316.0,
     "attempts": 2
+   },
+   {
+    "id": "384257",
+    "ts": "2026-12-16T17:31:20Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 339.9,
+    "attempts": 1
+   },
+   {
+    "id": "384255",
+    "ts": "2026-12-16T17:37:13Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 353.1,
+    "attempts": 2
+   },
+   {
+    "id": "384253",
+    "ts": "2026-12-16T17:42:19Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 305.8,
+    "attempts": 2
+   },
+   {
+    "id": "384250",
+    "ts": "2026-12-16T17:45:41Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 202.4,
+    "attempts": 2
+   },
+   {
+    "id": "384237",
+    "ts": "2026-12-16T17:46:09Z",
+    "path": "primary",
+    "result": "skip",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 28.0,
+    "attempts": 1
+   },
+   {
+    "id": "384234",
+    "ts": "2026-12-16T17:48:51Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 161.3,
+    "attempts": 0
    }
   ]
  }
