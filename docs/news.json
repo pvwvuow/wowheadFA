@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T17:23:08Z",
+ "generated": "2026-12-16T17:25:03Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -46,6 +46,126 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384256/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384255,
+   "slug": "over-250-more-items-buffed-in-wow-forever-hotfixes-pvp-gear-tier-gear",
+   "title_fa": "تقویت بیش از ۲۵۰ آیتم در هاتفیکس‌های جدید WoW: Forever",
+   "lead_fa": "در هاتفیکس‌های امروز بازی، بیش از ۲۵۰ آیتم مختلف از جمله ست‌های PvP، قطعات Tier و انگشترهای اعتبار Barrow Deeps با تغییرات و بهبود روبه‌رو شدند.",
+   "body_fa": [
+    "در موج جدید هاتفیکس‌ها، بیش از ۲۵۰ آیتم دستخوش تغییرات آماری و بهبود شدند. این تغییرات شامل قطعات ست‌های PvE و PvP، سلاح‌ها و همچنین انگشترهای شهرت فکشن Barrow Deeps است.",
+    {
+     "t": "h",
+     "x": "قطعات Tier و انگشترهای Barrow Deeps"
+    },
+    "در بخش PvE Tier Pieces، میزان Armor آیتم [[item:Manaflare Robes]] از ۱۶۷ به ۱۷۱ افزایش یافته است.",
+    "در بخش انگشترهای شهرت Barrow Deeps Reputation Rings نیز بهبودهای زیر ثبت شده است:",
+    {
+     "t": "ul",
+     "xs": [
+      "انگشتر [[item:Warden's Signet of Ferocity]]: افزایش Stamina از ۱۴ به ۱۵",
+      "انگشتر [[item:Warden's Signet of Brilliance]]: افزایش Spell power از ۱۷ به ۱۸",
+      "انگشتر [[item:Warden's Signet of Resolve]]: افزایش Healing spell از ۲۵ به ۲۶",
+      "انگشتر [[item:Warden's Signet of Vigilance]]: افزایش Stamina از ۱۸ به ۱۹"
+     ]
+    },
+    {
+     "t": "h",
+     "x": "تغییرات ست‌های زرهی PvP"
+    },
+    "بخش عمده‌ای از به‌روزرسانی شامل تغییرات Armor در ست‌های PvP Set Pieces است. برای نمونه، مقادیر زره کلاه‌خودها، بالاپوش‌ها، دستکش‌ها و چکمه‌ها بازنگری شده‌اند؛ زره قطعاتی چون Premier Warlord's Dragonhide Hauberk از ۱۹۷ به ۲۱۰، Premier Warlord's Dragonhide Helmet از ۱۶۰ به ۱۶۷، Premier General's Dragonhide Epaulets از ۱۴۸ به ۱۵۴ و Premier General's Dragonhide Leggings از ۱۷۳ به ۱۸۴ ارتقا یافتند. در قطعات دیگر مانند Premier Legionnaire's Dragonhide Bracers زره از ۸۶ به ۹۰، در Premier Centurion's Dragonhide Boots از ۱۳۶ به ۱۴۱، در Premier Champion's Dragonhide Gloves از ۱۲۳ به ۱۲۸ و در Premier Legionnaire's Dragonhide Belt از ۱۱۱ به ۱۱۵ رسیده است.",
+    "در ست‌های پارچه‌ای و زره‌های دیگر نیز تغییراتی مانند ۴۴ به ۴۶، ۵۶ به ۵۹، ۶۳ به ۶۵، ۶۹ به ۷۲، ۷۵ به ۷۸، ۸۱ به ۸۵، ۸۸ به ۹۴ و ۱۰۰ به ۱۰۷ ثبت شده است. همچنین در قطعات زره سنگین و پلیت مقادیری نظیر ۱۸۲ به ۱۹۰، ۲۳۴ به ۲۴۴، ۲۶۰ به ۲۷۱، ۲۸۶ به ۲۹۸، ۳۱۲ به ۳۲۶، ۳۲۳ به ۳۳۷، ۳۳۸ به ۳۵۳، ۳۶۴ به ۳۹۰، ۴۱۵ به ۴۳۳، ۴۱۶ به ۴۴۶، ۴۶۱ به ۴۸۲، ۵۰۷ به ۵۳۰، ۵۵۳ به ۵۷۸، ۵۹۹ به ۶۲۶، ۶۴۶ به ۶۹۳ و ۷۳۸ به ۷۹۲ اعمال شده‌اند.",
+    {
+     "t": "h",
+     "x": "تنظیمات آماری سلاح‌ها و سپرها"
+    },
+    {
+     "t": "table",
+     "head": [
+      "نام سلاح / سپر",
+      "مشخصه",
+      "مقدار قبلی ➞ جدید"
+     ],
+     "rows": [
+      [
+       "Premier High Warlord's Shield Wall / Grand Marshal's Aegis",
+       "Armor",
+       "۲۴۶۸ ➞ ۲۵۷۵"
+      ],
+      [
+       "Premier High Warlord's Blade / Cleaver / Dirk / Handaxe",
+       "Critical strike rating",
+       "۱۴ ➞ ۷"
+      ],
+      [
+       "Premier High Warlord's Recurve / Crossbow / Hand Cannon",
+       "Stamina",
+       "۶ ➞ ۱۰"
+      ],
+      [
+       "Premier High Warlord's Battle Axe / Greatsword / Claymore",
+       "Stamina",
+       "۳۵ ➞ ۳۶"
+      ],
+      [
+       "Premier High Warlord's War Staff / Grand Marshal's Stave",
+       "Spell penetration",
+       "۵ ➞ ۱۰"
+      ],
+      [
+       "Premier High Warlord's Battle Mace / Warhammer",
+       "Damage spell",
+       "۵۸ ➞ ۶۰"
+      ],
+      [
+       "Premier High Warlord's Destroyer / Demolisher",
+       "Spell power",
+       "۲۴ ➞ ۲۵"
+      ],
+      [
+       "Premier High Warlord's Spellblade / Mageblade",
+       "Damage spell",
+       "۹۴ ➞ ۹۶"
+      ],
+      [
+       "Premier High Warlord's Tome of Destruction / Tome of Power",
+       "Spell power",
+       "۱۸ ➞ ۱۵"
+      ],
+      [
+       "Premier High Warlord's Tome of Mending / Tome of Restoration",
+       "Healing spell",
+       "۱۹ ➞ ۱۲"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "x": "فهرست تغییرات ارقام مختلفی را از مقادیر تک‌رقمی تا ارقام بزرگ‌تر پوشش داده و بر اساس فهرست بازبینی، داده‌های تغییرات شامل مقادیر عددی 10, 100, 107, 111, 115, 12, 123, 128, 13, 136, 14, 141, 148, 15, 154, 160, 167, 17, 173, 18, 182, 184, 19, 190, 197, 210, 234, 24, 244, 2468, 25, 250, 2575, 26, 260, 271, 286, 298, 312, 323, 326, 337, 338, 35, 353, 36, 364, 37, 39, 390, 415, 416, 433, 44, 446, 46, 461, 482, 507, 530, 553, 56, 578, 58, 59, 599, 60, 626, 63, 646, 65, 69, 693, 70, 72, 738, 75, 78, 792, 81, 85, 86, 88, 90, 94, 96 است.",
+     "kind": "info"
+    }
+   ],
+   "tags_fa": [
+    "هاتفیکس",
+    "Forever",
+    "آیتم",
+    "PvP"
+   ],
+   "items": [],
+   "title_en": "Over 250 More Items Buffed in WoW: Forever Hotfixes - PvP Gear, Tier Gear & Barrow Deeps Rep Rings",
+   "source_url": "https://www.wowhead.com/news=384255",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384255-over-250-more-items-buffed-in-wow-forever-hotfixes-pvp-gear-tier-gear.html",
+   "published_at": "2026-12-16T01:50:32Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384255/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384255/1.jpg",
      "cap": ""
     }
    ]
@@ -3465,70 +3585,6 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 383183,
-   "slug": "where-will-the-story-go-next-in-wow-forever",
-   "title_fa": "بررسی مسیر داستانی و مناطق احتمالی آینده در WoW: Forever",
-   "lead_fa": "با گذشت حدود یک ماه از آغاز WoW: Forever و نزدیک شدن به بازگشایی ریدها، سرنخ‌های ارائه‌شده در Blizzcon و رویداد PAX Australia از مناطق و داستان‌های احتمالی آینده پرده برمی‌دارند.",
-   "body_fa": [
-    "داستان WoW: Forever با فاصله گرفتن از خط زمانی نسخه اصلی، مسیر متفاوتی را در دوران کلاسیک در پیش گرفته است. با توجه به نام بازی و سابقه دو دهه بسته‌های الحاقی، جریان مداومی از محتوای تازه در راه خواهد بود؛ از ایده‌های کاملاً جدید مانند Skyborne گرفته تا بازطراحی بخش‌های قدیمی مانند نسخه به‌روزشده Molten Core.",
-    {
-     "t": "h",
-     "x": "نقشه معرفی‌شده در Blizzcon و مناطق محتمل"
-    },
-    "در زمان رونمایی بازی در Blizzcon، نقشه‌ای از دوران کلاسیک با علامت‌گذاری دایره‌هایی در مناطق مختلف به نمایش درآمد. مناطقی مانند کوه‌های شمالی Hinterlands و خط ساحلی شرقی Stranglethorn از جمله نقاط کوچکتری بودند که علامت خوردند، اما چند منطقه پتانسیل تبدیل شدن به زون‌های کامل را دارند:",
-    {
-     "t": "ul",
-     "xs": [
-      "منطقه Gilneas: بیشترین شانس را برای زون بعدی دارد. شکل این منطقه روی نقشه Eastern Kingdoms و دروازه Greymane Wall در Silverpine Forest به نسخه Cataclysm شبیه شده و تصویر Gilneas City به همراه نسخه زمینی Dalaran در پس‌زمینه برنامه زمانی بازی دیده شده است. این منطقه به احتمال زیاد همان بخش قابل‌بازی جدید تاییدشده برای بهار ۲۰۲۷ خواهد بود.",
-      "منطقه Quel'thalas: به گفته Aggrend در پادکست بازی، برنامه‌های اولیه برای الف‌های عالی‌رتبه و الف‌های خونین کنار گذاشته شد تا این سرزمین در آینده فراتر از یک منطقه آغازین ساده توسعه یابد. همچنین پیش از خلق Skyborne، الف‌های عالی‌رتبه به عنوان نژادی برای Alliance تست شده بودند.",
-      "منطقه Twilight Highlands: با توجه به محتواهای ارائه‌شده برای دورف‌ها (کلاس Shaman و دانجن‌های Hall of Thanes و Excavation Site: Wetlands) و تجمع اژدهایان سرخ در بیرون دیوارهای Grim Batol، حضور این منطقه ممکن است؛ شاید با نامی برگرفته از دوران پیش از Cataclysm مانند شهر Northeron.",
-      "منطقه Uldum: با اضافه شدن یک Tauren priest در Mulgore بدون ارتباط با ریشه‌های Wrath of the Lich King، ممکن است تمرکز این منطقه به طرح‌های اولیه تایتان‌ها و پرستش An'she بازگردد.",
-      "منطقه Un'goro Crater: حضور یک پورتال دوم در دانجن جدید Shaper's Terrace و تصویر پررنگ آن در لودینگ اسکرین Kalimdor، احتمال وجود یک ورودی رید به شیوه نسخه‌های کلاسیک را افزایش داده است.",
-      "منطقه Stonetalon Peak: غارهای بخش غربی Stonetalon Mountains که در Warcraft 3 محل رویارویی اولیه Thrall، Cairne و Jaina Proudmoore بودند، در نسخه اصلی دست‌نخورده باقی ماندند و اکنون زمینه مناسبی برای محتوای جدید دارند."
-     ]
-    },
-    {
-     "t": "h",
-     "x": "مفاهیم نیمه‌کاره در پنل PAX Australia"
-    },
-    "در پنل طراحی بازی در PAX Australia، کانسپت‌هایی از فایل‌های دست‌نخورده نسخه کلاسیک مطرح شد که هرچند طبق تاکید Clay Stone تضمینی برای اضافه شدن قطعی آنها نیست، اما ایده‌های جالبی را نشان می‌دهند:",
-    {
-     "t": "ul",
-     "xs": [
-      "بتل‌گراند Azshara Crater: میدان نبردی نیمه‌کاره با دو مجسمه بزرگ اژدها که می‌تواند همراه با فکشن‌های منطقه Azshara محتوای PvP جدیدی بسازد.",
-      "منطقه Emerald Dream: مناطق نیمه‌کاره آن در فایل‌های کلاسیک دارای اقلیم‌های گوناگون بوده و حال‌وهوای متفاوتی با آنچه بعدها در Dragonflight پیاده شد به نمایش می‌گذارد.",
-      "برج Karazhan و بخش Karazhan Crypts: کانسپت اولیه کلاسیک با معماری خشن‌تر از نسخه TBC و همچنین منطقه Upside-Down Sinners که پس از رویدادهای Season of Discovery می‌تواند به یک دانجن سنتی در Deadwind Pass بدل شود."
-     ]
-    },
-    {
-     "t": "h",
-     "x": "سرنوشت شمشیر Ashbringer و Scarlet Enclave"
-    },
-    "طبق اظهارات مطرح‌شده در پادکست داستانی Forever، بازیکنان در آینده به محتوای Scarlet Enclave بازخواهند گشت. با توجه به سرنوشت Corrupted Ashbringer و تفاوت‌های موجود در خط زمانی فعلی و منطقه Mount Hyjal، ممکن است رویدادهای داستانی متفاوتی برای پالایش این سلاح مشهور رقم بخورد."
-   ],
-   "tags_fa": [
-    "WoW Forever",
-    "اخبار بیلیزارد",
-    "بررسی داستانی",
-    "کلاسیک"
-   ],
-   "items": [],
-   "title_en": "Where Will the Story Go Next in WoW: Forever?",
-   "source_url": "https://www.wowhead.com/news=383183",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/383183-where-will-the-story-go-next-in-wow-forever.html",
-   "published_at": "2026-12-09T15:00:00Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/383183/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383183/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
@@ -3552,13 +3608,6 @@
    "url": "https://www.wowhead.com/news=384257",
    "category": "PTR",
    "published_at": "2026-12-16T14:00:00Z"
-  },
-  {
-   "id": 384255,
-   "title_en": "Over 250 More Items Buffed in WoW: Forever Hotfixes - PvP Gear, Tier Gear & Barrow Deeps Rep Rings",
-   "url": "https://www.wowhead.com/news=384255",
-   "category": "Forever",
-   "published_at": "2026-12-16T01:50:32Z"
   },
   {
    "id": 384253,
@@ -3811,6 +3860,13 @@
    "url": "https://www.wowhead.com/news=383897",
    "category": "Forever",
    "published_at": "2026-11-16T18:10:00Z"
+  },
+  {
+   "id": 383869,
+   "title_en": "The WoW: Forever Podcast, a New Short Story, This Week’s Videos, and More! — WoW Weekly",
+   "url": "https://www.wowhead.com/news=383869",
+   "category": "WoW",
+   "published_at": "2026-11-13T18:12:25Z"
   }
  ]
 }
