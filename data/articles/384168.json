@@ -133,7 +133,7 @@
   ],
   "chars": 1503
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384168/1.jpg",
@@ -141,32 +141,31 @@
   }
  ],
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384168/1.jpg",
- "last_rejected": {
-  "title_fa": "راهنمای باز کردن درهای قفل‌شده در رید Barrow Deeps",
-  "lead_fa": "برای رویارویی با باس‌های نهایی رید Barrow Deeps، حداقل یک بازیکن در گروه باید به آیتم Brooch of the Wardens دسترسی داشته باشد.",
+ "article_fa": {
+  "title_fa": "نحوه باز کردن درهای قفل‌شده Barrow Deeps و دسترسی به باس‌های پایانی",
+  "lead_fa": "برای رویارویی با باس‌های نهایی رید Barrow Deeps، حداقل یک بازیکن در گروه باید آیتم Brooch of the Wardens را به دست آورد.",
   "body_fa": [
-   "دسترسی به باس‌های پایانی رید Barrow Deeps نیازمند باز کردن درهای قفل‌شده است. برای باز کردن این درها، یک بازیکن در رید باید آیتم [[item:Brooch of the Wardens]] را در اختیار داشته باشد. با توجه به نیازمندی کسب اعتبار (Reputation)، ساخت این کلید برای یک رید کاملاً تازه حداقل به ۲ هفته زمان نیاز دارد.",
+   "برای باز کردن درهای قفل‌شده در رید Barrow Deeps، حضور حداقل یک بازیکن با آیتم [[item:Brooch of the Wardens]] الزامی است. با توجه به شرایط مورد نیاز برای کسب اعتبار (Reputation)، ساخت این آیتم برای یک رید کاملاً تازه حداقل به ۲ هفته زمان نیاز دارد.",
    {
     "t": "h",
-    "x": "ساخت کلید و جمع‌آوری قطعات"
+    "x": "مراحل ساخت کلید"
    },
-   "برای ساخت [[item:Brooch of the Wardens]]، ابتدا باید آیتم‌های مربوطه را از سایر باس‌های رید به دست آورید:",
+   "جهت ساخت [[item:Brooch of the Wardens]]، ابتدا باید قطعات مربوطه را از سایر باس‌های رید جمع‌آوری کنید:",
    {
     "t": "ul",
     "xs": [
      "[[item:Corrupted Chillhowl Shard]]",
      "[[item:Corrupted Dreadspinner Shard]]",
      "[[item:Corrupted Tangleclaw Shard]]",
-     "[[item:Corrupted Amethrax Shard]]",
-     "[[item:Corrupted Amethrax Shard]]"
+     "دو عدد [[item:Corrupted Amethrax Shard]]"
     ]
    },
-   "پس از جمع‌آوری هر پنج نگین، می‌توانید آن‌ها را ترکیب کرده و [[item:Corrupted Gemstone]] را بسازید تا کوئست Secret of the Barrow Deeps را دریافت کنید.",
+   "پس از جمع‌آوری هر پنج قطعه، می‌توانید آن‌ها را ترکیب کرده و [[item:Corrupted Gemstone]] را بسازید تا مأموریت Secret of the Barrow Deeps را دریافت کنید.",
    {
     "t": "h",
-    "x": "نیازمندی‌های کوئست و کسب اعتبار"
+    "x": "شرایط و متریال‌های کوئست"
    },
-   "با تحویل دادن این آیتم، کوئست ادامه‌دار Secret of the Barrow Deeps در دسترس قرار می‌گیرد که به موارد زیر نیاز دارد:",
+   "با تحویل مرحله قبل، کوئست ادامه‌دار Secret of the Barrow Deeps در دسترس قرار می‌گیرد که به متریال‌های زیر نیاز دارد:",
    {
     "t": "ul",
     "xs": [
@@ -175,31 +174,35 @@
      "۱ عدد [[item:Intricate Filigree]]"
     ]
    },
-   "برای تهیهٔ [[item:Intricate Filigree]]، بازیکنان باید به سطح اعتبار Honored با فرکشن The Watchers برسند و آن را از Nelanna Keeneye در مختصات 52.8 40.4 خریداری کنند.",
+   "برای خرید [[item:Intricate Filigree]]، بازیکنان باید به سطح Honored با فرکشن The Watchers برسند و آن را از Nelanna Keeneye در مختصات 52.8 40.4 خریداری کنند.",
    {
     "t": "h",
-    "x": "روش‌های افزایش اعتبار The Watchers"
+    "x": "روش‌های کسب اعتبار فرکشن The Watchers"
    },
-   "کسب اعتبار برای The Watchers از راه‌های زیر امکان‌پذیر است:",
    {
     "t": "ul",
     "xs": [
-     "کشتن ترش‌های رید (Trash Farming) تا رسیدن به Friendly",
-     "شکست دادن باس‌ها: ۷۵۰ اعتبار به ازای هر باس",
-     "تحویل دادن [[item:Unsullied Owl Statuette]]: ۱٬۵۰۰ اعتبار"
+     "کشتن ترش‌های رید (Trash Farming): تا سقف سطح Friendly",
+     "شکست باس‌ها: ۷۵۰ اعتبار به ازای هر باس",
+     "تحویل آیتم [[item:Unsullied Owl Statuette]]: ۱,۵۰۰ اعتبار"
     ]
    },
    {
     "t": "note",
-    "x": "برای بهینه‌سازی روند کسب اعتبار، توصیه می‌شود پیش از کشتن باس‌ها، با فارم کردن ترش‌های رید سطح اعتبار خود را به Friendly برسانید تا در ادامه به سادگی وارد محدودهٔ Honored شوید و امکان ساخت کلید را پیدا کنید.",
+    "x": "جهت بهینه‌سازی روند فارم اعتبار، پیشنهاد می‌شود پیش از کشتن هر باسی، ابتدا با زدن ترش‌های داخل رید به سطح Friendly برسید؛ با این کار پس از شکست باس‌ها مستقیماً وارد محدوده Honored خواهید شد.",
     "kind": "tip"
    },
-   "با تحویل دادن کوئست Secret of the Barrow Deeps، آیتم [[item:Brooch of the Wardens]] تشکیل شده و درهای ورود به باس‌های نهایی رید Barrow Deeps باز می‌شوند."
+   "در نهایت با تحویل مأموریت Secret of the Barrow Deeps، آیتم [[item:Brooch of the Wardens]] به شما داده می‌شود و مسیر ورود به باس‌های پایانی رید باز خواهد شد."
   ],
   "tags_fa": [
    "راهنمای رید",
    "Barrow Deeps",
-   "The Watchers"
+   "کوئست"
   ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-16T10:26:38Z"
  }
 }
