@@ -118,12 +118,48 @@
   ],
   "chars": 971
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384245/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384245/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384245/1.jpg",
+ "article_fa": {
+  "title_fa": "آغاز تست دانجن جدید Thraegar's Stand در سرور آزمایشی پچ 12.2",
+  "lead_fa": "تست دانجن جدید پچ 12.2 با نام Thraegar's Stand در سرور آزمایشی PTR آغاز شد و بازیکنان می‌توانند درجه‌های مختلف آن را ارزیابی کنند.",
+  "body_fa": [
+   "شرکت Blizzard تست دانجن جدید پچ 12.2 تحت عنوان Thraegar's Stand را اعلام کرد. این دانجن که همراه با Midnight: Eclipse به بازی اضافه می‌شود، در قالب تست‌های دانجن Midnight Season 3 از روز سه‌شنبه ۱۵ دسامبر در دسترس قرار گرفته است.",
+   {
+    "t": "h",
+    "x": "نحوه دسترسی و جزییات تست"
+   },
+   "در طول این دوره آزمایشی، بازیکنان می‌توانند با مراجعه به Keystone Vendor مستقر در شهرهای Stormwind، Orgrimmar یا Silvermoon اقدام به دریافت و شخصی‌سازی Mythic Keystones کنند.",
+   {
+    "t": "ul",
+    "xs": [
+     "حضور NPC ویژه تلپورت دانجن در کنار فروشنده برای انتقال سریع به محوطه دانجن",
+     "امکان بازگشت به پایتخت از طریق همان NPC در ابتدای دانجن روی درجه سختی Mythic",
+     "بررسی و اعمال بازخورد بازیکنان در طول روند تست‌های سرور PTR"
+    ]
+   },
+   {
+    "t": "note",
+    "x": "چنانچه میانگین تجهیزات شخصیت شما حداقل ۲۲۶ باشد، سطح آیتم‌ها به شکل خودکار برای سازگاری با شرایط تست دانجن تغییر مقیاس خواهد داد.",
+    "kind": "info"
+   }
+  ],
+  "tags_fa": [
+   "سرور آزمایشی",
+   "پچ 12.2",
+   "دانجن",
+   "Midnight"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-16T10:38:10Z"
+ }
 }

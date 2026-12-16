@@ -1,6 +1,6 @@
 {
  "day": "2026-12-16",
- "published_today": 3,
+ "published_today": 7,
  "held": {
   "384255": {
    "reason": "G4 numbers from source missing in article: 160",
@@ -11,6 +11,11 @@
    "reason": "متن مقاله اطلاعات سایدبار و تیتر سایر اخبار نامرتبط (مانند رید Barrow Deeps، باس نهم، کلیر World First توسط Ice Bear) را به عنوان محتوای این خبر آورده که ادعایی بی‌ارتباط با موضوع مدل‌های نژاد Skyborne است. | G5 English token not in source: ice | G5 English token not in source: health | هشدار: 1",
    "at": "2026-12-16T08:42:55Z",
    "at_ts": 1797410575.317864
+  },
+  "384250": {
+   "reason": "G5 English token not in source: revert",
+   "at": "2026-12-16T10:20:47Z",
+   "at_ts": 1797416447.076407
   }
  },
  "ingest_fails": {
@@ -52,60 +57,10 @@
   "383713": 1,
   "383712": 1
  },
- "updated_at": "2026-12-16T08:44:27Z",
+ "updated_at": "2026-12-16T10:38:10Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "384044",
-    "ts": "2026-12-15T20:12:31Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 28.2,
-    "attempts": 1
-   },
-   {
-    "id": "384039",
-    "ts": "2026-12-15T20:14:24Z",
-    "path": "primary",
-    "result": "held",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 113.0,
-    "attempts": 2
-   },
-   {
-    "id": "384038",
-    "ts": "2026-12-15T20:14:49Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 25.1,
-    "attempts": 1
-   },
-   {
-    "id": "384036",
-    "ts": "2026-12-15T20:14:58Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 9.7,
-    "attempts": 1
-   },
-   {
-    "id": "384011",
-    "ts": "2026-12-15T20:15:22Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 23.2,
-    "attempts": 1
-   },
    {
     "id": "383986",
     "ts": "2026-12-15T20:15:46Z",
@@ -4055,6 +4010,56 @@
     "warns": 0,
     "sec": 60.2,
     "attempts": 2
+   },
+   {
+    "id": "384250",
+    "ts": "2026-12-16T10:20:47Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 555.5,
+    "attempts": 2
+   },
+   {
+    "id": "384248",
+    "ts": "2026-12-16T10:21:24Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 37.7,
+    "attempts": 1
+   },
+   {
+    "id": "384247",
+    "ts": "2026-12-16T10:22:04Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 39.4,
+    "attempts": 1
+   },
+   {
+    "id": "384168",
+    "ts": "2026-12-16T10:26:38Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 274.4,
+    "attempts": 1
+   },
+   {
+    "id": "384245",
+    "ts": "2026-12-16T10:38:10Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 691.7,
+    "attempts": 1
    }
   ]
  }

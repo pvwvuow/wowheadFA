@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T08:49:16Z",
+ "generated": "2026-12-16T10:40:25Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -166,6 +166,265 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384251/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384248,
+   "slug": "health-and-damage-nerfs-to-barrow-deeps-and-hyjal-summit-raids-wow-for",
+   "title_fa": "کاهش سختی ریدهای Barrow Deeps و Hyjal Summit و تغییرات گسترده کلاس‌ها در هات‌فیکس‌های Forever",
+   "lead_fa": "بلیزارد در هات‌فیکس‌های ۱۵ دسامبر ۲۰۲۶ بازی WoW: Forever، میزان سلامت و خسارت باس‌های ریدهای The Barrow Deeps و Hyjal Summit را کاهش داد و تغییراتی برای هیلرها و کلاس Warrior اعمال کرد.",
+   "body_fa": [
+    "بلیزارد فهرست رسمی هات‌فیکس‌های جدید را برای ۱۵ دسامبر ۲۰۲۶ منتشر کرده است. محور اصلی این به‌روزرسانی، کاهش میزان سلامت و آسیب در دو رید The Barrow Deeps و Hyjal Summit در کنار تنظیم عملکرد کلاس‌های هیلر و ارتقای Warrior در موقعیت‌های PvP است.",
+    {
+     "t": "quote",
+     "x": "ما این تغییرات کلاسی را در جمعه ۱۱ دسامبر پیش‌نمایش کردیم تا هیل سه کلاسی را که در محتوای گروهی عقب مانده بودند تقویت کنیم و همچنین بازنگری روی Warrior در شرایط PvP داشته باشیم، جایی که چند ابیلیتی عملکرد ضعیفی داشتند.",
+     "by": "Blizzard"
+    },
+    {
+     "t": "h",
+     "x": "تغییرات کلاس‌های هیلر"
+    },
+    "در بخش Paladin، میزان بیس هیل Holy Shock پیش از اثر اسپل‌پاور ۱۰۰٪ افزایش یافته است. بونوس استعداد Oath of Light به Holy Shock به میزان ۷۴٪ بیشتر شده که به گفته سازندگان، این مقدار در لول مکس به ۶۰۰ می‌رسد (پیش‌تر ۳۴۵ بود). بونوس این استعداد به Flash of Light نیز ۱۰۰٪ افزایش یافته که در لول مکس معادل ۳۵۰ است (قبلاً ۱۷۵ بود)؛ این استعداد دیگر هزینه مانا ندارد. قابلیت Infusion of Light شارژهای خود را از دست داده و اکنون کست تایم Holy Light را به مدت کامل ۱۵ ثانیه به اندازه ۱ ثانیه کاهش می‌دهد. بازگشت مانای تلنت Illumination به ۷۰٪ (قبلاً ۵۰٪) ارتقا یافته و کاست مانای تمام رنک‌های Light’s Vigil به میزان ۲۰٪ کاهش پیدا کرده است.",
+    "برای کلاس Priest، تخفیف مانای Power Word: Shield از تلنت Soul Warding به ۶۰٪ رسیده است (پیش‌تر ۱۵٪ بود). میزان بیس هیل اسپل Penance به میزان ۱۰۰٪ افزایش یافته است. تلنت Power Infusion اکنون اثر خود را همیشه علاوه بر هدف، روی خود Priest نیز اعمال می‌کند و همچنین توانایی Power Word: Shield از مزایای Power Infusion بهره‌مند می‌شود.",
+    "در کلاس Shaman، کول‌دان توانایی Riptide به ۸ ثانیه کاهش یافته (پیش از این ۱۲ ثانیه بود) و دریافت آن از اسپل‌پاور به ازای هر تیک به ۲۰٪ رسیده است (قبلاً ۱۰٪ بود). این اسپل اکنون یک تیک اولیه به محض اعمال دارد و بونوس آن به Chain Heal به ۵۰٪ افزایش یافته است (قبلاً ۲۵٪ بود). تلنت Purification کست تایم Healing Wave و Chain Heal را 0.1/0.2/0.3/0.4/0.5 ثانیه کاهش می‌دهد. تلنت Tidal Focus هزینه مانای اسپل‌های هیل را 2/4/6/8/10% کمتر می‌کند (قبلاً 1/2/3/4/5% بود). در نهایت، تمام رنک‌های Mana Tide Totem اکنون ۲۵٪ مانای بیشتری می‌دهند.",
+    {
+     "t": "h",
+     "x": "به‌روزرسانی کلاس Warrior"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "در اسپک Arms، قابلیت Spearing Strike اکنون به جای مصرف ۱۵ خشم، ۱۵ خشم تولید می‌کند؛ کول‌دان آن به ۱۵ ثانیه کاهش یافته (پیش‌تر ۲۰ ثانیه بود) و خسارت افزایش‌یافته‌اش را به اهدافی که ابسرب دمیج فیزیکی فعال دارند (نظیر Ice Barrier، Mana Shield، Power Word: Shield و Templar’s Bulwark) نیز وارد می‌کند. دمیج اسپل Mortal Strike به ۱۵۰٪ سلاح ارتقا یافت (پیش‌تر ۱۰۰٪ بود).",
+      "در اسپک Fury، قابلیت Enrage شانس ۳۰٪ برای افزایش دمیج فیزیکی به میزان 2/4/6/8/10% پس از دریافت اتک و شانس ۱۰۰٪ برای افزایش دمیج فیزیکی به میزان 5/10/15/20/25% پس از دریافت ضربه کریتیکال ارائه می‌دهد که ۱۲ ثانیه دوام دارد. به گفته سازندگان، اثر ضعیف‌تر تنها در صورتی اثر قوی‌تر ناشی از ضربه کریت را بازنویسی می‌کند که زمان باقی‌مانده آن کمتر از ۳ ثانیه باشد تا افزایش ۲۵٪ بلافاصله با بوف ۱۰٪ جایگزین نشود.",
+      "در اسپک Protection، استعداد Iron Will به یک استعداد ۳ امتیازی با کاهش مدت اثر Fear و Stun به میزان 5/10/15% تبدیل شده است (پیش‌تر ۵ امتیازی با کاهش 3/6/9/12/15% بود)."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "نرف‌ها و اصلاحات دانجن‌ها و ریدها"
+    },
+    "در دانجن Shaper’s Terrace، باس‌های Snowtalon، Cinder، Bolt و Vitrix پس از شکست‌خوردن آیتم Tarnished Undermine Reals را لوت می‌دهند. در رید The Barrow Deeps، میزان سلامت تمام دشمنان غیر باس (non-encounter) به میزان ۱۵٪ کاهش یافته و حداقل برد اسپل Poison Charge متعلق به Deathvenom Crawler به ۸ یارد افزایش یافته است. آسیب تک‌هدف و AOE اسپل Stalagmite Upheaval در باس Chillhowl به میزان ۱۰٪ نرف شد. در مبارزه Khalith the Dreadspinner، دمیج اولیه اسپل Ruinous Blight معادل ۱۰٪ و دمیج دوره‌ای آن ۱۵٪ کاهش یافت و باگ حرکتی Coiled Gallows رفع شد. دمیج Flame Nova در Elder Tangleclaw به میزان ۹٪ کاهش یافته و ریست ناخواسته این باس فیکس شد. دمیج دوره‌ای Power Overwhelming در Well of Sorrow به میزان ۱۰٪ افت کرد و مشکل پایان مبارزه Del’lynar Songwood برطرف شد. در رید Hyjal Summit، سلامت همه دشمنان غیر باس ۱۵٪ کاهش یافته است و ناپدید شدن ناگهانی Jereman پس از مرگ باس انتهای بال اصلاح شد. تغییرات باس‌های این رید شامل موارد زیر است:",
+    {
+     "t": "ul",
+     "xs": [
+      "کاهش ۱۵٪ دمیج Thorns Aura در باس Bandalar",
+      "کاهش ۲۰٪ سلامت Fragmented Soul در باس Kathris the Haunted",
+      "کاهش ۳۳٪ دمیج دوره‌ای Mycosis در Ancient of Decay",
+      "کاهش ۲۰٪ دمیج دوره‌ای Boiling Scream در باس Gharalis",
+      "کاهش دمیج Lunar Mark به میزان ۱۰٪ و کاهش تعداد اهداف آن از ۵ به ۴ هدف در Anara Chillwind، به‌علاوه کاهش ۱۵٪ دمیج Lunar Bombardment",
+      "کاهش ۲۵٪ سلامت Wild Spirits و کاهش ۱۵٪ دمیج دوره‌ای Dreamfall در مبارزه The Wild King"
+     ]
+    },
+    {
+     "t": "h",
+     "x": "سایر تغییرات جهان، آیتم‌ها و کوئست‌ها"
+    },
+    "در منطقه Silverpine Forest، زمان ریسپاون دشمنان در Beren’s Peril کندتر شده است. همچنین باگی که مانع از فعال‌سازی ست‌بونس ۴ تکه [[item:Rock Sentinel Slicer]]، [[item:Matron’s Call]] و [[item:Spirit of Eskhandar]] می‌شد برطرف گردید.",
+    {
+     "t": "note",
+     "x": "کوئست رید Hyjal Summit به نام The Wild King Must Die اکنون دارای پاداش نهایی است. بازیکنانی که پیش‌تر این کوئست را به اتمام رسانده‌اند می‌توانند برای دریافت ریوارد به وندور Rix Xizzix در Booty Bay مراجعه کنند.",
+     "kind": "info"
+    }
+   ],
+   "tags_fa": [
+    "هاتفیکس",
+    "Forever",
+    "تیونینگ کلاس‌ها",
+    "رید"
+   ],
+   "items": [],
+   "title_en": "Health and Damage Nerfs to Barrow Deeps and Hyjal Summit Raids - WoW: Forever Hotfixes for December 15, 2026",
+   "source_url": "https://www.wowhead.com/news=384248",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384248-health-and-damage-nerfs-to-barrow-deeps-and-hyjal-summit-raids-wow-for.html",
+   "published_at": "2026-12-15T21:53:02Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384248/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384248/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384247,
+   "slug": "hidden-ninth-boss-discovered-in-barrow-deeps-raid-wow-forever",
+   "title_fa": "کشف نهمین باس مخفی رید Barrow Deeps در WoW: Forever",
+   "lead_fa": "بازیکنان پس از شکست Sonya Darkhollow موفق به کشف نهمین باس مخفی در رید Barrow Deeps شده‌اند که چالش جدیدی پیش روی آن‌ها می‌گذارد.",
+   "body_fa": [
+    "با این‌که اچیومنت Legacy Point برای رید Barrow Deeps تنها هشت باس را فهرست کرده است، یک باس نهم مخفی برای بازیکنانی که به دنبال چالش بیشتر هستند در دسترس قرار دارد.",
+    {
+     "t": "h",
+     "x": "نحوه احضار و آخرین وضعیت پیشروی"
+    },
+    "طبق اطلاعات ارائه‌شده توسط R37r0، این باس با زنده کردن Sonya Darkhollow پس از شکست دادنش در مبارزه احضار می‌شود. او پس از احیا شدن، باس نهایی و واقعی رید به نام Umbrinoth را فعال می‌کند.",
+    "گیلد Ice Bear نخستین گروهی بود که موفق به پاکسازی ۸/۸ این رید شد، اما با کشف باس نهم مخفی، برای پاکسازی کامل رید هنوز یک باس دیگر باقی مانده است. در حال حاضر استریمی از این مبارزه دیده نمی‌شود، ولی گزارش مبارزه آن ثبت شده و Warcraft Logs نیز این باس نهم را به صفحه رتبه‌بندی خود اضافه کرده است.",
+    {
+     "t": "h",
+     "x": "توانایی‌های باس و ادها"
+    },
+    "در لاگ ثبت‌شده، باس Umbranoth در زمان 8:34 با استفاده از Berserk دچار وضعیت انریج شد و توانایی‌های جدید متعددی را به کار می‌برد:",
+    {
+     "t": "ul",
+     "xs": [
+      "توانایی‌های باس: Infernal Slash، Mark of Chaos، Mark of Doom، Marks of the Legion، Rain of Chaos و Nether Tear",
+      "موجودات Imp توانایی‌های Fel Blast و Phase Explosion را کست می‌کنند",
+      "موجودات Infernal توانایی Hellfire را کست می‌کنند",
+      "موجود Enraged Felguard توانایی Stun را کست می‌کند"
+     ]
+    },
+    {
+     "t": "note",
+     "x": "این نبرد برای استانداردهای Classic بسیار طولانی است، اما گیلد Ice Bear در حال نزدیک شدن به شکست آن است و در زمان نگارش این گزارش، باس را در لحظه انریج به ۲۳٪ رسانده بود.",
+     "kind": "info"
+    }
+   ],
+   "tags_fa": [
+    "رید Barrow Deeps",
+    "باس مخفی",
+    "WoW Forever",
+    "پیشروی رید"
+   ],
+   "items": [],
+   "title_en": "Hidden Ninth Boss Discovered in Barrow Deeps Raid - WoW: Forever",
+   "source_url": "https://www.wowhead.com/news=384247",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384247-hidden-ninth-boss-discovered-in-barrow-deeps-raid-wow-forever.html",
+   "published_at": "2026-12-15T20:48:21Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384247/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384247/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384168,
+   "slug": "how-to-open-the-locked-doors-in-barrow-deeps-to-fight-final-raid-bosse",
+   "title_fa": "نحوه باز کردن درهای قفل‌شده Barrow Deeps و دسترسی به باس‌های پایانی",
+   "lead_fa": "برای رویارویی با باس‌های نهایی رید Barrow Deeps، حداقل یک بازیکن در گروه باید آیتم Brooch of the Wardens را به دست آورد.",
+   "body_fa": [
+    "برای باز کردن درهای قفل‌شده در رید Barrow Deeps، حضور حداقل یک بازیکن با آیتم [[item:Brooch of the Wardens]] الزامی است. با توجه به شرایط مورد نیاز برای کسب اعتبار (Reputation)، ساخت این آیتم برای یک رید کاملاً تازه حداقل به ۲ هفته زمان نیاز دارد.",
+    {
+     "t": "h",
+     "x": "مراحل ساخت کلید"
+    },
+    "جهت ساخت [[item:Brooch of the Wardens]]، ابتدا باید قطعات مربوطه را از سایر باس‌های رید جمع‌آوری کنید:",
+    {
+     "t": "ul",
+     "xs": [
+      "[[item:Corrupted Chillhowl Shard]]",
+      "[[item:Corrupted Dreadspinner Shard]]",
+      "[[item:Corrupted Tangleclaw Shard]]",
+      "دو عدد [[item:Corrupted Amethrax Shard]]"
+     ]
+    },
+    "پس از جمع‌آوری هر پنج قطعه، می‌توانید آن‌ها را ترکیب کرده و [[item:Corrupted Gemstone]] را بسازید تا مأموریت Secret of the Barrow Deeps را دریافت کنید.",
+    {
+     "t": "h",
+     "x": "شرایط و متریال‌های کوئست"
+    },
+    "با تحویل مرحله قبل، کوئست ادامه‌دار Secret of the Barrow Deeps در دسترس قرار می‌گیرد که به متریال‌های زیر نیاز دارد:",
+    {
+     "t": "ul",
+     "xs": [
+      "۲ عدد [[item:Arcanite Bar]]",
+      "۱ عدد [[item:Greater Eternal Essence]]",
+      "۱ عدد [[item:Intricate Filigree]]"
+     ]
+    },
+    "برای خرید [[item:Intricate Filigree]]، بازیکنان باید به سطح Honored با فرکشن The Watchers برسند و آن را از Nelanna Keeneye در مختصات 52.8 40.4 خریداری کنند.",
+    {
+     "t": "h",
+     "x": "روش‌های کسب اعتبار فرکشن The Watchers"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "کشتن ترش‌های رید (Trash Farming): تا سقف سطح Friendly",
+      "شکست باس‌ها: ۷۵۰ اعتبار به ازای هر باس",
+      "تحویل آیتم [[item:Unsullied Owl Statuette]]: ۱,۵۰۰ اعتبار"
+     ]
+    },
+    {
+     "t": "note",
+     "x": "جهت بهینه‌سازی روند فارم اعتبار، پیشنهاد می‌شود پیش از کشتن هر باسی، ابتدا با زدن ترش‌های داخل رید به سطح Friendly برسید؛ با این کار پس از شکست باس‌ها مستقیماً وارد محدوده Honored خواهید شد.",
+     "kind": "tip"
+    },
+    "در نهایت با تحویل مأموریت Secret of the Barrow Deeps، آیتم [[item:Brooch of the Wardens]] به شما داده می‌شود و مسیر ورود به باس‌های پایانی رید باز خواهد شد."
+   ],
+   "tags_fa": [
+    "راهنمای رید",
+    "Barrow Deeps",
+    "کوئست"
+   ],
+   "items": [],
+   "title_en": "How to Open the Locked Doors in Barrow Deeps to Fight Final Raid Bosses",
+   "source_url": "https://www.wowhead.com/news=384168",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384168-how-to-open-the-locked-doors-in-barrow-deeps-to-fight-final-raid-bosse.html",
+   "published_at": "2026-12-15T20:41:40Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384168/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384168/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384245,
+   "slug": "new-season-3-dungeon-testing-starts-today-in-12-2-ptr",
+   "title_fa": "آغاز تست دانجن جدید Thraegar's Stand در سرور آزمایشی پچ 12.2",
+   "lead_fa": "تست دانجن جدید پچ 12.2 با نام Thraegar's Stand در سرور آزمایشی PTR آغاز شد و بازیکنان می‌توانند درجه‌های مختلف آن را ارزیابی کنند.",
+   "body_fa": [
+    "شرکت Blizzard تست دانجن جدید پچ 12.2 تحت عنوان Thraegar's Stand را اعلام کرد. این دانجن که همراه با Midnight: Eclipse به بازی اضافه می‌شود، در قالب تست‌های دانجن Midnight Season 3 از روز سه‌شنبه ۱۵ دسامبر در دسترس قرار گرفته است.",
+    {
+     "t": "h",
+     "x": "نحوه دسترسی و جزییات تست"
+    },
+    "در طول این دوره آزمایشی، بازیکنان می‌توانند با مراجعه به Keystone Vendor مستقر در شهرهای Stormwind، Orgrimmar یا Silvermoon اقدام به دریافت و شخصی‌سازی Mythic Keystones کنند.",
+    {
+     "t": "ul",
+     "xs": [
+      "حضور NPC ویژه تلپورت دانجن در کنار فروشنده برای انتقال سریع به محوطه دانجن",
+      "امکان بازگشت به پایتخت از طریق همان NPC در ابتدای دانجن روی درجه سختی Mythic",
+      "بررسی و اعمال بازخورد بازیکنان در طول روند تست‌های سرور PTR"
+     ]
+    },
+    {
+     "t": "note",
+     "x": "چنانچه میانگین تجهیزات شخصیت شما حداقل ۲۲۶ باشد، سطح آیتم‌ها به شکل خودکار برای سازگاری با شرایط تست دانجن تغییر مقیاس خواهد داد.",
+     "kind": "info"
+    }
+   ],
+   "tags_fa": [
+    "سرور آزمایشی",
+    "پچ 12.2",
+    "دانجن",
+    "Midnight"
+   ],
+   "items": [],
+   "title_en": "New Season 3 Dungeon Testing Starts Today in 12.2 PTR",
+   "source_url": "https://www.wowhead.com/news=384245",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384245-new-season-3-dungeon-testing-starts-today-in-12-2-ptr.html",
+   "published_at": "2026-12-15T19:10:59Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384245/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384245/1.jpg",
      "cap": ""
     }
    ]
@@ -3310,293 +3569,6 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384153,
-   "slug": "buffs-to-pet-health-and-changes-to-writs-wow-forever-hotfixes-for-dece",
-   "title_fa": "هاتفیکس‌های ۸ دسامبر سرور WoW: Forever؛ ارتقای سلامت پت‌ها و تغییر ساختار Writs",
-   "lead_fa": "بلیزارد در هاتفیکس‌های تازه برای سرور WoW: Forever تغییراتی در سلامت پت‌ها اعمال کرده و ساختار ماموریت‌های Craftsman's Writs و جوایز مشاغل را بازنگری کرده است.",
-   "body_fa": [
-    "در به‌روزرسانی ۸ دسامبر 2026 تغییرات گسترده‌ای برای جبران اثرات افزایش قبلی استامینای بازیکنان در بازی اعمال شده است؛ این تغییرات سلامت پت‌ها، منابع مختلف درمان نظیر Healthstone و تعادل اسپل‌های نژادی را در بر می‌گیرد.",
-    {
-     "t": "h",
-     "x": "تغییرات کلاس‌ها و پت‌ها"
-    },
-    "برای دو کلاس Hunter و Warlock سلامت پایه و اسکیلینگ سلامت تمامی پت‌ها ۲۵٪ افزایش پیدا کرده است. همچنین با رفع باگی که سبب افزایش ناخواسته دمیج پت‌ها شده بود، دمیج اتو اتک آن‌ها ۲۰٪ کاهش یافته است. میزان هیل توانایی‌های Mend Pet و Health Funnel نیز ۲۵٪ افزایش یافته است.",
-    {
-     "t": "ul",
-     "xs": [
-      "اصلاح خطای دریافت بیش از حد شانس ضربه توسط پت هانتر؛ اکنون شانس ضربه آن‌ها مستقیماً از Ranged Hit Chance هانتر تبعیت می‌کند.",
-      "رفع باگ کاهش بیش از اندازه دمیج Summon Hawk.",
-      "رفع باگ یادگیری مهارت سوارکاری Apprentice برای Paladin و Warlock پس از کسب مانت لول 40؛ سوار شدن بر مانت کلاسی این مهارت را به طور خودکار اعطا خواهد کرد."
-     ]
-    },
-    {
-     "t": "h",
-     "x": "آیتم‌ها، اسپل‌ها و ابزار درمانی"
-    },
-    "در پی افزایش پیشین Stamina، منابع متعددی در بازی تقویت شدند. تمامی رنک‌های Healthstone، آیتم‌های Enriched Manna Biscuit، Alterac Manna Biscuit، Whipper Root Tuber، Ankh of Life، Major Recombobulator، Minor Recombobulator و Orb of Noh’Orahil به همراه Orb of Dar’Orahil معادل ۲۵٪ افزایش هیل دریافت کردند.",
-    {
-     "t": "ul",
-     "xs": [
-      "افزایش ۵۰٪ میزان سلامت آیتم Lesser Arcanum of Constitution (تولتیپ آن بعداً به‌روزرسانی می‌شود).",
-      "افزایش ۲۵٪ میزان جذب صدمه (Absorb) برای آیتم‌های Arena Grand Master، کمربند Gnomish Harm Prevention Belt، افکت Jang’thraze the Protector، تمام نسخه‌های Talisman of Arathor و Defiler’s Talisman، و جذب آتش برای Mark of the Red Flight و Blazing Emblem.",
-      "افزایش ۲۵٪ در هیل آیتم‌های Tea with Sugar، Crystal Restore، Night Dragon’s Breath، Razorlash Root، Restoring Balm و Tessa’s Tonic (بدون افزایش در میزان مانا).",
-      "رفع باگ تریگر اشتباه با حملات فاقد دمیج یا فعال‌سازی مضاعف توسط Execute برای سلاح‌های Iceblade Hacker، Warblade of Caer Darrow، Dreadfrost Saber و ست Defias Enforcer’s Garb.",
-      "اصلاح کارکرد اینچنت The Revelation Enchant در مصرف نادرست توسط کست اولیه Holy Shock و Light’s Vigil."
-     ]
-    },
-    {
-     "t": "h",
-     "x": "تغییرات مشاغل و Craftsman's Writs"
-    },
-    "ماموریت‌های Craftsman’s Writs از حالت دیلی خارج شده و به کوئست‌های با یک‌بار تکمیل تبدیل شدند. همچنین هزینه ساخت دستورهای فکشن‌ها به طور چشمگیری کاهش و رپیوتیشن دریافتی از آن‌ها افزایش یافته است.",
-    {
-     "t": "table",
-     "head": [
-      "نوع ماموریت",
-      "میزان اعتبار جدید (قبلی)",
-      "پاداش گلد جدید (قبلی)",
-      "شرط لول"
-     ],
-     "rows": [
-      [
-       "Journeyman",
-       "175 (بود 75)",
-       "تا 1 گلد (بود 50 سیلور)",
-       "-"
-      ],
-      [
-       "Expert",
-       "225 (بود 125)",
-       "تا 2 گلد و 50 سیلور (بود 1 گلد)",
-       "نیازمند لول 20"
-      ],
-      [
-       "Artisan",
-       "300 (بود 200)",
-       "تا 6 گلد (بود 2 گلد)",
-       "نیازمند لول 35"
-      ]
-     ]
-    },
-    {
-     "t": "note",
-     "x": "دو ماموریت یک‌بارمصرف جدید با نام‌های «!You're Hired» و «Special Deliveries» از Dokimi و Marcy Baker در دسترس قرار گرفته‌اند که به ترتیب جوایزی چون 3000 و 4000 اعتبار فکشن، ۲۵ و 30 امتیاز Merchant’s Favor و بسته‌های Sealed Writ ارائه می‌دهند. پیشرفت این ماموریت‌ها برای کارهای انجام‌شده از قبل لحاظ می‌شود.",
-     "kind": "info"
-    },
-    "علاوه بر این، در دستورهای ساخت آیتم‌ها Schematic: Gyrofreeze Ice Reflector مجدداً از Xizzer Fizzbolt و Pattern: Stormshroud Pants از Leonard Porter و Werg Thickblade قابل خرید است. یادگیری Mooncloth Boots پس از کوئست Sacred Cloth نیز اصلاح شده و در صورتی که آن را ندارید، با مهارت Tailoring بالاتر از ۲۴۰ می‌توانید به Meilosh مراجعه کنید. ماموریت‌ها و نژادها",
-    "در بخش ابیلیتی‌های نژادی، Touch of the Grave اکنون ۴٪ از حداکثر سلامت Undead را دمیج می‌زند (قبلاً ۵٪ بود) و ۲۵٪ بیشتر درمان می‌کند، تغییری که برای هماهنگی با اندازه جدید پول سلامتی بازیکنان لحاظ شده است.",
-    {
-     "t": "ul",
-     "xs": [
-      "باکس مدارک کوئست More Valuable Than Gold اکنون Bind on Pickup است.",
-      "در صورت گم شدن آیتم Symbol of Life در خط کوئست پالادین A Lesson in Divinity در Bandarion Keep، کاراکتر Danitha Morr مجدداً آن را با اطمینان در اختیارتان می‌گذارد.",
-      "آیتم Moonsilver Blade برای کوئست Old Fire-Eye دیگر قابل فروش به وندورها نیست و در صورت گم شدن، از Ott در Tarren Mill قابل تهیه خواهد بود."
-     ]
-    }
-   ],
-   "tags_fa": [
-    "هاتفیکس",
-    "Forever",
-    "تیونینگ کلاس‌ها",
-    "مشاغل"
-   ],
-   "items": [],
-   "title_en": "Buffs to Pet Health and Changes to Writs - WoW: Forever Hotfixes for December 8, 2026",
-   "source_url": "https://www.wowhead.com/news=384153",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384153-buffs-to-pet-health-and-changes-to-writs-wow-forever-hotfixes-for-dece.html",
-   "published_at": "2026-12-09T01:13:08Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384153/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384153/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384149,
-   "slug": "what-do-fabled-stats-do-on-gear-in-patch-12-2",
-   "title_fa": "بررسی عملکرد و تأثیر آمارهای Fabled روی تجهیزات در پچ 12.2",
-   "lead_fa": "پچ 12.2 سیستم جدید Fabled را به همراه ۸ ویژگی تازه برای تجهیزات معرفی می‌کند که ساختار و سازوکار متفاوتی نسبت به آمارهای معمولی دارند.",
-   "body_fa": [
-    "در پچ 12.2 سیستم جدید Fabled معرفی می‌شود که شامل ۸ ویژگی جدید قابل اضافه شدن به تجهیزات است. بررسی دقیق‌تر این ساختار نشان می‌دهد که این موارد در عمل طلسم و اسپل هستند و نه آمارهای عددی معمول. مقادیر عددی درج‌شده روی آیتم‌ها جنبه ظاهری دارند و تأثیری روی کارکرد هر ویژگی نمی‌گذارند.",
-    {
-     "t": "h",
-     "x": "فهرست هشت‌گانه قابلیت‌های Fabled"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "Chronosurge (آماری که ارائه می‌دهد با Item level اسکیل می‌شود و ۵٪ شانس شلیک دارد که در تولتیپ ذکر نشده است)",
-      "Critical Overpower",
-      "Readiness",
-      "Reaping",
-      "Grit",
-      "Spirit (میزان بازیابی سلامتی با Item level اسکیل می‌شود)",
-      "Vigilance",
-      "Warding"
-     ]
-    },
-    {
-     "t": "h",
-     "x": "نحوه مقیاس‌پذیری و تفاوت ارزش افکت‌ها"
-    },
-    "بسیاری از این افکت‌ها مقادیر ثابتی دارند و به‌جز دو مورد Chronosurge و Spirit، مستقیماً با Item level اسکیل نمی‌شوند؛ بلکه بر پایه درصدی هستند که به شکل غیرمستقیم با Item level تغییر می‌کند. در حال حاضر ارزش کاربردی این افکت‌ها بسیار متفاوت به نظر می‌رسد؛ به عنوان مثال افکت Readiness در زمان نگارش این بررسی ۵٪ کاهش کول‌دان ارائه می‌دهد. این کاهش، کول‌دان یک توانایی ۲ دقیقه‌ای را به ۱ دقیقه و ۵۴ ثانیه می‌رساند که احتمالاً کست اضافه‌ای در طول مبارزه ایجاد نمی‌کند، در حالی که اثری مانند Chronosurge همواره و حتی برای تخصص‌هایی که به Haste علاقه‌ای ندارند ارزش مداوم به همراه دارد.",
-    {
-     "t": "h",
-     "x": "تغییرات در نحوه دریافت آیتم‌ها و چالش‌های باقی‌مانده"
-    },
-    "از نظر دریافت تجهیزات، این ساختار یک دگرگونی مهم دارد. پیش از این آیتم‌های دارای افکت از دو باس آخر دراپ می‌شدند که توزیع لوت را مختل می‌کرد؛ اما اکنون می‌توان این افکت‌ها را از طریق Mythic+ یا به‌طور کلی از ریدهای Mythic به دست آورد و نیازی به فارم مداوم دو باس پایانی نیست.",
-    {
-     "t": "note",
-     "x": "هر کدام از این آیتم‌ها همیشه یک اثر تهاجمی و یک اثر دفاعی دارند که می‌تواند باعث ایجاد فشار برای استفاده از آیتم‌های Best in Slot بدون توجه به آمارهای ثانویه مورد علاقه بازیکنان شود.",
-     "kind": "info"
-    }
-   ],
-   "tags_fa": [
-    "پچ 12.2",
-    "سیستم Fabled",
-    "تجهیزات",
-    "پی‌تی‌آر"
-   ],
-   "items": [],
-   "title_en": "What do Fabled Stats Do on Gear in Patch 12.2?",
-   "source_url": "https://www.wowhead.com/news=384149",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384149-what-do-fabled-stats-do-on-gear-in-patch-12-2.html",
-   "published_at": "2026-12-08T23:32:50Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384149/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384149/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384152,
-   "slug": "datamined-class-changes-and-tier-set-tuning-for-patch-12-2-ptr",
-   "title_fa": "تغییرات داده‌کاوی‌شده کلاس‌ها و ست‌های تیر در بیلد پچ 12.2 سرور PTR",
-   "lead_fa": "بیلد جدید پچ 12.2 در PTR شامل تغییرات متعددی برای تلنت‌ها و تیونینگ افکت‌های ست تیر است که در یادداشت‌های توسعه ثبت نشده بودند.",
-   "body_fa": [
-    "در جریان داده‌کاوی جدیدترین بیلد پچ 12.2 در سرور PTR، تغییرات گسترده‌ای در تلنت‌های گوناگون و پاداش‌های Tier Set ثبت شده است. طبق توضیحات اولیه، برخی از این موارد شامل هاتفیکس‌های هفته گذشته نیز می‌شوند و تغییراتی برای Holy Paladin در آن دیده می‌شود که در یادداشت‌های رسمی توسعه‌دهندگان نیامده بود.",
-    {
-     "t": "note",
-     "x": "بخشی از تغییرات فهرست‌شده مربوط به تنظیمات هاتفیکس هفتهٔ گذشته است.",
-     "kind": "info"
-    },
-    {
-     "t": "h",
-     "x": "تغییرات تلنت‌ها و قابلیت‌ها"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "در شاخه Spellslinger قابلیت Arcane Splinter به میزان 40% آسیب مستقیم و Frost Splinter به میزان 60% آسیب به دشمنان نزدیک وارد می‌کند و میزان Damage فراتر از 5 هدف کاهش می‌یابد.",
-      "برای Avenging Wrath کاهش Cooldown به میزان 30 ثانیه با کاهش Duration به مدت 5.0 ثانیه همراه است؛ همچنین Avenging Crusader کاهش Cooldown به میزان 30.0 ثانیه و کاهش Duration به مدت 3.0 ثانیه دارد.",
-      "در Rank 1 کاهش Cooldown توانایی Avenging Wrath به میزان 15 ثانیه و کاهش زمان آن 2.5 ثانیه (تغییر از 4.0 ثانیه) است. برای Avenging Crusader نیز کاهش زمان به 1.5 ثانیه (تغییر از 2.51.5 ثانیه) و Cooldown به میزان 7.5 ثانیه تغییر می‌یابد.",
-      "در Rank 2 کاهش Duration برای Avenging Wrath به 5.0 ثانیه (تغییر از 8.0 ثانیه) و Cooldown به 30 ثانیه می‌رسد؛ برای Avenging Crusader نیز کاهش مدت زمان به 3.0 ثانیه و Cooldown به 15.0 ثانیه ثبت شده است.",
-      "در قابلیت‌های ضربه‌ای، مقدار آسیب حملات تک‌هدف به اهداف نزدیک از 26% به 30% رسیده که به‌صورت 26%30% ثبت شده است. همچنین Blade Flurry هنگام برخورد با 4 هدف یا کمتر 20%25% افزایش آسیب دارد.",
-      "میزان شانس تخلیه‌کننده‌های Maelstrom Weapon برای فعال‌سازی Doom Winds برابر با 0.5% به ازای هر Stack مصرف‌شده است و مدت آن 4.0 ثانیه خواهد بود. همچنین آسیب آتشین حملات به 322.268% قدرت حمله تغییر یافته و همراه با Flametongue Weapon تا 100% افزایش می‌یابد.",
-      "کست Unstable Affliction یا Seed of Corruption زمان Cooldown توانایی Dark Harvest را 1.5 ثانیه کاهش می‌دهد و مقدار ProcCategoryRecovery از 0 به 500 میلی‌ثانیه رسیده است.",
-      "آسیب Dark Harvest به مقدار 839.552%503.731% تغییر کرده و 50% از آسیب به شکل Healing بازمی‌گردد. آسیب دوره‌ای نیز با مقادیر 417.256%312.942% و در حالت Dispelled با 104.314%78.2355% با ضریب 1.043140.782355 اعمال می‌شود."
-     ]
-    },
-    {
-     "t": "h",
-     "x": "تیونینگ ست‌های تجهیزات و افکت‌های Void"
-    },
-    "افکت‌های وابسته به ست‌ها و توانایی‌های نبرد نیز دستخوش تغییر مقادیر شده‌اند که در جدول زیر به ثبت رسیده است:",
-    {
-     "t": "table",
-     "head": [
-      "قابلیت / افکت",
-      "تغییرات ثبت‌شده"
-     ],
-     "rows": [
-      [
-       "Soul Reaper",
-       "پالس انرژی Void با 200% قدرت حمله و افزایش 15.0% آسیب به ازای هر ثانیه فعالیت"
-      ],
-      [
-       "Kill Command & Void Nova",
-       "افزایش 30% آسیب Kill Command و تغییر آسیب Void Nova از 300% به 200% (ثبت به‌صورت 300%200%)"
-      ],
-      [
-       "Void Meteors",
-       "افزایش آسیب کلی ناشی از اسپل‌ها با مقادیر 0%2% برای مدت 6 ثانیه"
-      ],
-      [
-       "Colossus Smash & Void Burn",
-       "انفجار Void Burn پس از پایان با مقادیر 200% قدرت حمله و اثر بحرانی 30%25% برای مدت 10 ثانیه"
-      ]
-     ]
-    },
-    "در نهایت تغییرات دیگری نظیر کاهش Cooldown توانایی Frozen Orb به میزان 15 ثانیه، تغییر زمان بازیابی در برچسب Effect #12 و ذخیره‌سازی 25% از آسیب یا هیل Holy Shock درون Void Orb اعمال شده است."
-   ],
-   "tags_fa": [
-    "داده‌کاوی",
-    "پچ 12.2",
-    "سرور آزمایشی PTR",
-    "تغییرات کلس‌ها"
-   ],
-   "items": [],
-   "title_en": "Datamined Class Changes and Tier Set Tuning for Patch 12.2 PTR",
-   "source_url": "https://www.wowhead.com/news=384152",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384152-datamined-class-changes-and-tier-set-tuning-for-patch-12-2-ptr.html",
-   "published_at": "2026-12-08T22:53:08Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384152/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384152/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384148,
-   "slug": "purple-campfire-toy-removed-from-players-wow-forever-launch-celebratio",
-   "title_fa": "اسباب‌بازی Pouch of Violet Dust از بازی WoW: Forever حذف شد",
-   "lead_fa": "با ریست هفتگی، اسباب‌بازی آتش بنفش یعنی Pouch of Violet Dust به‌طور کامل از Toy Box بازیکنان در سرورهای WoW: Forever برداشته شد.",
-   "body_fa": [
-    "با اعمال ریست هفتگی، دوران اسباب‌بازی [[item:Pouch of Violet Dust]] و آتش‌های بنفش در WoW: Forever به پایان رسید. این آیتم به مناسبت لانچ WoW: Forever از طریق استریم Legendary Crafting و همچنین به عنوان Twitch Drop در دسترس بازیکنان قرار گرفته بود.",
-    "این اسباب‌بازی هر campfire معمولی را به رنگ بنفش درمی‌آورد و مدت‌زمان باف‌های حاصل از آتش را دو برابر می‌کرد. این قابلیت در زمان Leveling کاربرد بسیار بالایی داشت؛ زیرا باف‌هایی مانند افزایش ۸ درصدی آمار از طریق Fish Bowl و سایر تقویت‌کننده‌ها می‌توانستند سرعت ارتقای شخصیت را بهبود ببخشند.",
-    {
-     "t": "note",
-     "x": "این اسباب‌بازی پس از ریست هفتگی از جعبه اسباب‌بازی (Toy Box) شخصیت‌های WoW: Forever حذف شده و دیگر قابل دریافت یا استفاده نیست. اگر هنوز آیکون آن روی اکشن‌بار شما باقی مانده است، تنها یک اثر ظاهری بوده و کار نخواهد کرد.",
-     "kind": "info"
-    }
-   ],
-   "tags_fa": [
-    "WoW Forever",
-    "توییچ دراپ",
-    "اسباب‌بازی"
-   ],
-   "items": [],
-   "title_en": "Purple Campfire Toy Removed from Players - WoW: Forever Launch Celebration Over",
-   "source_url": "https://www.wowhead.com/news=384148",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384148-purple-campfire-toy-removed-from-players-wow-forever-launch-celebratio.html",
-   "published_at": "2026-12-08T22:30:41Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384148/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384148/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
@@ -3620,34 +3592,6 @@
    "url": "https://www.wowhead.com/news=384250",
    "category": "PTR",
    "published_at": "2026-12-15T22:35:00Z"
-  },
-  {
-   "id": 384248,
-   "title_en": "Health and Damage Nerfs to Barrow Deeps and Hyjal Summit Raids - WoW: Forever Hotfixes for December 15, 2026",
-   "url": "https://www.wowhead.com/news=384248",
-   "category": "Forever",
-   "published_at": "2026-12-15T21:53:02Z"
-  },
-  {
-   "id": 384247,
-   "title_en": "Hidden Ninth Boss Discovered in Barrow Deeps Raid - WoW: Forever",
-   "url": "https://www.wowhead.com/news=384247",
-   "category": "Forever",
-   "published_at": "2026-12-15T20:48:21Z"
-  },
-  {
-   "id": 384168,
-   "title_en": "How to Open the Locked Doors in Barrow Deeps to Fight Final Raid Bosses",
-   "url": "https://www.wowhead.com/news=384168",
-   "category": "Forever",
-   "published_at": "2026-12-15T20:41:40Z"
-  },
-  {
-   "id": 384245,
-   "title_en": "New Season 3 Dungeon Testing Starts Today in 12.2 PTR",
-   "url": "https://www.wowhead.com/news=384245",
-   "category": "PTR",
-   "published_at": "2026-12-15T19:10:59Z"
   },
   {
    "id": 384243,
@@ -3879,6 +3823,34 @@
    "url": "https://www.wowhead.com/news=383929",
    "category": "Forever",
    "published_at": "2026-11-19T18:16:54Z"
+  },
+  {
+   "id": 383926,
+   "title_en": "WoW: Forever Podcast Episode 8: Classes, Itemization, and BiS",
+   "url": "https://www.wowhead.com/news=383926",
+   "category": "Forever",
+   "published_at": "2026-11-19T17:24:03Z"
+  },
+  {
+   "id": 383918,
+   "title_en": "WoW: Forever PvP Overview Video - Honor Rewards & Battlegrounds",
+   "url": "https://www.wowhead.com/news=383918",
+   "category": "Forever",
+   "published_at": "2026-11-18T18:03:36Z"
+  },
+  {
+   "id": 383907,
+   "title_en": "Talebound Releases on December 1st - Patch 12.1.7",
+   "url": "https://www.wowhead.com/news=383907",
+   "category": "Live",
+   "published_at": "2026-11-17T18:01:45Z"
+  },
+  {
+   "id": 383903,
+   "title_en": "World of Warcraft's 22nd Anniversary Celebration Now Live",
+   "url": "https://www.wowhead.com/news=383903",
+   "category": "Live",
+   "published_at": "2026-11-17T13:20:59Z"
   }
  ]
 }
