@@ -26,6 +26,7 @@
    "at",
    "aura",
    "barrow",
+   "been",
    "blight",
    "boss",
    "broodweaver",
@@ -65,6 +66,7 @@
    "healers",
    "healing",
    "healing-intensive",
+   "health",
    "high",
    "his",
    "hit",
@@ -86,13 +88,16 @@
    "nerfs",
    "new",
    "no",
+   "notes",
    "nova",
    "number",
    "of",
+   "official",
    "on",
    "outgoing",
    "periodic",
    "poison",
+   "posted",
    "potion",
    "progression",
    "punishing",
@@ -143,14 +148,60 @@
    "wow",
    "you"
   ],
-  "chars": 1346
+  "chars": 1428
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384243/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384243/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384243/1.jpg",
+ "article_fa": {
+  "title_fa": "تضعیف باس‌های رید در WoW: Forever؛ کاهش آسیب در Hyjal Summit و Barrow Deeps",
+  "lead_fa": "با ریست هفتگی اخیر، تغییراتی برای کاهش آسیب دریافتی و تضعیف باس‌های ریدهای Hyjal Summit و Barrow Deeps در WoW: Forever اعمال شده است.",
+  "body_fa": [
+   "با ریست هفتگی، تضعیف‌هایی پنهانی برای ریدهای جدید WoW: Forever اعمال شد که تضعیف باس آخر Hyjal Summit و یادداشت‌های رسمی آن شامل کاهش خط سلامت در این رید را به همراه داشت. به نظر می‌رسد این تغییرات با هدف کاهش نیاز به خروجی Healing اعمال شده‌اند؛ چرا که حتی پس از تضعیف‌های هفته گذشته، فشار روی هیلرها در برخی مبارزات بسیار بالا بود و آن‌ها به دلیل آسیب دریافتی سنگین، ناچار به مصرف مکرر Dark Rune و Mana Potion برای پیشروی بودند.",
+   {
+    "t": "h",
+    "x": "تغییرات رید Hyjal Summit"
+   },
+   "اگرچه تغییری برای Council of Thorns اعمال نشده، اما این تنظیمات فشار آسیب را در برخی از سنگین‌ترین مبارزات این رید از نظر هیلینگ کاهش می‌دهد. باس اول بازی به دلیل Thorns Aura آسیب شدیدی به کلاس‌های Melee وارد می‌کرد که تضعیف مجدد آن به نفع Melee DPS خواهد بود.",
+   {
+    "t": "ul",
+    "xs": [
+     "کاهش ۱۵٪ آسیب Thorns Aura (یک ۱۵٪ دیگر)",
+     "کاهش ۱۰٪ آسیب Collapsing Star",
+     "کاهش تعداد اهداف Collapsing Star به ۴ هدف (قبلاً ۵ بود)",
+     "کاهش ۱۰٪ آسیب Umbral Collapse",
+     "کاهش ۱۵٪ آسیب Dreamfall"
+    ]
+   },
+   {
+    "t": "h",
+    "x": "تغییرات رید Barrow Deeps"
+   },
+   "رید Barrow Deeps نیز تضعیف‌های بیشتری در بخش آسیب‌های خروجی دریافت کرده است. مبارزه با Broodweaver Arrax در صورت نبود Poison dispel بسیار سنگین بود و این تغییرات هیل کردن آن را ساده‌تر می‌کند. همچنین تضعیف توتم آتش در مبارزه با Elder Tangleclaw، در صورتی که ابتدا توتم دیگری را شکست دهید کار را راحت‌تر خواهد کرد.",
+   {
+    "t": "ul",
+    "xs": [
+     "کاهش ۲۰٪ آسیب Stalagmite Upheaval",
+     "کاهش ۲۰٪ آسیب دوره‌ای (Periodic) توانایی Ruinous Blight",
+     "کاهش ۹٪ آسیب Flame Nova"
+    ]
+   }
+  ],
+  "tags_fa": [
+   "WoW Forever",
+   "تضعیف رید",
+   "Hyjal Summit",
+   "Barrow Deeps"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-16T11:23:41Z"
+ }
 }

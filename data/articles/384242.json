@@ -130,7 +130,7 @@
   ],
   "chars": 1089
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384242/1.png",
@@ -140,5 +140,40 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384242/1.png",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. * Quota exceeded for metric: generativelanguage.goog)",
  "hold_count": 1,
- "hold_at": "2026-12-15T21:07:56Z"
+ "hold_at": "2026-12-15T21:07:56Z",
+ "article_fa": {
+  "title_fa": "آیتم‌های باس‌های پایانی رید Barrow Deeps و ترینکتی با قابلیت حرکت سریع رو به عقب",
+  "lead_fa": "با در دسترس قرار گرفتن باس‌های نهایی در رید Barrow Deeps، لوت‌های جدیدی از جمله یک ترینکت با افکت افزایش سرعت حرکت رو به عقب مشخص شده‌اند.",
+  "body_fa": [
+   "با باز شدن درهای بخش پایانی و در دسترس قرار گرفتن باس‌های نهایی در رید Barrow Deeps، آیتم‌های جدیدی به نمایش درآمده‌اند. با توجه به این‌که باس‌های حالت 10 نفره تنها ۱ آیتم به ازای هر باس دراپ می‌کنند، وضعیت هنوز در مراحل ابتدایی بررسی غنایم است، اما برخی آیتم‌های جالب توجه تاکنون شناسایی شده‌اند.",
+   {
+    "t": "h",
+    "x": "افزایش سرعت حرکت رو به عقب با ترینکت جدید"
+   },
+   "یکی از این موارد جدید، ترینکتی است که سرعت ضربه‌زدن (Attack Speed) و سرعت کست (Casting Speed) را ۱.۵٪ افزایش می‌دهد، اما افکت منحصر‌به‌فردی نیز برای حرکت به سمت عقب (Backpedaling) دارد.",
+   "بازیکنان به‌طور معمول با سرعت حدود ۶۴٪ به عقب حرکت می‌کنند؛ بنابراین افزایش سرعت حرکت به میزان ۲۰۰٪، آن را به ۱۹۲٪ می‌رساند. این رقم تقریباً دو برابر سرعت حرکت معمولی و نزدیک به سرعت یک Epic Mount است.",
+   {
+    "t": "note",
+    "x": "مدت زمان این افکت ۱۲ ثانیه است و هر ۵ دقیقه یک‌بار قابل استفاده خواهد بود که می‌تواند در موقعیت‌های اضطراری برای فرار یا فارم سریع‌تر به کار بیاید.",
+    "kind": "info"
+   },
+   {
+    "t": "h",
+    "x": "آیدل جدید برای Feral Druid و سایر آیتم‌ها"
+   },
+   "بر اساس راهنمای BiS برای Feral Druid، بازیکنان پیش از این برای دستیابی به بهترین Cat DPS Idol باید شغل Enchanting را انتخاب می‌کردند؛ در غیر این صورت سایر آیدل‌ها چندان مناسب به نظر نمی‌رسیدند. حال یک آیدل جدید برای Cat DPS اضافه شده است.",
+   "در کنار این موارد، آیتم‌های دیگری نیز در دسته‌های Weapons، Armor و Jewellery به چشم می‌خورند."
+  ],
+  "tags_fa": [
+   "آیتم‌ها",
+   "Barrow Deeps",
+   "ترینکت",
+   "Feral Druid"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-16T11:36:38Z"
+ }
 }
