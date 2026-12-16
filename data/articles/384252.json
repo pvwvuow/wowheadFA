@@ -212,12 +212,72 @@
   ],
   "chars": 2114
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384252/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384252/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384252/1.jpg",
+ "article_fa": {
+  "title_fa": "هاتفیکس‌های ۱۵ دسامبر پچ 12.1.7 و تغییرات Talebound",
+  "lead_fa": "بلیزارد در تازه‌ترین هاتفیکس‌های پچ 12.1.7 تغییراتی روی معجون‌های Talebound، بالانس آیتم Omnium Folio و دانجن‌های بازی اعمال کرد.",
+  "body_fa": [
+   "در به‌روزرسانی اخیر، تغییراتی برای پچ 12.1.7 منتشر شده است که شامل دریافت معجون‌های اضافی پس از استفاده از جان اضافه در Talebound و محدودیت سوار شدن بر مانت Talebound Storybook در فضاهای بسته می‌شود.",
+   {
+    "t": "h",
+    "x": "تغییرات آیتم‌ها"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "دیگر نمی‌توان از Shadowbound Storybook در محیط‌های سرپوشیده استفاده کرد.",
+     "میزان Damage و Healing مربوط به Runeهای آیتم Omnium Folio به میزان 200% افزایش یافت.",
+     "اثر Rune of Empowerment به 50% افزایش یافت (قبلاً 20% بود)."
+    ]
+   },
+   {
+    "t": "quote",
+    "x": "با توجه به جهش بزرگ‌تر Item Level از Season 1 به Season 2، مقادیر پایه‌ای Omnium Folio در پچ 12.1.7 قدرت نسبی مورد انتظار ما را حفظ نکرد. ما در حال تنظیم بالانس پایه‌ای آن هستیم که ران جدید Rune of Critical Mass را نیز ارتقا می‌دهد. ران‌های استت در مقایسه با ران‌های دمیج در پچ 12.1 کمی قدرتمندتر از حد انتظار بودند، بنابراین Rune of Empowerment روی درصد پایین‌تری در 12.1.7 قرار گرفته بود. اکنون با افزایش دمیج، ما Rune of Empowerment را هم ارتقا می‌دهیم اما با مقداری کمتر.",
+    "by": "یادداشت تیم توسعه‌دهنده"
+   },
+   {
+    "t": "h",
+    "x": "اعتبار و فعالیت Talebound"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "مشکل ریست شدن اعتبار Nightfallen برطرف شد و شخصیت‌های متأثر به سطح Exalted بازگردانده شدند.",
+     "شخصیت‌های تازه‌ساخته‌شدهٔ Nightborne در طول رویداد Echoes of the Worldcore به‌طور خودکار دارای اعتبار Exalted نزد Nightfallen خواهند بود.",
+     "در Talebound، هر زمان که یک جان اضافی (Extra Life) مصرف شود، بازیکن احیاشده ۴ معجون اضافی دریافت خواهد کرد."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "اصلاحات دانجن‌ها و رویداد فصلی"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "در Darkhaven: مشکلی برطرف شد که در آن کشتن کشیش‌ها با سرعت بیش‌ازحد در فاز Hymn of the Undying مربوط به Konrad مانع خروج او از این فاز می‌شد.",
+     "در Greenthistle Wood برای باس Mobog: یک نشانگر بصری برای موقعیت‌های امن در هنگام توانایی Mobog Smash! اضافه شد.",
+     "در Grove of the Night Court برای باس Maernok: یک رد نوری از Light Eaters در زمان اعطای مصونیت به Nightmare King اضافه شد.",
+     "در Grove of the Night Court برای باس Tilywth: جلوه‌های بصری اضافی و هایلایت UI برای کست Discordant Fire توسط Puck، کست Awaken توسط Fairy Courtier و Queen's Awakening اضافه شد تا اهمیت این توانایی‌ها در مبارزه مشخص شود.",
+     "در رویداد Feast of Winter Veil: گوزن The Dreaming Festive Reindeer دیگر در ارتفاعات دست‌نیافتنی چرت نمی‌زند و به زمین بازگشته است."
+    ]
+   }
+  ],
+  "tags_fa": [
+   "هاتفیکس",
+   "پچ 12.1.7",
+   "Talebound"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-16T08:12:39Z"
+ }
 }

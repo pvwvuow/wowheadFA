@@ -1,67 +1,23 @@
 {
  "day": "2026-12-16",
- "published_today": 0,
- "held": {},
+ "published_today": 4,
+ "held": {
+  "384253": {
+   "reason": "باکس note اطلاعات نامربوط مانند شماره خبر (384253)، زمان نظرات کاربران و تیترهای سایدبار مثل رکورد 22/22 رید را به عنوان فکت‌های مرتبط به متن مقاله تزریق کرده است که ارتباطی به خبر اصلی مدل‌های SD ندارد. | هشدار: 1",
+   "at": "2026-12-16T08:11:52Z",
+   "at_ts": 1797408712.265481
+  }
+ },
  "ingest_fails": {
   "384132": 2,
   "383735": 5,
   "384126": 1,
   "384030": 1
  },
- "updated_at": "2026-12-16T06:28:39Z",
+ "updated_at": "2026-12-16T08:13:57Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "383698",
-    "ts": "2026-12-15T15:09:25Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 33.8,
-    "attempts": 1
-   },
-   {
-    "id": "383695",
-    "ts": "2026-12-15T15:10:01Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 36.0,
-    "attempts": 1
-   },
-   {
-    "id": "383630",
-    "ts": "2026-12-15T15:10:44Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 43.2,
-    "attempts": 1
-   },
-   {
-    "id": "383603",
-    "ts": "2026-12-15T15:11:20Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 35.8,
-    "attempts": 1
-   },
-   {
-    "id": "383570",
-    "ts": "2026-12-15T15:12:36Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 75.8,
-    "attempts": 1
-   },
    {
     "id": "383561",
     "ts": "2026-12-15T15:13:15Z",
@@ -4010,6 +3966,56 @@
     "blocks": 0,
     "warns": 0,
     "sec": 36.9,
+    "attempts": 1
+   },
+   {
+    "id": "384256",
+    "ts": "2026-12-16T08:10:19Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 378.1,
+    "attempts": 1
+   },
+   {
+    "id": "384255",
+    "ts": "2026-12-16T08:10:47Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 28.4,
+    "attempts": 1
+   },
+   {
+    "id": "384253",
+    "ts": "2026-12-16T08:11:52Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 1,
+    "sec": 64.5,
+    "attempts": 2
+   },
+   {
+    "id": "384252",
+    "ts": "2026-12-16T08:12:39Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 47.1,
+    "attempts": 1
+   },
+   {
+    "id": "384251",
+    "ts": "2026-12-16T08:13:57Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 78.6,
     "attempts": 1
    }
   ]

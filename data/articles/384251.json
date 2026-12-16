@@ -163,12 +163,60 @@
   ],
   "chars": 1555
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384251/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384251/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384251/1.jpg",
+ "article_fa": {
+  "title_fa": "برگزاری رویداد تستی Radiant Screams در PTR پچ 12.2 با حضور تیم سازنده",
+  "lead_fa": "شرکت Blizzard از برگزاری یک جلسه Play with the Blues برای آزمایش ویژگی جدید Radiant Screams روی سرور PTR پچ 12.2 با حضور اعضای تیم World of Warcraft خبر داد.",
+  "body_fa": [
+   "اعضای تیم World of Warcraft فردا در سرور PTR پچ 12.2 حاضر می‌شوند تا ویژگی جدید Radiant Screams را که در به‌روزرسانی Midnight: Eclipse به بازی اضافه می‌شود، همراه با بازیکنان تست کنند.",
+   {
+    "t": "h",
+    "x": "ویژگی Radiant Screams چیست؟"
+   },
+   "قابلیت Radiant Screams تجلی زخم‌های Azeroth است که قهرمانان باید پیش از تسخیر Mantle Vault، آن‌ها را ببندند. این Radiant Wounds در سرتاسر منطقه پدیدار می‌شوند و خاطرات شکسته‌ای از Worldsoul را احضار می‌کنند که باید با آن‌ها مقابله کرد. هنگامی که تعداد کافی از این زخم‌ها بسته شود، دسته‌هایی از آن‌ها در محوطه اطراف The Archaedas Gate فوران می‌کنند و باید در سریع‌ترین زمان ممکن مهروموم شوند تا درد Azeroth تسکین یابد.",
+   {
+    "t": "h",
+    "x": "زمان‌بندی و نحوه دسترسی"
+   },
+   "این جلسه پلی‌تست در ۱۶ دسامبر در ساعت ۱۱:۰۰ PST (ساعت ۱۴:۰۰ EST و ۲۰:۰۰ CET) آغاز می‌شود؛ با این حال فعالیت‌ها در Mantle Vault به‌طور مداوم در دسترس خواهند بود و بازیکنان می‌توانند در هر زمانی ملحق شوند.",
+   {
+    "t": "h",
+    "x": "مراحل آماده‌سازی برای ورود به تست"
+   },
+   {
+    "t": "ol",
+    "xs": [
+     "برنامه Battle.net را باز کرده و صفحه بازی WoW را انتخاب کنید.",
+     "از منوی کشویی نسخه بازی، گزینه Public Test Realm (Midnight 12.2.0) را انتخاب و آن را نصب کنید.",
+     "یک ریلم را از فهرست ریلم‌های PTR برگزینید.",
+     "در صفحه انتخاب شخصیت، گزینه Copy Character را بزنید تا کپی یکی از کاراکترهای ریلم‌های زنده را تست کنید.",
+     "باید بخش Ch. 1 از کمپین Midnight: Eclipse را به پایان برسانید.",
+     "باید با Questzertauren در Coreway Landing صحبت کنید تا همه World Quests و Zone Activities باز شوند."
+    ]
+   },
+   {
+    "t": "note",
+    "x": "پس از انجام این پیش‌نیازها، این قابلیت و اونت باز می‌شود و می‌توانید آیکون‌های Radiant Screams را روی نقشه خود بررسی کنید.",
+    "kind": "info"
+   }
+  ],
+  "tags_fa": [
+   "سرور PTR",
+   "Midnight",
+   "پچ 12.2",
+   "اخبار بلیزارد"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-16T08:13:57Z"
+ }
 }
