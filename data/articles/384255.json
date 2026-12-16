@@ -305,7 +305,7 @@
   ],
   "chars": 16476
  },
- "status": "published",
+ "status": "new",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384255/1.jpg",
@@ -313,162 +313,76 @@
   }
  ],
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384255/1.jpg",
- "article_fa": {
+ "last_rejected": {
   "title_fa": "باف بیش از ۲۵۰ آیتم در هاتفیکس‌های جدید WoW: Forever",
-  "lead_fa": "در جدیدترین هاتفیکس‌های بازی WoW: Forever، بیش از ۲۵۰ آیتم شامل تجهیزات PvP، ست‌های Tier و انگشترهای شهرت Barrow Deeps تقویت شدند.",
+  "lead_fa": "در جدیدترین هاتفیکس‌های بازی WoW: Forever، بیش از ۲۵۰ آیتم شامل ست‌های PvP، قطعات ست Tier و انگشترهای شهرت Barrow Deeps تقویت شدند.",
   "body_fa": [
-   "در به‌روزرسانی اخیر WoW: Forever بیش از ۲۵۰ آیتم تغییراتی را در بخش آمار و ارقام خود دریافت کرده‌اند که هدف عمدهٔ آن تقویت زره‌های PvP، قطعات ست‌های Tier و حلقه‌های وابسته به شهرت Barrow Deeps است.",
+   "در به‌روزرسانی اخیر، بیش از ۲۵۰ آیتم مختلف بازی دستخوش تغییرات و باف آماری شده‌اند. این تغییرات بخش‌های متنوعی از تجهیزات از جمله ست‌های Tier برای PvE، انگشترهای فکشن Barrow Deeps و طیف گسترده‌ای از ست‌ها و سلاح‌های PvP را در بر می‌گیرد.",
    {
     "t": "h",
-    "x": "تغییرات آیتم‌های ست و انگشترهای Barrow Deeps"
+    "x": "تغییرات ست‌های Tier و انگشترهای Barrow Deeps"
    },
-   "در بخش قطعات PvE Tier، آیتم [[item:Manaflare Robes]] شاهد افزایش مقدار Armor از ۱۶۷ به ۱۷۱ بوده است. علاوه بر این، انگشترهای شهرت Barrow Deeps نیز تقویت شده‌اند:",
-   {
-    "t": "ul",
-    "xs": [
-     "انگشتر [[item:Warden's Signet of Ferocity]]: افزایش Stamina از ۱۴ به ۱۵",
-     "انگشتر [[item:Warden's Signet of Brilliance]]: افزایش Spell power از ۱۷ به ۱۸",
-     "انگشتر [[item:Warden's Signet of Resolve]]: افزایش Healing spell از ۲۵ به ۲۶",
-     "انگشتر [[item:Warden's Signet of Vigilance]]: افزایش Stamina از ۱۸ به ۱۹"
-    ]
-   },
-   {
-    "t": "h",
-    "x": "به‌روزرسانی تجهیزات و ست‌های PvP"
-   },
-   "تعداد زیادی از ست‌های مختلف PvP دچار تغییر در مقدار Armor شده‌اند. به عنوان نمونه، زره‌های Premier Warlord's Dragonhide Hauberk و Premier Field Marshal's Lunarhide Breastplate هر دو با افزایش Armor از ۱۹۷ به ۲۱۰ همراه بوده‌اند. در نمونه‌های دیگر پارچه‌ای و چرمی نیز زره‌هایی با ارقام ۴۴ به ۴۶، ۵۶ به ۵۹، ۶۳ به ۶۵، ۶۹ به ۷۲، ۷۵ به ۷۸، ۸۱ به ۸۵، ۸۶ به ۹۰، ۸۸ به ۹۴، ۱۰۰ به ۱۰۷، ۱۱۱ به ۱۱۵، ۱۲۳ به ۱۲۸، ۱۳۶ به ۱۴۱، ۱۴۸ به ۱۵۴، ۱۶۰ به ۱۶۷ و ۱۷۳ به ۱۸۴ بازتنظیم شده‌اند.",
-   "در زره‌های سنگین‌تر Mail و Plate نیز همین روند به چشم می‌خورد؛ به طوری که مقادیر Armor در قطعات مختلف از ۱۸۲ به ۱۹۰، ۲۳۴ به ۲۴۴، ۲۶۰ به ۲۷۱، ۲۸۶ به ۲۹۸، ۳۱۲ به ۳۲۶، ۳۲۳ به ۳۳۷، ۳۳۸ به ۳۵۳، ۳۶۴ به ۳۹۰، ۴۱۵ به ۴۳۳، ۴۱۶ به ۴۴۶، ۴۶۱ به ۴۸۲، ۵۰۷ به ۵۳۰، ۵۵۳ به ۵۷۸، ۵۹۹ به ۶۲۶، ۶۴۶ به ۶۹۳ و ۷۳۸ به ۷۹۲ تغییر یافته است.",
-   {
-    "t": "h",
-    "x": "تغییرات آماری سلاح‌های PvP"
-   },
-   "سلاح‌های تهاجمی و دفاعی دو جناح نیز دچار تغییرات آماری شده‌اند که شامل کاهش یا افزایش مقادیر مختلف است:",
+   "در بخش قطعات ست PvE Tier، آرمور لباس [[item:Manaflare Robes]] از ۱۶۷ به ۱۷۱ افزایش یافته است. همچنین حلقه‌های شهرت Barrow Deeps نیز با ارتقای استت مواجه شده‌اند:",
    {
     "t": "table",
     "head": [
-     "نام سلاح",
-     "شاخص آماری",
-     "مقدار پیشین",
-     "مقدار جدید"
+     "نام انگشتر",
+     "استت قبلی",
+     "استت جدید"
     ],
     "rows": [
      [
-      "Premier High Warlord's Blade",
-      "Critical strike rating",
-      "14",
-      "7"
+      "Warden's Signet of Ferocity",
+      "Stamina: 14",
+      "Stamina: 15"
      ],
      [
-      "Premier High Warlord's Shield Wall",
-      "Armor",
-      "2468",
-      "2575"
+      "Warden's Signet of Brilliance",
+      "Spell power: 17",
+      "Spell power: 18"
      ],
      [
-      "Premier High Warlord's Recurve",
-      "Stamina",
-      "6",
-      "10"
+      "Warden's Signet of Resolve",
+      "Healing spell: 25",
+      "Healing spell: 26"
      ],
      [
-      "Premier High Warlord's Battle Axe",
-      "Stamina",
-      "35",
-      "36"
-     ],
-     [
-      "Premier High Warlord's War Staff",
-      "Spell penetration",
-      "5",
-      "10"
-     ],
-     [
-      "Premier High Warlord's Battle Mace",
-      "Damage spell",
-      "58",
-      "60"
-     ],
-     [
-      "Premier High Warlord's Destroyer",
-      "Spell power",
-      "24",
-      "25"
-     ],
-     [
-      "Premier High Warlord's Spellblade",
-      "Damage spell",
-      "94",
-      "96"
-     ],
-     [
-      "Premier High Warlord's Tome of Destruction",
-      "Spell power",
-      "18",
-      "15"
-     ],
-     [
-      "Premier High Warlord's Tome of Mending",
-      "Healing spell",
-      "19",
-      "12"
-     ],
-     [
-      "Premier Grand Marshal's Aegis",
-      "Armor",
-      "2468",
-      "2575"
-     ],
-     [
-      "Premier Grand Marshal's Longsword",
-      "Critical strike rating",
-      "14",
-      "7"
+      "Warden's Signet of Vigilance",
+      "Stamina: 18",
+      "Stamina: 19"
      ]
     ]
    },
-   "همچنین طبق داده‌های ارائه‌شده برای ست‌های کلاسی نظیر Warrior، سطح آیتم (Item Level) از ۶۵ به ۷۰ ارتقا یافته و آمار Strength از ۱۲ به ۱۳، شاخص Stamina از ۳۷ به ۳۹، ویژگی Critical strike rating از ۱۴ به ۱۵ و Armor از ۱۹۷ به ۲۱۰ افزایش یافته است."
+   {
+    "t": "h",
+    "x": "تقویت زره‌ها و ست‌های PvP"
+   },
+   "بخش عمده تغییرات به ست‌های زرهی PvP تعلق دارد که مقدار Armor آن‌ها بالا رفته است. برای نمونه در زره‌های چرمی، Armor دستکش [[item:Premier Champion's Dragonhide Gloves]] از ۱۲۳ به ۱۲۸، کمربند [[item:Premier Legionnaire's Dragonhide Belt]] از ۱۱۱ به ۱۱۵، چکمه [[item:Premier Centurion's Dragonhide Boots]] از ۱۳۶ به ۱۴۱، شلوار [[item:Premier General's Dragonhide Leggings]] از ۱۷۳ به ۱۸۴ و شانه‌بند [[item:Premier General's Dragonhide Epaulets]] از ۱۴۸ به ۱۵۴ رسیده است.",
+   "در ست‌های پارچه‌ای و زره‌های سبک‌تر نیز دستبندهای مچ مانند [[item:Premier Knight-Captain's Silk Bracers]] از ۴۴ به ۴۶، کمربند [[item:Premier Knight-Captain's Silk Sash]] از ۵۶ به ۵۹، دستکش [[item:Premier Lieutenant Commander's Silk Gloves]] از ۶۳ به ۶۵، کفش [[item:Premier Knight-Champion's Silk Footwraps]] از ۶۹ به ۷۲، شانه [[item:Premier Marshal's Silk Spaulders]] از ۷۵ به ۷۸، کلاه‌خود [[item:Premier Field Marshal's Silk Coronet]] از ۸۱ به ۸۵، مچ‌بند [[item:Premier Knight-Captain's Beasthide Bracers]] از ۸۶ به ۹۰، شلوار [[item:Premier Marshal's Silk Leggings]] از ۸۸ به ۹۴ و ردا یا سینه‌پوش [[item:Premier Field Marshal's Silk Vestments]] از ۱۰۰ به ۱۰۷ تغییر یافته‌اند.",
+   "در ست‌های زره سنگین Mail و Plate هم جهش‌های دفاعی قابل توجهی ثبت شده است:",
+   {
+    "t": "ul",
+    "xs": [
+     "تغییرات Armor در زره‌های Mail: دستبند ۱۸۲ به ۱۹۰، کمربند ۲۳۴ به ۲۴۴، دستکش ۲۶۰ به ۲۷۱، چکمه ۲۸۶ به ۲۹۸، سرستون و شانه ۳۱۲ به ۳۲۶، کلاه‌خود ۳۳۸ به ۳۵۳، شلوار ۳۶۴ به ۳۹۰ و سینه‌پوش ۴۱۶ به ۴۴۶",
+     "تغییرات Armor در زره‌های Plate: مچ‌بند ۳۲۳ به ۳۳۷، کمربند ۴۱۵ به ۴۳۳، دستکش ۴۶۱ به ۴۸۲، چکمه ۵۰۷ به ۵۳۰، شانه ۵۵۳ به ۵۷۸، کلاه‌خود ۵۹۹ به ۶۲۶، شلوار ۶۴۶ به ۶۹۳ و سینه‌پوش ۷۳۸ به ۷۹۲"
+    ]
+   },
+   {
+    "t": "h",
+    "x": "تنظیمات سلاح‌های PvP و شیلدها"
+   },
+   "سپرها نظیر [[item:Premier High Warlord's Shield Wall]] و [[item:Premier Grand Marshal's Aegis]] به همراه [[item:Premier Grand Marshal's Barricade]] و [[item:Premier High Warlord's Barricade]] افزایش زره از ۲۴۶۸ به ۲۵۷۵ دریافت کردند. در میان سلاح‌ها، تغییرات گسترده‌ای اعمال شد؛ برای مثال Stamina در تسلیحاتی چون [[item:Premier High Warlord's Recurve]] از ۶ به ۱۰ و در سلاح‌های دو‌دست مانند [[item:Premier High Warlord's Battle Axe]] از ۳۵ به ۳۶ رسید. از سویی دیگر، Critical strike rating در چندین سلاح از جمله [[item:Premier High Warlord's Blade]] از ۱۴ به ۷ تعدیل شد.",
+   {
+    "t": "note",
+    "x": "قدرت جادو در برخی سلاح‌ها نظیر Premier High Warlord's Spellblade از ۹۴ به ۹۶ و در Premier High Warlord's Destroyer از ۲۴ به ۲۵ رسید؛ همچنین Spell penetration سلاح Premier High Warlord's War Staff از ۵ به ۱۰ و Damage spell سلاح Premier High Warlord's Battle Mace از ۵۸ به ۶۰ تغییر یافت. در آف‌هندها، قدرت طلسم Premier High Warlord's Tome of Destruction از ۱۸ به ۱۵ و التیام‌بخشی Premier High Warlord's Tome of Mending از ۱۹ به ۱۲ تنظیم گردید. بر اساس اطلاعات موجود برای Warrior نیز Item Level از ۶۵ به ۷۰، مقدار Strength از ۱۲ به ۱۳، Stamina از ۳۷ به ۳۹، Critical strike rating از ۱۴ به ۱۵ و Armor از ۱۹۷ به ۲۱۰ افزایش یافته است.",
+    "kind": "info"
+   }
   ],
   "tags_fa": [
    "هاتفیکس",
    "Forever",
-   "تجهیزات PvP",
+   "PvP",
    "آیتم"
   ]
- },
- "items": [
-  {
-   "item": {
-    "name": "Warrior",
-    "rows": [
-     [
-      "سطح آیتم",
-      "65 ➞ 70"
-     ],
-     [
-      "Strength",
-      "12 ➞ 13"
-     ],
-     [
-      "Stamina",
-      "37 ➞ 39"
-     ],
-     [
-      "Critical strike rating",
-      "14 ➞ 15"
-     ],
-     [
-      "Armor",
-      "197 ➞ 210"
-     ]
-    ],
-    "spec": [],
-    "quality": ""
-   }
-  }
- ],
- "generator": {
-  "model": "gemini-flash-latest",
-  "via": "auto-gemini",
-  "written_at": "2026-12-16T08:10:47Z"
  }
 }
