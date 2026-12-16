@@ -1,11 +1,21 @@
 {
  "day": "2026-12-16",
- "published_today": 4,
+ "published_today": 7,
  "held": {
   "384253": {
    "reason": "باکس note اطلاعات نامربوط مانند شماره خبر (384253)، زمان نظرات کاربران و تیترهای سایدبار مثل رکورد 22/22 رید را به عنوان فکت‌های مرتبط به متن مقاله تزریق کرده است که ارتباطی به خبر اصلی مدل‌های SD ندارد. | هشدار: 1",
    "at": "2026-12-16T08:11:52Z",
    "at_ts": 1797408712.265481
+  },
+  "384250": {
+   "reason": "بازبین پاسخ معتبر نداد: Gemini request failed: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+   "at": "2026-12-16T09:22:47Z",
+   "at_ts": 1797412967.227971
+  },
+  "384168": {
+   "reason": "بازبین پاسخ معتبر نداد: Gemini request failed: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | G3 long English run: Corrupted Chillhowl Shard\nCorrupted Dreadspinner Shard\nCorrupted Tangl...",
+   "at": "2026-12-16T09:35:28Z",
+   "at_ts": 1797413728.922269
   }
  },
  "ingest_fails": {
@@ -14,60 +24,10 @@
   "384126": 1,
   "384030": 1
  },
- "updated_at": "2026-12-16T08:13:57Z",
+ "updated_at": "2026-12-16T09:39:17Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "383561",
-    "ts": "2026-12-15T15:13:15Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 38.6,
-    "attempts": 1
-   },
-   {
-    "id": "383552",
-    "ts": "2026-12-15T15:13:53Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 38.0,
-    "attempts": 1
-   },
-   {
-    "id": "383543",
-    "ts": "2026-12-15T15:14:38Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 45.6,
-    "attempts": 1
-   },
-   {
-    "id": "383541",
-    "ts": "2026-12-15T15:15:14Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 35.4,
-    "attempts": 1
-   },
-   {
-    "id": "383487",
-    "ts": "2026-12-15T15:15:49Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 35.5,
-    "attempts": 1
-   },
    {
     "id": "383519",
     "ts": "2026-12-15T15:16:24Z",
@@ -4016,6 +3976,56 @@
     "blocks": 0,
     "warns": 0,
     "sec": 78.6,
+    "attempts": 1
+   },
+   {
+    "id": "384250",
+    "ts": "2026-12-16T09:22:47Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 421.3,
+    "attempts": 2
+   },
+   {
+    "id": "384248",
+    "ts": "2026-12-16T09:29:36Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 408.9,
+    "attempts": 1
+   },
+   {
+    "id": "384247",
+    "ts": "2026-12-16T09:30:39Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 63.7,
+    "attempts": 1
+   },
+   {
+    "id": "384168",
+    "ts": "2026-12-16T09:35:28Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 2,
+    "warns": 0,
+    "sec": 289.1,
+    "attempts": 2
+   },
+   {
+    "id": "384245",
+    "ts": "2026-12-16T09:39:17Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 228.6,
     "attempts": 1
    }
   ]
