@@ -163,12 +163,60 @@
   ],
   "chars": 1555
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384251/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384251/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384251/1.jpg",
+ "article_fa": {
+  "title_fa": "برگزاری رویداد Play with the Blues برای تست Radiant Screams در PTR پچ 12.2",
+  "lead_fa": "بلیزارد از برگزاری رویداد Play with the Blues خبر داد که طی آن بازیکنان می‌توانند فردا در PTR پچ 12.2 همراه با تیم سازنده World of Warcraft به تجربه محتوای جدید Radiant Screams بپردازند.",
+  "body_fa": [
+   "تیم World of Warcraft قصد دارد فردا رویدادی تحت عنوان Play with the Blues برگزار کند تا بازیکنان در سرور 12.2 PTR همراه با توسعه‌دهندگان، قابلیت جدید Radiant Screams را که در به‌روزرسانی Midnight: Eclipse اضافه می‌شود تست کنند.",
+   {
+    "t": "h",
+    "x": "جزئیات و نحوه عملکرد Radiant Screams"
+   },
+   "محتوای Radiant Screams در واقع تجسم زخم‌های Azeroth است که قهرمانان باید پیش از هجوم بردن آن‌ها به Mantle Vault این شکاف‌ها را مسدود کنند. این Radiant Woundها در سراسر منطقه ظاهر شده و خاطرات متلاشی‌شده Worldsoul را احضار می‌کنند تا بازیکنان با آن‌ها روبه‌رو شوند. پس از مهر و موم شدن تعداد کافی از زخم‌ها، دسته‌هایی از آن‌ها در محوطه اطراف The Archaedas Gate فوران خواهند کرد که باید برای پایان دادن به درد Azeroth در سریع‌ترین زمان ممکن بسته شوند.",
+   {
+    "t": "h",
+    "x": "زمان‌بندی و دسترسی به رویداد"
+   },
+   "آزمایش Play with the Blues در تاریخ ۱۶ دسامبر در ساعت ۱۱:۰۰ PST (ساعت ۱۴:۰۰ EST و ۲۰:۰۰ CET) آغاز می‌شود؛ با این حال فعالیت‌ها به صورت بدون توقف در Mantle Vault در دسترس خواهند بود و بازیکنان می‌توانند در هر زمان وارد شوند.",
+   {
+    "t": "h",
+    "x": "مراحل آماده‌سازی برای شرکت در آزمایش"
+   },
+   {
+    "t": "ol",
+    "xs": [
+     "برنامه Battle.net را باز کرده و صفحه بازی WoW را انتخاب کنید.",
+     "از منوی کشویی نسخه بازی، گزینه Public Test Realm (Midnight 12.2.0) را انتخاب و نصب کنید.",
+     "یک ریلم از فهرست ریلم‌های PTR برگزینید.",
+     "در صفحه انتخاب شخصیت، گزینه Copy Character را بزنید تا با یک نسخه از کاراکترهای ریلم اصلی بازی کنید.",
+     "بخش Ch. 1 از کمپین Midnight: Eclipse را به پایان برسانید.",
+     "با Questzertauren در Coreway Landing صحبت کنید تا همه فعالیت‌های منطقه و World Questها باز شوند."
+    ]
+   },
+   {
+    "t": "note",
+    "x": "پس از اتمام این مراحل، این بخش و رویداد باز می‌شوند و کافی است برای مشاهده آیکون‌های Radiant Screams نقشه خود را بررسی کنید.",
+    "kind": "tip"
+   }
+  ],
+  "tags_fa": [
+   "PTR",
+   "تست بازی",
+   "World of Warcraft",
+   "اخبار بلیزارد"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-16T08:44:27Z"
+ }
 }
