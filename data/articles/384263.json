@@ -148,12 +148,52 @@
   ],
   "chars": 1778
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384263/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384263/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384263/1.jpg",
+ "article_fa": {
+  "title_fa": "معرفی ۱۲ اچیومنت Legacy جدید برای حالت Hardcore در WoW: Forever",
+  "lead_fa": "با راه‌اندازی PTR نسخهٔ Forever، جزئیات ۱۲ اچیومنت جدید Legacy مشخص شده است که بازیکنان حالت Hardcore می‌توانند برای دریافت Legacy Points آن‌ها را کامل کنند.",
+  "body_fa": [
+   "در جریان رویداد BlizzCon، شرکت Blizzard اعلام کرد که سرورهای Hardcore عنوان WoW: Forever در اواخر زمستان (late Winter) در دسترس قرار می‌گیرند. اکنون با آغاز به کار Forever PTR، بخشی از ویژگی‌های آیندهٔ WoW: Hardcore مشخص شده که یکی از آن‌ها اچیومنت‌های ویژهٔ Legacy برای این حالت است.",
+   {
+    "t": "note",
+    "x": "امتیازهای Legacy Points به دست آمده از اچیومنت‌های قوانین Hardcore به سایر قوانین (rulesets) منتقل می‌شوند، اما اچیومنت‌های Legacy سایر حالت‌ها در Hardcore امتیازی نخواهند داد.",
+    "kind": "info"
+   },
+   {
+    "t": "h",
+    "x": "دسته‌بندی اچیومنت‌های جدید"
+   },
+   "مجموعاً ۱۲ اچیومنت جدید Legacy به بازی افزوده شده است. هفت مورد از این اچیومنت‌ها تنها با بالا بردن سطح کاراکتر به دست می‌آیند و شامل مواردی چون Just a Taste، اچیومنت Still Standing، عنوان Against the Odds، اچیومنت Too Stubborn to Die، مورد Defying Death، اچیومنت No One to Rely On و در نهایت Alone Against Death هستند.",
+   "پنج اچیومنت دیگر شرایط بسیار خطرناک‌تری دارند و بازیکنان را ملزم می‌کنند تا اهداف مشخصی را به صورت انفرادی (solo و بدون پارتی) و پیش از رسیدن به سقفی معین از Level شکست دهند:",
+   {
+    "t": "ul",
+    "xs": [
+     "اچیومنت King of the Jungle: شکست دادن King Bangalash بدون پارتی و پایان کوئست Big Game Hunter پیش از رسیدن به Level 40 تحت قوانین Hardcore.",
+     "اچیومنت Behead the Overlord: شکست دادن Overlord Kilgar به تنهایی و تکمیل کوئست Bring Me His Head پیش از Level 46 تحت قوانین Hardcore.",
+     "اچیومنت Death to the Overseer: از بین بردن Overseer Maltorius بدون پارتی و به پایان رساندن کوئست WANTED: Overseer Maltorius پیش از Level 48 تحت قوانین Hardcore.",
+     "اچیومنت Eldritch Binding: شکست Myzrael به صورت تک‌نفره و تکمیل Summoning the Princess پیش از Level 48 تحت قوانین Hardcore.",
+     "اچیومنت Soldier's Rest: شکست دادن Spectral Frostwyrm بدون پارتی و کامل کردن Soldier's Solace پیش از Level 58 تحت قوانین Hardcore."
+    ]
+   },
+   "تلاش برای کسب این پنج اچیومنت به دلیل ریسک بالای مرگ و لزوم ساخت مجدد کاراکتر در صورت بروز حتی یک اشتباه، چالشی جدی برای بازیکنان خواهد بود."
+  ],
+  "tags_fa": [
+   "WoW Forever",
+   "هاردکور",
+   "اچیومنت",
+   "PTR"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-17T09:35:36Z"
+ }
 }

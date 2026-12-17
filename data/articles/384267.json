@@ -92,7 +92,7 @@
   ],
   "chars": 671
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384267/1.png",
@@ -102,5 +102,33 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384267/1.png",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. * Quota exceeded for metric: generativelanguage.goog)",
  "hold_count": 1,
- "hold_at": "2026-12-17T05:10:09Z"
+ "hold_at": "2026-12-17T05:10:09Z",
+ "article_fa": {
+  "title_fa": "کیف ۲۲ خانه جدید در WoW: Forever در دسترس قرار گرفت",
+  "lead_fa": "بازیکنان WoW: Forever اکنون می‌توانند با شکست باس سیزدهم Hyjal Summit به بزرگ‌ترین کیف بازی با ۲۲ اسلات دسترسی پیدا کنند.",
+  "body_fa": [
+   "در بازی WoW: Forever بزرگ‌ترین کیف پیشین [[item:Bottomless Bag]] با ۲۰ اسلات بود، اما پس از هاتفیکس‌های اخیر بازیکنان اکنون می‌توانند کیف ۲۲ اسلاتی جدیدی به نام [[item:Big Bauble Bag]] را به دست آورند.",
+   {
+    "t": "h",
+    "x": "نحوه به دست آوردن کیف جدید"
+   },
+   "این کیف با به پایان رساندن کوئست The Wild King Must Die تعلق می‌گیرد؛ ماموریتی که بازیکنان را ملزم به شکست دادن ۱۳th باس Hyjal Summit یعنی Wild King می‌کند.",
+   "این باس بسیار دشوار است و تاکنون یک دور نرف دریافت کرده است، و بر اساس اطلاعیه دیروز احتمال دارد نرف‌های بیشتری نیز دریافت کند.",
+   {
+    "t": "note",
+    "x": "اگر این کوئست را پیش از هاتفیکس به پایان رسانده‌اید، کیف خود را نزد فروشنده Lost and Found در Booty Bay پیدا خواهید کرد.",
+    "kind": "info"
+   }
+  ],
+  "tags_fa": [
+   "WoW Forever",
+   "هاتفیکس",
+   "کیف"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-17T09:23:49Z"
+ }
 }
