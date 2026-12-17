@@ -127,7 +127,7 @@
   ],
   "chars": 952
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384265/1.png",
@@ -137,5 +137,61 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384265/1.png",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. * Quota exceeded for metric: generativelanguage.goog)",
  "hold_count": 1,
- "hold_at": "2026-12-17T04:31:57Z"
+ "hold_at": "2026-12-17T04:31:57Z",
+ "article_fa": {
+  "title_fa": "کشف آیتم‌های جدید باس‌های پایانی Barrow Deeps در WoW: Forever",
+  "lead_fa": "با در دسترس قرار گرفتن چهار باس پایانی Barrow Deeps در دیروز، فهرست تازه‌ای از آیتم‌های کشف‌شده به همراه چند افکت خاص به ثبت رسید.",
+  "body_fa": [
+   "چهار باس پایانی Barrow Deeps دیروز در دسترس قرار گرفتند و همین موضوع منجر به کشف آیتم‌های جدید متعددی شد. آیتم‌ها برای ثبت‌شدن باید حداقل یک بار روی سرورهای لایو دراپ شوند؛ به این ترتیب با دریافت لوت‌های بیشتر توسط بازیکنان، احتمال آشکار شدن موارد بیشتر نیز وجود دارد.",
+   {
+    "t": "h",
+    "x": "افکت‌های ویژه"
+   },
+   "برخی افکت‌های خاص روی این غنایم به چشم می‌خورد که مواردی از این دست را شامل می‌شوند:",
+   {
+    "t": "ul",
+    "xs": [
+     "یک سلاح Epic که در ظاهر چندان قدرتمند به نظر نمی‌رسد، اما احتمال وجود یک افکت مخفی مرتبط با اسپل Lydros' Inspection برای آن مطرح است.",
+     "امکان حرکت به سمت عقب (Backpedal) تقریباً با سرعت یک مانت Epic.",
+     "کاهش شانس اصابت افکت‌های Charm.",
+     "کاهش شانس اصابت افکت‌های Roots یا Snares."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "فهرست آیتم‌های کشف‌شده تا این لحظه"
+   },
+   "آیتم‌هایی که تا کنون به ثبت رسیده‌اند شامل این موارد هستند:",
+   {
+    "t": "ul",
+    "xs": [
+     "سلاح [[item:Riftbite]]",
+     "سلاح [[item:Buriza-Do Kyanon]]",
+     "آیتم [[item:Inverted Stopwatch]]",
+     "آیتم [[item:Hunter's Trophy]]",
+     "حلقه [[item:The Uncertain Circle]]",
+     "کلاه‌خود [[item:Circlet of Preserved Moments]]",
+     "پاپوش [[item:Sayaadstep Sandals]]",
+     "پاپوش [[item:Footpads of Secret Trysts]]",
+     "کلاه‌خود [[item:Hood of Fractured Halls]]",
+     "مچ‌بند [[item:Bracers of Elsewhere]]"
+    ]
+   },
+   {
+    "t": "note",
+    "x": "با پیشروی بیشتر بازیکنان و دریافت لوت از باس‌های Barrow Deeps، فهرست این غنایم ممکن است گسترش یابد.",
+    "kind": "info"
+   }
+  ],
+  "tags_fa": [
+   "WoW Forever",
+   "Barrow Deeps",
+   "آیتم‌های جدید"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-17T08:07:16Z"
+ }
 }

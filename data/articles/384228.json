@@ -19,6 +19,9 @@
    "15",
    "166",
    "177",
+   "25800",
+   "29650",
+   "33750",
    "500",
    "5975",
    "6,000",
@@ -29,6 +32,7 @@
   ],
   "entities": [
    "a",
+   "according",
    "additional",
    "almost",
    "an",
@@ -79,8 +83,10 @@
    "have",
    "haven't",
    "hearthlight",
+   "house",
    "housing",
    "however",
+   "icy",
    "in",
    "increased",
    "interior",
@@ -111,11 +117,14 @@
    "quest",
    "quickly",
    "raise",
+   "require",
    "right",
    "room",
+   "rows",
    "second",
    "shy",
    "significantly",
+   "spec",
    "sphere",
    "still",
    "that",
@@ -136,16 +145,100 @@
    "with",
    "woods",
    "worry",
+   "xp",
    "your"
   ],
   "chars": 1491
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384228/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384228/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384228/1.jpg",
+ "article_fa": {
+  "title_fa": "اضافه شدن سه لول جدید به سیستم Player Housing در پچ 12.2",
+  "lead_fa": "سقف لول سیستم Player Housing در پچ 12.2 افزایش می‌یابد و بازیکنان به بودجه بیشتری برای چیدمان دکوراسیون و اتاق‌ها دسترسی پیدا می‌کنند.",
+  "body_fa": [
+   "در حال حاضر سقف لول سیستم Player Housing برابر با 12 است و محدودیت بودجه دکوراسیون داخلی (Interior Decor) به اندکی کمتر از 6,000 می‌رسد. در پچ 12.2 سه لول دیگر اضافه خواهد شد تا سقف به لول 15 افزایش یابد و بودجه دکوراسیون را به نزدیک 8,000 و سقف بودجه چیدمان اتاق (Room Placement Budget) را به 177 برساند.",
+   {
+    "t": "h",
+    "x": "تغییرات و میزان بودجه در لول‌های جدید"
+   },
+   "افزایش لول مسکن علاوه بر ارتقای بودجه‌ها، ویژگی‌های جدیدی نیز باز می‌کند که جزئیات عددی تغییرات بودجه به شرح زیر است:",
+   {
+    "t": "table",
+    "head": [
+     "لول",
+     "بودجه دکوراسیون داخلی",
+     "بودجه چیدمان اتاق",
+     "میزان House XP مورد نیاز"
+    ],
+    "rows": [
+     [
+      "13",
+      "از 5975 به 6445",
+      "از 134 به 145",
+      "25800"
+     ],
+     [
+      "14",
+      "از 6445 به 7420",
+      "از 145 به 166",
+      "29650"
+     ],
+     [
+      "15",
+      "از 7420 به 7890",
+      "از 166 به 177",
+      "33750"
+     ]
+    ]
+   },
+   {
+    "t": "h",
+    "x": "پاداش‌ها و قابلیت‌های هر لول"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "لول 13 (Expanded Hearthlight Armillary): قابلیت Hearthlight Armillary می‌تواند چهار حالت روحی (Mood) جدید شامل Eerie Green و Eclipsed و Autumn و Deep Woods را نمایش دهد.",
+     "لول 14 (Room and Decor Placement Budget Bonuses): بودجه چیدمان اتاق و دکوراسیون برای این لول افزایش چشمگیری داشته است (+10 برای Room و +500 برای Decor).",
+     "لول 15 (Additional Treasures from Distant Lands): ان‌پی‌سی The Last Architect هر هفته یک کوئست دوم برای Arcanostorage Sphere ارائه خواهد داد."
+    ]
+   },
+   {
+    "t": "note",
+    "x": "برای بازیکنانی که لول مسکن خود را بالا نبرده‌اند، انجام Endeavors همچنان مقدار مناسبی تجربه برای بالا بردن سریع لول فراهم خواهد کرد.",
+    "kind": "tip"
+   },
+   "به نظر می‌رسد پاداش‌های جمع‌آوری و دکوراسیون پیشین، برای بسیاری از علاقه‌مندان به این بخش تجربه کافی فراهم کرده باشد تا هم‌زمان با عرضه پچ به لول 15 نزدیک شوند."
+  ],
+  "tags_fa": [
+   "پچ 12.2",
+   "پلیر هاوزینگ",
+   "پی‌تی‌آر"
+  ]
+ },
+ "items": [
+  {
+   "item": {
+    "name": "According to Icy",
+    "rows": [],
+    "spec": [
+     "Level 13 require 25800 House XP to unlock",
+     "Level 14 require 29650 House XP to unlock",
+     "Level 15 require 33750 House XP to unlock"
+    ],
+    "quality": ""
+   }
+  }
+ ],
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-17T08:09:21Z"
+ }
 }
