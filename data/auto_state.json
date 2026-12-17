@@ -2,11 +2,6 @@
  "day": "2026-12-17",
  "published_today": 8,
  "held": {
-  "383698": {
-   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. * Quota exceeded for metric: generativelanguage.goog)",
-   "at": "2026-12-17T06:57:50Z",
-   "at_ts": 1797490670.305655
-  },
   "384276": {
    "reason": "G5 English token not in source: stun | G5 English token not in source: resist | هشدار: 1",
    "at": "2026-12-17T09:01:11Z",
@@ -16,6 +11,31 @@
    "reason": "بازبین پاسخ معتبر نداد: Gemini request failed: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | G5 English token not in source: wild | G5 English token not in source: valestri",
    "at": "2026-12-17T09:30:52Z",
    "at_ts": 1797499852.81519
+  },
+  "384273": {
+   "reason": "G4 numbers from source missing in article: 1.5 | G5 English token not in source: subjugate",
+   "at": "2026-12-17T10:54:23Z",
+   "at_ts": 1797504863.948893
+  },
+  "384253": {
+   "reason": "G4 numbers from source missing in article: 17, 21, 34, 384253, 50, 5:37 | G5 English token not in source: wild | هشدار: 1",
+   "at": "2026-12-17T10:57:21Z",
+   "at_ts": 1797505041.976807
+  },
+  "384237": {
+   "reason": "بازبین پاسخ معتبر نداد: Gemini request failed: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+   "at": "2026-12-17T11:06:59Z",
+   "at_ts": 1797505619.044208
+  },
+  "384223": {
+   "reason": "خطای مدل در بازنویسی: Gemini request failed: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+   "at": "2026-12-17T11:16:02Z",
+   "at_ts": 1797506162.096801
+  },
+  "384130": {
+   "reason": "G4 numbers from source missing in article: 1.60.2, 10, 100, 1000, 11, 12.2, 15, 16",
+   "at": "2026-12-17T11:28:29Z",
+   "at_ts": 1797506909.238326
   }
  },
  "ingest_fails": {
@@ -24,60 +44,10 @@
   "384126": 1,
   "384030": 1
  },
- "updated_at": "2026-12-17T09:35:36Z",
+ "updated_at": "2026-12-17T11:28:29Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "384264",
-    "ts": "2026-12-16T23:04:44Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 29.3,
-    "attempts": 1
-   },
-   {
-    "id": "384263",
-    "ts": "2026-12-16T23:05:15Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 31.4,
-    "attempts": 1
-   },
-   {
-    "id": "384259",
-    "ts": "2026-12-16T23:05:43Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 27.6,
-    "attempts": 1
-   },
-   {
-    "id": "384253",
-    "ts": "2026-12-16T23:06:06Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 23.1,
-    "attempts": 1
-   },
-   {
-    "id": "384237",
-    "ts": "2026-12-16T23:06:32Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 26.3,
-    "attempts": 1
-   },
    {
     "id": "384223",
     "ts": "2026-12-16T23:07:01Z",
@@ -4026,6 +3996,56 @@
     "blocks": 0,
     "warns": 0,
     "sec": 283.7,
+    "attempts": 2
+   },
+   {
+    "id": "384273",
+    "ts": "2026-12-17T10:54:23Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 2,
+    "warns": 0,
+    "sec": 446.6,
+    "attempts": 2
+   },
+   {
+    "id": "384253",
+    "ts": "2026-12-17T10:57:21Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 2,
+    "warns": 1,
+    "sec": 178.0,
+    "attempts": 2
+   },
+   {
+    "id": "384237",
+    "ts": "2026-12-17T11:06:59Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 577.1,
+    "attempts": 2
+   },
+   {
+    "id": "384223",
+    "ts": "2026-12-17T11:16:02Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 543.0,
+    "attempts": 2
+   },
+   {
+    "id": "384130",
+    "ts": "2026-12-17T11:28:29Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 747.1,
     "attempts": 2
    }
   ]

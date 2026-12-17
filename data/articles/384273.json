@@ -91,6 +91,7 @@
    "bolt",
    "bombardment",
    "boss",
+   "bosses",
    "both",
    "boulder",
    "brambles",
@@ -106,6 +107,7 @@
    "cat",
    "chain",
    "changed",
+   "changes",
    "chaotic",
    "charmed",
    "cheer",
@@ -115,6 +117,7 @@
    "choosing",
    "classes",
    "claw",
+   "click",
    "common",
    "completion",
    "consistently",
@@ -148,6 +151,7 @@
    "difficulty",
    "dire",
    "disruption",
+   "do",
    "done",
    "dreadful",
    "dreadspinner",
@@ -183,6 +187,7 @@
    "feared",
    "fel",
    "felhounds",
+   "final",
    "fire",
    "fixed",
    "flood",
@@ -210,6 +215,7 @@
    "he",
    "health",
    "heaven's",
+   "here",
    "him",
    "his",
    "historically",
@@ -236,6 +242,7 @@
    "inexorable",
    "inflicted",
    "influence",
+   "information",
    "initial",
    "insect",
    "into",
@@ -273,6 +280,7 @@
    "mark",
    "mass",
    "massive",
+   "match",
    "maul",
    "melee",
    "merciless",
@@ -284,6 +292,7 @@
    "mist-forgotten",
    "mod",
    "moonfire's",
+   "more",
    "most",
    "mournful",
    "movement",
@@ -339,6 +348,7 @@
    "ravish",
    "ravus",
    "recast",
+   "received",
    "reduced",
    "reduces",
    "redued",
@@ -376,6 +386,7 @@
    "smaller",
    "snowballs",
    "so",
+   "some",
    "songwood",
    "sonya",
    "sooner",
@@ -439,6 +450,7 @@
    "treants",
    "trigger",
    "turned",
+   "two",
    "umbral",
    "unavailable",
    "unstable",
@@ -474,7 +486,7 @@
    "writhing",
    "yards"
   ],
-  "chars": 10424
+  "chars": 10568
  },
  "status": "new",
  "images": [
@@ -486,5 +498,93 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384273/1.jpg",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 401 UNAUTHENTICATED: The bound service account is deleted or disabled. The service account bound to the API key must be active.)",
  "hold_count": 1,
- "hold_at": "2026-12-17T05:08:53Z"
+ "hold_at": "2026-12-17T05:08:53Z",
+ "last_rejected": {
+  "title_fa": "تضعیف گسترده سیاهچاله‌ها و ریدها؛ کاهش ۶۰ درصدی سلامت Wild King در هاتفیکس جدید",
+  "lead_fa": "بلیزارد در هاتفیکس ۱۶ دسامبر ۲۰۲۶ تضعیف‌های بسیار سنگینی را روی محتوای Barrow Deeps و Hyjal Summit اعمال کرد که شامل کاهش ۶۰ درصدی جان باس The Wild King است.",
+  "body_fa": [
+   "در به‌روزرسانی اخیر، موج گسترده‌ای از نرف‌ها برای سیاه‌چاله‌ها و ریدها منتشر شده است. علاوه بر برطرف شدن باگ تلنت Enrage کلاس Fury Warrior که هنگام دریافت ضربه بحرانی (Critical Strike) افزایش آسیب درستی نمی‌داد، دانجن The Barrow Deeps و رید Hyjal Summit دستخوش تغییرات عددی فراوانی شدند. سلامت تمام موجودات خارج از باس در The Barrow Deeps به میزان 15% و آسیب Melee آن‌ها 10% کاهش یافته است.",
+   {
+    "t": "h",
+    "x": "تغییرات باس‌ها و موجودات The Barrow Deeps"
+   },
+   "در The Barrow Deeps، کنترل جمعیت روی Crystal Revenants دیگر اثر ندارد و ابعاد بصری جادوهای آن‌ها کوچک‌تر شده است. همچنین Hungering Felhounds دیگر قابل Subjugate نیستند و تحت طلسم‌های ترس قرار نمی‌گیرند. موجودات Legashi Satyrs هنگام تسخیر آسیب کمتری می‌زنند و آسیب Fire Nova از Blackmaw Totemics معادل 45% کم شده است. تغییرات باس‌های این منطقه به شرح زیر است:",
+   {
+    "t": "ul",
+    "xs": [
+     "باس Chillhowl: کاهش 14% سلامت و 10% آسیب Melee؛ آسیب‌های تک‌هدف و محیطی Stalagmite Upheaval هرکدام 10% و مهارت Blizzard معادل 20% ضعیف‌تر شدند.",
+     "رویارویی Khalith: سلامت Khalith the Dreadspinner و Broodweaver Arrax هرکدام 10% و آسیب Melee دومی 30% کاهش یافت؛ آسیب دوره‌ای Ruinous Blight معادل 25% و آسیب مستقیم آن 15% کمتر شد و آسیب Dreadful Pierce نیز 30% کاهش یافت.",
+     "باس Amethrax: سلامت و آسیب Melee باس 20% کاهش یافت، مدت Jagged Wounds از 20 ثانیه به 15 ثانیه رسید و آسیب دوره‌ای Unstable Amethyst به میزان 25% کم شد.",
+     "باس Elder Tangleclaw: سلامت توتم‌ها 20%، سلامت باس 10%، آسیب Melee باس و Raging Rumblers معادل 20%، و آسیب Crushing Waters معادل 25% کاهش یافت.",
+     "رویارویی Well of Sorrow: تایمر انریج 60 ثانیه بیشتر شد، سلامت Corrupted Tears معادل 10% کم شد و آسیب‌های Merciless Flood و Power Overwhelming هرکدام 25% افت کردند.",
+     "زوج Ravus و Darlissa: سلامت و آسیب Melee هر دو باس 40% کاهش یافت، آسیب Ravish معادل 35%، مهارت Passion Nova معادل 20% و Out With a Bang معادل 30% کاهش یافت.",
+     "باس Del’lynar Songwood: آسیب Ruinic Tempest و آسیب ضربه Arcane Orb هرکدام 33% کاهش یافت و سلامت باس 20% کم شد.",
+     "باس Sonya Darkhallow: سلامت باس 20% و آسیب Melee او 15% کم شد؛ آسیب Avatar of Vengeance معادل 25% افت کرد و آسیب Deepening Shadows به نصف (50%) رسید."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "تضعیف‌های سنگین در Hyjal Summit"
+   },
+   "در Hyjal Summit، سلامت همه دشمنان متفرقه 15% و آسیب Melee آن‌ها 10% کاهش یافته است. باس‌های این رید نیز تضعیف‌های قابل‌توجهی دریافت کرده‌اند؛ از جمله سلامت باس نهایی The Wild King که 60% کاهش پیدا کرده است.",
+   {
+    "t": "table",
+    "head": [
+     "باس / دشمن",
+     "میزان کاهش سلامت",
+     "کاهش آسیب Melee",
+     "تغییرات شاخص توانایی‌ها"
+    ],
+    "rows": [
+     [
+      "The Wild King",
+      "60%",
+      "30%",
+      "کاهش 60% آسیب Dreamfall و 35% ضربه اولیه Dire Laceration"
+     ],
+     [
+      "Nythus",
+      "20%",
+      "25%",
+      "کاهش 40% آسیب Emerald Lightning و Rootbound Agony"
+     ],
+     [
+      "Time-Lost Battalion",
+      "40%",
+      "20%",
+      "کاهش 60% آسیب Boulder Toss و 40% میزان جذب Prismatic Aegis"
+     ],
+     [
+      "Ancient of Decay",
+      "35%",
+      "30%",
+      "کاهش 60% آسیب Spore Explosion و نصف شدن سرعت احضار قارچ‌ها"
+     ],
+     [
+      "Onyxia",
+      "33%",
+      "-",
+      "کاهش 30% سلامت Onyxian Lair Guards و Onyxian Whelps"
+     ]
+    ]
+   },
+   "در باس Tracker Stillwind، سلامت 30% و آسیب Melee معادل 15% کاهش یافته و این باس دیگر Thrash یا Biting Chill را اجرا نمی‌کند. در مواجهه با Anara Chillwind، دوره تیک‌های توانایی Singularity از 0.5 ثانیه به ۱ ثانیه تغییر کرده و شعاع برخی توانایی‌های او 10 یارد کمتر شده است. همچنین در باس Council of Thorns، فرم Dire Cat حالا آسیب واردشده را 50% کاهش می‌دهد.",
+   {
+    "t": "h",
+    "x": "اصلاحات کوئست و آیتم‌ها"
+   },
+   "آیتم Hyjal Berries اکنون از خرس‌های Hyjal و همچنین Deadwood Furbolgهای محلی قابل دریافت است و Snowballs دیگر اثری غیر از خوشحالی تعطیلات ایجاد نمی‌کند. در Western Plaguelands نیز مشکلات مربوط به مأموریت In Dreams برطرف شده است و چنانچه Tirion در این منطقه در دسترس نباشد، بازیکنان می‌توانند مأموریت را در Eastern Plaguelands به او تحویل دهند.",
+   {
+    "t": "quote",
+    "x": "این یک خط داستانی نمادین است که در طول زمان مشکلاتی داشته است. ما رویداد، داستان یا درجه سختی آن را تغییر نداده‌ایم؛ بلکه این به‌روزرسانی‌ها برای اطمینان از عملکرد مداوم و بدون اشکال آن اعمال شده‌اند.",
+    "by": "Blizzard"
+   }
+  ],
+  "tags_fa": [
+   "هاتفیکس",
+   "سیاهچاله و رید",
+   "تغییرات کلاس",
+   "بلیزارد"
+  ]
+ }
 }
