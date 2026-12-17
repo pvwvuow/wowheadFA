@@ -764,9 +764,9 @@
   }
  ],
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384223/1.jpg",
- "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. * Quota exceeded for metric: generativelanguage.goog)",
- "hold_count": 3,
- "hold_at": "2026-12-16T18:23:50Z",
+ "hold_reason": "خطای مدل در بازنویسی: Gemini request failed: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+ "hold_count": 4,
+ "hold_at": "2026-12-17T11:16:02Z",
  "last_rejected": {
   "title_fa": "رفع اختلال ورود به سرورهای WoW: Forever پس از انتشار آپدیت جدید",
   "lead_fa": "انتشار پچ 1.60.1.71427 برای WoW: Forever باعث شد بازیکنانی که بازی خود را به‌روزرسانی کرده بودند برای مدتی امکان ورود به سرورها را از دست بدهند.",

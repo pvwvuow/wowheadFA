@@ -488,7 +488,7 @@
   ],
   "chars": 10568
  },
- "status": "published",
+ "status": "new",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384273/1.jpg",
@@ -499,73 +499,92 @@
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 401 UNAUTHENTICATED: The bound service account is deleted or disabled. The service account bound to the API key must be active.)",
  "hold_count": 1,
  "hold_at": "2026-12-17T05:08:53Z",
- "article_fa": {
-  "title_fa": "کاهش ۶۰ درصدی سلامت Wild King و نرف‌های گسترده در Barrow Deeps و Hyjal Summit",
-  "lead_fa": "بلیزارد در قالب مجموعه‌ای از هاتفیکس‌ها، تغییرات تضعیفی بسیار سنگینی را برای دانجن The Barrow Deeps و رید Hyjal Summit از جمله کاهش ۶۰ درصدی نوار سلامت Wild King اعمال کرد.",
+ "last_rejected": {
+  "title_fa": "تضعیف گسترده سیاهچاله‌ها و ریدها؛ کاهش ۶۰ درصدی سلامت Wild King در هاتفیکس جدید",
+  "lead_fa": "بلیزارد در هاتفیکس ۱۶ دسامبر ۲۰۲۶ تضعیف‌های بسیار سنگینی را روی محتوای Barrow Deeps و Hyjal Summit اعمال کرد که شامل کاهش ۶۰ درصدی جان باس The Wild King است.",
   "body_fa": [
-   "در تازه‌ترین به‌روزرسانی هاتفیکس، سیاهچال The Barrow Deeps و رید Hyjal Summit شاهد نرف‌های گسترده‌ای در میزان سلامت و خسارت دشمنان بوده‌اند. این تغییرات تضعیفی از کاهش ۱۵ درصدی سلامت تمام موجودات غیرباس آغاز شده و تا افت شدید ۶۰ درصدی نوار سلامت باس The Wild King ادامه دارد.",
+   "در به‌روزرسانی اخیر، موج گسترده‌ای از نرف‌ها برای سیاه‌چاله‌ها و ریدها منتشر شده است. علاوه بر برطرف شدن باگ تلنت Enrage کلاس Fury Warrior که هنگام دریافت ضربه بحرانی (Critical Strike) افزایش آسیب درستی نمی‌داد، دانجن The Barrow Deeps و رید Hyjal Summit دستخوش تغییرات عددی فراوانی شدند. سلامت تمام موجودات خارج از باس در The Barrow Deeps به میزان 15% و آسیب Melee آن‌ها 10% کاهش یافته است.",
    {
     "t": "h",
-    "x": "تغییرات کلاس Warrior و سیاهچال The Barrow Deeps"
+    "x": "تغییرات باس‌ها و موجودات The Barrow Deeps"
    },
-   "در بخش کلاس‌ها، مشکلی که باعث می‌شد تلنت Enrage مربوط به Fury Warrior مقدار افزایش خسارت صحیح را هنگام دریافت ضربه کریتیکال اعطا نکند برطرف شد.",
+   "در The Barrow Deeps، کنترل جمعیت روی Crystal Revenants دیگر اثر ندارد و ابعاد بصری جادوهای آن‌ها کوچک‌تر شده است. همچنین Hungering Felhounds دیگر قابل Subjugate نیستند و تحت طلسم‌های ترس قرار نمی‌گیرند. موجودات Legashi Satyrs هنگام تسخیر آسیب کمتری می‌زنند و آسیب Fire Nova از Blackmaw Totemics معادل 45% کم شده است. تغییرات باس‌های این منطقه به شرح زیر است:",
    {
     "t": "ul",
     "xs": [
-     "کاهش ۱۵ درصدی سلامت و ۱۰ درصدی Melee damage تمام موجودات غیرباس در The Barrow Deeps",
-     "موجودات Crystal Revenant نسبت به کنترل جمعیت مصون شدند و ابعاد اثر اسپل‌های آن‌ها به مراتب کوچک‌تر شد",
-     "کاهش ۴۵ درصدی خسارت توانایی Fire Nova از Blackmaw Totemics",
-     "کاهش خسارت Legashi Satyrs در وضعیت subjugated و عدم امکان Subjugated یا Feared شدن برای Hungering Felhounds",
-     "کاهش ۱۴ درصدی سلامت Chillhowl، کاهش ۱۰ درصدی Melee damage و Stalagmite Upheaval و افت ۲۰ درصدی خسارت اسپل Blizzard",
-     "کاهش ۱۰ درصدی سلامت باس‌های Khalith the Dreadspinner و Broodweaver Arrax، همراه با افت ۳۰ درصدی Melee damage دومی و کاهش ۳۰ درصدی خسارت Dreadful Pierce",
-     "کاهش ۲۰ درصدی سلامت و Melee damage باس Amethrax و افت مدت‌زمان Jagged Wounds به ۱۵ ثانیه (از ۲۰)",
-     "افزایش زمان Enrage در نبرد Well of Sorrow به میزان ۶۰ ثانیه و کاهش ۲۵ درصدی خسارت Merciless Flood و Power Overwhelming",
-     "کاهش ۴۰ درصدی سلامت و Melee damage هر دو باس Ravus و Darlissa و افت ۳۵ درصدی خسارت Ravish",
-     "کاهش ۳۳ درصدی خسارت Ruinic Tempest برای Del’lynar Songwood و تأخیر ۱.۵ ثانیه‌ای این قابلیت پیش از شروع آسیب پالس، به همراه افت ۲۰ درصدی سلامت باس"
+     "باس Chillhowl: کاهش 14% سلامت و 10% آسیب Melee؛ آسیب‌های تک‌هدف و محیطی Stalagmite Upheaval هرکدام 10% و مهارت Blizzard معادل 20% ضعیف‌تر شدند.",
+     "رویارویی Khalith: سلامت Khalith the Dreadspinner و Broodweaver Arrax هرکدام 10% و آسیب Melee دومی 30% کاهش یافت؛ آسیب دوره‌ای Ruinous Blight معادل 25% و آسیب مستقیم آن 15% کمتر شد و آسیب Dreadful Pierce نیز 30% کاهش یافت.",
+     "باس Amethrax: سلامت و آسیب Melee باس 20% کاهش یافت، مدت Jagged Wounds از 20 ثانیه به 15 ثانیه رسید و آسیب دوره‌ای Unstable Amethyst به میزان 25% کم شد.",
+     "باس Elder Tangleclaw: سلامت توتم‌ها 20%، سلامت باس 10%، آسیب Melee باس و Raging Rumblers معادل 20%، و آسیب Crushing Waters معادل 25% کاهش یافت.",
+     "رویارویی Well of Sorrow: تایمر انریج 60 ثانیه بیشتر شد، سلامت Corrupted Tears معادل 10% کم شد و آسیب‌های Merciless Flood و Power Overwhelming هرکدام 25% افت کردند.",
+     "زوج Ravus و Darlissa: سلامت و آسیب Melee هر دو باس 40% کاهش یافت، آسیب Ravish معادل 35%، مهارت Passion Nova معادل 20% و Out With a Bang معادل 30% کاهش یافت.",
+     "باس Del’lynar Songwood: آسیب Ruinic Tempest و آسیب ضربه Arcane Orb هرکدام 33% کاهش یافت و سلامت باس 20% کم شد.",
+     "باس Sonya Darkhallow: سلامت باس 20% و آسیب Melee او 15% کم شد؛ آسیب Avatar of Vengeance معادل 25% افت کرد و آسیب Deepening Shadows به نصف (50%) رسید."
     ]
    },
    {
     "t": "h",
-    "x": "نرف‌های گسترده در Hyjal Summit"
+    "x": "تضعیف‌های سنگین در Hyjal Summit"
    },
-   "تمام موجودات غیرباس در Hyjal Summit با کاهش ۱۵ درصدی در سلامت و ۱۰ درصدی در Melee damage مواجه شدند. علاوه بر آن، باس‌های مختلف این رید نیز نرف‌های قابل‌توجهی دریافت کردند.",
+   "در Hyjal Summit، سلامت همه دشمنان متفرقه 15% و آسیب Melee آن‌ها 10% کاهش یافته است. باس‌های این رید نیز تضعیف‌های قابل‌توجهی دریافت کرده‌اند؛ از جمله سلامت باس نهایی The Wild King که 60% کاهش پیدا کرده است.",
    {
-    "t": "ul",
-    "xs": [
-     "کاهش ۳۰ درصدی Melee damage برای باس Bandalar و افت ۴۰ درصدی خسارت Thorns Aura",
-     "کاهش ۴۰ درصدی سلامت باس‌های Vaelorian و Basaltus و Astraea در نبرد Time-Lost Battalion، به همراه افت ۴۰ درصدی مقدار جذب Prismatic Aegis و کاهش ۶۰ درصدی خسارت Boulder Toss",
-     "کاهش ۳۰ درصدی Melee damage باس Old Gloomlurker و افت سلامت Mist-Forgotten Horrors به میزان ۳۰ درصد",
-     "کاهش ۸۰ درصدی سلامت Fragmented Soul در نبرد Kathris و افزایش ۱۵ ثانیه‌ای زمان کول‌داون مجدد Haunt",
-     "کاهش ۳۵ درصدی سلامت Ancient of Decay و افت ۶۰ درصدی خسارت اسپل Spore Explosion",
-     "در نبرد Gharalis، توانایی Reeking Miasma اکنون هر ۲ ثانیه خسارت می‌زند (قبلاً هر ۱.۵ ثانیه بود) و آسیب اولیه Vicious Bite به میزان ۴۰ درصد کم شد",
-     "در رویارویی Anara Chillwind، توانایی Singularity اکنون هر ۱ ثانیه پالس می‌کند (قبلاً هر ۰.۵ ثانیه بود) و خسارت Starfall به میزان ۳۰ درصد کاهش یافت",
-     "کاهش ۲۰ درصدی سلامت و ۲۵ درصدی Melee damage برای Nythus، به همراه افت ۴۰ درصدی خسارت Rootbound Agony و Emerald Lightning",
-     "کاهش ۶۰ درصدی سلامت The Wild King و افت ۶۰ درصدی خسارت توانایی Dreamfall و کاهش ۵۰ درصدی آسیب Detonate از Wild Spirit",
-     "کاهش ۳۳ درصدی سلامت باس Onyxia و کاهش ۳۰ درصدی سلامت Onyxian Lair Guards و Onyxian Whelps"
+    "t": "table",
+    "head": [
+     "باس / دشمن",
+     "میزان کاهش سلامت",
+     "کاهش آسیب Melee",
+     "تغییرات شاخص توانایی‌ها"
+    ],
+    "rows": [
+     [
+      "The Wild King",
+      "60%",
+      "30%",
+      "کاهش 60% آسیب Dreamfall و 35% ضربه اولیه Dire Laceration"
+     ],
+     [
+      "Nythus",
+      "20%",
+      "25%",
+      "کاهش 40% آسیب Emerald Lightning و Rootbound Agony"
+     ],
+     [
+      "Time-Lost Battalion",
+      "40%",
+      "20%",
+      "کاهش 60% آسیب Boulder Toss و 40% میزان جذب Prismatic Aegis"
+     ],
+     [
+      "Ancient of Decay",
+      "35%",
+      "30%",
+      "کاهش 60% آسیب Spore Explosion و نصف شدن سرعت احضار قارچ‌ها"
+     ],
+     [
+      "Onyxia",
+      "33%",
+      "-",
+      "کاهش 30% سلامت Onyxian Lair Guards و Onyxian Whelps"
+     ]
     ]
    },
+   "در باس Tracker Stillwind، سلامت 30% و آسیب Melee معادل 15% کاهش یافته و این باس دیگر Thrash یا Biting Chill را اجرا نمی‌کند. در مواجهه با Anara Chillwind، دوره تیک‌های توانایی Singularity از 0.5 ثانیه به ۱ ثانیه تغییر کرده و شعاع برخی توانایی‌های او 10 یارد کمتر شده است. همچنین در باس Council of Thorns، فرم Dire Cat حالا آسیب واردشده را 50% کاهش می‌دهد.",
    {
     "t": "h",
-    "x": "اصلاحات کوئست In Dreams و آیتم‌ها"
+    "x": "اصلاحات کوئست و آیتم‌ها"
    },
-   "آیتم Snowballs دیگر هیچ اثری جز شادی تعطیلات فعال نمی‌کند و Hyjal Berries اکنون از Hyjal Bears و Deadwood Furbolgs محلی لوت می‌شود. همچنین کوئست داستانی In Dreams در Western Plaguelands با رفع ایرادهای متعدد همراه شده است.",
+   "آیتم Hyjal Berries اکنون از خرس‌های Hyjal و همچنین Deadwood Furbolgهای محلی قابل دریافت است و Snowballs دیگر اثری غیر از خوشحالی تعطیلات ایجاد نمی‌کند. در Western Plaguelands نیز مشکلات مربوط به مأموریت In Dreams برطرف شده است و چنانچه Tirion در این منطقه در دسترس نباشد، بازیکنان می‌توانند مأموریت را در Eastern Plaguelands به او تحویل دهند.",
    {
     "t": "quote",
-    "x": "این یک زنجیره کوئست نمادین است که در طول تاریخ مشکلاتی داشته است. ما رویداد، داستان یا درجه سختی آن را تغییر نداده‌ایم. در عوض، این به‌روزرسانی‌ها برای اطمینان از عملکرد پایدار آن هستند.",
+    "x": "این یک خط داستانی نمادین است که در طول زمان مشکلاتی داشته است. ما رویداد، داستان یا درجه سختی آن را تغییر نداده‌ایم؛ بلکه این به‌روزرسانی‌ها برای اطمینان از عملکرد مداوم و بدون اشکال آن اعمال شده‌اند.",
     "by": "Blizzard"
-   },
-   "طبق تغییرات این ماموریت، Taelan بلافاصله پس از اتمام غیب می‌شود و Tirion نیز حدود ۱ دقیقه پس از تکمیل رویداد ناپدید خواهد شد تا تداخل‌ها رفع شود؛ همچنین در صورت عدم دسترسی در Western Plaguelands، امکان تحویل کوئست به Tirion در Eastern Plaguelands فراهم شده است."
+   }
   ],
   "tags_fa": [
    "هاتفیکس",
-   "Barrow Deeps",
-   "Hyjal Summit",
-   "تغییرات کلس‌ها"
+   "سیاهچاله و رید",
+   "تغییرات کلاس",
+   "بلیزارد"
   ]
- },
- "generator": {
-  "model": "gemini-flash-latest",
-  "via": "auto-gemini",
-  "written_at": "2026-12-17T10:13:40Z"
  }
 }
