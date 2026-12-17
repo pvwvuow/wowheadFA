@@ -91,6 +91,7 @@
    "bolt",
    "bombardment",
    "boss",
+   "bosses",
    "both",
    "boulder",
    "brambles",
@@ -106,6 +107,7 @@
    "cat",
    "chain",
    "changed",
+   "changes",
    "chaotic",
    "charmed",
    "cheer",
@@ -115,6 +117,7 @@
    "choosing",
    "classes",
    "claw",
+   "click",
    "common",
    "completion",
    "consistently",
@@ -148,6 +151,7 @@
    "difficulty",
    "dire",
    "disruption",
+   "do",
    "done",
    "dreadful",
    "dreadspinner",
@@ -183,6 +187,7 @@
    "feared",
    "fel",
    "felhounds",
+   "final",
    "fire",
    "fixed",
    "flood",
@@ -210,6 +215,7 @@
    "he",
    "health",
    "heaven's",
+   "here",
    "him",
    "his",
    "historically",
@@ -236,6 +242,7 @@
    "inexorable",
    "inflicted",
    "influence",
+   "information",
    "initial",
    "insect",
    "into",
@@ -273,6 +280,7 @@
    "mark",
    "mass",
    "massive",
+   "match",
    "maul",
    "melee",
    "merciless",
@@ -284,6 +292,7 @@
    "mist-forgotten",
    "mod",
    "moonfire's",
+   "more",
    "most",
    "mournful",
    "movement",
@@ -339,6 +348,7 @@
    "ravish",
    "ravus",
    "recast",
+   "received",
    "reduced",
    "reduces",
    "redued",
@@ -376,6 +386,7 @@
    "smaller",
    "snowballs",
    "so",
+   "some",
    "songwood",
    "sonya",
    "sooner",
@@ -439,6 +450,7 @@
    "treants",
    "trigger",
    "turned",
+   "two",
    "umbral",
    "unavailable",
    "unstable",
@@ -474,9 +486,9 @@
    "writhing",
    "yards"
   ],
-  "chars": 10424
+  "chars": 10568
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384273/1.jpg",
@@ -486,5 +498,74 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384273/1.jpg",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 401 UNAUTHENTICATED: The bound service account is deleted or disabled. The service account bound to the API key must be active.)",
  "hold_count": 1,
- "hold_at": "2026-12-17T05:08:53Z"
+ "hold_at": "2026-12-17T05:08:53Z",
+ "article_fa": {
+  "title_fa": "کاهش ۶۰ درصدی سلامت Wild King و نرف‌های گسترده در Barrow Deeps و Hyjal Summit",
+  "lead_fa": "بلیزارد در قالب مجموعه‌ای از هاتفیکس‌ها، تغییرات تضعیفی بسیار سنگینی را برای دانجن The Barrow Deeps و رید Hyjal Summit از جمله کاهش ۶۰ درصدی نوار سلامت Wild King اعمال کرد.",
+  "body_fa": [
+   "در تازه‌ترین به‌روزرسانی هاتفیکس، سیاهچال The Barrow Deeps و رید Hyjal Summit شاهد نرف‌های گسترده‌ای در میزان سلامت و خسارت دشمنان بوده‌اند. این تغییرات تضعیفی از کاهش ۱۵ درصدی سلامت تمام موجودات غیرباس آغاز شده و تا افت شدید ۶۰ درصدی نوار سلامت باس The Wild King ادامه دارد.",
+   {
+    "t": "h",
+    "x": "تغییرات کلاس Warrior و سیاهچال The Barrow Deeps"
+   },
+   "در بخش کلاس‌ها، مشکلی که باعث می‌شد تلنت Enrage مربوط به Fury Warrior مقدار افزایش خسارت صحیح را هنگام دریافت ضربه کریتیکال اعطا نکند برطرف شد.",
+   {
+    "t": "ul",
+    "xs": [
+     "کاهش ۱۵ درصدی سلامت و ۱۰ درصدی Melee damage تمام موجودات غیرباس در The Barrow Deeps",
+     "موجودات Crystal Revenant نسبت به کنترل جمعیت مصون شدند و ابعاد اثر اسپل‌های آن‌ها به مراتب کوچک‌تر شد",
+     "کاهش ۴۵ درصدی خسارت توانایی Fire Nova از Blackmaw Totemics",
+     "کاهش خسارت Legashi Satyrs در وضعیت subjugated و عدم امکان Subjugated یا Feared شدن برای Hungering Felhounds",
+     "کاهش ۱۴ درصدی سلامت Chillhowl، کاهش ۱۰ درصدی Melee damage و Stalagmite Upheaval و افت ۲۰ درصدی خسارت اسپل Blizzard",
+     "کاهش ۱۰ درصدی سلامت باس‌های Khalith the Dreadspinner و Broodweaver Arrax، همراه با افت ۳۰ درصدی Melee damage دومی و کاهش ۳۰ درصدی خسارت Dreadful Pierce",
+     "کاهش ۲۰ درصدی سلامت و Melee damage باس Amethrax و افت مدت‌زمان Jagged Wounds به ۱۵ ثانیه (از ۲۰)",
+     "افزایش زمان Enrage در نبرد Well of Sorrow به میزان ۶۰ ثانیه و کاهش ۲۵ درصدی خسارت Merciless Flood و Power Overwhelming",
+     "کاهش ۴۰ درصدی سلامت و Melee damage هر دو باس Ravus و Darlissa و افت ۳۵ درصدی خسارت Ravish",
+     "کاهش ۳۳ درصدی خسارت Ruinic Tempest برای Del’lynar Songwood و تأخیر ۱.۵ ثانیه‌ای این قابلیت پیش از شروع آسیب پالس، به همراه افت ۲۰ درصدی سلامت باس"
+    ]
+   },
+   {
+    "t": "h",
+    "x": "نرف‌های گسترده در Hyjal Summit"
+   },
+   "تمام موجودات غیرباس در Hyjal Summit با کاهش ۱۵ درصدی در سلامت و ۱۰ درصدی در Melee damage مواجه شدند. علاوه بر آن، باس‌های مختلف این رید نیز نرف‌های قابل‌توجهی دریافت کردند.",
+   {
+    "t": "ul",
+    "xs": [
+     "کاهش ۳۰ درصدی Melee damage برای باس Bandalar و افت ۴۰ درصدی خسارت Thorns Aura",
+     "کاهش ۴۰ درصدی سلامت باس‌های Vaelorian و Basaltus و Astraea در نبرد Time-Lost Battalion، به همراه افت ۴۰ درصدی مقدار جذب Prismatic Aegis و کاهش ۶۰ درصدی خسارت Boulder Toss",
+     "کاهش ۳۰ درصدی Melee damage باس Old Gloomlurker و افت سلامت Mist-Forgotten Horrors به میزان ۳۰ درصد",
+     "کاهش ۸۰ درصدی سلامت Fragmented Soul در نبرد Kathris و افزایش ۱۵ ثانیه‌ای زمان کول‌داون مجدد Haunt",
+     "کاهش ۳۵ درصدی سلامت Ancient of Decay و افت ۶۰ درصدی خسارت اسپل Spore Explosion",
+     "در نبرد Gharalis، توانایی Reeking Miasma اکنون هر ۲ ثانیه خسارت می‌زند (قبلاً هر ۱.۵ ثانیه بود) و آسیب اولیه Vicious Bite به میزان ۴۰ درصد کم شد",
+     "در رویارویی Anara Chillwind، توانایی Singularity اکنون هر ۱ ثانیه پالس می‌کند (قبلاً هر ۰.۵ ثانیه بود) و خسارت Starfall به میزان ۳۰ درصد کاهش یافت",
+     "کاهش ۲۰ درصدی سلامت و ۲۵ درصدی Melee damage برای Nythus، به همراه افت ۴۰ درصدی خسارت Rootbound Agony و Emerald Lightning",
+     "کاهش ۶۰ درصدی سلامت The Wild King و افت ۶۰ درصدی خسارت توانایی Dreamfall و کاهش ۵۰ درصدی آسیب Detonate از Wild Spirit",
+     "کاهش ۳۳ درصدی سلامت باس Onyxia و کاهش ۳۰ درصدی سلامت Onyxian Lair Guards و Onyxian Whelps"
+    ]
+   },
+   {
+    "t": "h",
+    "x": "اصلاحات کوئست In Dreams و آیتم‌ها"
+   },
+   "آیتم Snowballs دیگر هیچ اثری جز شادی تعطیلات فعال نمی‌کند و Hyjal Berries اکنون از Hyjal Bears و Deadwood Furbolgs محلی لوت می‌شود. همچنین کوئست داستانی In Dreams در Western Plaguelands با رفع ایرادهای متعدد همراه شده است.",
+   {
+    "t": "quote",
+    "x": "این یک زنجیره کوئست نمادین است که در طول تاریخ مشکلاتی داشته است. ما رویداد، داستان یا درجه سختی آن را تغییر نداده‌ایم. در عوض، این به‌روزرسانی‌ها برای اطمینان از عملکرد پایدار آن هستند.",
+    "by": "Blizzard"
+   },
+   "طبق تغییرات این ماموریت، Taelan بلافاصله پس از اتمام غیب می‌شود و Tirion نیز حدود ۱ دقیقه پس از تکمیل رویداد ناپدید خواهد شد تا تداخل‌ها رفع شود؛ همچنین در صورت عدم دسترسی در Western Plaguelands، امکان تحویل کوئست به Tirion در Eastern Plaguelands فراهم شده است."
+  ],
+  "tags_fa": [
+   "هاتفیکس",
+   "Barrow Deeps",
+   "Hyjal Summit",
+   "تغییرات کلس‌ها"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-17T10:13:40Z"
+ }
 }

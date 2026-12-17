@@ -1,8 +1,204 @@
 {
- "generated": "2026-12-17T08:23:48Z",
+ "generated": "2026-12-17T10:23:04Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
+  {
+   "id": 384276,
+   "slug": "additional-changes-to-last-two-bosses-of-hyjal-summit",
+   "title_fa": "تغییرات ثبت‌نشده در نبرد دو باس پایانی Hyjal Summit",
+   "lead_fa": "بررسی لاگ‌های نبرد نشان می‌دهد وضعیت دو باس پایانی Hyjal Summit با موارد اعلام‌شده در نرف‌های رسمی تفاوت دارد و یکی از توانایی‌ها حتی قوی‌تر شده است.",
+   "body_fa": [
+    "دو باس پایانی راید Hyjal Summit تغییراتی داشته‌اند که با جزئیات اعلام‌شده در نرف‌های رسمی مطابقت ندارد. این تفاوت‌ها شامل افزایش آسیب یکی از قابلیت‌های باس و همچنین کمتر بودن مقدار کاهش جان باس آخر است.",
+    {
+     "t": "h",
+     "x": "تغییرات نبرد با Nythus"
+    },
+    "در مبارزه با Nythus the Dreambound تغییری اعمال شده که احتمالاً یک اشتباه بوده، اما این باس را عملاً دشوارتر کرده است. با وجود کاهش سلامتی باس و مکانیک Crushing Brambles، قرار بود آسیب Crushing Brambles به میزان ۱۰٪ کاهش یابد، اما این نرف نه تنها اعمال نشد، بلکه آسیب این قابلیت در عمل ۳۵٪ افزایش پیدا کرده است.",
+    {
+     "t": "ul",
+     "xs": [
+      "کاهش سلامتی Nythus به میزان ۲۰٪",
+      "کاهش آسیب حمله نزدیک (Melee damage) باس Nythus به میزان ۲۵٪",
+      "کاهش آسیب توانایی Rootbound Agony به میزان ۴۰٪",
+      "کاهش آسیب توانایی Emerald Lightning به میزان ۴۰٪",
+      "کاهش سلامتی مکانیک Crushing Brambles به میزان ۳۰٪",
+      "تغییر آسیب Crushing Brambles که با عنوان ReducedIncreased the damage of Crushing Brambles by 10%35% ثبت شده است",
+      "کاهش زمان اجرای Crushing Embrace به ۲۵ ثانیه (قبلاً ۲۰ ثانیه بود)",
+      "مکانیک Crushing Brambles دیگر قابل بی‌حس کردن نیست"
+     ]
+    },
+    "مقایسه لاگ‌های قبل و بعد از تغییرات نشان می‌دهد آسیب دوره‌ای Crushing Brambles که قبلاً هر 1.5 ثانیه معادل ۱٬۲۰۳ آسیب از نوع Nature damage وارد می‌کرد، اکنون به ۱٬۶۲۴ افزایش یافته است. با توجه به اینکه یک DPS معمولاً حدود ۵ تا ۶ هزار سلامتی دارد، بازیکنان گرفتار ممکن است یک ضربه زودتر کشته شوند. این آسیب قابل کاهش یا دفع شدن نیست و بازیکنان گرفتار باید آماده استفاده از پوشن سلامتی باشند.",
+    {
+     "t": "note",
+     "x": "تمرکز روی از بین بردن سریع Crushing Brambles ضروری‌تر شده است و به دلیل کاهش سلامتی باس و این مکانیک، نیازی به نگرانی بابت تقسیم DPS نیست.",
+     "kind": "warn"
+    },
+    {
+     "t": "h",
+     "x": "وضعیت باس Wild King"
+    },
+    "در یادداشت‌های رسمی اعلام شده بود که سلامتی باس Wild King به میزان ۶۰٪ کاهش یافته است، اما بررسی لاگ‌ها نشان می‌دهد سلامتی این باس تنها ۴۰٪ کم شده است. سلامتی جدید باس در لاگ‌ها برابر 2.39M است، در حالی که مقدار پیشین آن 3.98M بود.",
+    {
+     "t": "ul",
+     "xs": [
+      "تغییر سلامتی با عنوان Reduced the health of the Wild King by 60%40%",
+      "کاهش آسیب حمله نزدیک Wild King به میزان ۳۰٪",
+      "کاهش آسیب توانایی Dreamfall به میزان ۶۰٪",
+      "کاهش آسیب اولیه Dire Laceration به میزان ۳۵٪",
+      "کاهش آسیب دوره‌ای Dire Laceration به میزان ۴۰٪",
+      "کاهش سلامتی مکانیک Silken Tombs به میزان ۳۰٪",
+      "کاهش آسیب توانایی Malignancy به میزان ۲۰٪",
+      "کاهش سلامتی Wild Spirits به میزان ۲۵٪",
+      "کاهش آسیب قابلیت Detonate از Wild Spirit به میزان ۵۰٪"
+     ]
+    },
+    "با وجود اینکه نرف سلامتی Wild King به اندازه موارد گزارش‌شده در یادداشت‌ها نبوده، اما این تغییرات همچنان یک کاهش درجه سختی بزرگ برای باس آخر Hyjal Summit به شمار می‌آید."
+   ],
+   "tags_fa": [
+    "Hyjal Summit",
+    "تغییرات باس‌ها",
+    "راید",
+    "نرف"
+   ],
+   "items": [],
+   "title_en": "Additional Changes to Last Two Bosses of Hyjal Summit",
+   "source_url": "https://www.wowhead.com/news=384276",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384276-additional-changes-to-last-two-bosses-of-hyjal-summit.html",
+   "published_at": "2026-12-17T07:20:49Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384276/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384276/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384273,
+   "slug": "wild-king-health-nerfed-by-60-absolutely-massive-nerfs-to-barrow-deeps",
+   "title_fa": "کاهش ۶۰ درصدی سلامت Wild King و نرف‌های گسترده در Barrow Deeps و Hyjal Summit",
+   "lead_fa": "بلیزارد در قالب مجموعه‌ای از هاتفیکس‌ها، تغییرات تضعیفی بسیار سنگینی را برای دانجن The Barrow Deeps و رید Hyjal Summit از جمله کاهش ۶۰ درصدی نوار سلامت Wild King اعمال کرد.",
+   "body_fa": [
+    "در تازه‌ترین به‌روزرسانی هاتفیکس، سیاهچال The Barrow Deeps و رید Hyjal Summit شاهد نرف‌های گسترده‌ای در میزان سلامت و خسارت دشمنان بوده‌اند. این تغییرات تضعیفی از کاهش ۱۵ درصدی سلامت تمام موجودات غیرباس آغاز شده و تا افت شدید ۶۰ درصدی نوار سلامت باس The Wild King ادامه دارد.",
+    {
+     "t": "h",
+     "x": "تغییرات کلاس Warrior و سیاهچال The Barrow Deeps"
+    },
+    "در بخش کلاس‌ها، مشکلی که باعث می‌شد تلنت Enrage مربوط به Fury Warrior مقدار افزایش خسارت صحیح را هنگام دریافت ضربه کریتیکال اعطا نکند برطرف شد.",
+    {
+     "t": "ul",
+     "xs": [
+      "کاهش ۱۵ درصدی سلامت و ۱۰ درصدی Melee damage تمام موجودات غیرباس در The Barrow Deeps",
+      "موجودات Crystal Revenant نسبت به کنترل جمعیت مصون شدند و ابعاد اثر اسپل‌های آن‌ها به مراتب کوچک‌تر شد",
+      "کاهش ۴۵ درصدی خسارت توانایی Fire Nova از Blackmaw Totemics",
+      "کاهش خسارت Legashi Satyrs در وضعیت subjugated و عدم امکان Subjugated یا Feared شدن برای Hungering Felhounds",
+      "کاهش ۱۴ درصدی سلامت Chillhowl، کاهش ۱۰ درصدی Melee damage و Stalagmite Upheaval و افت ۲۰ درصدی خسارت اسپل Blizzard",
+      "کاهش ۱۰ درصدی سلامت باس‌های Khalith the Dreadspinner و Broodweaver Arrax، همراه با افت ۳۰ درصدی Melee damage دومی و کاهش ۳۰ درصدی خسارت Dreadful Pierce",
+      "کاهش ۲۰ درصدی سلامت و Melee damage باس Amethrax و افت مدت‌زمان Jagged Wounds به ۱۵ ثانیه (از ۲۰)",
+      "افزایش زمان Enrage در نبرد Well of Sorrow به میزان ۶۰ ثانیه و کاهش ۲۵ درصدی خسارت Merciless Flood و Power Overwhelming",
+      "کاهش ۴۰ درصدی سلامت و Melee damage هر دو باس Ravus و Darlissa و افت ۳۵ درصدی خسارت Ravish",
+      "کاهش ۳۳ درصدی خسارت Ruinic Tempest برای Del’lynar Songwood و تأخیر ۱.۵ ثانیه‌ای این قابلیت پیش از شروع آسیب پالس، به همراه افت ۲۰ درصدی سلامت باس"
+     ]
+    },
+    {
+     "t": "h",
+     "x": "نرف‌های گسترده در Hyjal Summit"
+    },
+    "تمام موجودات غیرباس در Hyjal Summit با کاهش ۱۵ درصدی در سلامت و ۱۰ درصدی در Melee damage مواجه شدند. علاوه بر آن، باس‌های مختلف این رید نیز نرف‌های قابل‌توجهی دریافت کردند.",
+    {
+     "t": "ul",
+     "xs": [
+      "کاهش ۳۰ درصدی Melee damage برای باس Bandalar و افت ۴۰ درصدی خسارت Thorns Aura",
+      "کاهش ۴۰ درصدی سلامت باس‌های Vaelorian و Basaltus و Astraea در نبرد Time-Lost Battalion، به همراه افت ۴۰ درصدی مقدار جذب Prismatic Aegis و کاهش ۶۰ درصدی خسارت Boulder Toss",
+      "کاهش ۳۰ درصدی Melee damage باس Old Gloomlurker و افت سلامت Mist-Forgotten Horrors به میزان ۳۰ درصد",
+      "کاهش ۸۰ درصدی سلامت Fragmented Soul در نبرد Kathris و افزایش ۱۵ ثانیه‌ای زمان کول‌داون مجدد Haunt",
+      "کاهش ۳۵ درصدی سلامت Ancient of Decay و افت ۶۰ درصدی خسارت اسپل Spore Explosion",
+      "در نبرد Gharalis، توانایی Reeking Miasma اکنون هر ۲ ثانیه خسارت می‌زند (قبلاً هر ۱.۵ ثانیه بود) و آسیب اولیه Vicious Bite به میزان ۴۰ درصد کم شد",
+      "در رویارویی Anara Chillwind، توانایی Singularity اکنون هر ۱ ثانیه پالس می‌کند (قبلاً هر ۰.۵ ثانیه بود) و خسارت Starfall به میزان ۳۰ درصد کاهش یافت",
+      "کاهش ۲۰ درصدی سلامت و ۲۵ درصدی Melee damage برای Nythus، به همراه افت ۴۰ درصدی خسارت Rootbound Agony و Emerald Lightning",
+      "کاهش ۶۰ درصدی سلامت The Wild King و افت ۶۰ درصدی خسارت توانایی Dreamfall و کاهش ۵۰ درصدی آسیب Detonate از Wild Spirit",
+      "کاهش ۳۳ درصدی سلامت باس Onyxia و کاهش ۳۰ درصدی سلامت Onyxian Lair Guards و Onyxian Whelps"
+     ]
+    },
+    {
+     "t": "h",
+     "x": "اصلاحات کوئست In Dreams و آیتم‌ها"
+    },
+    "آیتم Snowballs دیگر هیچ اثری جز شادی تعطیلات فعال نمی‌کند و Hyjal Berries اکنون از Hyjal Bears و Deadwood Furbolgs محلی لوت می‌شود. همچنین کوئست داستانی In Dreams در Western Plaguelands با رفع ایرادهای متعدد همراه شده است.",
+    {
+     "t": "quote",
+     "x": "این یک زنجیره کوئست نمادین است که در طول تاریخ مشکلاتی داشته است. ما رویداد، داستان یا درجه سختی آن را تغییر نداده‌ایم. در عوض، این به‌روزرسانی‌ها برای اطمینان از عملکرد پایدار آن هستند.",
+     "by": "Blizzard"
+    },
+    "طبق تغییرات این ماموریت، Taelan بلافاصله پس از اتمام غیب می‌شود و Tirion نیز حدود ۱ دقیقه پس از تکمیل رویداد ناپدید خواهد شد تا تداخل‌ها رفع شود؛ همچنین در صورت عدم دسترسی در Western Plaguelands، امکان تحویل کوئست به Tirion در Eastern Plaguelands فراهم شده است."
+   ],
+   "tags_fa": [
+    "هاتفیکس",
+    "Barrow Deeps",
+    "Hyjal Summit",
+    "تغییرات کلس‌ها"
+   ],
+   "items": [],
+   "title_en": "Wild King Health Nerfed by 60% - Absolutely Massive Nerfs to Barrow Deeps and Hyjal Summit",
+   "source_url": "https://www.wowhead.com/news=384273",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384273-wild-king-health-nerfed-by-60-absolutely-massive-nerfs-to-barrow-deeps.html",
+   "published_at": "2026-12-17T01:48:40Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384273/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384273/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384272,
+   "slug": "blizzard-confirms-raid-lockouts-reset-correctly-despite-group-finder-u",
+   "title_fa": "تأیید ریست صحیح قفل ریدها علیرغم نمایش اشتباه در رابط کاربری Group Finder",
+   "lead_fa": "شرکت Blizzard تأیید کرد که قفل ریدها به‌درستی ریست شده‌اند، هرچند رابط کاربری Group Finder وضعیتی خلاف آن را نشان می‌دهد.",
+   "body_fa": [
+    "شرکت Blizzard با انتشار پیامی تأیید کرد که فرآیند ریست هفتگی قفل ریدها بدون اشکال انجام شده است، با وجود اینکه بخش Group Finder وضعیت دیگری را برای برخی کاربران به نمایش می‌گذارد.",
+    {
+     "t": "quote",
+     "x": "ما در حال پیگیری باگی بوده‌ایم که در آن برخی بازیکنان، نشانگرهای قفل را در رابط کاربری Group Finder برای ریدهایی که هفتهٔ پیش تمام کرده‌اند مشاهده می‌کنند. برای تک‌تک بازیکنانی که وضعیت آن‌ها را بررسی کرده‌ایم، دیده‌ایم که این ریدها در عمل ریست شده‌اند؛ ما بر این باوریم که باگ مذکور صرفاً مربوط به رابط کاربری است و شما باید بتوانید این هفته وارد دانجن شوید و ببینید که اینستنس به‌درستی ریست شده است. از گزارش‌های شما سپاسگزاریم!",
+     "by": "Blizzard"
+    },
+    {
+     "t": "note",
+     "x": "این باگ صرفاً یک ایراد تصویری در بخش Group Finder است و مانعی برای ورود به ریدها و پیشروی این هفته ایجاد نمی‌کند.",
+     "kind": "info"
+    },
+    "طبق اعلام تیم پشتیبانی، بازیکنان بدون توجه به نشانگرهای اشتباه در رابط کاربری می‌توانند وارد اینستنس‌ها شوند و از ریست بودن کامل آن اطمینان حاصل کنند."
+   ],
+   "tags_fa": [
+    "رید",
+    "باگ",
+    "رابط کاربری",
+    "Blizzard"
+   ],
+   "items": [],
+   "title_en": "Blizzard Confirms Raid Lockouts Reset Correctly Despite Group Finder UI Showing Otherwise",
+   "source_url": "https://www.wowhead.com/news=384272",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384272-blizzard-confirms-raid-lockouts-reset-correctly-despite-group-finder-u.html",
+   "published_at": "2026-12-17T00:17:58Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384272/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384272/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
   {
    "id": 384265,
    "slug": "all-new-items-discovered-in-wow-forever-yesterday-barrow-deeps-final-b",
@@ -107,6 +303,47 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384268/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384267,
+   "slug": "new-22-slot-bag-available-in-wow-forever",
+   "title_fa": "کیف ۲۲ اسلاتی جدید در WoW: Forever در دسترس قرار گرفت",
+   "lead_fa": "بازیکنان WoW: Forever اکنون می‌توانند با شکست باس جدید Hyjal Summit، بزرگ‌ترین کیف بازی تا به این لحظه را با ظرفیت ۲۲ اسلات به دست آورند.",
+   "body_fa": [
+    "تا پیش از این، بزرگ‌ترین کیف موجود در WoW: Forever کیف [[item:Bottomless Bag]] با ظرفیت ۲۰ اسلات بود. اما با هاتفیکس‌های اخیر، بازیکنان اکنون این شانس را دارند که بزرگ‌ترین کیف بازی یعنی [[item:Big Bauble Bag]] با ۲۲ اسلات را از آن خود کنند.",
+    {
+     "t": "h",
+     "x": "نحوهٔ دریافت و جزئیات کوئیست"
+    },
+    "این کیف با تکمیل کوئیست The Wild King Must Die به دست می‌آید. این ماموریت از بازیکنان می‌خواهد که باس سیزدهم (13) در رید Hyjal Summit یعنی Wild King را شکست دهند.",
+    "این باس بسیار دشوار است و پیش از این یک نوبت نرف دریافت کرده است؛ همچنین بر اساس اطلاعیهٔ دیروز، احتمال اعمال نرف‌های بیشتری نیز برای آن وجود دارد.",
+    {
+     "t": "note",
+     "x": "اگر پیش از اعمال این هاتفیکس، کوئیست مذکور را به پایان رسانده‌اید، می‌توانید کیف خود را از فروشندهٔ Lost and Found در Booty Bay تحویل بگیرید.",
+     "kind": "tip"
+    }
+   ],
+   "tags_fa": [
+    "WoW Forever",
+    "هاتفیکس",
+    "کیف",
+    "Hyjal Summit"
+   ],
+   "items": [],
+   "title_en": "New 22 Slot Bag Available in WoW: Forever",
+   "source_url": "https://www.wowhead.com/news=384267",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384267-new-22-slot-bag-available-in-wow-forever.html",
+   "published_at": "2026-12-16T19:48:55Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384267/1.png",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384267/1.png",
      "cap": ""
     }
    ]
@@ -3481,236 +3718,9 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384173,
-   "slug": "talebound-classes-buffed-world-of-warcraft-midnight-hotfixes-in-decemb",
-   "title_fa": "تقویت کلاس‌های Talebound و کاهش قدرت دشمنان در هات‌فیکس‌های ۹ دسامبر Midnight",
-   "lead_fa": "بلیزارد با انتشار هات‌فیکس‌های ۹ دسامبر، توانایی کلاس‌ها در Talebound را تقویت کرد و از میزان سلامت و آسیب دشمنان در درجه سختی Normal کاست.",
-   "body_fa": [
-    "پس از گذشت یک هفته از عرضه Talebound، اولین موج از تغییرات بالانس برای این بخش منتشر شد. این تغییرات با هدف تسهیل روند بازی و تشویق به آزمودن بیلدهای مختلف اعمال شده‌اند.",
-    {
-     "t": "quote",
-     "x": "اکنون که Talebound به مدت یک هفته در دسترس بوده است، در حال اعمال برخی تنظیمات تعادلی هستیم که نخستین تغییرات آن امروز اعمال می‌شوند. این موارد شامل کاهش سلامت و میزان آسیب دشمنان در بخش آموزشی و درجه سختی Normal، بهبود مهارت‌های ضعیف‌تر کلاس‌ها، افزایش سرعت کسب Tales of Valor برای تشویق بازیکنان به آزمودن بیلدها، و تمدید مدت‌زمان Stagger در برابر دشمنان عادی است.",
-     "by": "Blizzard"
-    },
-    {
-     "t": "h",
-     "x": "تغییرات بخش آموزشی Red Hollow و درجه سختی Normal"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "کاهش ۲۰٪ سلامت دشمنان",
-      "کاهش ۳۳٪ آسیب جادوها (Spell Damage) دشمنان",
-      "کاهش ۳۳٪ آسیب ضربات خودکار (Auto-attack Damage) دشمنان"
-     ]
-    },
-    {
-     "t": "h",
-     "x": "تغییرات کلاس‌ها و سیستم Talebound"
-    },
-    "مدت‌زمان Stagger در برابر دشمنان عادی از 0.75 ثانیه به ۱ ثانیه افزایش یافته است. همچنین Tales of Valor با سرعت ۵۰٪ بیشتر به دست می‌آید.",
-    {
-     "t": "ul",
-     "xs": [
-      "کلاس Witch: آسیب عنکبوت بزرگ در توانایی Winter Spiders به میزان ۲۰٪ افزایش یافت.",
-      "کلاس Witch: آسیب Stars در توانایی Feline Communions به میزان ۱۵٪ بیشتر شد.",
-      "کلاس Slayer: آسیب Shrapnel Round به میزان ۱۰٪ افزایش پیدا کرد.",
-      "کلاس Slayer: آسیب Minefield معادل 12.5٪ تقویت شد.",
-      "کلاس Slayer: آسیب توانایی Explosive Shot در سطوح توانمندی ۱، ۲ و ۳ به ترتیب به میزان ۱۰٪، 7.5٪ و ۵٪ افزایش یافت.",
-      "کلاس Inquisitor: آسیب دوره‌ای توانایی Condemn به میزان ۳۰٪ بیشتر شد."
-     ]
-    },
-    {
-     "t": "note",
-     "x": "با باز شدن تلنت‌های Scribe، احتمال دیدن ۳ گزینه انتخابی از Powers در Tales of the Storyteller افزایش می‌یابد. در صورت وجود ۳ گزینه، حداقل یک انتخاب تضمین‌شده از قدرت‌های Scribe خواهد بود (در صورتی که تلنت بازنشده باقی مانده باشد). با باز شدن کامل کلاس، بازیکنان همیشه ۳ انتخاب دریافت خواهند کرد.",
-     "kind": "info"
-    },
-    {
-     "t": "h",
-     "x": "رفع باگ‌های دیگر"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "بخش Omnium Folio: مشکلی که باعث می‌شد کوئست «Seeking Knowledge: Memories and Tales» دقیقا به ۴۰ عدد Imprinted Tales نیاز داشته باشد و مانع تکمیل آن شود برطرف شد.",
-      "بخش Darkhaven: مشکلی که منجر می‌شد Konrad von Sonnesheim از بیرون کلیسا پول شود رفع شد.",
-      "رفع مشکلی که در آن بازیکنان پس از خروج از محدوده مجاز در یک لوپ گیر می‌افتادند."
-     ]
-    },
-    "توسعه‌دهندگان همچنین اعلام کرده‌اند که طی روزهای آینده تنظیمات تعادلی هدفمندی روی باس‌ها، شفاف‌سازی مکانیک‌های آن‌ها و تقویت قدرت‌های ضعیف‌تر اعمال خواهد شد."
-   ],
-   "tags_fa": [
-    "هاتفیکس",
-    "Midnight",
-    "تیونینگ کلاس‌ها"
-   ],
-   "items": [],
-   "title_en": "Talebound Classes Buffed - World of Warcraft: Midnight Hotfixes in December 9",
-   "source_url": "https://www.wowhead.com/news=384173",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384173-talebound-classes-buffed-world-of-warcraft-midnight-hotfixes-in-decemb.html",
-   "published_at": "2026-12-10T04:34:49Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384173/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384173/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384174,
-   "slug": "world-first-hyjal-summit-cleared-by-vexillum-in-wow-forever",
-   "title_fa": "ثبت نخستین پیروزی جهانی Hyjal Summit توسط گیلد Vexillum در WoW: Forever",
-   "lead_fa": "گیلد Vexillum موفق شد با شکست باس The Wild King، عنوان World First رید Hyjal Summit را در اولین تایر رید WoW: Forever به نام خود ثبت کند.",
-   "body_fa": [
-    "رقابت فشرده بر سر تصاحب اولین تایر رید در WoW: Forever به نخستین نقطهٔ عطف بزرگ خود رسید و گیلد Vexillum موفق شد رید Hyjal Summit را به عنوان نخستین گیلد در جهان به پایان برساند.",
-    {
-     "t": "h",
-     "x": "رقابت نفس‌گیر در Hyjal Summit"
-    },
-    "این پیروزی پس از یک رقابت فوق‌العاده نزدیک حاصل شد؛ جایی که گیلد Numen و سایر رقبا شانه به شانهٔ آن‌ها پیش می‌رفتند و جایگاه صدرنشینی بارها دست‌به‌دست شد. در نهایت Vexillum با شکست دادن باس The Wild King توانست این رید را به پایان برساند و عنوان World First را کسب کند.",
-    {
-     "t": "note",
-     "x": "هرچند رید Hyjal Summit به پایان رسیده، اما رید The Barrow Deeps هنوز توسط هیچ گیلدی پاک‌سازی نشده است.",
-     "kind": "info"
-    },
-    "یکی از ریدرهای گیلد Vexillum به نام Tisumi ویدیو (VOD) و لاگ‌های مربوط به نبرد پایانی را برای مشاهدهٔ عموم به اشتراک گذاشته است تا جزئیات این رقابت و مبارزه با The Wild King در دسترس علاقه‌مندان قرار گیرد."
-   ],
-   "tags_fa": [
-    "WoW Forever",
-    "World First",
-    "Hyjal Summit",
-    "Vexillum"
-   ],
-   "items": [],
-   "title_en": "World First Hyjal Summit Cleared by Vexillum in WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=384174",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384174-world-first-hyjal-summit-cleared-by-vexillum-in-wow-forever.html",
-   "published_at": "2026-12-10T03:39:34Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384174/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384174/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384172,
-   "slug": "earn-new-rings-from-barrow-deeps-reputation-farming-in-wow-forever",
-   "title_fa": "کسب انگشترهای جدید از طریق فارم اعتبار Barrow Deeps در WoW: Forever",
-   "lead_fa": "بازیکنان می‌توانند با فارم ترش‌های رید Barrow Deeps به سطح اعتبار Friendly با فرکشن The Watchers برسند و انگشتر جدید دریافت کنند.",
-   "body_fa": [
-    "بازیکنان کار خود را با اعتبار Neutral نزد The Watchers آغاز می‌کنند و می‌توانند درون رید Barrow Deeps اعتبار به دست آورند. تا پیش از رسیدن به Friendly، امکان فارم اعتبار از طریق ترش‌ها وجود دارد و هر ترش ماب بین ۵ تا ۴۰ اعتبار می‌دهد.",
-    {
-     "t": "note",
-     "x": "با رسیدن به سطح Friendly، ترش‌ها دیگر اعتباری نمی‌دهند اما امکان دریافت انگشتر اعتبار فراهم می‌شود.",
-     "kind": "info"
-    },
-    {
-     "t": "h",
-     "x": "نحوه دریافت انگشتر"
-    },
-    "پس از رسیدن به اعتبار Friendly، می‌توانید به نزد Nelanna Keeneye در مختصات 52.8 40.4 با کد 1452 بروید. او کوئیست A Ring of Gems را ارائه می‌دهد که با تحویل ۸ عدد Enchanted Thorium Bar می‌توانید یک انگشتر بگیرید.",
-    "اگر برای آف‌اسپک خود انگشتر دیگری می‌خواهید، طبق گزارش برخی بازیکنان در سطح اعتبار Honored می‌توانید انگشترهای اضافی خریداری کنید. در سطوح بالاتر اعتبار نیز انگشترهای دیگری وجود دارد که در راهنمای اعتبار The Watchers آمده است."
-   ],
-   "tags_fa": [
-    "WoW Forever",
-    "Barrow Deeps",
-    "The Watchers",
-    "اعتبار"
-   ],
-   "items": [],
-   "title_en": "Earn New Rings from Barrow Deeps Reputation Farming in WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=384172",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384172-earn-new-rings-from-barrow-deeps-reputation-farming-in-wow-forever.html",
-   "published_at": "2026-12-10T03:20:45Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384172/1.png",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384172/1.png",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384170,
-   "slug": "farm-reputation-with-trash-runs-to-unlock-later-raid-bosses-faster-in",
-   "title_fa": "فارم اعتبار The Watchers از طریق ترش‌های Barrow Deeps در WoW: Forever",
-   "lead_fa": "بازیکنان متوجه شده‌اند که پیش از شکست دادن باس‌ها در رید Barrow Deeps، می‌توان با کشتن ترش‌ها اعتبار خود را تا سطح Friendly بالا برد.",
-   "body_fa": [
-    "طبق اعلام اخیر Blizzard، باس‌های پایانی رید Barrow Deeps در بازی WoW: Forever پشت پیش‌نیاز اعتبار فرکشن The Watchers قفل شده‌اند.",
-    "اگرچه هنوز مشخص نیست دقیقاً چه مقدار اعتبار برای باز کردن درِ این بخش لازم است، اما بازیکنان کشف کرده‌اند که ترش‌های رید تا سطح Friendly به شما اعتبار می‌دهند.",
-    {
-     "t": "note",
-     "x": "بسته به نوع ماب، کشتن هر ماب بین ۵ و 40 اعتبار اعطا می‌کند.",
-     "kind": "info"
-    },
-    "اگر به دنبال بهینه‌سازی روند دریافت اعتبار جهت باز کردن در در رید Barrow Deeps هستید، توصیه می‌شود پیش از شکست دادن هر باسی، ترش‌ها را تا رسیدن به سطح Friendly فارم کنید."
-   ],
-   "tags_fa": [
-    "WoW Forever",
-    "Barrow Deeps",
-    "The Watchers",
-    "اعتبار"
-   ],
-   "items": [],
-   "title_en": "Farm Reputation with Trash Runs to Unlock Later Raid Bosses Faster in WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=384170",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384170-farm-reputation-with-trash-runs-to-unlock-later-raid-bosses-faster-in.html",
-   "published_at": "2026-12-10T02:40:50Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384170/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384170/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
-  {
-   "id": 384276,
-   "title_en": "Additional Changes to Last Two Bosses of Hyjal Summit",
-   "url": "https://www.wowhead.com/news=384276",
-   "category": "Forever",
-   "published_at": "2026-12-17T07:20:49Z"
-  },
-  {
-   "id": 384273,
-   "title_en": "Wild King Health Nerfed by 60% - Absolutely Massive Nerfs to Barrow Deeps and Hyjal Summit",
-   "url": "https://www.wowhead.com/news=384273",
-   "category": "Forever",
-   "published_at": "2026-12-17T01:48:40Z"
-  },
-  {
-   "id": 384272,
-   "title_en": "Blizzard Confirms Raid Lockouts Reset Correctly Despite Group Finder UI Showing Otherwise",
-   "url": "https://www.wowhead.com/news=384272",
-   "category": "Forever",
-   "published_at": "2026-12-17T00:17:58Z"
-  },
-  {
-   "id": 384267,
-   "title_en": "New 22 Slot Bag Available in WoW: Forever",
-   "url": "https://www.wowhead.com/news=384267",
-   "category": "Forever",
-   "published_at": "2026-12-16T19:48:55Z"
-  },
   {
    "id": 384266,
    "title_en": "Blizzard Under DDoS Attack - December 16th",
@@ -3962,6 +3972,34 @@
    "url": "https://www.wowhead.com/news=383897",
    "category": "Forever",
    "published_at": "2026-11-16T18:10:00Z"
+  },
+  {
+   "id": 383869,
+   "title_en": "The WoW: Forever Podcast, a New Short Story, This Week’s Videos, and More! — WoW Weekly",
+   "url": "https://www.wowhead.com/news=383869",
+   "category": "WoW",
+   "published_at": "2026-11-13T18:12:25Z"
+  },
+  {
+   "id": 383853,
+   "title_en": "The WoW: Forever Podcast Episode 7 Now Available - Lore Episode",
+   "url": "https://www.wowhead.com/news=383853",
+   "category": "Forever",
+   "published_at": "2026-11-12T17:37:38Z"
+  },
+  {
+   "id": 383843,
+   "title_en": "Jokerd Talks Secrets and Plans Behind World First 60: The PULL 10 Podcast Featuring Tips Out",
+   "url": "https://www.wowhead.com/news=383843",
+   "category": "Forever",
+   "published_at": "2026-11-11T19:42:15Z"
+  },
+  {
+   "id": 383824,
+   "title_en": "Enhancement Shaman Class Weapon Hotfixed on WoW: Forever",
+   "url": "https://www.wowhead.com/news=383824",
+   "category": "Forever",
+   "published_at": "2026-11-10T19:12:35Z"
   }
  ]
 }

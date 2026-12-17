@@ -77,7 +77,7 @@
   ],
   "chars": 524
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384272/1.jpg",
@@ -87,5 +87,34 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384272/1.jpg",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. * Quota exceeded for metric: generativelanguage.goog)",
  "hold_count": 1,
- "hold_at": "2026-12-17T05:09:32Z"
+ "hold_at": "2026-12-17T05:09:32Z",
+ "article_fa": {
+  "title_fa": "تأیید ریست صحیح قفل ریدها علیرغم نمایش اشتباه در رابط کاربری Group Finder",
+  "lead_fa": "شرکت Blizzard تأیید کرد که قفل ریدها به‌درستی ریست شده‌اند، هرچند رابط کاربری Group Finder وضعیتی خلاف آن را نشان می‌دهد.",
+  "body_fa": [
+   "شرکت Blizzard با انتشار پیامی تأیید کرد که فرآیند ریست هفتگی قفل ریدها بدون اشکال انجام شده است، با وجود اینکه بخش Group Finder وضعیت دیگری را برای برخی کاربران به نمایش می‌گذارد.",
+   {
+    "t": "quote",
+    "x": "ما در حال پیگیری باگی بوده‌ایم که در آن برخی بازیکنان، نشانگرهای قفل را در رابط کاربری Group Finder برای ریدهایی که هفتهٔ پیش تمام کرده‌اند مشاهده می‌کنند. برای تک‌تک بازیکنانی که وضعیت آن‌ها را بررسی کرده‌ایم، دیده‌ایم که این ریدها در عمل ریست شده‌اند؛ ما بر این باوریم که باگ مذکور صرفاً مربوط به رابط کاربری است و شما باید بتوانید این هفته وارد دانجن شوید و ببینید که اینستنس به‌درستی ریست شده است. از گزارش‌های شما سپاسگزاریم!",
+    "by": "Blizzard"
+   },
+   {
+    "t": "note",
+    "x": "این باگ صرفاً یک ایراد تصویری در بخش Group Finder است و مانعی برای ورود به ریدها و پیشروی این هفته ایجاد نمی‌کند.",
+    "kind": "info"
+   },
+   "طبق اعلام تیم پشتیبانی، بازیکنان بدون توجه به نشانگرهای اشتباه در رابط کاربری می‌توانند وارد اینستنس‌ها شوند و از ریست بودن کامل آن اطمینان حاصل کنند."
+  ],
+  "tags_fa": [
+   "رید",
+   "باگ",
+   "رابط کاربری",
+   "Blizzard"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-17T10:15:28Z"
+ }
 }

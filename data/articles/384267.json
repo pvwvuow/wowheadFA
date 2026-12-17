@@ -92,7 +92,7 @@
   ],
   "chars": 671
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384267/1.png",
@@ -102,5 +102,34 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384267/1.png",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. * Quota exceeded for metric: generativelanguage.goog)",
  "hold_count": 1,
- "hold_at": "2026-12-17T05:10:09Z"
+ "hold_at": "2026-12-17T05:10:09Z",
+ "article_fa": {
+  "title_fa": "کیف ۲۲ اسلاتی جدید در WoW: Forever در دسترس قرار گرفت",
+  "lead_fa": "بازیکنان WoW: Forever اکنون می‌توانند با شکست باس جدید Hyjal Summit، بزرگ‌ترین کیف بازی تا به این لحظه را با ظرفیت ۲۲ اسلات به دست آورند.",
+  "body_fa": [
+   "تا پیش از این، بزرگ‌ترین کیف موجود در WoW: Forever کیف [[item:Bottomless Bag]] با ظرفیت ۲۰ اسلات بود. اما با هاتفیکس‌های اخیر، بازیکنان اکنون این شانس را دارند که بزرگ‌ترین کیف بازی یعنی [[item:Big Bauble Bag]] با ۲۲ اسلات را از آن خود کنند.",
+   {
+    "t": "h",
+    "x": "نحوهٔ دریافت و جزئیات کوئیست"
+   },
+   "این کیف با تکمیل کوئیست The Wild King Must Die به دست می‌آید. این ماموریت از بازیکنان می‌خواهد که باس سیزدهم (13) در رید Hyjal Summit یعنی Wild King را شکست دهند.",
+   "این باس بسیار دشوار است و پیش از این یک نوبت نرف دریافت کرده است؛ همچنین بر اساس اطلاعیهٔ دیروز، احتمال اعمال نرف‌های بیشتری نیز برای آن وجود دارد.",
+   {
+    "t": "note",
+    "x": "اگر پیش از اعمال این هاتفیکس، کوئیست مذکور را به پایان رسانده‌اید، می‌توانید کیف خود را از فروشندهٔ Lost and Found در Booty Bay تحویل بگیرید.",
+    "kind": "tip"
+   }
+  ],
+  "tags_fa": [
+   "WoW Forever",
+   "هاتفیکس",
+   "کیف",
+   "Hyjal Summit"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-17T10:17:11Z"
+ }
 }
