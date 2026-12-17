@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T10:23:04Z",
+ "generated": "2026-12-17T10:25:48Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -509,6 +509,58 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384264/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384263,
+   "slug": "earn-12-legacy-points-from-upcoming-hardcore-legacy-achievements-in-wo",
+   "title_fa": "معرفی ۱۲ اچیومنت Legacy جدید برای حالت Hardcore در WoW: Forever",
+   "lead_fa": "با راه‌اندازی PTR نسخهٔ Forever، جزئیات ۱۲ اچیومنت جدید Legacy مشخص شده است که بازیکنان حالت Hardcore می‌توانند برای دریافت Legacy Points آن‌ها را کامل کنند.",
+   "body_fa": [
+    "در جریان رویداد BlizzCon، شرکت Blizzard اعلام کرد که سرورهای Hardcore عنوان WoW: Forever در اواخر زمستان (late Winter) در دسترس قرار می‌گیرند. اکنون با آغاز به کار Forever PTR، بخشی از ویژگی‌های آیندهٔ WoW: Hardcore مشخص شده که یکی از آن‌ها اچیومنت‌های ویژهٔ Legacy برای این حالت است.",
+    {
+     "t": "note",
+     "x": "امتیازهای Legacy Points به دست آمده از اچیومنت‌های قوانین Hardcore به سایر قوانین (rulesets) منتقل می‌شوند، اما اچیومنت‌های Legacy سایر حالت‌ها در Hardcore امتیازی نخواهند داد.",
+     "kind": "info"
+    },
+    {
+     "t": "h",
+     "x": "دسته‌بندی اچیومنت‌های جدید"
+    },
+    "مجموعاً ۱۲ اچیومنت جدید Legacy به بازی افزوده شده است. هفت مورد از این اچیومنت‌ها تنها با بالا بردن سطح کاراکتر به دست می‌آیند و شامل مواردی چون Just a Taste، اچیومنت Still Standing، عنوان Against the Odds، اچیومنت Too Stubborn to Die، مورد Defying Death، اچیومنت No One to Rely On و در نهایت Alone Against Death هستند.",
+    "پنج اچیومنت دیگر شرایط بسیار خطرناک‌تری دارند و بازیکنان را ملزم می‌کنند تا اهداف مشخصی را به صورت انفرادی (solo و بدون پارتی) و پیش از رسیدن به سقفی معین از Level شکست دهند:",
+    {
+     "t": "ul",
+     "xs": [
+      "اچیومنت King of the Jungle: شکست دادن King Bangalash بدون پارتی و پایان کوئست Big Game Hunter پیش از رسیدن به Level 40 تحت قوانین Hardcore.",
+      "اچیومنت Behead the Overlord: شکست دادن Overlord Kilgar به تنهایی و تکمیل کوئست Bring Me His Head پیش از Level 46 تحت قوانین Hardcore.",
+      "اچیومنت Death to the Overseer: از بین بردن Overseer Maltorius بدون پارتی و به پایان رساندن کوئست WANTED: Overseer Maltorius پیش از Level 48 تحت قوانین Hardcore.",
+      "اچیومنت Eldritch Binding: شکست Myzrael به صورت تک‌نفره و تکمیل Summoning the Princess پیش از Level 48 تحت قوانین Hardcore.",
+      "اچیومنت Soldier's Rest: شکست دادن Spectral Frostwyrm بدون پارتی و کامل کردن Soldier's Solace پیش از Level 58 تحت قوانین Hardcore."
+     ]
+    },
+    "تلاش برای کسب این پنج اچیومنت به دلیل ریسک بالای مرگ و لزوم ساخت مجدد کاراکتر در صورت بروز حتی یک اشتباه، چالشی جدی برای بازیکنان خواهد بود."
+   ],
+   "tags_fa": [
+    "WoW Forever",
+    "هاردکور",
+    "اچیومنت",
+    "PTR"
+   ],
+   "items": [],
+   "title_en": "Earn 12 Legacy Points from Upcoming Hardcore Legacy Achievements in WoW: Forever",
+   "source_url": "https://www.wowhead.com/news=384263",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384263-earn-12-legacy-points-from-upcoming-hardcore-legacy-achievements-in-wo.html",
+   "published_at": "2026-12-16T16:35:57Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384263/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384263/1.jpg",
      "cap": ""
     }
    ]
@@ -3679,45 +3731,6 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384176,
-   "slug": "emergency-realm-maintenance-tonight-for-wow-forever",
-   "title_fa": "تعمیرات اضطراری امشب برای ریلم‌های WoW: Forever",
-   "lead_fa": "شرکت Blizzard با انتشار پیام‌هایی از تعمیرات و ری‌استارت اضطراری ریلم‌های WoW: Forever در امشب برای رفع یک مشکل حیاتی خبر داد.",
-   "body_fa": [
-    "طبق اعلام Blizzard از طریق پیام‌های درون‌بازی، ریلم‌های سرور WoW: Forever امشب به دلیل بروز یک «مشکل حیاتی» (critical issue) ری‌استارت خواهند شد.",
-    {
-     "t": "quote",
-     "x": "عصر به‌خیر، امشب برای حل یک مشکل حیاتی باید ریلم‌ها را ری‌استارت کنیم. این ری‌استارت‌ها برای ساعت ۲ بامداد Eastern / ساعت ۱۱ شب Pacific برنامه‌ریزی شده‌اند. زمان قطعی کوتاه خواهد بود و ریلم‌ها به سرعت آنلاین خواهند شد.",
-     "by": "Blizzard"
-    },
-    {
-     "t": "note",
-     "x": "با وجود اینکه پیام درون‌بازی زمان قطعی را کوتاه اعلام کرده است، بنر موجود در لانچر Battle.net مدت تخمینی این قطعی را ۱ ساعت ذکر می‌کند.",
-     "kind": "info"
-    }
-   ],
-   "tags_fa": [
-    "تعمیرات سرور",
-    "WoW: Forever",
-    "Battle.net"
-   ],
-   "items": [],
-   "title_en": "Emergency Realm Maintenance Tonight for WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=384176",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384176-emergency-realm-maintenance-tonight-for-wow-forever.html",
-   "published_at": "2026-12-10T05:45:05Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384176/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384176/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
@@ -3727,13 +3740,6 @@
    "url": "https://www.wowhead.com/news=384266",
    "category": "WoW",
    "published_at": "2026-12-16T19:17:20Z"
-  },
-  {
-   "id": 384263,
-   "title_en": "Earn 12 Legacy Points from Upcoming Hardcore Legacy Achievements in WoW: Forever",
-   "url": "https://www.wowhead.com/news=384263",
-   "category": "Forever",
-   "published_at": "2026-12-16T16:35:57Z"
   },
   {
    "id": 384253,
@@ -4000,6 +4006,13 @@
    "url": "https://www.wowhead.com/news=383824",
    "category": "Forever",
    "published_at": "2026-11-10T19:12:35Z"
+  },
+  {
+   "id": 383741,
+   "title_en": "WoW: Forever Development Notes Updated - UI and Accessibility Updates",
+   "url": "https://www.wowhead.com/news=383741",
+   "category": "Forever",
+   "published_at": "2026-11-04T19:38:53Z"
   }
  ]
 }
