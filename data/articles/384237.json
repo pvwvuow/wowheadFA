@@ -139,7 +139,7 @@
   ],
   "chars": 1147
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384237/1.jpg",
@@ -149,5 +149,48 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384237/1.jpg",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. * Quota exceeded for metric: generativelanguage.goog)",
  "hold_count": 1,
- "hold_at": "2026-12-17T00:37:19Z"
+ "hold_at": "2026-12-17T00:37:19Z",
+ "article_fa": {
+  "title_fa": "بازگشت کوئست هفتگی گلد به سیاه‌چال‌های کم‌تردد در WoW: Forever",
+  "lead_fa": "کوئست هفتگی گلد پس از یک هفته وقفه، بار دیگر به سیاه‌چال‌های Blackmaw Hold، Sunken Temple و Shaper's Terrace در WoW: Forever بازگشته است.",
+  "body_fa": [
+   "با توجه به افزایش هزینه‌های مواد مصرفی (Consumables) برای ریدرهایی که به سراغ ریدهای Barrow Deeps و Hyjal Summit می‌روند، کوئست هفتگی طلا بار دیگر برای برخی از کم‌ترددترین سیاه‌چال‌های مرحله پایانی در WoW: Forever در دسترس قرار گرفته است. این کوئست دو هفته پیش و سه هفته پیش نیز فعال بود، در حالی که هفته گذشته به سیاه‌چال‌های Blackrock Spire اختصاص داشت.",
+   {
+    "t": "h",
+    "x": "سیاه‌چال‌های انتخابی و وضعیت لوت"
+   },
+   "سیاه‌چال‌های این هفته شامل موارد زیر هستند:",
+   {
+    "t": "ul",
+    "xs": [
+     "Blackmaw Hold",
+     "Sunken Temple",
+     "Shaper's Terrace"
+    ]
+   },
+   "این دانجن‌ها در حال حاضر ست Tier 0 دراپ نمی‌کنند و ارتباطی هم با خط کوئست Tier 0.5 ندارند؛ زنجیره‌ای که هنوز برای آماده‌سازی تجهیزات رید بسیار مناسب ارزیابی می‌شود.",
+   {
+    "t": "h",
+    "x": "احتمال دریافت گلد و محتوای دیتاماین‌شده"
+   },
+   "بر اساس داده‌های جمع‌آوری‌شده توسط ابزار Wowhead Looter، پاداش این کوئست یعنی [[item:Undermine Satchel]] حدود 50% شانس دارد که 10 گلد بدهد؛ مقداری که با توجه به رفتن به این سیاه‌چال‌های دورافتاده تا حدی پایین به نظر می‌رسد.",
+   {
+    "t": "note",
+    "x": "بررسی‌های دیتاماینینگ نشان می‌دهد یک کوئست هفتگی دیگر برای سیاه‌چال‌های Stratholme و Scholomance در داده‌های بازی وجود دارد که هنوز درون بازی ظاهر نشده است.",
+    "kind": "info"
+   },
+   "از آنجا که بازیکنان مکرراً برای دریافت قطعات Pants و Chest از ست Tier 0 به دو سیاه‌چال Stratholme و Scholomance سر می‌زنند، در صورت فعال شدن این مأموریت هفتگی، احتمالاً با استقبال جامعه کاربری مواجه خواهد شد."
+  ],
+  "tags_fa": [
+   "WoW Forever",
+   "کوئست هفتگی",
+   "سیاه‌چال",
+   "گلد"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-17T12:03:39Z"
+ }
 }
