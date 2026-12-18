@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T10:00:41Z",
+ "generated": "2026-12-18T10:03:06Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -511,6 +511,98 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384276/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384273,
+   "slug": "wild-king-health-nerfed-by-60-absolutely-massive-nerfs-to-barrow-deeps",
+   "title_fa": "کاهش ۶۰ درصدی سلامت Wild King و نرف‌های گسترده در Barrow Deeps و Hyjal Summit",
+   "lead_fa": "بلیزارد در به‌روزرسانی اخیر، نرف‌های بسیار سنگینی را روی دانجن The Barrow Deeps و رید Hyjal Summit اعمال کرد که شامل کاهش ۶۰ درصدی سلامت باس Wild King است.",
+   "body_fa": [
+    "بلیزارد در هاتفیکس ۱۶ دسامبر تغییرات و تضعیف‌های گسترده‌ای را برای محتوای دانجن و رید اعلام کرد. علاوه بر اصلاح تلنت Enrage برای کلاس Warrior در اسپک Fury که افزایش آسیب ناشی از ضربه کریتیکال را درست اعمال نمی‌کرد، دو دانجن The Barrow Deeps و Hyjal Summit شاهد نرف‌های بزرگی بودند.",
+    {
+     "t": "h",
+     "x": "تغییرات The Barrow Deeps"
+    },
+    "در دانجن The Barrow Deeps میزان سلامت تمام دشمنان غیر باس ۱۵٪ و آسیب Melee آن‌ها ۱۰٪ کاهش یافته است. همچنین تغییرات سنگینی روی باس‌ها اعمال شده است:",
+    {
+     "t": "ul",
+     "xs": [
+      "سلامت Chillhowl به میزان ۱۴٪ و آسیب Melee آن ۱۰٪ کاهش یافت؛ آسیب‌های تک‌هدف و محیطی Stalagmite Upheaval هر دو ۱۰٪ و آسیب Blizzard به میزان ۲۰٪ کاهش یافت.",
+      "سلامت Amethrax و آسیب Melee آن ۲۰٪ کم شد؛ مدت Jagged Wounds به ۱۵ ثانیه (از ۲۰ ثانیه) رسید و آسیب‌های Unstable Amethyst و Geode Pulse به میزان ۲۵٪ کاهش یافتند.",
+      "تایمر انریج Well of Sorrow به میزان ۶۰ ثانیه افزایش یافت و آسیب‌های Merciless Flood و Power Overwhelming هر کدام ۲۵٪ کمتر شدند.",
+      "سلامت و آسیب Melee هر دو باس Ravus و Darlissa به میزان ۴۰٪ کاهش پیدا کرد.",
+      "آسیب توانایی Ruinic Tempest از Del’lynar Songwood معادل ۳۳٪ کاهش یافت و حالا پیش از شروع پالس آسیب ۱.۵ ثانیه بیشتر صبر می‌کند؛ سلامت باس نیز ۲۰٪ نرف شد."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "تضعیف شدید Hyjal Summit و باس نهایی"
+    },
+    "در Hyjal Summit سلامت تمام ترش‌های خارج از انکانتر ۱۵٪ و آسیب Melee آن‌ها ۱۰٪ کم شده است. علاوه بر باس‌های مختلف، دو باس پایانی یعنی Nythus و The Wild King هدف نرف‌های بسیار سنگینی قرار گرفتند.",
+    {
+     "t": "table",
+     "head": [
+      "باس یا دشمن",
+      "میزان کاهش سلامت",
+      "کاهش آسیب Melee"
+     ],
+     "rows": [
+      [
+       "The Wild King",
+       "60%",
+       "30%"
+      ],
+      [
+       "Nythus",
+       "20%",
+       "25%"
+      ],
+      [
+       "Ancient of Decay",
+       "35%",
+       "30%"
+      ],
+      [
+       "Onyxia",
+       "33%",
+       "—"
+      ]
+     ]
+    },
+    "در مبارزه The Wild King، علاوه بر کاهش ۶۰ درصدی سلامت باس و ۳۰ درصدی آسیب Melee، توانایی Dreamfall نیز ۶۰٪ ضعیف‌تر شده است. همچنین آسیب اولیه Dire Laceration معادل ۳۵٪ و آسیب پریودیک آن ۴۰٪ کاهش یافته و سلامت Silken Tombs نیز ۳۰٪ کم شده است. سلامت Wild Spirits معادل ۲۵٪ و آسیب انفجار Detonate آن‌ها ۵۰٪ کاهش پیدا کرده است.",
+    "در سایر بخش‌های رید، تیک‌های توانایی Singularity باس Anara Chillwind اکنون هر ۱ ثانیه اعمال می‌شود (پیش از این هر 0.5 ثانیه بود) و محدوده Umbral Expulsion معادل ۱۰ یارد کاهش یافته است (قبلاً ۲۰ یارد بود).",
+    {
+     "t": "h",
+     "x": "آیتم‌ها و مأموریت‌ها"
+    },
+    "در بخش آیتم‌ها، Snowballs دیگر افکت‌های متفرقه را به جز شادی تعطیلات فعال نمی‌کند و Hyjal Berries اکنون از خرس‌های Hyjal Bears و Deadwood Furbolgs محلی لوت می‌شود. همچنین زنجیره کوئیست مشهور In Dreams در Western Plaguelands با رفع چندین باگ همراه شده است.",
+    {
+     "t": "quote",
+     "x": "این یک زنجیره کوئیست نمادین است که در طول تاریخ مشکلاتی داشته است. ما خود رویداد، داستان یا درجه سختی آن را تغییر نداده‌ایم، بلکه این به‌روزرسانی‌ها برای اطمینان از عملکرد درست و مداوم آن هستند.",
+     "by": "Blizzard"
+    }
+   ],
+   "tags_fa": [
+    "هاتفیکس",
+    "Hyjal Summit",
+    "Barrow Deeps",
+    "نرف"
+   ],
+   "items": [],
+   "title_en": "Wild King Health Nerfed by 60% - Absolutely Massive Nerfs to Barrow Deeps and Hyjal Summit",
+   "source_url": "https://www.wowhead.com/news=384273",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384273-wild-king-health-nerfed-by-60-absolutely-massive-nerfs-to-barrow-deeps.html",
+   "published_at": "2026-12-17T01:48:40Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384273/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384273/1.jpg",
      "cap": ""
     }
    ]
@@ -3721,41 +3813,6 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384188,
-   "slug": "taldramir-the-whispering-wood-legendary-now-visible-in-game",
-   "title_fa": "سلاح لجندری Taldramir, the Whispering Wood در سرورهای لایو رؤیت شد",
-   "lead_fa": "سلاح لجندری مخصوص Healer با نام Taldramir, the Whispering Wood پس از یک هاتفیکس اخیر در سرورهای لایو بازی نمایان شده است.",
-   "body_fa": [
-    "سلاح لجندری هیلر با نام [[item:Taldramir, the Whispering Wood]] در بازی آشکار شده و اکنون در سرورهای زنده قابل مشاهده است. این موضوع به دنبال اعمال یک هاتفیکس اخیر رخ داده است.",
-    {
-     "t": "note",
-     "x": "احتمال دارد بازیکنی به آیتم یا کوئست آغازین مورد نیاز برای فعال‌سازی این رویداد و شروع ماموریت دست پیدا کرده باشد.",
-     "kind": "info"
-    },
-    "در پی این اتفاق، بازیکنان شروع به لینک کردن این سلاح عصا (staff) در چت‌های عمومی (general chats) کرده‌اند و بحث‌های متعددی پیرامون آن در انجمن‌ها و جامعه‌های مختلف بازیکنان شکل گرفته است."
-   ],
-   "tags_fa": [
-    "لجندری",
-    "هاتفیکس",
-    "سرورهای لایو"
-   ],
-   "items": [],
-   "title_en": "Taldramir, the Whispering Wood Legendary Now Visible in Game",
-   "source_url": "https://www.wowhead.com/news=384188",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384188-taldramir-the-whispering-wood-legendary-now-visible-in-game.html",
-   "published_at": "2026-12-10T22:29:54Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384188/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384188/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
@@ -3772,13 +3829,6 @@
    "url": "https://www.wowhead.com/news=384275",
    "category": "PTR",
    "published_at": "2026-12-17T16:00:00Z"
-  },
-  {
-   "id": 384273,
-   "title_en": "Wild King Health Nerfed by 60% - Absolutely Massive Nerfs to Barrow Deeps and Hyjal Summit",
-   "url": "https://www.wowhead.com/news=384273",
-   "category": "Forever",
-   "published_at": "2026-12-17T01:48:40Z"
   },
   {
    "id": 384266,
@@ -4038,6 +4088,13 @@
    "url": "https://www.wowhead.com/news=383843",
    "category": "Forever",
    "published_at": "2026-11-11T19:42:15Z"
+  },
+  {
+   "id": 383824,
+   "title_en": "Enhancement Shaman Class Weapon Hotfixed on WoW: Forever",
+   "url": "https://www.wowhead.com/news=383824",
+   "category": "Forever",
+   "published_at": "2026-11-10T19:12:35Z"
   }
  ]
 }
