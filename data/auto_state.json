@@ -1,22 +1,7 @@
 {
  "day": "2026-12-18",
- "published_today": 2,
+ "published_today": 5,
  "held": {
-  "384290": {
-   "reason": "عددِ بدون منبع در مقاله: 2 | G5 English token not in source: npc | G5 English token not in source: craftsman's",
-   "at": "2026-12-18T06:19:09Z",
-   "at_ts": 1797574749.554965
-  },
-  "384280": {
-   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 401 UNAUTHENTICATED: The bound service account is deleted or disabled. The service account bound to the API key must be active.)",
-   "at": "2026-12-18T06:20:51Z",
-   "at_ts": 1797574851.26177
-  },
-  "384130": {
-   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. * Quota exceeded for metric: generativelanguage.goog)",
-   "at": "2026-12-18T06:26:54Z",
-   "at_ts": 1797575214.278942
-  },
   "383695": {
    "reason": "خطای مدل در بازنویسی: Gemini request failed: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
    "at": "2026-12-18T08:05:54Z",
@@ -31,6 +16,16 @@
    "reason": "G4 numbers from source missing in article: 10, 15, 18, 2026, 22, 24, 30, 383543",
    "at": "2026-12-18T08:27:52Z",
    "at_ts": 1797582472.066832
+  },
+  "384275": {
+   "reason": "بازبین پاسخ معتبر نداد: Gemini request failed: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | G6 space before punctuation",
+   "at": "2026-12-18T09:48:18Z",
+   "at_ts": 1797587298.985949
+  },
+  "384273": {
+   "reason": "در بخش باس Nythus، مقاله زمان کست Crushing Embrace را «کاهش به ۲۵ ثانیه (قبلاً ۲۰ ثانیه)» ذکر کرده در حالی که تغییر از ۲۰ به ۲۵ ثانیه افزایش است نه کاهش (منبع عبارت متناقض Reduced to 25 seconds was 20 دارد اما ترجمه آن به کاهش از نظر ریاضی غلط و تناقض آشکار است). | G5 English token not in source: stun",
+   "at": "2026-12-18T09:58:15Z",
+   "at_ts": 1797587895.750351
   }
  },
  "ingest_fails": {
@@ -47,60 +42,10 @@
   "383519": 1,
   "383518": 1
  },
- "updated_at": "2026-12-18T08:31:47Z",
+ "updated_at": "2026-12-18T09:58:15Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "384266",
-    "ts": "2026-12-17T22:47:46Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 22.4,
-    "attempts": 1
-   },
-   {
-    "id": "384253",
-    "ts": "2026-12-17T22:47:54Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 8.9,
-    "attempts": 1
-   },
-   {
-    "id": "384223",
-    "ts": "2026-12-17T22:48:17Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 22.4,
-    "attempts": 1
-   },
-   {
-    "id": "384130",
-    "ts": "2026-12-17T22:48:59Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 42.4,
-    "attempts": 1
-   },
-   {
-    "id": "384044",
-    "ts": "2026-12-17T22:49:16Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 16.3,
-    "attempts": 1
-   },
    {
     "id": "384039",
     "ts": "2026-12-17T22:49:45Z",
@@ -4050,6 +3995,56 @@
     "warns": 0,
     "sec": 100.5,
     "attempts": 0
+   },
+   {
+    "id": "384290",
+    "ts": "2026-12-18T09:41:08Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 136.5,
+    "attempts": 2
+   },
+   {
+    "id": "384280",
+    "ts": "2026-12-18T09:42:43Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 94.8,
+    "attempts": 1
+   },
+   {
+    "id": "384275",
+    "ts": "2026-12-18T09:48:19Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 2,
+    "warns": 0,
+    "sec": 335.5,
+    "attempts": 2
+   },
+   {
+    "id": "384274",
+    "ts": "2026-12-18T09:53:05Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 286.5,
+    "attempts": 1
+   },
+   {
+    "id": "384273",
+    "ts": "2026-12-18T09:58:15Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 2,
+    "warns": 0,
+    "sec": 310.2,
+    "attempts": 2
    }
   ]
  }
