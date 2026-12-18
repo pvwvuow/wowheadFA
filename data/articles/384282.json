@@ -75,12 +75,52 @@
   ],
   "chars": 703
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384282/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384282/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384282/1.jpg",
+ "article_fa": {
+  "title_fa": "تخفیف‌های ویژه فصل تعطیلات در فروشگاه Battle.net برای World of Warcraft",
+  "lead_fa": "حراج فصل تعطیلات در فروشگاه Battle.net آغاز شده و تمام نسخه‌های افزونه World of Warcraft: Midnight با ۵۰٪ تخفیف عرضه می‌شوند.",
+  "body_fa": [
+   "فروشگاه Battle.net به مناسبت فصل تعطیلات، اقلام متعددی از بازی World of Warcraft را با تخفیف‌های ویژه در دسترس بازیکنان قرار داده است.",
+   {
+    "t": "h",
+    "x": "تخفیف‌های بخش‌های مختلف فروشگاه"
+   },
+   "در این حراجی، تمامی نسخه‌های افزونه World of Warcraft: Midnight مشمول ۵۰٪ تخفیف هستند. علاوه بر آن، دسته‌بندی‌های مختلف دیگری نیز با میزان تخفیف‌های گوناگون به فروش می‌رسند:",
+   {
+    "t": "ul",
+    "xs": [
+     "بسته‌های تخفیفی (Bundles) - تا ۵۰٪ تخفیف",
+     "مانت‌ها (Mounts) - تا ۵۰٪ تخفیف",
+     "ست‌های ترنسموگ (Transmogs) - تا ۵۰٪ تخفیف",
+     "پت‌ها (Pets) - تا ۵۰٪ تخفیف",
+     "اسباب‌بازی‌ها (Toys) - تا ۵۰٪ تخفیف",
+     "خدمات درون بازی (In-Game Services) - تا ۵۰٪ تخفیف"
+    ]
+   },
+   {
+    "t": "note",
+    "x": "آیتم‌های تزئینی مسکن (Housing decor) در حال حاضر شامل این حراجی نمی‌شوند.",
+    "kind": "info"
+   },
+   "برای مشاهده فهرست کامل اقلام تخفیف‌خورده، می‌توانید به فروشگاه Battle.net مراجعه کنید."
+  ],
+  "tags_fa": [
+   "فروشگاه بتل‌نت",
+   "Midnight",
+   "تخفیف",
+   "World of Warcraft"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-18T01:07:55Z"
+ }
 }

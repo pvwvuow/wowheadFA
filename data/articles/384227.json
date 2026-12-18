@@ -232,12 +232,55 @@
   ],
   "chars": 2679
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384227/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384227/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384227/1.jpg",
+ "article_fa": {
+  "title_fa": "بحث جامعه درباره افزودن فروشنده Consumableهای رید در WoW Forever",
+  "lead_fa": "پس از عرضه The Barrow Deeps و Hyjal Summit، بالا بودن هزینه تدارکات رید باعث شده جامعه بازیکنان ایده اضافه شدن فروشنده مستقیم Consumableها را مطرح کند.",
+  "body_fa": [
+   "به دنبال راه‌اندازی دو رید The Barrow Deeps و Hyjal Summit، دشواری این محتواها و در نتیجه هزینه‌های سنگین تهیه Consumableها به یکی از شکایت‌های اصلی بازیکنان تبدیل شد. در واکنش به این بازخوردها، Blizzard تضعیف‌های گسترده‌ای (Nerf) را روی باس‌های رید اعمال کرد و نیازمندی‌های متریال ساخت چندین Consumable را کاهش داد، اما جامعه بازیکنان همچنان به دنبال روش‌هایی برای کاهش هزینه‌های آماده‌سازی رید است.",
+   {
+    "t": "h",
+    "x": "پیشنهاد الگوبرداری از سیستم Mark of the Illidari"
+   },
+   "در پستی در ردیت r/classicwow که بعداً حذف شد، کاربری به نام TemporaryPostal پیشنهاد کرد که در WoW Forever باید فروشنده‌هایی مشابه سیستم فاز ۳ رویداد TBC Anniversary قرار داده شود. در The Burning Crusade، فاز ۳ ارزی با نام Mark of the Illidari معرفی کرده بود که از دشمنان رید به دست می‌آمد و امکان تبادل آن با آیتم‌های مصرفی وجود داشت.",
+   "در نسخه اصلی TBC و همچنین TBC Classic، بازیکنان می‌توانستند این ارز را با Flaskهای مشخصی برای ریدهایی نظیر Serpentshrine Cavern، Tempest Keep، Black Temple و Hyjal Summit تعویض کنند. شرکت Blizzard در TBC Anniversary پا را فراتر گذاشت و به بازیکنان اجازه داد این ارز را با ۱۰ عدد Haste Potion یا ۱۰ عدد Destruction Potion مبادله کنند.",
+   {
+    "t": "h",
+    "x": "ایده‌ها و نگرانی‌های جامعه بازیکنان"
+   },
+   "این بحث در شبکه‌های اجتماعی گسترش یافته و بازیکنان راهکارهای متفاوتی را در کنار این ایده مطرح کرده‌اند:",
+   {
+    "t": "ul",
+    "xs": [
+     "کسب ارز ویژه از طریق شکست دادن دشمنان داخل رید و تبادل آن با Consumableها برای کاهش مصرف Gold",
+     "گسترش سیستم موجود Tarnished Undermine Real برای خرید مستقیم ملزومات یا دریافت آن‌ها از Damaged Undermine Supply Crate",
+     "باقی ماندن اثر Consumableها پس از مرگ، منحصراً در محیط ریدها",
+     "متعادل‌سازی مکانیک باس‌ها به نحوی که به تعداد کمتری از آیتم‌های مصرفی نیاز باشد"
+    ]
+   },
+   {
+    "t": "note",
+    "x": "برخی از بازیکنان نگران اثر منفی اضافه شدن چنین فروشنده‌هایی روی شغل‌هایی نظیر Alchemy و Herbalism هستند.",
+    "kind": "warn"
+   },
+   "شرکت Blizzard پیش از این اقداماتی چون تضعیف باس‌ها، کاهش پیش‌نیازهای ساخت، بهبود محتویات Damaged Undermine Supply Crate با جوایز بهتر، بهبود Gear رید و تغییرات تیونینگ کلاس‌ها را اجرا کرده است؛ با این حال اعتراضات بازیکنان نشان می‌دهد آن‌ها وضعیت فعلی را ناکافی دانسته و خواهان اقدامات بیشتری هستند."
+  ],
+  "tags_fa": [
+   "WoW Forever",
+   "رید",
+   "Consumables"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-18T00:58:55Z"
+ }
 }
