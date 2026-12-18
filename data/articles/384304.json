@@ -63,12 +63,35 @@
   ],
   "chars": 418
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384304/1.png",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384304/1.png"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384304/1.png",
+ "article_fa": {
+  "title_fa": "غیرفعال شدن ناگهانی Auction House در ریلم‌های NA بازی WoW: Forever",
+  "lead_fa": "بخش Auction House در سرورهای آمریکای شمالی WoW: Forever به‌طور ناگهانی از دسترس خارج شد و امکان خرید و فروش آیتم‌ها برای بازیکنان مسدود گردید.",
+  "body_fa": [
+   "در سرورهای NA بازی WoW: Forever، بخش Auction House به‌طور کامل بسته شده است و بازیکنان نمی‌توانند هیچ آیتمی را خرید یا فروش کنند.",
+   "گزارش‌های ارائه‌شده از سوی بازیکنان نشان می‌دهد که این غیرفعال‌سازی در چندین Ruleset مختلف روی ریلم‌های آمریکای شمالی رخ داده است.",
+   {
+    "t": "note",
+    "x": "تاکنون هیچ اطلاعیه یا توضیحی درباره علت وقوع این مشکل منتشر نشده است و خرید و فروش آیتم‌ها تا زمان برطرف شدن ایراد متوقف خواهد بود.",
+    "kind": "warn"
+   }
+  ],
+  "tags_fa": [
+   "مشکلات فنی",
+   "WoW Forever",
+   "Auction House"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-18T22:43:24Z"
+ }
 }
