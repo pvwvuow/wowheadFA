@@ -104,12 +104,51 @@
   ],
   "chars": 1023
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384283/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384283/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384283/1.jpg",
+ "article_fa": {
+  "title_fa": "بازگشت مانت‌های قدیمی فروشگاه با بسته انتخابی Build-A-Bundle",
+  "lead_fa": "بسته جدیدی با نام Build-A-Bundle در فروشگاه داخل بازی فعال شده است که امکان انتخاب مانت‌ها و پت‌های قدیمی را به بازیکنان می‌دهد.",
+  "body_fa": [
+   "بسته جدید Build-a-Bundle با قیمت ۴۰ دلار در فروشگاه داخل بازی World of Warcraft در دسترس قرار گرفته است و شامل مانت‌هایی می‌شود که پیش‌تر از فروشگاه حذف شده بودند. این بسته در حال حاضر در فروشگاه آنلاین موجود نیست و خرید آن تنها از طریق فروشگاه داخل بازی امکان‌پذیر است.",
+   "خریداران با پرداخت این ۴۰ دلار می‌توانند ۴ آیتم را از میان فهرستی شامل ۹ مانت و پت انتخاب کنند. موارد قابل انتخاب در تصویر این بسته به شرح زیر هستند:",
+   {
+    "t": "ul",
+    "xs": [
+     "[[item:Gargantuan Grrloc]] — مانت پیشین اشتراک ۱۲ ماهه در سال ۲۰۲۲",
+     "[[item:Ginormous Grrloc]] — مانت پیشین اشتراک ۱۲ ماهه در سال ۲۰۲۳",
+     "[[item:Telix the Stormhorn]] — مانت پیشین اشتراک ۱۲ ماهه در سال ۲۰۲۲",
+     "[[item:Gleaming Moonbeast's Reins]] — مانت پیشین اشتراک ۱۲ ماهه در سال ۲۰۲۴",
+     "[[item:Winged Guardian]] — مانت پیشین فروشگاه",
+     "[[item:Grinning Reaver]] — مانت پیشین فروشگاه که اکنون در Trading Post با ۶۳۰ ارز Trader's Tender عرضه می‌شود",
+     "[[item:Warforged Nightmare]] — مانت پیشین فروشگاه که اکنون در Trading Post با ۷۰۰ ارز Trader's Tender عرضه می‌شود",
+     "[[item:Nibbles]] — پت نسخه Collector's Edition افزونه Legion",
+     "[[item:Guardian Cub]] — پت پیشین فروشگاه"
+    ]
+   },
+   {
+    "t": "note",
+    "x": "این باندل تنها در فروشگاه داخل بازی در دسترس است و در فروشگاه آنلاین Battle.net وجود ندارد.",
+    "kind": "info"
+   },
+   "بسیاری از این گزینه‌ها در حال حاضر در فروشگاه Battle.net موجود نیستند و این فرصت مناسبی برای تهیه مانت‌ها و پت‌های قدیمی محسوب می‌شود."
+  ],
+  "tags_fa": [
+   "فروشگاه بلیزارد",
+   "مانت",
+   "پت",
+   "Build-A-Bundle"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-18T02:51:02Z"
+ }
 }
