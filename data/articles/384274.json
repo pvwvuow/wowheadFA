@@ -329,7 +329,7 @@
   ],
   "chars": 3932
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384274/1.jpg",
@@ -339,5 +339,54 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384274/1.jpg",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. * Quota exceeded for metric: generativelanguage.goog)",
  "hold_count": 1,
- "hold_at": "2026-12-18T02:52:29Z"
+ "hold_at": "2026-12-18T02:52:29Z",
+ "article_fa": {
+  "title_fa": "بررسی ست تیر Balance Druid در پچ 12.2 و تأثیر دمیج Void",
+  "lead_fa": "با آغاز سرور تست پچ 12.2، ست تیر Raiment of Elune's Chosen برای Balance Druid دستخوش بازبینی و تیونینگ شده و نقاط قوت و ضعف عملکردی آن مورد ارزیابی قرار گرفته است.",
+  "body_fa": [
+   "در سرور تست پچ 12.2 برای آخرین به‌روزرسانی بزرگ محتوایی Midnight، نگاهی به طراحی و عملکرد ست تیر جدید Balance Druid با نام Raiment of Elune's Chosen انداخته شده است. با توجه به ضعیف بودن قدرت اولیه، این ست دستخوش تغییرات عددی شد تا به سطح استاندارد برسد.",
+   {
+    "t": "h",
+    "x": "تغییرات عددی و ساختار ست"
+   },
+   "تغییرات اعمال‌شده روی بونوس‌های ست به شرح زیر گزارش شده است:",
+   {
+    "t": "ul",
+    "xs": [
+     "بخش ۲ تکه Midnight Season 3: افزایش ۷۰٪ دمیج Voidfire.",
+     "بخش ۴ تکه Midnight Season 3: افزایش ۲۰٪ دمیج Voidfire (که قبلاً ۱۰٪ بود).",
+     "تولید Astral Power توسط Voidfire به میزان ۶ عدد (که قبلاً ۵ عدد بود)."
+    ]
+   },
+   "این ست دارای ۳ بخش اصلی است که با فعال‌سازی Voidfire Beam به صورت آنی اعمال می‌شوند: یک بخش صرفاً آسیب‌رسان که پس از باف‌ها تقریباً 7.5% دمیج می‌دهد، یک بخش تولیدکننده که تقریباً 1.5 برابر Nature's Balance ارزش دارد، و در نهایت تأثیری شبیه به نسخهٔ بهبودیافتهٔ Sculpt the Stars.",
+   "فعال‌سازی این توانایی هنگام مصرف Astral Power شانس رخ دادن دارد؛ با این حال برخلاف تلنت قدیمی Primordial Arcanic Pulsar، مواردی مانند پرک‌های Starweaver یا Touch the Cosmos باعث فعال شدن آن نمی‌شوند. نرخ فعال‌سازی این ست تقریباً 10 بار در دقیقه است و در مجموع میانگین افزایش دمیج آن به ۹٪ می‌رسد.",
+   {
+    "t": "h",
+    "x": "نقاط قوت در گیم‌پلی"
+   },
+   "در طراحی این ست، تولید بیشتر Astral Power و کاهش کول‌داون روی Eclipse فراهم شده است. منابع تولیدشده به بازه‌های انفجاری Balance of All Things کمک کرده و امکان زنجیر کردن Starsurge بیشتر را در ابتدای هر Eclipse جدید فراهم می‌سازد. بخش کاهش کول‌داون همچنین راه‌حلی موقت برای مشکل معرفی‌شده با Eclipse در پچ 12.0 است که بازیکنان را ملزم به مصرف منابع در خارج از بازه Eclipse می‌کرد. افزون بر این، هماهنگی مناسبی با بازطراحی جدید Keeper of the Grove ایجاد می‌شود.",
+   {
+    "t": "h",
+    "x": "چالش‌ها و مسأله دمیج Void"
+   },
+   "به طور معمول، سهم دمیج ست‌های تیر بین ۷٪ تا ۱۵٪ است و نمی‌توان بخش تولید منابع را بیش از حد قوی کرد، زیرا چرخش کلس را مختل می‌کند. بنابراین بخش عمده بودجه این ست به اثر شانس‌محور آسیب‌رسان اختصاص یافته است.",
+   {
+    "t": "note",
+    "x": "آسیب توانایی Voidfire Beam از نوع Shadow است، در حالی که Mastery کلاس Balance Druid تنها بر آسیب‌های Nature، Arcane یا Astral اثر می‌گذارد. پیشنهاد شده برای بهره‌مندی از Mastery، نوع آسیب این توانایی به Cosmic تغییر یابد.",
+    "kind": "warn"
+   },
+   "وابستگی به دمیج Shadow سبب افت ارزش Mastery نسبت به فصل‌های گذشته می‌شود. این کاهش روی آسیب بازه‌های Incarnation اثر منفی گذاشته و در کنار بازطراحی جدید Keeper of the Grove، توانایی دمیج انفجاری را کاهش می‌دهد."
+  ],
+  "tags_fa": [
+   "پچ 12.2",
+   "Balance Druid",
+   "ست تیر",
+   "Midnight"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-18T09:02:26Z"
+ }
 }

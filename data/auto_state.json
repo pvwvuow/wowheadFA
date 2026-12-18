@@ -1,6 +1,6 @@
 {
  "day": "2026-12-18",
- "published_today": 2,
+ "published_today": 5,
  "held": {
   "384290": {
    "reason": "عددِ بدون منبع در مقاله: 2 | G5 English token not in source: npc | G5 English token not in source: craftsman's",
@@ -31,6 +31,16 @@
    "reason": "G4 numbers from source missing in article: 10, 15, 18, 2026, 22, 24, 30, 383543",
    "at": "2026-12-18T08:27:52Z",
    "at_ts": 1797582472.066832
+  },
+  "384266": {
+   "reason": "جدول و پاراگراف پایانی حاوی داده‌های ساختگی مانند «بیلد 1.60.2»، «ساعت 2:38 بعدازظهر و بازه 20 الی 28 دقیقه‌ای» و ادغام اطلاعات بی‌ربط ستون کناری و کدهای صفحه به عنوان اطلاعات فنی حمله است که در منبع وجود ندارد.",
+   "at": "2026-12-18T09:14:12Z",
+   "at_ts": 1797585252.757623
+  },
+  "384253": {
+   "reason": "G4 numbers from source missing in article: 1.60.1, 1.60.2, 10, 11, 12, 13, 14, 15",
+   "at": "2026-12-18T09:15:32Z",
+   "at_ts": 1797585332.9334
   }
  },
  "ingest_fails": {
@@ -47,60 +57,10 @@
   "383519": 1,
   "383518": 1
  },
- "updated_at": "2026-12-18T08:31:47Z",
+ "updated_at": "2026-12-18T09:15:32Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "384266",
-    "ts": "2026-12-17T22:47:46Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 22.4,
-    "attempts": 1
-   },
-   {
-    "id": "384253",
-    "ts": "2026-12-17T22:47:54Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 8.9,
-    "attempts": 1
-   },
-   {
-    "id": "384223",
-    "ts": "2026-12-17T22:48:17Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 22.4,
-    "attempts": 1
-   },
-   {
-    "id": "384130",
-    "ts": "2026-12-17T22:48:59Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 42.4,
-    "attempts": 1
-   },
-   {
-    "id": "384044",
-    "ts": "2026-12-17T22:49:16Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 16.3,
-    "attempts": 1
-   },
    {
     "id": "384039",
     "ts": "2026-12-17T22:49:45Z",
@@ -4050,6 +4010,56 @@
     "warns": 0,
     "sec": 100.5,
     "attempts": 0
+   },
+   {
+    "id": "384275",
+    "ts": "2026-12-18T08:59:48Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 266.0,
+    "attempts": 1
+   },
+   {
+    "id": "384274",
+    "ts": "2026-12-18T09:02:26Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 157.8,
+    "attempts": 1
+   },
+   {
+    "id": "384273",
+    "ts": "2026-12-18T09:05:20Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 174.2,
+    "attempts": 2
+   },
+   {
+    "id": "384266",
+    "ts": "2026-12-18T09:14:12Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 531.9,
+    "attempts": 2
+   },
+   {
+    "id": "384253",
+    "ts": "2026-12-18T09:15:32Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 80.2,
+    "attempts": 2
    }
   ]
  }
