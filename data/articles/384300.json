@@ -150,12 +150,51 @@
   ],
   "chars": 1381
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384300/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384300/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384300/1.jpg",
+ "article_fa": {
+  "title_fa": "پیش‌نمایش Trading Post ژانویه ۲۰۲۷؛ ماونت و پت دایناسوری جدید",
+  "lead_fa": "بلیزارد در خلاصهٔ هفتگی World of Warcraft از یک ماونت و پت جدید برای Trading Post ژانویه ۲۰۲۷ رونمایی کرد.",
+  "body_fa": [
+   "در پیش‌نمایش ارائه‌شده برای ژانویه ۲۰۲۷، مواردی از یک دوران فراموش‌شده به Trading Post می‌آیند که شامل ماونت دایناسوری [[item:Thundering Primal Stegodon]] و پت [[item:Grump]] است.",
+   {
+    "t": "quote",
+    "x": "با این همه تیغ و برآمدگی، نزدیک شدن به هیچ‌کدام از دو سر آن امن نیست.",
+    "by": "Blizzard"
+   },
+   "این مجموعه با تمرکز بر تم وحشی و کهن ارائه می‌شود و علاوه بر ماونت یادشده، شامل ظاهرهای مختلف transmog خواهد بود.",
+   {
+    "t": "h",
+    "x": "موقعیت‌های دسترسی به Trading Post"
+   },
+   "بازیکنان برای بررسی موارد در دسترس می‌توانند به پایگاه‌های تجاری در شهرهای مختلف سر بزنند:",
+   {
+    "t": "ul",
+    "xs": [
+     "شعبهٔ T&W (Tawney and Wilder) درست بیرون از Mage District در Stormwind",
+     "پایگاه Zen’shiri Trading Post در کنار Grommash Hold در Orgrimmar",
+     "بخش The Foregrounds در شهر Dornogal واقع در Isle of Dorn",
+     "شهر تجدیدشدهٔ Silvermoon City با حضور نمایندگان هر دو گروه Tawney and Wilder و Zen’shiri Trading Post"
+    ]
+   },
+   "بازیکنان جدید یا کسانی که با گسترش‌دهندهٔ Midnight به World of Warcraft بازمی‌گردند، می‌توانند با سر زدن به Trading Post با نحوهٔ کارکرد آن و روش‌های کسب Trader's Tender بیشتر از طریق Traveler's Log آشنا شوند."
+  ],
+  "tags_fa": [
+   "Trading Post",
+   "ماونت",
+   "Midnight",
+   "پت"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-18T22:48:04Z"
+ }
 }
