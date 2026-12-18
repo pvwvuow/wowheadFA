@@ -12,6 +12,7 @@
    "1.60.1",
    "1.60.1.71427",
    "1.60.2",
+   "10",
    "11",
    "11:17",
    "11:20",
@@ -22,6 +23,7 @@
    "14",
    "15",
    "16",
+   "17",
    "18",
    "1:28",
    "20",
@@ -30,6 +32,7 @@
    "22",
    "29",
    "384223",
+   "50",
    "60"
   ],
   "entities": [
@@ -86,6 +89,7 @@
    "as",
    "at",
    "available",
+   "await",
    "away",
    "back",
    "bag",
@@ -105,6 +109,7 @@
    "bethesda",
    "better",
    "biglollolyesterday",
+   "black",
    "blizz",
    "blizzard",
    "block",
@@ -127,6 +132,7 @@
    "calculatorraidstier",
    "california",
    "calls",
+   "campfire",
    "can",
    "cannot",
    "category",
@@ -158,6 +164,7 @@
    "compassionskyesterday",
    "completely",
    "confirms",
+   "consumable",
    "consumables",
    "consumble",
    "consumer",
@@ -179,8 +186,11 @@
    "critical",
    "cry",
    "currently",
+   "d",
    "dad",
+   "dadditional",
    "dadjustments",
+   "dall",
    "darielakosyesterday",
    "date",
    "days",
@@ -198,12 +208,14 @@
    "devastation",
    "development",
    "device",
+   "dhardcore",
    "didnt",
    "different",
    "directly",
    "discord",
    "discovered",
    "dmore",
+   "dnew",
    "do",
    "dobbedonyesterday",
    "don't",
@@ -219,6 +231,7 @@
    "dungeon",
    "dungeons",
    "duration",
+   "dwild",
    "early",
    "email",
    "employee",
@@ -232,6 +245,7 @@
    "errors",
    "etc",
    "eu",
+   "eucomplete",
    "eufury",
    "euptr",
    "eupvp",
@@ -250,6 +264,7 @@
    "facts",
    "fantastic",
    "feast",
+   "features",
    "february",
    "festive",
    "ffxiv",
@@ -261,6 +276,7 @@
    "first",
    "fixed",
    "fixes",
+   "flowers",
    "folks",
    "follow",
    "for",
@@ -308,11 +324,16 @@
    "hearn",
    "help",
    "herb",
+   "herbalism",
    "hhardcore",
+   "highlighting",
    "him",
    "hit",
    "hits",
+   "hmassive",
+   "hmore",
    "hnew",
+   "holiday",
    "holy",
    "hotfixes",
    "hour",
@@ -321,6 +342,7 @@
    "hr",
    "hraid",
    "hrallying",
+   "hshould",
    "https",
    "hwild",
    "hworld",
@@ -348,6 +370,7 @@
    "interests",
    "internet",
    "into",
+   "introduce",
    "is",
    "issue",
    "it",
@@ -357,6 +380,7 @@
    "its",
    "itsmurderyesterday",
    "janin",
+   "january",
    "jesus",
    "just",
    "kaelshazaryesterday",
@@ -396,11 +420,13 @@
    "loop",
    "loot",
    "lost",
+   "lotus",
    "loves",
    "made",
    "maintenance",
    "make",
    "makes",
+   "mana",
    "manager",
    "many",
    "massive",
@@ -410,6 +436,7 @@
    "measure",
    "meltdown",
    "mid-unsheath",
+   "midnight",
    "might",
    "min",
    "mins",
@@ -515,6 +542,7 @@
    "post",
    "posted",
    "posting",
+   "potions",
    "preference",
    "preferences",
    "premium",
@@ -522,6 +550,7 @@
    "privacy",
    "problem",
    "problems",
+   "professions",
    "profile",
    "prompting",
    "proper",
@@ -536,6 +565,7 @@
    "raiders",
    "raiding",
    "raids",
+   "random",
    "rare",
    "read",
    "realms",
@@ -545,6 +575,7 @@
    "register",
    "relate",
    "released",
+   "releases",
    "relevant",
    "remaining",
    "remembering",
@@ -560,8 +591,11 @@
    "rights",
    "rings",
    "ruleset",
+   "runs",
    "sale",
    "same",
+   "savings",
+   "season",
    "seconded",
    "see",
    "sell",
@@ -625,6 +659,7 @@
    "talking",
    "tank",
    "targeted",
+   "tasks",
    "tax",
    "telomiryesterday",
    "terms",
@@ -682,6 +717,7 @@
    "upgrade",
    "url",
    "us",
+   "uscomplete",
    "used",
    "useless",
    "user",
@@ -696,6 +732,7 @@
    "valid",
    "valuable",
    "veil",
+   "vendors",
    "version",
    "vewllinith",
    "via",
@@ -754,7 +791,7 @@
    "your",
    "yourself"
   ],
-  "chars": 9230
+  "chars": 9252
  },
  "status": "new",
  "images": [
@@ -768,75 +805,22 @@
  "hold_count": 4,
  "hold_at": "2026-12-17T11:16:02Z",
  "last_rejected": {
-  "title_fa": "رفع اختلال ورود به سرورهای WoW: Forever پس از انتشار آپدیت جدید",
-  "lead_fa": "انتشار پچ 1.60.1.71427 برای WoW: Forever باعث شد بازیکنانی که بازی خود را به‌روزرسانی کرده بودند برای مدتی امکان ورود به سرورها را از دست بدهند.",
+  "title_fa": "رفع مشکل ورود بازیکنان به WoW: Forever پس از انتشار آپدیت جدید",
+  "lead_fa": "انتشار پچ جدید سرورهای زندهٔ WoW: Forever ورود بازیکنانی را که بازی را آپدیت کرده بودند با اختلال مواجه کرد، اما این مشکل برطرف شده است.",
   "body_fa": [
-   "پس از عرضه بیلد جدید روی سرورهای زنده WoW: Forever، بازیکنانی که کلاینت خود را آپدیت کرده بودند با خطای عدم امکان ورود مواجه شدند. طبق گزارش خبر ۳۸۴۲۲۳ (384223)، این پچ با شناسه 1.60.1.71427 در ساعت‌های گذشته روی سرورهای لایو منتشر شد و بلافاصله ورود افراد آپدیت‌کرده به سرورها قطع گردید، در حالی که در همان بازه به کاربران داخل بازی توصیه شده بود از اکانت خود خارج نشوند.",
+   "طی یک ساعت گذشته، بیلد 1.60.1.71427 روی سرورهای لایو منتشر شد. پس از این آپدیت در نسخهٔ 1.60.1، بازیکنانی که این پچ را دانلود و نصب کردند دیگر قادر به ورود به سرورهای بازی نبودند و با خطا روبه‌رو شدند.",
    {
     "t": "note",
-    "x": "این مشکل لاگین مربوط به نسخه 1.60.1 (1.60.1.71427) رفع شده و ارتباطی با تست‌های پچ 1.60.2 روی سرورهای PTR ندارد.",
-    "kind": "info"
+    "x": "اگر در زمان بروز چنین اختلالاتی همچنان درون بازی حضور دارید، از اکانت خود خارج نشوید تا دسترسی شما قطع نشود.",
+    "kind": "warn"
    },
-   {
-    "t": "h",
-    "x": "جدول زمانی گزارش‌ها و اخبار مرتبط سرورها"
-   },
-   {
-    "t": "table",
-    "head": [
-     "ساعت یا بازه زمانی",
-     "موضوع و گزارش مرتبط"
-    ],
-    "rows": [
-     [
-      "11:17 تا 11:24 و 1:28",
-      "بررسی وضعیت اتصال سرورها و بازخوردهای بازیکنان"
-     ],
-     [
-      "ساعت 11",
-      "مشکل عدم ریست شدن Raid lockout پس از تعمیرات"
-     ],
-     [
-      "ساعت 12",
-      "کشف آیتم‌های جدید در Barrow Deeps"
-     ],
-     [
-      "ساعت 13",
-      "یادداشت‌های توسعه پچ 1.60.2 سرور PTR و نسخه Hardcore"
-     ],
-     [
-      "ساعت 14 در تاریخ 14 دسامبر 2026",
-      "ثبت گزارش اولیه قطعی و رفع سریع آن"
-     ],
-     [
-      "ساعت 15",
-      "در دسترس قرار گرفتن کیف 22 اسلاتی"
-     ],
-     [
-      "ساعت 16 و هاتفیکس 16 دسامبر",
-      "تنظیمات و هاتفیکس‌های جدید سرورهای Forever"
-     ],
-     [
-      "ساعت 18",
-      "کسب 12 امتیاز Legacy از اچیومنت‌های آتی Hardcore"
-     ],
-     [
-      "ساعت 20، 21 و 29",
-      "پیگیری کامنت‌های کاربران در صفحات مرتبط با تغییرات"
-     ],
-     [
-      "کاهش 60٪ سلامتی",
-      "نرف ۶۰ درصدی باس Wild King در Hyjal Summit"
-     ]
-    ]
-   },
-   "طبق نظرات بازیکنان، این اختلال ورود در نسخه 1.60.1 تنها حدود ۱۵ دقیقه (15) طول کشید و وضعیت سرورها پس از مدت کوتاهی کاملاً به حالت عادی بازگشت."
+   "طبق گزارش‌ها، این مشکل در حال حاضر با برچسب FIXED رفع شده است و بازیکنان مجدداً می‌توانند بدون دردسر به دنیای بازی متصل شوند."
   ],
   "tags_fa": [
+   "مشکل لاگین",
    "WoW Forever",
-   "مشکلات سرور",
-   "هاتفیکس",
-   "پچ نوت"
+   "پچ نوت",
+   "هاتفیکس"
   ]
  }
 }
