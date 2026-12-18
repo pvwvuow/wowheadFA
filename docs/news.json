@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T11:17:55Z",
+ "generated": "2026-12-18T13:14:55Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -401,6 +401,87 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384280/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384275,
+   "slug": "good-but-could-be-better-windwalker-monk-patch-12-2-tier-set-review",
+   "title_fa": "بررسی ست تیر Windwalker Monk در پچ 12.2: خوب اما نیازمند بهبود",
+   "lead_fa": "با آغاز پچ 12.2 در سرور PTR، ست Burden of the Ox's Chosen برای Windwalker Monk مورد بررسی قرار گرفته است؛ ستی متمرکز بر Rushing Wind Kick که در کنار نقاط قوت تک‌هدف، چالش‌هایی در AoE به همراه دارد.",
+   "body_fa": [
+    "با در دسترس قرار گرفتن پچ 12.2 در سرور PTR، جزئیات ست‌های جدید برای آخرین پچ محتوایی اصلی افزونهٔ Midnight مشخص شده است. ست Burden of the Ox's Chosen برای تخصص Windwalker Monk طراحی شده و عملکرد آن پیرامون توانایی Rushing Wind Kick شکل گرفته است.",
+    {
+     "t": "h",
+     "x": "بونوس‌های ست Burden of the Ox's Chosen"
+    },
+    "بخش‌های دو تکه و چهار تکه این ست روی قابلیت‌های اصلی این تخصص و آسیب Void تمرکز دارند:",
+    {
+     "t": "ul",
+     "xs": [
+      "بخش 2pc: اجرای Rushing Wind Kicks باعث ایجاد یک انفجار Void می‌شود که به دشمنان در شعاع 10 یاردی آسیب می‌زند؛ این آسیب فراتر از ۵ هدف کاهش می‌یابد و به هدف اصلی شما ۱۰۰٪ دمیج اضافه وارد می‌کند.",
+      "بخش 4pc: توانایی Fists of Fury ۳۵٪ شانس دارد که Rushing Wind Kick را فعال کند و همچنین دمیج انفجارهای Void شما ۵۰٪ افزایش می‌یابد."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "نقاط قوت ست در سیزن ۳"
+    },
+    "این ست بر خلاف ست سیزن ۲ پیچیدگی مدیریتی چندانی ایجاد نمی‌کند. در سیزن ۲ با وجود قدرت بالای AoE که به بیش از ۳۰٪ می‌رسید، نیاز به مدیریت باف‌های جدید وجود داشت. در سیزن جدید استفاده از Spinning Crane Kick در شرایط تک‌هدف یا اهداف کم کاهش می‌یابد و بازیکنان شانس دریافت شارژهای اضافه برای Rushing Wind Kick خواهند داشت که تا ۲ شارژ روی هم ذخیره می‌شود.",
+    {
+     "t": "note",
+     "x": "تمرکز آسیب این ست و دمیج هدف اصلی آن باعث ارتقای عملکرد در نبردهای تک‌هدف و باس‌ها می‌شود، هرچند اثر آن در موقعیت‌های چندهدفی محدودتر است.",
+     "kind": "info"
+    },
+    {
+     "t": "h",
+     "x": "چالش‌ها و نگرانی‌های موجود"
+    },
+    "بررسی‌ها نشان می‌دهد چند بخش از ساختار فعلی می‌تواند برای بازیکنان چالش‌برانگیز باشد:",
+    {
+     "t": "ul",
+     "xs": [
+      "Hero Talents: شانس‌های اضافی Rushing Wind Kick نیاز به GCD خالی دارند. Conduit of the Celestials معمولاً در زمان کول‌داون‌ها دچار قفل GCD می‌شود، در حالی که Shado-pan به دلیل دسترسی بیشتر به زمان‌های خالی ممکن است دست بالا را در سیزن ۳ داشته باشد.",
+      "استفاده از Whirling Dragon Punch: فعال شدن Rushing Wind Kick کول‌داون Rising Sun Kick را ریست می‌کند؛ این موضوع فعال‌سازی Whirling Dragon Punch را که نیازمند در کول‌داون بودن هم‌زمان Rising Sun Kick و Fists of Fury است دشوارتر می‌سازد.",
+      "دمیج AoE: توانایی Rushing Wind Kick دمیج را تقسیم می‌کند و به ازای هر هدف تا ۵ هدف ۶٪ دمیج می‌گیرد. افت شدید سهم ست نسبت به سیزن ۲ ممکن است در Mythic+ بسیار محسوس باشد."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "پیشنهادهای مطرح‌شده برای بهبود ست"
+    },
+    "جامعهٔ بازیکنان راه‌حل‌هایی را برای برطرف کردن این موارد مطرح کرده‌اند:",
+    {
+     "t": "ul",
+     "xs": [
+      "افزایش ثبات با تغییر در شانس فعال‌سازی یا اسکیل شدن آن با Haste، Mastery یا Critical Strike، یا حذف کامل متغیر شانس.",
+      "اصلاح فرمول محاسباتی Rushing Wind Kick و دمیج Void برای اهداف بالاتر از ۵ عدد به جای تقسیم خالص دمیج.",
+      "شلیک خودکار Rushing Wind Kick به جای فشردن دستی دکمه برای جلوگیری از پر شدن بیش از حد GCD.",
+      "مصرف هم‌زمان هر دو شارژ در صورت در دسترس بودن و دو برابر کردن دمیج، مشابه کارکرد Putrefy در Unholy Death Knight.",
+      "اسکیل شدن آسیب Void با ویژگی‌های شخصیت به‌ویژه Mastery.",
+      "حذف پیش‌نیاز کول‌داون برای Whirling Dragon Punch یا تغییر آن به یک توانایی Passive که با قرار گرفتن هم‌زمان هر دو اسکیل در کول‌داون به صورت خودکار فعال شود."
+     ]
+    }
+   ],
+   "tags_fa": [
+    "پچ 12.2",
+    "Windwalker Monk",
+    "Midnight",
+    "ست تیر"
+   ],
+   "items": [],
+   "title_en": "Good, but Could be Better: Windwalker Monk Patch 12.2 Tier Set Review",
+   "source_url": "https://www.wowhead.com/news=384275",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384275-good-but-could-be-better-windwalker-monk-patch-12-2-tier-set-review.html",
+   "published_at": "2026-12-17T16:00:00Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384275/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384275/1.jpg",
      "cap": ""
     }
    ]
@@ -3770,84 +3851,6 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384190,
-   "slug": "massive-wow-forever-raid-nerfs-to-barrow-deeps-and-hyjal-summit-25-mel",
-   "title_fa": "تضعیف گسترده ریدهای Barrow Deeps و Hyjal Summit در WoW: Forever",
-   "lead_fa": "شرکت Blizzard با انتشار هاتفیکس‌های زنده، میزان سلامتی و دمیج دشمنان را در ریدهای جدید Barrow Deeps و Hyjal Summit به شکل چشمگیری کاهش داد.",
-   "body_fa": [
-    "به‌دنبال بازگشایی ریدهای Barrow Deeps، Hyjal Summit و Onyxia's Lair در روز گذشته، سازندگان با بررسی عملکرد بازیکنان تصمیم گرفتند تغییرات کاهشی قابل‌توجهی روی درجه سختی باس‌ها و دشمنان اعمال کنند.",
-    {
-     "t": "quote",
-     "x": "نتیجه‌گیری ما امروز این بوده است: بسیاری از باس‌های اولیه در این ریدها آسیب بیش از حدی وارد می‌کنند یا سلامتی بسیار بالایی دارند، و ملزومات هیلینگ فراتر از حد مورد نظر ما است.",
-     "by": "Blizzard"
-    },
-    {
-     "t": "h",
-     "x": "تغییرات رید Barrow Deeps"
-    },
-    "میزان Melee damage تمام دشمنان در این رید ۲۵٪ کاهش یافته است. در کنار آن، تغییرات زیر روی ترش‌ها و باس‌ها اعمال شد:",
-    {
-     "t": "ul",
-     "xs": [
-      "کاهش ۱۲٪ دمیج Poison Spray از Deepfrost Webspinner و کاهش تناوب تیک‌های دمیج دوره‌ای Poison Charge از Deepfrost Matriarch",
-      "کاهش ۱۰٪ دمیج Frost Breath از Deepscar Wendigo و کاهش ۱۰٪ دمیج Rend Flesh از Deepscar Hunter",
-      "دشمن Deepscar Brute: کاهش ۳۰٪ دمیج War Stomp، کاهش ۴۰٪ دمیج Cleave و محدود شدن زنجیره آن به ۳ هدف (پیش‌تر ۵ هدف)، و کاهش ۳۰٪ دمیج Execute",
-      "باس Chillhowl: کاهش ۲۰٪ سلامتی، کاهش ۱۰٪ دمیج Blizzard و رفع مشکلی که موجب اصابت دوبرابری Stalagmite Upheaval با یک کست می‌شد",
-      "باس Khalith the Dreadspinner: کاهش ۱۰٪ سلامتی Broodweaver Arrax و خود Khalith the Dreadspinner، به‌همراه کاهش ۱۰٪ دمیج برخورد اولیه Ruinous Blight بدون تغییر دمیج دوره‌ای",
-      "باس Amethrax: کاهش ۱۰٪ دمیج Geode Pulse",
-      "باس Elder Tangleclaw: کاهش ۲۰٪ سلامتی هر چهار توتم (Earth، Fire، Wind، Water)، کاهش ۲۰٪ سلامتی خود باس و کاهش ۲۰٪ سلامتی Crushing Waters",
-      "باس Well of Sorrow: کاهش ۲۰٪ سلامتی باس، کاهش ۲۰٪ سلامتی Corrupted Tears و کاهش دمیج Power Overwhelming به میزان ۲۰٪ به ازای هر استک"
-     ]
-    },
-    {
-     "t": "h",
-     "x": "تغییرات رید Hyjal Summit"
-    },
-    "در Hyjal Summit نیز Melee damage تمامی دشمنان ۲۵٪ کاهش یافته و تغییرات اختصاصی دیگری بر باس‌ها و ترش‌ها اعمال شده است:",
-    {
-     "t": "ul",
-     "xs": [
-      "دشمن Snow Giant: مهارت Frostbolt Volley اکنون به ۱۰ هدف اصابت می‌کند (پیش‌تر ۱۵ هدف)، دمیج آن ۲۰٪ افزایش یافته و دفعات کست آن کمتر شده است؛ دمیج Frost Nova نیز ۵۰٪ کاهش یافت",
-      "باس Bandalar: کاهش ۲۰٪ سلامتی باس، کاهش ۲۰٪ سلامتی Treants و کاهش ۱۵٪ دمیج هاله Thorns",
-      "دشمنان Time-Lost Battalion: کاهش ۱۰٪ دمیج Chaotic Attack و کاهش ۱۰٪ دمیج Phasic Rend",
-      "باس Old Gloomlurker: کاهش ۲۵٪ سلامتی Mist-Forgotten Horrors و کاهش ۱۰٪ دمیج Gruesome Wail",
-      "باس Elder Minderel: کاهش ۱۰٪ سلامتی Ala'ro و خود باس، در کنار کاهش ۱۰٪ دمیج مستقیم و دوره‌ای Moonfire",
-      "باس Ancient of Decay: کاهش ۲۰٪ سلامتی و کاهش ۲۰٪ دمیج Mycosis",
-      "باس Gharalis: کاهش ۱۰٪ دمیج اولیه و کاهش ۲۰٪ دمیج دوره‌ای Boiling Scream",
-      "باس Anara Chillwind: کاهش ۲۰٪ سلامتی",
-      "باس The Wild King: کاهش ۱۰٪ دمیج Dreamfall و رفع باگی که گاه مانع کست Dreamfall یا Convoke the Spirits می‌شد"
-     ]
-    },
-    {
-     "t": "note",
-     "x": "کوئست The Wild King Must Die پس از پاک‌سازی Hyjal Summit پاداشی نمی‌دهد؛ این باگ در هفته آینده برطرف می‌شود و پاداش کسانی که آن را کامل کرده‌اند در هاتفیکس بعدی تعلق خواهد گرفت.",
-     "kind": "warn"
-    },
-    "تیم توسعه اعلام کرده که هدف این تغییرات، روان‌تر کردن سختی انکانترها، سبک‌تر کردن فشار هیل ناشی از دمیج‌های غیرقابل‌اجتناب و کوتاه‌تر کردن مبارزات برای مدیریت بهتر مانای بازیکنان است."
-   ],
-   "tags_fa": [
-    "WoW Forever",
-    "هاتفیکس",
-    "تضعیف رید",
-    "Barrow Deeps"
-   ],
-   "items": [],
-   "title_en": "Massive WoW: Forever Raid Nerfs to Barrow Deeps and Hyjal Summit - 25% Melee Damage Across the Board",
-   "source_url": "https://www.wowhead.com/news=384190",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384190-massive-wow-forever-raid-nerfs-to-barrow-deeps-and-hyjal-summit-25-mel.html",
-   "published_at": "2026-12-10T23:22:52Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384190/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384190/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
@@ -3857,13 +3860,6 @@
    "url": "https://www.wowhead.com/news=384281",
    "category": "Forever",
    "published_at": "2026-12-17T18:12:48Z"
-  },
-  {
-   "id": 384275,
-   "title_en": "Good, but Could be Better: Windwalker Monk Patch 12.2 Tier Set Review",
-   "url": "https://www.wowhead.com/news=384275",
-   "category": "PTR",
-   "published_at": "2026-12-17T16:00:00Z"
   },
   {
    "id": 384266,
@@ -4006,13 +4002,6 @@
    "published_at": "2026-12-01T15:55:54Z"
   },
   {
-   "id": 384011,
-   "title_en": "All Known Biomes in WoW: Forever - Where to Find Them, How to Gear For Them",
-   "url": "https://www.wowhead.com/news=384011",
-   "category": "Forever",
-   "published_at": "2026-12-01T15:00:00Z"
-  },
-  {
    "id": 383986,
    "title_en": "Revelation Enchant Nerfed in WoW: Forever",
    "url": "https://www.wowhead.com/news=383986",
@@ -4039,13 +4028,6 @@
    "url": "https://www.wowhead.com/news=383967",
    "category": "Forever",
    "published_at": "2026-11-23T19:39:02Z"
-  },
-  {
-   "id": 383959,
-   "title_en": "Aidan Moon Announces That World Buffs Dropping on Loading Screen is Bug",
-   "url": "https://www.wowhead.com/news=383959",
-   "category": "Forever",
-   "published_at": "2026-11-22T23:06:59Z"
   },
   {
    "id": 383954,
@@ -4130,6 +4112,27 @@
    "url": "https://www.wowhead.com/news=383824",
    "category": "Forever",
    "published_at": "2026-11-10T19:12:35Z"
+  },
+  {
+   "id": 383741,
+   "title_en": "WoW: Forever Development Notes Updated - UI and Accessibility Updates",
+   "url": "https://www.wowhead.com/news=383741",
+   "category": "Forever",
+   "published_at": "2026-11-04T19:38:53Z"
+  },
+  {
+   "id": 383725,
+   "title_en": "Did Blizzard Tease Future WoW: Forever Class and Race Combinations?",
+   "url": "https://www.wowhead.com/news=383725",
+   "category": "Forever",
+   "published_at": "2026-11-04T17:00:00Z"
+  },
+  {
+   "id": 383735,
+   "title_en": "Warcraft Twitch Channel 3D Printing and Building Mysterious Object",
+   "url": "https://www.wowhead.com/news=383735",
+   "category": "Forever",
+   "published_at": "2026-11-04T16:49:41Z"
   }
  ]
 }

@@ -271,7 +271,7 @@
   ],
   "chars": 3046
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383959/1.jpg",
@@ -300,5 +300,29 @@
  },
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. * Quota exceeded for metric: generativelanguage.goog)",
  "hold_count": 3,
- "hold_at": "2026-12-17T04:40:44Z"
+ "hold_at": "2026-12-17T04:40:44Z",
+ "article_fa": {
+  "title_fa": "حذف World Buffs در صفحه لودینگ یک باگ است و به‌زودی برطرف می‌شود",
+  "lead_fa": "Aidan Moon تأیید کرد که ناپدید شدن World Buffs در هنگام عبور از لودینگ اسکرین یک مشکل فنی ناخواسته است.",
+  "body_fa": [
+   "Aidan \"Zirene\" Moon در شبکه اجتماعی X (توییتر سابق) در پاسخ به گزارش‌های منتشرشده اعلام کرد که افتادن و حذف اثر World Buffs در جریان صفحات لودینگ عمدی نبوده و در دسته باگ‌ها قرار دارد.",
+   "به گفته او، یک رفع باگ دیگر باعث بروز این ایراد شده است و برنامه‌ریزی شده تا این مشکل فردا برطرف شود.",
+   {
+    "t": "note",
+    "x": "پس از رفع این باگ، بازیکنان دوباره قادر خواهند بود از World Buffs درون سیاه‌چاله‌ها (Dungeons) و همچنین در قاره مقابل استفاده کنند.",
+    "kind": "info"
+   },
+   "این مسئله با واکنش‌های متعددی در میان کاربران مواجه شد و حتی برخی در بخش نظرات اشاره کردند که در میان ۱۰۰,۰۰۰ بازیکن شاید نام Zirene بسیار آشناتر از نام واقعی او باشد."
+  ],
+  "tags_fa": [
+   "باگ",
+   "World Buffs",
+   "Forever"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-18T13:12:30Z"
+ }
 }
