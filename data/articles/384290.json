@@ -363,5 +363,68 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384290/1.jpg",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 401 UNAUTHENTICATED: The bound service account is deleted or disabled. The service account bound to the API key must be active.)",
  "hold_count": 1,
- "hold_at": "2026-12-18T02:49:51Z"
+ "hold_at": "2026-12-18T02:49:51Z",
+ "last_rejected": {
+  "title_fa": "هاتفیکس‌های ۱۷ دسامبر: افزایش لوت معجون مانا و تغییرات Herbalism",
+  "lead_fa": "بلیزارد با انتشار مجموعه‌ای از هاتفیکس‌ها برای تاریخ ۱۷ دسامبر ۲۰۲۶، نرخ به‌دست‌آوردن گیاهان دارویی و شانس دریافت معجون‌های مانا را به شکل چشمگیری افزایش داد.",
+  "body_fa": [
+   "در به‌روزرسانی هاتفیکس ۱۷ دسامبر، تغییرات گسترده‌ای با تمرکز بر کاهش هزینه‌ها و دسترسی آسان‌تر بازیکنان به اقلام مصرفی اعمال شده است. طبق توضیحات سازندگان، این تغییرات با بهره‌گیری از سازوکارهای موفق گذشته در Classic Anniversary و Season of Discovery پیاده‌سازی شده‌اند.",
+   {
+    "t": "h",
+    "x": "تغییرات مهارت‌ها و دراپ آیتم‌های مصرفی"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "میانگین تعداد گیاهان برداشته‌شده از هر نود در مهارت Herbalism به میزان ۱۰۰٪ افزایش یافت (این مورد شامل منابع کمیاب یا خاص مناطق و کوئست‌ها نمی‌شود).",
+     "گیاهان سطح بالا شامل Gromsblood، Golden Sansam، Dreamfoil، Mountain Silversage، Plaguebloom، Icecap، Black Lotus، Demonsage و Marefoil دارای ۱ تا ۳٪ شانس هستند که ۱ عدد Black Lotus امتیازی اضافه داشته باشند.",
+     "تمامی دشمنانی که غذا، معجون مانا و معجون سلامتی لوت می‌دهند، اکنون معجون مانا را ۲ برابر بیشتر و غذا را تا حدی کمتر لوت می‌دهند.",
+     "دستورپخت‌های آشپزی Soaring Pamplona، Bat Hachee، Savory Turtle Stew، Flank au Poivre، Bear Bruscitti، Swiftstrike Steak، Prehistoric Pulled Raptor و Clam Linguine دیگر حالت Bind-on-Pickup ندارند و به قیمت ۵ نقره فروخته می‌شوند.",
+     "فرمول [[item:Formula: Enchant Bracer - Agility]] دیگر Bind-on-Pickup نیست.",
+     "طرح [[item:Pattern: Pants of Conviction]] هنگام تحویل Seal of Armorsmithing اکنون به درستی نیازمند تکمیل کوئست Friendly Advice است."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "تغییرات دانجن‌ها و ریدها"
+   },
+   "در رید The Barrow Deeps، بازیکنانی که داخل دانجن کشته می‌شوند می‌توانند در حالت روح با یک Fallen Warden در نزدیکی ورودی Winterspring گفتگو کنند تا روح آن‌ها به ورودی Mount Hyjal منتقل شود. همچنین باگ عدم ثبت اعتبار Legacy هنگام شکست دادن باس‌های نهایی این دانجن برطرف شد.",
+   {
+    "t": "note",
+    "x": "توسعه‌دهندگان اشاره کرده‌اند که اعتبار شکست باس‌ها برای بازیکنان ثبت شده است، اما امتیاز Legacy Point مورد انتظار با اتمام موفقیت‌آمیز بعدی Barrow Deeps پرداخت خواهد شد.",
+    "kind": "info"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "در Hyjal Summit و در نبرد با Elder Minderel، درمان Ala'ro باعث آغاز درگیری می‌شود.",
+     "باس‌های Council of Thorns و Anara Chillwind هنگام خروج از محوطهٔ درگیری ریست می‌شوند.",
+     "تغییر روز گذشته در میزان دمیج Crushing Brambles در نبرد Nythus کاملاً لغو شد، زیرا طبق هدف عمل نکرده بود.",
+     "کاهش خط سلامتی The Wild King که روز گذشته به اشتباه ۶۰٪ ذکر شده بود، یک اشتباه تایپی بوده و میزان دقیق و هدف‌گذاری‌شده آن ۴۰٪ است."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "تغییرات کلاس‌ها، آیتم‌ها و رویدادها"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "در کلاس Mage، اسپل Arcane Wrath اکنون به‌درستی از Eureka! و تلنت Arcane Subtlety بهره‌مند می‌شود. همچنین Counterspell نیز از Arcane Subtlety سود می‌برد.",
+     "در کلاس Warlock، مشکل اثرگذاری Haste روی چنل اسپل Rain of Fire برطرف شد.",
+     "در Camping، استک شدن Leader of the Pack و Moonkin Aura با باف Camp Chair اصلاح گردید.",
+     "مشکل کارت [[item:Darkmoon Card: Heroism]] در فعال‌سازی دائمی شانس بونوس در شهرها و قلعه‌ها رفع شد.",
+     "مانت Venomhide Ravasaur دیگر نیازی به مهارت Raptor Riding ندارد و مدت‌زمان کست آن به ۳ ثانیه تغییر یافت تا با سایر مانت‌ها همسان شود.",
+     "در Feast of Winter's Veil، کلاه‌های [[item:Red Winter Hat]] و [[item:Green Winter Hat]] به Cosmetic تغییر یافتند تا همهٔ کلاس‌ها بتوانند از آن‌ها استفاده کنند.",
+     "NPC با نام Archmage Xylem دیگر کوئست مربوط به Craftsman's Writ: Potion of Demonslaying را آغاز نمی‌کند و شروع آن از خود نوشته خواهد بود."
+    ]
+   }
+  ],
+  "tags_fa": [
+   "هاتفیکس",
+   "کلاس‌ها",
+   "Herbalism",
+   "WoW Forever"
+  ]
+ }
 }
