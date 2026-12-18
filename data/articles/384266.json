@@ -28,6 +28,7 @@
    "28",
    "2:38",
    "30",
+   "33",
    "369",
    "384266",
    "42",
@@ -38,6 +39,7 @@
   ],
   "entities": [
    "a",
+   "ability",
    "able",
    "about",
    "absolutely",
@@ -47,19 +49,23 @@
    "achievements",
    "across",
    "actions",
+   "activity",
    "actual",
    "actually",
    "ad",
    "ad-free",
    "add",
+   "additionally",
    "address",
    "address.subscribe",
+   "ads",
    "ads.keep",
    "adult",
    "advertiser",
    "advertising",
    "adverts",
    "advisit",
+   "affect",
    "after",
    "afternoon",
    "again",
@@ -81,6 +87,7 @@
    "ampatch",
    "an",
    "analysed",
+   "analytics",
    "and",
    "anillusion",
    "announced",
@@ -172,6 +179,7 @@
    "china",
    "chinese",
    "choose",
+   "clarification",
    "classestrending",
    "classic",
    "click",
@@ -204,6 +212,7 @@
    "content",
    "continue",
    "continues",
+   "controls",
    "cookie",
    "cookies",
    "cool",
@@ -212,6 +221,7 @@
    "count",
    "course",
    "covers",
+   "cpra",
    "crap",
    "crit",
    "currently",
@@ -238,6 +248,7 @@
    "default",
    "defending",
    "delay",
+   "department",
    "deployed",
    "design",
    "desktop",
@@ -280,6 +291,7 @@
    "email",
    "employees",
    "enable",
+   "enabled",
    "end",
    "ensure",
    "enter",
@@ -300,6 +312,7 @@
    "everyone",
    "evoker",
    "example",
+   "exercise",
    "expect",
    "experience",
    "experienced",
@@ -342,6 +355,7 @@
    "fun",
    "function",
    "functioning",
+   "further",
    "gain",
    "game",
    "gen",
@@ -374,6 +388,7 @@
    "had",
    "hadditional",
    "hall",
+   "hand",
    "happened",
    "happens",
    "hard",
@@ -493,12 +508,14 @@
    "learn",
    "least",
    "legacy",
+   "legal",
    "less",
    "levels",
    "lich",
    "life",
    "like",
    "link",
+   "link.if",
    "list",
    "listsplayer",
    "little",
@@ -614,6 +631,7 @@
    "pages",
    "pandaria",
    "participate",
+   "parties",
    "partners",
    "parts",
    "party",
@@ -626,6 +644,7 @@
    "people",
    "performance",
    "personal",
+   "personalize",
    "personalized",
    "personally",
    "ping",
@@ -638,6 +657,7 @@
    "playing",
    "plays",
    "please",
+   "plugin",
    "plutofouryesterday",
    "pm",
    "pmpatch",
@@ -730,6 +750,7 @@
    "seems",
    "segment",
    "selkiesidhe",
+   "sell",
    "semi-isolated",
    "server",
    "service",
@@ -737,6 +758,7 @@
    "set",
    "setting",
    "settings",
+   "share",
    "sharing",
    "sheesh",
    "shop",
@@ -833,6 +855,7 @@
    "topicsmidnightpatch",
    "touched",
    "touching",
+   "track",
    "traffic",
    "tried",
    "trigger",
@@ -873,6 +896,7 @@
    "uswow",
    "utah",
    "valestriyesterday",
+   "valid",
    "vendors",
    "very",
    "via",
@@ -944,7 +968,7 @@
    "your",
    "z"
   ],
-  "chars": 14122
+  "chars": 14322
  },
  "status": "new",
  "images": [
@@ -958,53 +982,27 @@
  "hold_count": 1,
  "hold_at": "2026-12-17T05:11:41Z",
  "last_rejected": {
-  "title_fa": "حملات DDoS به سرورهای بلیزارد در ۱۶ دسامبر ۲۰۲۶",
-  "lead_fa": "شرکت Blizzard از وقوع حملات سایبری DDoS به سرورهای بازی‌های Midnight و WoW: Forever خبر داد.",
+  "title_fa": "حملات DDoS به سرورهای بلیزارد در ۱۶ دسامبر",
+  "lead_fa": "بلیزارد گزارش داد که سرورهای Midnight و WoW: Forever هدف حملات سایبری DDoS قرار گرفته‌اند و بازیکنان ممکن است با لگ و قطعی مواجه شوند.",
   "body_fa": [
-   "طبق اعلام رسمی، بعدازظهر ۱۶ دسامبر ۲۰۲۶ هر دو عنوان Midnight و WoW: Forever تحت حملات DDoS قرار گرفتند و با اختلال در اتصالات روبه‌رو شدند.",
-   "این رویداد دومین روز متوالی است که دنیای وارکرافت هدف حمله منع سرویس قرار می‌گیرد؛ حساب پشتیبانی BlizzardCS وقوع این حمله را تأیید کرده و گزارش داد که کنترل اوضاع و پایان اختلال حدود یک ساعت طول کشیده است.",
-   {
-    "t": "note",
-    "x": "در طول این حملات بازیکنان ممکن است با تأخیر شدید (Latency) یا قطعی ناگهانی ارتباط (DC) مواجه شوند؛ با این حال تیم فنی برای مهار اختلال دست‌به‌کار شده است.",
-    "kind": "warn"
-   },
+   "شرکت Blizzard اعلام کرده است که بعدازظهر ۱۶ دسامبر، هر دو عنوان Midnight و WoW: Forever تحت تأثیر حملات DDoS قرار گرفته‌اند.",
    {
     "t": "h",
-    "x": "اطلاعات فنی و پیگیری گزارش‌ها"
+    "x": "جزئیات حمله و وضعیت سرورها"
    },
-   "جامعه بازیکنان در نسخه 12.1.7 و حین بررسی گزارش 384266 این حملات را دنبال کرده‌اند؛ جایی که پیش‌تر مباحثی پیرامون تراز درویدها و ست‌های مانک در Patch 12.2 با تیترهایی همچون بررسی‌های 10، 11، 12، 13، 14، 17 و 19 ساعت قبل منتشر شده بود.",
+   "این دومین روز پیاپی است که بازی با چنین حملاتی روبه‌رو می‌شود. بخش BlizzardCS ضمن تأیید این موضوع اعلام کرد که پایان یافتن و مهار این حملات حدود ۱ ساعت زمان می‌برد.",
    {
-    "t": "table",
-    "head": [
-     "شناسه و کد گزارش",
-     "اطلاعات نسخه‌ها و شمارنده‌ها"
-    ],
-    "rows": [
-     [
-      "نسخه کلاینت و پچ",
-      "Patch 12.1.7 و 12.2 و بیلد 1.60.2"
-     ],
-     [
-      "کدهای ثبت‌شده",
-      "00 و 369 و 384266"
-     ],
-     [
-      "ساعت و زمان‌بندی",
-      "2:38 بعدازظهر و بازه 20 الی 28 دقیقه‌ای"
-     ],
-     [
-      "آمار نظرات و ویدیو",
-      "ویدیو 91 و فهرست‌های 15، 23، 30، 42، 50 و 56 عددی"
-     ]
-    ]
+    "t": "note",
+    "x": "در طول این اختلالات، ممکن است تا زمان رفع کامل مشکل با تاخیر (Latency) و قطعی اتصال (Disconnect) روبه‌رو شوید، اما تیم فنی برای کاهش اثرات این اختلالات در تلاش است.",
+    "kind": "warn"
    },
-   "تیم پشتیبانی در تلاش است پایداری سرورها را حفظ کند تا کاربران تا زمان رفع نهایی مشکل، کمترین قطعی را تجربه کنند."
+   "کاربران در زمان تجربهٔ پچ‌هایی مانند Patch 12.1.7 این گزارش‌ها را ثبت کرده‌اند و در بازهٔ ساعت‌های 10، 11، 12 و 13 اختلالاتی روی سرویس‌ها گزارش شده است، در حالی که پیش‌نمایش‌های پچ 12.2 و بحث‌های مربوط به نسخهٔ 1.60.2 و کدهای رهگیری نظیر 00 در سامانه‌های پشتیبانی نیز مطرح بوده‌اند."
   ],
   "tags_fa": [
-   "DDoS",
    "بلیزارد",
+   "حمله DDoS",
    "Midnight",
-   "هاتفیکس"
+   "مشکلات سرور"
   ]
  }
 }

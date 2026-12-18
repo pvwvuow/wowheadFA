@@ -2,21 +2,6 @@
  "day": "2026-12-18",
  "published_today": 5,
  "held": {
-  "383695": {
-   "reason": "خطای مدل در بازنویسی: Gemini request failed: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-   "at": "2026-12-18T08:05:54Z",
-   "at_ts": 1797581154.810861
-  },
-  "383570": {
-   "reason": "بازبین پاسخ معتبر نداد: Gemini request failed: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | G4 numbers from source missing in article: 10, 12.1.7, 14, 15, 17, 18, 20, 2026",
-   "at": "2026-12-18T08:15:32Z",
-   "at_ts": 1797581732.258035
-  },
-  "383543": {
-   "reason": "G4 numbers from source missing in article: 10, 15, 18, 2026, 22, 24, 30, 383543",
-   "at": "2026-12-18T08:27:52Z",
-   "at_ts": 1797582472.066832
-  },
   "384275": {
    "reason": "بازبین پاسخ معتبر نداد: Gemini request failed: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | G6 space before punctuation",
    "at": "2026-12-18T09:48:18Z",
@@ -26,6 +11,31 @@
    "reason": "در بخش باس Nythus، مقاله زمان کست Crushing Embrace را «کاهش به ۲۵ ثانیه (قبلاً ۲۰ ثانیه)» ذکر کرده در حالی که تغییر از ۲۰ به ۲۵ ثانیه افزایش است نه کاهش (منبع عبارت متناقض Reduced to 25 seconds was 20 دارد اما ترجمه آن به کاهش از نظر ریاضی غلط و تناقض آشکار است). | G5 English token not in source: stun",
    "at": "2026-12-18T09:58:15Z",
    "at_ts": 1797587895.750351
+  },
+  "384266": {
+   "reason": "جمله پایانی درباره «بازهٔ ساعت‌های 10، 11، 12 و 13»، «نسخهٔ 1.60.2» و «کدهای رهگیری نظیر 00 در سامانه‌های پشتیبانی» ادعایی ساختگی بر اساس تفسیر اشتباه بخش کامنت‌ها و تیترهای نوار کناری است و در متن خبر منبع وجود ندارد. | G4 numbers from source missing in article: 14, 15, 17, 19, 20, 2026, 23, 28",
+   "at": "2026-12-18T11:45:34Z",
+   "at_ts": 1797594334.465011
+  },
+  "384253": {
+   "reason": "در جدول ادعا شده که نسخه پچ «1.60.2» است و ردیفی از اعداد ساختگی مانند «5:37، 10، 11، 12...» به عنوان مقادیر ثبتی آورده شده که در منبع وجود ندارند.",
+   "at": "2026-12-18T11:55:07Z",
+   "at_ts": 1797594907.152596
+  },
+  "384223": {
+   "reason": "G4 numbers from source missing in article: 1.60.2, 10, 11, 11:17, 11:20, 11:22, 11:24, 12",
+   "at": "2026-12-18T11:56:14Z",
+   "at_ts": 1797594974.375037
+  },
+  "384130": {
+   "reason": "G4 numbers from source missing in article: 1.60.2, 10, 100, 1000, 11, 12.2, 13, 15 | G9 block 4: ul needs xs list (2+)",
+   "at": "2026-12-18T11:58:06Z",
+   "at_ts": 1797595086.282904
+  },
+  "384044": {
+   "reason": "جدول مقاله شامل نسخه بیلد «1.60.2» و بازه‌های عددی ساختگی است که در متن منبع وجود ندارند.",
+   "at": "2026-12-18T12:04:35Z",
+   "at_ts": 1797595475.827165
   }
  },
  "ingest_fails": {
@@ -42,60 +52,10 @@
   "383519": 1,
   "383518": 1
  },
- "updated_at": "2026-12-18T09:58:15Z",
+ "updated_at": "2026-12-18T12:04:35Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "384039",
-    "ts": "2026-12-17T22:49:45Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 29.0,
-    "attempts": 1
-   },
-   {
-    "id": "384038",
-    "ts": "2026-12-17T22:49:48Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 3.1,
-    "attempts": 1
-   },
-   {
-    "id": "384036",
-    "ts": "2026-12-17T22:50:10Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 22.2,
-    "attempts": 1
-   },
-   {
-    "id": "384028",
-    "ts": "2026-12-17T22:50:32Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 22.6,
-    "attempts": 1
-   },
-   {
-    "id": "384011",
-    "ts": "2026-12-17T22:50:55Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 22.3,
-    "attempts": 1
-   },
    {
     "id": "383986",
     "ts": "2026-12-17T22:51:24Z",
@@ -4044,6 +4004,56 @@
     "blocks": 2,
     "warns": 0,
     "sec": 310.2,
+    "attempts": 2
+   },
+   {
+    "id": "384266",
+    "ts": "2026-12-18T11:45:34Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 2,
+    "warns": 0,
+    "sec": 382.7,
+    "attempts": 2
+   },
+   {
+    "id": "384253",
+    "ts": "2026-12-18T11:55:07Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 572.7,
+    "attempts": 2
+   },
+   {
+    "id": "384223",
+    "ts": "2026-12-18T11:56:14Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 67.2,
+    "attempts": 2
+   },
+   {
+    "id": "384130",
+    "ts": "2026-12-18T11:58:06Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 2,
+    "warns": 0,
+    "sec": 111.9,
+    "attempts": 2
+   },
+   {
+    "id": "384044",
+    "ts": "2026-12-18T12:04:35Z",
+    "path": "primary",
+    "result": "held",
+    "blocks": 1,
+    "warns": 0,
+    "sec": 389.5,
     "attempts": 2
    }
   ]
