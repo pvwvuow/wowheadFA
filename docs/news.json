@@ -1,8 +1,256 @@
 {
- "generated": "2026-12-18T21:31:21Z",
+ "generated": "2026-12-18T22:53:38Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
+  {
+   "id": 384304,
+   "slug": "fixed-na-auction-house-suddenly-disabled-in-wow-forever",
+   "title_fa": "غیرفعال شدن ناگهانی Auction House در ریلم‌های NA بازی WoW: Forever",
+   "lead_fa": "بخش Auction House در سرورهای آمریکای شمالی WoW: Forever به‌طور ناگهانی از دسترس خارج شد و امکان خرید و فروش آیتم‌ها برای بازیکنان مسدود گردید.",
+   "body_fa": [
+    "در سرورهای NA بازی WoW: Forever، بخش Auction House به‌طور کامل بسته شده است و بازیکنان نمی‌توانند هیچ آیتمی را خرید یا فروش کنند.",
+    "گزارش‌های ارائه‌شده از سوی بازیکنان نشان می‌دهد که این غیرفعال‌سازی در چندین Ruleset مختلف روی ریلم‌های آمریکای شمالی رخ داده است.",
+    {
+     "t": "note",
+     "x": "تاکنون هیچ اطلاعیه یا توضیحی درباره علت وقوع این مشکل منتشر نشده است و خرید و فروش آیتم‌ها تا زمان برطرف شدن ایراد متوقف خواهد بود.",
+     "kind": "warn"
+    }
+   ],
+   "tags_fa": [
+    "مشکلات فنی",
+    "WoW Forever",
+    "Auction House"
+   ],
+   "items": [],
+   "title_en": "[FIXED] NA Auction House Suddenly Disabled in WoW: Forever",
+   "source_url": "https://www.wowhead.com/news=384304",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384304-fixed-na-auction-house-suddenly-disabled-in-wow-forever.html",
+   "published_at": "2026-12-18T19:09:48Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384304/1.png",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384304/1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384302,
+   "slug": "campfire-buffs-no-longer-lost-when-receiving-similar-buff-in-wow-forev",
+   "title_fa": "تغییر سازوکار باف‌های Campfire در WoW: Forever با یک هاتفیکس جدید",
+   "lead_fa": "طبق اعلام Blizzard، باف‌های مربوط به Camping با دریافت باف‌های مشابه کلاسی دیگر از بین نمی‌روند و پس از پایان اثر آن‌ها دوباره فعال خواهند شد.",
+   "body_fa": [
+    "شرکت Blizzard با انتشار یک هاتفیکس جدید که هم‌اکنون فعال است، مشکل از بین رفتن باف‌های Camping بر اثر دریافت باف‌های مشابه را برطرف کرده است.",
+    {
+     "t": "h",
+     "x": "نحوه کارکرد سیستم جدید"
+    },
+    "در سازوکار جدید، زمانی که بازیکن بافی مشابه باف Campfire دریافت می‌کند، مقدار اثربخشی باف Camping به عدد ۰ تغییر می‌یابد اما آیکون و مدت‌زمان آن حذف نمی‌شود. به محض اینکه باف غیرکمپینگ منقضی یا لغو شود، باف کمپینگ دوباره به وضعیت اولیه برگشته و اثر خود را اعمال می‌کند.",
+    {
+     "t": "note",
+     "x": "این قاعده برای تمامی رنک‌های باف کلاسی صدق می‌کند؛ حتی اگر آن رنک ضعیف‌تر از باف فعال کمپینگ باشد.",
+     "kind": "info"
+    },
+    "به‌عنوان مثال، چنانچه یک Paladin روی بازیکنی که باف Mana Well دارد طلسم Blessing of Wisdom را اجرا کند، میزان اثرگذاری Mana Well تا زمان حذف Blessing of Wisdom روی 0mp5 تنظیم می‌شود. این موضوع حتی در صورتی که هر رنکی از Blessing of Wisdom از باف فعال Mana Well ضعیف‌تر باشد نیز اعمال خواهد شد."
+   ],
+   "tags_fa": [
+    "هاتفیکس",
+    "WoW Forever",
+    "باف‌ها"
+   ],
+   "items": [],
+   "title_en": "Campfire Buffs No Longer Lost When Receiving Similar Buff in WoW: Forever",
+   "source_url": "https://www.wowhead.com/news=384302",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384302-campfire-buffs-no-longer-lost-when-receiving-similar-buff-in-wow-forev.html",
+   "published_at": "2026-12-18T18:32:38Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384302/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384302/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384300,
+   "slug": "new-dinosaur-mount-and-pet-in-january-2027-trading-post-preview",
+   "title_fa": "پیش‌نمایش Trading Post ژانویه ۲۰۲۷؛ ماونت و پت دایناسوری جدید",
+   "lead_fa": "بلیزارد در خلاصهٔ هفتگی World of Warcraft از یک ماونت و پت جدید برای Trading Post ژانویه ۲۰۲۷ رونمایی کرد.",
+   "body_fa": [
+    "در پیش‌نمایش ارائه‌شده برای ژانویه ۲۰۲۷، مواردی از یک دوران فراموش‌شده به Trading Post می‌آیند که شامل ماونت دایناسوری [[item:Thundering Primal Stegodon]] و پت [[item:Grump]] است.",
+    {
+     "t": "quote",
+     "x": "با این همه تیغ و برآمدگی، نزدیک شدن به هیچ‌کدام از دو سر آن امن نیست.",
+     "by": "Blizzard"
+    },
+    "این مجموعه با تمرکز بر تم وحشی و کهن ارائه می‌شود و علاوه بر ماونت یادشده، شامل ظاهرهای مختلف transmog خواهد بود.",
+    {
+     "t": "h",
+     "x": "موقعیت‌های دسترسی به Trading Post"
+    },
+    "بازیکنان برای بررسی موارد در دسترس می‌توانند به پایگاه‌های تجاری در شهرهای مختلف سر بزنند:",
+    {
+     "t": "ul",
+     "xs": [
+      "شعبهٔ T&W (Tawney and Wilder) درست بیرون از Mage District در Stormwind",
+      "پایگاه Zen’shiri Trading Post در کنار Grommash Hold در Orgrimmar",
+      "بخش The Foregrounds در شهر Dornogal واقع در Isle of Dorn",
+      "شهر تجدیدشدهٔ Silvermoon City با حضور نمایندگان هر دو گروه Tawney and Wilder و Zen’shiri Trading Post"
+     ]
+    },
+    "بازیکنان جدید یا کسانی که با گسترش‌دهندهٔ Midnight به World of Warcraft بازمی‌گردند، می‌توانند با سر زدن به Trading Post با نحوهٔ کارکرد آن و روش‌های کسب Trader's Tender بیشتر از طریق Traveler's Log آشنا شوند."
+   ],
+   "tags_fa": [
+    "Trading Post",
+    "ماونت",
+    "Midnight",
+    "پت"
+   ],
+   "items": [],
+   "title_en": "New Dinosaur Mount and Pet in January 2027 Trading Post Preview",
+   "source_url": "https://www.wowhead.com/news=384300",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384300-new-dinosaur-mount-and-pet-in-january-2027-trading-post-preview.html",
+   "published_at": "2026-12-18T18:16:09Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384300/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384300/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384299,
+   "slug": "wow-forever-hardcore-ruleset-midnight-season-2-wrap-up-eclipse-update",
+   "title_fa": "مرور اخبار هفتگی وارکرفت؛ تاریخ هاردکور و جزییات تأخیر پچ ۱۲.۲",
+   "lead_fa": "بلیزارد در خلاصه اخبار هفتگی از زمان عرضه رول‌ست هاردکور برای WoW: Forever، به تعویق افتادن آپدیت Eclipse و رویدادهای فصلی خبر داد.",
+   "body_fa": [
+    "در مرور اخبار این هفته وارکرفت، جزییات مهمی درباره بخش‌های مختلف بازی منتشر شده است؛ از تعیین زمان آغاز سرورهای هاردکور گرفته تا تغییر برنامه زمانی انتشار پچ بعدی و فرصت‌های پایانی سیزن جاری.",
+    {
+     "t": "h",
+     "x": "آغاز قوانین هاردکور در WoW: Forever"
+    },
+    "قوانین هاردکور برای WoW: Forever در تاریخ ۴ فوریه ساعت ۳:۰۰ بعدازظهر به وقت PST فعال می‌شود. در این حالت مرگ شخصیت‌ها دائمی است و پس از شکست در برابر محیط یا سایر بازیکنان، Spirit Healerها کاراکتر را زنده نمی‌کنند و برای ادامه باید شخصیت جدیدی بسازید.",
+    {
+     "t": "h",
+     "x": "فرصت رو به پایان سیزن دوم Midnight"
+    },
+    "با نزدیک شدن به سیزن سوم، بازیکنان باید اهداف باقی‌مانده خود در Season 2 را پیش از پایان مهلت تکمیل کنند. پس از اتمام فصل، امکان دریافت پاداش‌ها، Feats of Strength و اچیومنت‌های مربوط به ریدهای Midnight، سیاه‌چاله‌های Mythic+، بخش PvP، جوایز Delve و Labyrinth و همچنین Preyهای فصلی دیگر وجود نخواهد داشت.",
+    {
+     "t": "h",
+     "x": "تأخیر در انتشار پچ ۱۲.۲ و وضعیت The Worldsoul Saga"
+    },
+    "تهیه‌کننده اجرایی بازی، Ion Hazzikostas، توضیحاتی درباره علت تغییر زمان عرضه آپدیت Eclipse ارائه داد. برنامه اولیه بر این بود که پچ 12.2 هشت هفته پس از 12.1.7 و در پایان ژانویه منتشر شود، اما تاریخ انتشار جدید به اواسط فوریه (احتمالاً ۱۶ فوریه با امکان تغییر) موکول شده است.",
+    {
+     "t": "quote",
+     "x": "تیم ما متعهد به عرضه منظم‌تر آپدیت‌ها شده بود، اما کمیت و تکرار به‌روزرسانی‌ها در صورتی که کیفیت آسیب ببیند ارزش چندانی ندارد. زمان اضافی صرف افزودن محتوای بیشتر به پچ نمی‌شود، بلکه برای اطمینان از ارائه تجربه‌ای بی‌نقص و صیقل‌خورده است.",
+     "by": "Ion Hazzikostas"
+    },
+    {
+     "t": "h",
+     "x": "آیتم‌های Trading Post در ماه ژانویه"
+    },
+    "فروشگاه Trading Post در ژانویه با تم وحشی در دسترس قرار گرفته است و بازیکنان می‌توانند مانت Thundering Primal Stegodon و پت Grump را به دست آورند. شعبه‌های این مرکز در کنار مناطق سابق در Stormwind و Orgrimmar، در شهرهای پایتخت Dornogal واقع در Isle of Dorn و نسخه بازسازی‌شده Silvermoon City نیز مستقر هستند.",
+    {
+     "t": "h",
+     "x": "رویداد Feast of Winter Veil و تخفیف‌ها"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "رویداد Feast of Winter Veil از ۱۵ دسامبر تا ۲ ژانویه با ماموریت‌های فصلی در Orgrimmar و Ironforge برگزار می‌شود.",
+      "در ۲۵ دسامبر هدایایی توسط Greatfather Winter زیر درخت کریسمس قرار می‌گیرد.",
+      "تخفیف‌های ویژه تعطیلات شامل تا ۵۰٪ تخفیف روی Midnight، سرویس‌های بازی، مانت‌ها و پت‌ها تا ۵ ژانویه فعال است."
+     ]
+    }
+   ],
+   "tags_fa": [
+    "اخبار وارکرفت",
+    "پچ 12.2",
+    "هاردکور",
+    "Midnight"
+   ],
+   "items": [],
+   "title_en": "WoW: Forever Hardcore Ruleset, Midnight Season 2 Wrap-Up, Eclipse Update - WoW Weekly Recap",
+   "source_url": "https://www.wowhead.com/news=384299",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384299-wow-forever-hardcore-ruleset-midnight-season-2-wrap-up-eclipse-update.html",
+   "published_at": "2026-12-18T18:09:20Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384299/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384299/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384292,
+   "slug": "a-step-in-the-right-direction-protection-warrior-tier-set-review-for-p",
+   "title_fa": "بررسی تایر ست Protection Warrior در پچ 12.2",
+   "lead_fa": "نگاهی تحلیلی به عملکرد و طراحی ست Apex of Slaughter برای تانک واریور در پچ 12.2 و فصل سوم Midnight.",
+   "body_fa": [
+    "با آغاز تست‌های PTR برای پچ 12.2 که آخرین پچ محتوایی بزرگ Midnight محسوب می‌شود، جزئیات و عملکرد تایر ست جدید Protection Warrior با نام Apex of Slaughter توسط Reholy، نویسنده راهنماهای تانک در Wowhead، مورد ارزیابی قرار گرفته است.",
+    {
+     "t": "h",
+     "x": "سازوکار بونوس‌های ست و تغییرات گیم‌پلی"
+    },
+    "تایر ست فصل سوم برای Protection Warrior حول محور توانایی Execute طراحی شده است؛ این ست هم دمیج این قابلیت را افزایش می‌دهد و هم از طریق ایجاد Void Eruption در زیر و اطراف هدف، دمیج کلیو متوسطی وارد می‌کند. علاوه بر این، شانس فعال‌سازی Sudden Death به میزان ۱۰۰٪ افزایش یافته که فرصت‌های بسیار بیشتری برای زدن Execute فراهم می‌سازد.",
+    {
+     "t": "ul",
+     "xs": [
+      "روتیشن تک‌هدف و Cleave در پچ 12.2 تغییر بنیادی نمی‌کند چون استفاده از Sudden Death از قبل رایج بوده است.",
+      "در محیط‌های AoE استعداد Heavy Handed کارایی بیشتری پیدا می‌کند و ارزش زدن Execute را در نبردهای چندهدفه بالاتر می‌برد.",
+      "هیرو تلنت Colossus دقیقاً مانند پچ 12.1.7 بازی خواهد شد و بسته به تعداد اهداف و تیونینگ تغییرات جزئی خواهد داشت."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "تأثیر بر هیرو تلنت Mountain Thane"
+    },
+    "بیشترین تفاوت در چرخه توانایی‌ها متوجه Mountain Thane خواهد بود، چرا که این بیلد باید مدیریت استفاده مکرر از Thunder Blast را در کنار این تغییرات لحاظ کند. با قدرت بالای Execute و Void Eruption در کنار شانس بیشتر Sudden Death، در لحظات فعال شدن این پروک، زدن Revenge نادیده گرفته می‌شود تا Execute در اولویت قرار گیرد، هرچند بازی‌کننده همچنان باید دقت کند تا هیچ کست ممکنی از Shield Slam یا Thunder Blast هدر نرود.",
+    {
+     "t": "note",
+     "x": "اجرای Execute در زمان فعال بودن Sudden Death کاملاً رایگان است و به همین دلیل این اولویت‌بندی به هیچ عنوان بر قابلیت بقا یا مدیریت منابع تأثیر منفی نمی‌گذارد.",
+     "kind": "tip"
+    },
+    "علاوه بر این، تغییر مکان استعداد Best Served Cold در درخت تلنت‌های پچ 12.2 مانع از آن می‌شود که نرخ فعال‌سازی Sudden Death با تریگر Revenge رقابت افراطی ایجاد کند. از منظر آسیب، هر بار فعال شدن Void Eruption آسیب به‌مراتب بیشتری از یک Revenge تکی وارد می‌کند و نگرانی‌های احتمالی در زمینه اگر‌و (Aggro) را از بین می‌برد.",
+    "در روزهای اولیه تست، ارزیابی خروجی این ست با چالش مواجه بود زیرا دمیج Void Eruption در Damage Meterها ثبت نمی‌شد مگر اینکه ضربه مستقیماً به Critterها برخورد می‌کرد؛ این ایراد تنها باگ موجود بود که اکنون برطرف شده است."
+   ],
+   "tags_fa": [
+    "پچ 12.2",
+    "Protection Warrior",
+    "تایر ست",
+    "Midnight"
+   ],
+   "items": [],
+   "title_en": "A Step in the Right Direction: Protection Warrior Tier Set Review for Patch 12.2",
+   "source_url": "https://www.wowhead.com/news=384292",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384292-a-step-in-the-right-direction-protection-warrior-tier-set-review-for-p.html",
+   "published_at": "2026-12-18T17:00:00Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384292/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384292/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
   {
    "id": 384290,
    "slug": "more-mana-potions-and-herbalism-changes-wow-forever-hotfixes-for-decem",
@@ -3570,310 +3818,9 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384162,
-   "slug": "new-reusable-augment-in-patch-12-2-costs-100k-gold",
-   "title_fa": "رون دائمی جدید در پچ 12.2 با قیمت ۱۰۰ هزار گلد در دسترس قرار گرفت",
-   "lead_fa": "در سرور آزمایشی پچ 12.2 یک رون دائمی جدید در دسترس قرار گرفته است که برای خرید آن باید به سطح Renown مشخصی رسید و ۱۰۰ هزار گلد پرداخت کرد.",
-   "body_fa": [
-    "در سرور PTR پچ 12.2 یک Reusable Augment rune جدید برای بازیکنان در دسترس قرار گرفته است. همانند اکسپنشن‌های گذشته، سیزن سوم Midnight نیز شامل یک رون دائمی است که دسترسی به آن به کسب شهرت با فکشن جدید وابسته خواهد بود.",
-    {
-     "t": "h",
-     "x": "شرایط خرید Radiant Augment Rune"
-    },
-    "بازیکنان پس از رسیدن به Renown 15 نزد فکشن The Radiant Core می‌توانند آیتم [[item:Radiant Augment Rune]] را خریداری کنند. هزینه خرید این آیتم ۱۰۰ هزار گلد (100k gold) تعیین شده است؛ رقمی که در The War Within نیز برای رون دائمی معادل ۱۰۰٬۰۰۰ گلد (100,000 gold) بود و هزینه سنگینی به حساب می‌آید.",
-    {
-     "t": "note",
-     "x": "هرچند اعتبار شهرت Warband میان تمام شخصیت‌ها مشترک است و مسیر دسترسی به Permanent Augment rune را برای همه باز می‌کند، اما هر شخصیت برای داشتن این آیتم باید هزینه گلد آن را جداگانه بپردازد.",
-     "kind": "info"
-    },
-    "با توجه به این موضوع، مگر اینکه قصد داشته باشید در Season 3 فعالیت‌های بسیار زیادی را تنها روی یک شخصیت انجام دهید، شاید ترجیح دهید همچنان از [[item:Void-Touched Augment Rune]] استفاده کنید."
-   ],
-   "tags_fa": [
-    "پچ 12.2",
-    "سرور آزمایشی PTR",
-    "Midnight",
-    "رون تقویت"
-   ],
-   "items": [],
-   "title_en": "New Reusable Augment in Patch 12.2 Costs 100k Gold",
-   "source_url": "https://www.wowhead.com/news=384162",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384162-new-reusable-augment-in-patch-12-2-costs-100k-gold.html",
-   "published_at": "2026-12-11T16:00:00Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384162/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384162/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384195,
-   "slug": "text-to-speech-now-playing-through-dialogue-sound-channel-in-patch-12",
-   "title_fa": "انتقال صدای Text to Speech به کانال صوتی Dialogue در پچ 12.1.7",
-   "lead_fa": "در پچ 12.1.7 و سرور آزمایشی پچ 12.2، صدای قابلیت Text to Speech به کانال صوتی Dialogue منتقل شده است.",
-   "body_fa": [
-    "در پچ 12.1.7، خروجی صوتی قابلیت Text to Speech یا همان TTS از طریق کانال صوتی Dialogue پخش می‌شود؛ تغییری که روی PTR پچ 12.2 نیز مشاهده شده است.",
-    "بسیاری از بازیکنان از TTS برای یادآوری‌های Cooldown Manager یا ادان‌ها استفاده می‌کنند. اگر کانال صوتی Dialogue را در تنظیمات بازی خاموش کرده باشید، دیگر هیچ‌یک از گزینه‌های TTS را نخواهید شنید و برای شنیدن هشدارهای مربوط به ادان‌ها، healer cooldowns یا Cooldown Manager باید این کانال صوتی را فعال کنید.",
-    {
-     "t": "note",
-     "x": "این تغییر در حال حاضر در یادداشت‌های پچ ثبت نشده و مشخص نیست که آیا عمدی بوده یا یک باگ است.",
-     "kind": "warn"
-    },
-    "اگر این مسئله یک باگ باشد، تا زمان برطرف شدن آن، صدای Text to Speech با دیالوگ‌های صوتی باس‌ها در یک کانال صوتی مشترک پخش می‌شود؛ موردی که شاید برخی بازیکنان علاقه‌ای به شنیدن آن نداشته باشند، هرچند در انکانتر Ula'tek مشکلی ایجاد نخواهد کرد."
-   ],
-   "tags_fa": [
-    "پچ 12.1.7",
-    "PTR",
-    "تنظیمات صوتی",
-    "ادان"
-   ],
-   "items": [],
-   "title_en": "Text to Speech Now Playing Through Dialogue Sound Channel in Patch 12.1.7",
-   "source_url": "https://www.wowhead.com/news=384195",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384195-text-to-speech-now-playing-through-dialogue-sound-channel-in-patch-12.html",
-   "published_at": "2026-12-11T14:48:43Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384195/1.png",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384195/1.png",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384185,
-   "slug": "new-level-60-only-zone-content-coming-in-future-patch",
-   "title_fa": "معرفی منطقه جدید مخصوص سطح ۶۰ در پچ آینده WoW: Forever",
-   "lead_fa": "سازندگان بازی از اضافه شدن یک منطقه جدید بیرونی ویژه بازیکنان لول ۶۰ خبر داده‌اند که در پچ آینده در دسترس قرار خواهد گرفت.",
-   "body_fa": [
-    "در جریان پادکست WoW: Forever، شرکت Blizzard از برنامه‌های خود برای اضافه کردن یک منطقه جدید پرده برداشت که تنها برای بازیکنان لول ۶۰ طراحی شده است. Kris Zierhut در این پادکست اعلام کرد که این منطقه جدید بیرونی همزمان با پچ مربوط به تغییرات کلاس‌های Druid و Shaman منتشر خواهد شد.",
-    {
-     "t": "h",
-     "x": "تفاوت با سایر مناطق و ویژگی‌های محیطی"
-    },
-    "به گفته Kris Zierhut، مناطقی مانند Silithus، Mount Hyjal و Eastern Plaguelands برای ارتقای سطح از لول ۵۷ تا ۶۰ طراحی شده‌اند، اما این محیط کاملاً جدید منحصراً به سطح ۶۰ اختصاص دارد. حال‌وهوای این منطقه مشابه Blade's Edge Mountain در پچ TBC و همچنین بخش‌های بیرونی محوطه Black Temple توصیف شده است.",
-    {
-     "t": "quote",
-     "x": "این محیط مخصوص افراد لول ۶۰ است. مناطق الیت دارد و جایی برای کسانی است که عاشق گشت‌وگذار در دنیای بیرونی هستند تا محلی برای بازی کردن به جز دانجن‌ها و ریدها داشته باشند.",
-     "by": "Kris Zierhut"
-    },
-    {
-     "t": "note",
-     "x": "این منطقه محیطی مختص فعالیت‌های فضای باز برای لول ۶۰ فراهم می‌کند تا بازیکنان گزینه‌ای جدا از دانجن‌ها و ریدها داشته باشند.",
-     "kind": "info"
-    }
-   ],
-   "tags_fa": [
-    "WoW Forever",
-    "منطقه جدید",
-    "لول ۶۰",
-    "Blizzard"
-   ],
-   "items": [],
-   "title_en": "New Level 60 Only Zone Content Coming in Future Patch",
-   "source_url": "https://www.wowhead.com/news=384185",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384185-new-level-60-only-zone-content-coming-in-future-patch.html",
-   "published_at": "2026-12-11T14:00:00Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384185/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384185/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384192,
-   "slug": "reset-cheese-fixed-on-drakkisath-in-ubrs-wow-forever-hotfixes-for-dece",
-   "title_fa": "رفع ترفند ریست دراگیسات و نرف گسترده ریدها در هاتفیکس‌های جدید WoW Forever",
-   "lead_fa": "هاتفیکس‌های جدید با هدف متعادل‌سازی سختی ریدها منتشر شدند و علاوه بر اصلاح ترفند باس پایانی دانجن UBRS، تضعیف‌های گسترده‌ای برای باس‌ها و ترش‌های Hyjal Summit و Barrow Deeps به همراه داشتند.",
-   "body_fa": [
-    "بلیزارد مجموعه جدیدی از هاتفیکس‌ها را برای سرورهای WoW Forever منتشر کرده است که بخش عمده آن به رفع باگ‌های کلاس Hunter و تعدیل درجه سختی در دانجن‌ها و ریدها اختصاص دارد.",
-    {
-     "t": "quote",
-     "x": "می‌خواهیم ریدهای WoW Forever دارای شیب سختی پیوسته و رضایت‌بخشی باشند. رویارویی‌های رید به‌طور کلی باید برای طیف وسیعی از گروه‌ها دست‌یافتنی باشند، به‌ویژه گروه‌هایی که در دانجن‌های اندگیم نظیر Upper Blackrock Spire و Stratholme و Scholomance و Shaper’s Terrace به موفقیت دست پیدا کرده‌اند. داشتن پیشرفت ملموس در ریدهای بزرگی مانند Hyjal Summit یا Barrow Deeps در اولین ورود باید هدف چنین گروه‌هایی باشد. بسیاری از باس‌های اولیه در این ریدها دمیج بسیار بالایی وارد می‌کردند یا سلامت بالایی داشتند و نیاز هیلینگ آن‌ها بیش از حد مدنظر ما بود.",
-     "by": "Blizzard"
-    },
-    {
-     "t": "h",
-     "x": "تغییرات ریدها و دانجن‌ها"
-    },
-    "در Blackrock Spire وضعیت باس‌های Rend Blackhand و Pyroguard Emberseer و Lord Valthalak به رده Elite تغییر یافت. همچنین محافظان Chromatic Elite Guards هم‌اکنون همراه با General Drakkisath ریسپاون می‌شوند تا روش ریست این مبارزه متوقف شود. در Ruins of Lordaeron نیز قدرت اثر Ghoul Plague کاهش یافته است.",
-    {
-     "t": "h",
-     "x": "تضعیف‌های رید Barrow Deeps"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "کاهش ۲۵ درصدی Melee دمیج کلیه دشمنان رید.",
-      "کاهش ۱۲ درصدی دمیج Poison Spray از Deepfrost Webspinner و کاهش تیک‌های Poison Charge از Deepfrost Matriarch.",
-      "کاهش ۱۰ درصدی Frost Breath از Deepscar Wendigo.",
-      "تضعیف‌های Deepscar Brute شامل ۳۰ درصد کاهش War Stomp، کاهش ۴۰ درصدی Cleave و محدود شدن زنجیره آن به ۳ هدف (به جای ۵ هدف) و کاهش ۳۰ درصدی دمیج Execute.",
-      "کاهش ۱۰ درصدی دمیج Rend Flesh از Deepscar Hunter.",
-      "کاهش ۲۰ درصدی سلامت Chillhowl و کاهش ۱۰ درصدی دمیج Blizzard به همراه رفع باگ دابل هیت Stalagmite Upheaval.",
-      "کاهش ۱۰ درصدی سلامت در Broodweaver Arrax و Khalith the Dreadspinner و افت ۱۰ درصدی ضربه اولیه Ruinous Blight.",
-      "کاهش ۱۰ درصدی دمیج Geode Pulse از Amethrax.",
-      "کاهش ۲۰ درصدی سلامت تمام توتم‌های چهارگانه و همچنین خود Elder Tangleclaw و Crushing Waters.",
-      "کاهش ۲۰ درصدی سلامت Well of Sorrow و Corrupted Tears در کنار افت ۲۰ درصدی دمیج به ازای هر استک از Power Overwhelming."
-     ]
-    },
-    {
-     "t": "h",
-     "x": "نرف‌های رید Hyjal Summit"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "کاهش ۲۵ درصدی Melee دمیج تمامی دشمنان.",
-      "قابلیت Frostbolt Volley از Snow Giant حالا ۱۰ هدف را تحت تأثیر قرار می‌دهد (پیش‌تر ۱۵ هدف بود)، دمیج آن ۲۰ درصد بالا رفته و دیرتر کست می‌شود؛ همچنین دمیج Frost Nova پنجاه درصد کمتر شد.",
-      "کاهش ۲۰ درصدی سلامت Bandalar و Treants همراه با کاهش ۱۵ درصدی دمیج هاله Thorns.",
-      "افت ۱۰ درصدی دمیج برای Chaotic Attack و Phasic Rend از Time-Lost Battalion.",
-      "کاهش ۲۵ درصدی سلامت Mist-Forgotten Horrors و کاهش ۱۰ درصدی دمیج Gruesome Wail از Old Gloomlurker.",
-      "کاهش ۱۰ درصدی سلامت Ala’ro و Elder Minderel به همراه کاهش ۱۰ درصدی دمیج مستقیم و دوره‌ای Moonfire.",
-      "کاهش ۲۰ درصدی سلامت Ancient of Decay و افت ۲۰ درصدی دمیج Mycosis.",
-      "کاهش ۱۰ درصدی دمیج اولیه و ۲۰ درصدی دمیج دوره‌ای Boiling Scream از Gharalis.",
-      "کاهش ۲۰ درصدی سلامت Anara Chillwind و کاهش ۲۰ درصدی دمیج‌های Lunar Cascade و Singularity؛ افزوده شدن 0.5 ثانیه به زمان اصابت Starfall به همراه افکت بصری جدید برای محل فرود.",
-      "کاهش ۱۰ درصدی دمیج Dreamfall از The Wild King و رفع اشکال در اجرای کست‌های آن."
-     ]
-    },
-    {
-     "t": "h",
-     "x": "تغییرات هانتر و سایر بخش‌ها"
-    },
-    "برای کلاس Hunter، مشکلات عدم ثبت یکنواخت Explosive Trap و فعال نشدن تلنت Entrapment برطرف شد؛ همچنین قرارگیری هم‌زمان Explosive Trap و Frost Trap از چند هانتر مختلف روی یک هدف اصلاح گردید.",
-    "در Felbloood Scar دشمن Ashen Acolyte دیگر به‌طور بی‌پایان از حداکثر برد Shadow Bolt نمی‌زند و توانایی استفاده از سایر جادوها را دارد. در Riverglades اسپل Drink Healing Potion از Murloc Tideskimmer علاوه بر کاهش میزان هیل، 1.5 ثانیه زمان کست دریافت کرد.",
-    {
-     "t": "note",
-     "x": "آیتم Draconic Infused Emblem اکنون به‌درستی دارای ویژگی Unique-Equipped است. همچنین در Warsong Gulch آنر کسب‌شده از گرفتن پرچم از ۸۰ به ۱۸۰ افزایش یافت.",
-     "kind": "info"
-    }
-   ],
-   "tags_fa": [
-    "هاتفیکس",
-    "WoW Forever",
-    "نرف رید",
-    "کلاس Hunter"
-   ],
-   "items": [],
-   "title_en": "Reset Cheese Fixed on Drakkisath in UBRS - WoW: Forever Hotfixes for December 10th",
-   "source_url": "https://www.wowhead.com/news=384192",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384192-reset-cheese-fixed-on-drakkisath-in-ubrs-wow-forever-hotfixes-for-dece.html",
-   "published_at": "2026-12-11T02:16:30Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384192/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384192/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384004,
-   "slug": "midnight-inspired-fan-comic-anthology-community-spotlight",
-   "title_fa": "انتشار پنجمین نسخه از گلچین کمیک طرفداری Interlude",
-   "lead_fa": "مجموعه کمیک طرفداری Interlude برای پنجمین دوره با مضمون شب در Azeroth بازگشته است.",
-   "body_fa": [
-    "مجموعه کمیک طرفداری Interlude امسال با پنجمین نسخه خود بازگشته است و این بار مضمون جدید Stories of Azeroth By Night را محور داستان‌های خود قرار داده است. طراحی آرت جلد این شماره را Kalronae انجام داده است.",
-    {
-     "t": "h",
-     "x": "تاریخچه و اهداف این پروژه طرفداری"
-    },
-    "این پروژه که توسط هنرمند جامعه بازیکنان یعنی MeggoArt پایه‌گذاری شده بود، در ابتدا فضایی برای تولیدکنندگان طرفدار بود تا رویدادهای مربوط به شخصیت‌های خود را در فاصله زمانی سه ساله میان Shadowlands و Dragonflight به تصویر بکشند. پس از آن، این برنامه به پروژه‌ای سالانه تبدیل شد که زندگی شخصیت‌های WoW را فراتر از چهارچوب فعالیت‌های درون بازی نمایش می‌دهد.",
-    "در این شماره ۵۵ کمیک مختلف از سوی ۶۶ مشارکت‌کننده گردآوری شده است که روایت‌های متنوعی از هنرمندان طرفدار را پیرامون مفهوم شب برای شخصیت‌های بازیکنان به نمایش می‌گذارد. در Interlude هنرمندانی با سطوح مختلف مهارت و سبک‌های گوناگون هنری پذیرفته شده‌اند و کل مجموعه کمیک به شکل دیجیتال و رایگان قابل مشاهده است.",
-    {
-     "t": "h",
-     "x": "نمونه‌هایی از کمیک‌های حاضر در این مجموعه"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "کمیک Eventide اثر CH1KENG",
-      "کمیک The Dark Before the Dawn اثر Bishie & Scholar",
-      "کمیک An Overdue Introduction اثر Melody Shaffer",
-      "کمیک Light Pollution اثر Mclowes & Kottkrig",
-      "کمیک Bedtime Story اثر Baydews",
-      "کمیک Our Sky اثر Spaceling",
-      "کمیک Night Walk اثر Edworm",
-      "کمیک Thalassian Nights اثر SkyMagpie & Nat",
-      "کمیک Qui Vivra Verra اثر Taylor Keith"
-     ]
-    }
-   ],
-   "tags_fa": [
-    "جامعه طرفداری",
-    "کمیک",
-    "آرت",
-    "آزروث"
-   ],
-   "items": [],
-   "title_en": "Midnight-Inspired Fan Comic Anthology - Community Spotlight",
-   "source_url": "https://www.wowhead.com/news=384004",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384004-midnight-inspired-fan-comic-anthology-community-spotlight.html",
-   "published_at": "2026-12-11T02:15:42Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384004/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384004/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
-  {
-   "id": 384304,
-   "title_en": "[FIXED] NA Auction House Suddenly Disabled in WoW: Forever",
-   "url": "https://www.wowhead.com/news=384304",
-   "category": "Forever",
-   "published_at": "2026-12-18T19:09:48Z"
-  },
-  {
-   "id": 384302,
-   "title_en": "Campfire Buffs No Longer Lost When Receiving Similar Buff in WoW: Forever",
-   "url": "https://www.wowhead.com/news=384302",
-   "category": "Forever",
-   "published_at": "2026-12-18T18:32:38Z"
-  },
-  {
-   "id": 384300,
-   "title_en": "New Dinosaur Mount and Pet in January 2027 Trading Post Preview",
-   "url": "https://www.wowhead.com/news=384300",
-   "category": "Live",
-   "published_at": "2026-12-18T18:16:09Z"
-  },
-  {
-   "id": 384299,
-   "title_en": "WoW: Forever Hardcore Ruleset, Midnight Season 2 Wrap-Up, Eclipse Update - WoW Weekly Recap",
-   "url": "https://www.wowhead.com/news=384299",
-   "category": "WoW",
-   "published_at": "2026-12-18T18:09:20Z"
-  },
-  {
-   "id": 384292,
-   "title_en": "A Step in the Right Direction: Protection Warrior Tier Set Review for Patch 12.2",
-   "url": "https://www.wowhead.com/news=384292",
-   "category": "PTR",
-   "published_at": "2026-12-18T17:00:00Z"
-  },
   {
    "id": 384293,
    "title_en": "Boring, Uninspired, and Just Plain Weak: Elemental Shaman Tier Set Review for Patch 12.2",
@@ -4118,6 +4065,41 @@
    "url": "https://www.wowhead.com/news=383907",
    "category": "Live",
    "published_at": "2026-11-17T18:01:45Z"
+  },
+  {
+   "id": 383903,
+   "title_en": "World of Warcraft's 22nd Anniversary Celebration Now Live",
+   "url": "https://www.wowhead.com/news=383903",
+   "category": "Live",
+   "published_at": "2026-11-17T13:20:59Z"
+  },
+  {
+   "id": 383897,
+   "title_en": "Forever 101: Blizzard Releases New Player Overview Video for WoW: Forever",
+   "url": "https://www.wowhead.com/news=383897",
+   "category": "Forever",
+   "published_at": "2026-11-16T18:10:00Z"
+  },
+  {
+   "id": 383869,
+   "title_en": "The WoW: Forever Podcast, a New Short Story, This Week’s Videos, and More! — WoW Weekly",
+   "url": "https://www.wowhead.com/news=383869",
+   "category": "WoW",
+   "published_at": "2026-11-13T18:12:25Z"
+  },
+  {
+   "id": 383853,
+   "title_en": "The WoW: Forever Podcast Episode 7 Now Available - Lore Episode",
+   "url": "https://www.wowhead.com/news=383853",
+   "category": "Forever",
+   "published_at": "2026-11-12T17:37:38Z"
+  },
+  {
+   "id": 383843,
+   "title_en": "Jokerd Talks Secrets and Plans Behind World First 60: The PULL 10 Podcast Featuring Tips Out",
+   "url": "https://www.wowhead.com/news=383843",
+   "category": "Forever",
+   "published_at": "2026-11-11T19:42:15Z"
   }
  ]
 }

@@ -87,12 +87,40 @@
   ],
   "chars": 754
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384302/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384302/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384302/1.jpg",
+ "article_fa": {
+  "title_fa": "تغییر سازوکار باف‌های Campfire در WoW: Forever با یک هاتفیکس جدید",
+  "lead_fa": "طبق اعلام Blizzard، باف‌های مربوط به Camping با دریافت باف‌های مشابه کلاسی دیگر از بین نمی‌روند و پس از پایان اثر آن‌ها دوباره فعال خواهند شد.",
+  "body_fa": [
+   "شرکت Blizzard با انتشار یک هاتفیکس جدید که هم‌اکنون فعال است، مشکل از بین رفتن باف‌های Camping بر اثر دریافت باف‌های مشابه را برطرف کرده است.",
+   {
+    "t": "h",
+    "x": "نحوه کارکرد سیستم جدید"
+   },
+   "در سازوکار جدید، زمانی که بازیکن بافی مشابه باف Campfire دریافت می‌کند، مقدار اثربخشی باف Camping به عدد ۰ تغییر می‌یابد اما آیکون و مدت‌زمان آن حذف نمی‌شود. به محض اینکه باف غیرکمپینگ منقضی یا لغو شود، باف کمپینگ دوباره به وضعیت اولیه برگشته و اثر خود را اعمال می‌کند.",
+   {
+    "t": "note",
+    "x": "این قاعده برای تمامی رنک‌های باف کلاسی صدق می‌کند؛ حتی اگر آن رنک ضعیف‌تر از باف فعال کمپینگ باشد.",
+    "kind": "info"
+   },
+   "به‌عنوان مثال، چنانچه یک Paladin روی بازیکنی که باف Mana Well دارد طلسم Blessing of Wisdom را اجرا کند، میزان اثرگذاری Mana Well تا زمان حذف Blessing of Wisdom روی 0mp5 تنظیم می‌شود. این موضوع حتی در صورتی که هر رنکی از Blessing of Wisdom از باف فعال Mana Well ضعیف‌تر باشد نیز اعمال خواهد شد."
+  ],
+  "tags_fa": [
+   "هاتفیکس",
+   "WoW Forever",
+   "باف‌ها"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-18T22:45:42Z"
+ }
 }
