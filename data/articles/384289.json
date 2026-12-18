@@ -77,12 +77,47 @@
   ],
   "chars": 553
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384289/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384289/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384289/1.jpg",
+ "article_fa": {
+  "title_fa": "باف قابل‌توجه Herbalism در WoW: Forever با لوت شدن Black Lotus",
+  "lead_fa": "طبق گزارش‌های منتشرشده، حرفهٔ Herbalism در WoW: Forever با افزایش چشمگیر میزان برداشت گیاهان و شانس لوت شدن Black Lotus تقویت شده است.",
+  "body_fa": [
+   "در یک هاتفیکس جدید برای WoW: Forever، حرفهٔ Herbalism تغییرات مهمی دریافت کرده که ظرفیت فارم گیاهان را به شکل محسوسی بالا می‌برد.",
+   {
+    "t": "h",
+    "x": "جزئیات تغییرات Herbalism"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "نودهای Herbalism اکنون بین ۴ تا ۶ عدد Herb دراپ می‌کنند (پیش از این ۱ تا ۳ عدد بود).",
+     "آیتم [[item:Black Lotus]] اکنون می‌تواند از گل‌ها و نودهای رندوم لوت شود."
+    ]
+   },
+   "این به‌روزرسانی حجم بسیار زیادی Herb را روانهٔ مارکت می‌کند و انتظار می‌رود هزینهٔ Consumableها را کاهش دهد.",
+   {
+    "t": "note",
+    "x": "اگر در حال انبار کردن Herb هستید، حداقل در کوتاه‌مدت احتمال افت شدید قیمت تمام گیاهان اندگیم وجود دارد.",
+    "kind": "warn"
+   }
+  ],
+  "tags_fa": [
+   "WoW: Forever",
+   "هاتفیکس",
+   "Herbalism",
+   "اقتصاد"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-18T02:50:42Z"
+ }
 }
