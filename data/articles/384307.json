@@ -211,12 +211,72 @@
   ],
   "chars": 2136
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384307/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384307/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384307/1.jpg",
+ "article_fa": {
+  "title_fa": "رفع مشکل Apprentice Riding برای Paladin و Warlock در هاتفیکس‌های جدید WoW: Forever",
+  "lead_fa": "جدیدترین هاتفیکس‌های سرورهای WoW: Forever منتشر شد که در کنار اصلاح دریافت مهارت سوارکاری Paladin و Warlock، تغییراتی در سیستم Camping و سیاه‌چاله‌ها اعمال می‌کند.",
+  "body_fa": [
+   "در تازه‌ترین به‌روزرسانی هاتفیکس‌های WoW: Forever به تاریخ ۱۸ دسامبر ۲۰۲۶، گزینه‌ای به بازی اضافه شده است تا بازیکنان کلاس‌های Paladin و Warlock که پس از تکمیل کوئست لول ۴۰ خود مهارت رایگان Apprentice Riding را دریافت نکرده بودند، بتوانند آن را به‌صورت رایگان یاد بگیرند.",
+   {
+    "t": "h",
+    "x": "ان‌پی‌سی‌های ارائه‌دهندهٔ آموزش رایگان سوارکاری"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "شخصیت Danitha Morr واقع در Bandarion Keep برای Forsaken Paladins",
+     "شخصیت Lord Grayson Shadowbreaker در Stormwind Cathedral برای Alliance Paladins",
+     "شخصیت Zevrost در Cleft of Shadow واقع در Orgrimmar برای Horde Warlocks",
+     "شخصیت Ursula Deline در Slaughtered Lamb واقع در Stormwind برای Alliance Warlocks"
+    ]
+   },
+   {
+    "t": "h",
+    "x": "تغییرات سیستم Camping"
+   },
+   "باف‌های سیستم Camping دیگر هنگام دریافت باف‌های مشابه از بین نمی‌روند.",
+   {
+    "t": "quote",
+    "x": "اکنون باف Camping در زمان فعال بودن باف غیر Camping به مقدار صفر تغییر می‌یابد، اما همچنان بر روی بازیکن باقی می‌ماند و پس از اتمام یا لغو باف غیر Camping، اثر خود را دوباره از سر می‌گیرد. برای نمونه، اگر یک Paladin باف Blessing of Wisdom را روی بازیکنی قرار دهد که باف فعال Mana Well دارد، باف Mana Well تا زمان حذف Blessing of Wisdom روی 0mp5 تنظیم می‌شود. این موضوع برای هر رنکی از Blessing of Wisdom حتی در صورتی که ضعیف‌تر از باف فعال Mana Well باشد، اعمال خواهد شد.",
+    "by": "Blizzard Developers’ notes"
+   },
+   {
+    "t": "h",
+    "x": "تغییرات کلاس‌ها و دانجن‌ها"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "کلاس Warrior: باگی که در آن استعداد Iron Will کاهش اثرات Fear و Stun را اعمال نمی‌کرد، برطرف شد.",
+     "سیاه‌چال Blackmaw Hold: آیتم مورد نیاز برای کوئست The Reliquary of Tyr اکنون می‌تواند توسط چند بازیکن در یک پارتی لوت شود.",
+     "منطقه Gadgetzan: طلسم‌های بازیکنان در این منطقه دیگر رفتار غیرعادی نخواهند داشت.",
+     "سیاه‌چال Mauraudon: آیتم‌های Shadowshard Fragments اکنون برای تمامی اعضای یک گروه دراپ می‌شوند.",
+     "سیاه‌چال The Barrow Deeps: بازیکنان دیگر در مبارزه با Sonya Darkhallow درون Seat of the Raven در وضعیت Combat گیر نخواهند کرد. همچنین چست Cache of the Wardens پس از اسپان دیگر قفل نخواهد بود و به‌درستی توسط همهٔ شرکت‌کنندگان انکانتر قابل لوت است."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "آیتم‌ها و ایونت‌های فصلی"
+   },
+   "گابلین‌های Powderfuse Port دستگاه Winter Wonderform خود را تعمیر کرده‌اند و بازیکنان می‌توانند دوباره به Winter Helpers تبدیل شوند. همچنین در بخش آیتم‌ها، باگی که مانع تأثیرگذاری صحیح برخی ست‌بونس‌های Attack Power مربوط به موجودات خاص روی Ranged Attack Power می‌شد، رفع شده است."
+  ],
+  "tags_fa": [
+   "هاتفیکس",
+   "WoW Forever",
+   "کلاس‌ها",
+   "سیاه‌چاله‌ها"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-19T10:13:43Z"
+ }
 }

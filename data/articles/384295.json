@@ -115,7 +115,7 @@
   ],
   "chars": 887
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384295/1.png",
@@ -125,5 +125,54 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384295/1.png",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. * Quota exceeded for metric: generativelanguage.goog)",
  "hold_count": 1,
- "hold_at": "2026-12-19T02:16:31Z"
+ "hold_at": "2026-12-19T02:16:31Z",
+ "article_fa": {
+  "title_fa": "کشف آیتم‌های جدید از رید Barrow Deeps در سرورهای لایو WoW: Forever",
+  "lead_fa": "مجموعه جدیدی از آیتم‌های لوت رید Barrow Deeps کشف شده است که شامل افکت‌های خاص و ارتقاهای جدید می‌شود.",
+  "body_fa": [
+   "آیتم‌های تازه‌ای از ریدها شناسایی شده‌اند که در میان آن‌ها گزینه‌ای با قابلیت دو برابر کردن قدرت هیل پس از ۵ ثانیه بی‌حرکت ماندن به چشم می‌خورد. ثبت این آیتم‌ها در ابزارها مشروط به آن است که حداقل یک بار در سرورهای لایو دراپ شوند؛ بنابراین با دریافت لوت‌های بیشتر توسط بازیکنان از Barrow Deeps، ممکن است آیتم‌های دیگری نیز نمایان شوند.",
+   {
+    "t": "h",
+    "x": "افکت‌های ویژه آیتم‌های جدید"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "یک آیتم مخصوص هیلر که در ازای کاهش Spirit، مقادیر Crit و Haste به همراه مقدار زیادی قدرت هیل می‌دهد.",
+     "نسخه ارتقایافته‌ای از Sonya's Darkened Glaive.",
+     "قابلیت دو برابر کردن قدرت هیل پس از ۵ ثانیه ایستادن در یک نقطه بدون حرکت.",
+     "مقدار Hit Rating پسیو به همراه دمیج بسیار بالا علیه دیمن‌ها."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "فهرست آیتم‌های کشف‌شده"
+   },
+   "آیتم‌هایی که از زمان گزارش پیشین تاکنون کشف شده‌اند عبارتند از:",
+   {
+    "t": "ul",
+    "xs": [
+     "سلاح [[item:Drazhuul, Harvester of Empires]]",
+     "سلاح [[item:Quel'Shalla, the Perfect Darkness]]",
+     "آیتم [[item:Left Tusk of Umbrinoth]]",
+     "آیتم [[item:Right Tusk of Umbrinoth]]",
+     "شنل [[item:Drape of the Black March]]",
+     "شلوار [[item:Legwraps of Gathering Flame]]",
+     "شانه [[item:Legion Commander Mantle]]",
+     "دستکش [[item:Mooncrusher Handguards]]",
+     "شانه [[item:Skullforged Pauldrons]]"
+    ]
+   }
+  ],
+  "tags_fa": [
+   "Barrow Deeps",
+   "WoW Forever",
+   "لوت رید"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-19T10:15:06Z"
+ }
 }
