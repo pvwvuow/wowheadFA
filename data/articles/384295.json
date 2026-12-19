@@ -127,40 +127,52 @@
  "hold_count": 1,
  "hold_at": "2026-12-19T02:16:31Z",
  "article_fa": {
-  "title_fa": "کشف آیتم‌های جدید از رید Barrow Deeps",
-  "lead_fa": "آیتم‌های تازه‌ای از رید Barrow Deeps کشف شده است که شامل افکت‌های منحصر‌به‌فردی مانند دوبرابر شدن قدرت هیل بعد از بی‌حرکت ماندن می‌شود.",
+  "title_fa": "کشف آیتم‌های جدید از رید Barrow Deeps در سرورهای لایو WoW: Forever",
+  "lead_fa": "مجموعه جدیدی از آیتم‌های لوت رید Barrow Deeps کشف شده است که شامل افکت‌های خاص و ارتقاهای جدید می‌شود.",
   "body_fa": [
-   "مجموعه‌ای از آیتم‌های جدید از ریدها به دست آمده است. این آیتم‌ها برای ثبت شدن توسط ابزارها، باید حداقل یک بار روی سرورهای لایو دراپ شوند؛ به همین دلیل با دریافت لوت‌های بیشتر توسط بازیکنان از رید Barrow Deeps، ممکن است آیتم‌های دیگری نیز در ادامه مشخص شوند.",
+   "آیتم‌های تازه‌ای از ریدها شناسایی شده‌اند که در میان آن‌ها گزینه‌ای با قابلیت دو برابر کردن قدرت هیل پس از ۵ ثانیه بی‌حرکت ماندن به چشم می‌خورد. ثبت این آیتم‌ها در ابزارها مشروط به آن است که حداقل یک بار در سرورهای لایو دراپ شوند؛ بنابراین با دریافت لوت‌های بیشتر توسط بازیکنان از Barrow Deeps، ممکن است آیتم‌های دیگری نیز نمایان شوند.",
    {
     "t": "h",
-    "x": "افکت‌های منحصر‌به‌فرد"
+    "x": "افکت‌های ویژه آیتم‌های جدید"
    },
    {
     "t": "ul",
     "xs": [
-     "یک آیتم مخصوص هیلر که در ازای کاهش Spirit، مقادیر Crit، Haste و مقدار زیادی Healing Power اعطا می‌کند.",
-     "نسخهٔ ارتقایافته‌ای از Sonya's Darkened Glaive.",
-     "دوبرابر شدن قدرت هیل بعد از بی‌حرکت ماندن به مدت ۵ ثانیه.",
-     "قابلیت غیرفعال Hit Rating به همراه دمیج بسیار بالا به شیاطین."
+     "یک آیتم مخصوص هیلر که در ازای کاهش Spirit، مقادیر Crit و Haste به همراه مقدار زیادی قدرت هیل می‌دهد.",
+     "نسخه ارتقایافته‌ای از Sonya's Darkened Glaive.",
+     "قابلیت دو برابر کردن قدرت هیل پس از ۵ ثانیه ایستادن در یک نقطه بدون حرکت.",
+     "مقدار Hit Rating پسیو به همراه دمیج بسیار بالا علیه دیمن‌ها."
     ]
    },
    {
     "t": "h",
-    "x": "فهرست آیتم‌های تازه‌کشف‌شده"
+    "x": "فهرست آیتم‌های کشف‌شده"
    },
-   "آیتم‌های تازه ثبت‌شده شامل اسلحه و تجهیزاتی همچون [[item:Drazhuul, Harvester of Empires]] و [[item:Quel'Shalla, the Perfect Darkness]] هستند.",
-   "همچنین موارد دیگری نظیر [[item:Left Tusk of Umbrinoth]]، [[item:Right Tusk of Umbrinoth]] و [[item:Drape of the Black March]] گزارش شده‌اند.",
-   "سایر زره‌های کشف‌شده عبارتند از [[item:Legwraps of Gathering Flame]]، [[item:Legion Commander Mantle]]، [[item:Mooncrusher Handguards]] و در نهایت [[item:Skullforged Pauldrons]]."
+   "آیتم‌هایی که از زمان گزارش پیشین تاکنون کشف شده‌اند عبارتند از:",
+   {
+    "t": "ul",
+    "xs": [
+     "سلاح [[item:Drazhuul, Harvester of Empires]]",
+     "سلاح [[item:Quel'Shalla, the Perfect Darkness]]",
+     "آیتم [[item:Left Tusk of Umbrinoth]]",
+     "آیتم [[item:Right Tusk of Umbrinoth]]",
+     "شنل [[item:Drape of the Black March]]",
+     "شلوار [[item:Legwraps of Gathering Flame]]",
+     "شانه [[item:Legion Commander Mantle]]",
+     "دستکش [[item:Mooncrusher Handguards]]",
+     "شانه [[item:Skullforged Pauldrons]]"
+    ]
+   }
   ],
   "tags_fa": [
-   "رید Barrow Deeps",
-   "آیتم‌های جدید",
+   "Barrow Deeps",
+   "WoW Forever",
    "لوت رید"
   ]
  },
  "generator": {
   "model": "gemini-flash-latest",
   "via": "auto-gemini",
-  "written_at": "2026-12-19T09:45:36Z"
+  "written_at": "2026-12-19T10:15:06Z"
  }
 }
