@@ -238,6 +238,7 @@
    "expected",
    "experience",
    "exploit",
+   "extensive",
    "extra",
    "facts",
    "fake",
@@ -325,6 +326,7 @@
    "issues",
    "it",
    "its",
+   "javascript",
    "just",
    "keeps",
    "key",
@@ -460,10 +462,12 @@
    "plays",
    "playthrough",
    "please",
+   "pm",
    "podcast",
    "policy",
    "popular",
    "post",
+   "posted",
    "potions",
    "power",
    "preference",
@@ -506,6 +510,7 @@
    "rolls",
    "run",
    "runs",
+   "s",
    "sale",
    "same",
    "saving",
@@ -702,32 +707,39 @@
  "hold_count": 4,
  "hold_at": "2026-12-02T00:06:44Z",
  "last_rejected": {
-  "title_fa": "روش تبدیل Restored Coffer Key به Ascendant Venomstone در دلواهای تایر ۱۱",
-  "lead_fa": "بازیکنان دارای Restored Coffer Key می‌توانند با تکمیل دلواهای سطح ۱۱ و لابرینت‌ها، کلیدهای مازاد خود را به Ascendant Venomstone تبدیل کنند.",
+  "title_fa": "روش تبدیل Restored Coffer Key به Ascendant Venomstone از طریق Tier 11 Delves",
+  "lead_fa": "بازیکنان می‌توانند با باز کردن صندوق‌های Bountiful در Delves سطح Tier 11 و Labyrinths، کلیدهای Restored Coffer Key خود را به Ascendant Venomstone تبدیل کنند.",
   "body_fa": [
-   "اگر تعداد زیادی [[item:Restored Coffer Key]] ذخیره کرده‌اید، با باز کردن صندوق‌های Bountiful در پایان Delves تایر ۱۱ و همچنین بخش Labyrinth of Kindo'jan می‌توانید آن‌ها را به Ascendant Venomstone تبدیل کنید.",
+   "بازیکنانی که تعداد زیادی [[item:Restored Coffer Key]] ذخیره کرده‌اند، می‌توانند با تمام کردن Delves در سطح Tier 11 و ورود به Labyrinths، این کلیدها را با باز کردن صندوق‌های Bountiful به [[item:Ascendant Venomstone]] تبدیل کنند.",
    {
     "t": "h",
-    "x": "سقف کلیدها و روند هفتگی"
+    "x": "سقف هفتگی و منابع دریافت کلید"
    },
-   "بازیکنان به‌طور پیش‌فرض می‌توانند در هر هفته تا ۶۰۰ قطعه Coffer Key Shards به دست آورند که معادل ۶ عدد [[item:Restored Coffer Key]] است. علاوه بر این، Naleidea Rivergleam هر هفته ۲ کلید دیگر می‌فروشد؛ بنابراین در این هفته امکان کسب حداکثر ۸ کلید یا دریافت ۸ عدد Ascendant Venomstone از طریق به پایان رساندن دلواهای Tier 11 وجود دارد.",
+   "بازیکنان به‌طور پیش‌فرض می‌توانند در هر هفته تا ۶۰۰ عدد Coffer Key Shards به دست آورند که معادل ۶ عدد [[item:Restored Coffer Key]] است. علاوه بر این، NPC به نام Naleidea Rivergleam هر هفته ۲ کلید دیگر می‌فروشد؛ این یعنی در طول هفته می‌توان تا ۸ کلید تهیه کرد و با اتمام سطوح Tier 11، به همین تعداد [[item:Ascendant Venomstone]] رسید.",
    {
     "t": "h",
-    "x": "تفاوت سیزن‌ها و نقش Labyrinth"
+    "x": "تغییرات Midnight Season 2 نسبت به Midnight Season 1"
    },
-   "در Midnight Season 1 به دلیل تعداد محدود Bountiful Delves، بازیکنان هر روز فقط مقدار مشخصی Ascendant Venomstone دریافت می‌کردند. در سوی دیگر، Midnight Season 2 با ارائهٔ Labyrinths امکان دفعات نامحدود را فراهم کرده است و بازیکنان می‌توانند به هر میزان که بخواهند کلیدهای خود را خرج کنند.",
-   "در هر روز تنها ۴ عدد Bountiful Delve فعال است که فرصت تبدیل ۴ کلید به Ascendant Venomstone را از صندوق پایانی تایر ۱۱ می‌دهد. در این میان، پیدا کردن Dundun یک بار در هفته، دلوا را Abundant کرده و یک صندوق اضافی اهدا می‌کند.",
+   "در Midnight Season 1 به دلیل محدودیت تعداد دفعات Bountiful Delves، بازیکنان تنها مقدار معینی از این ارز را در روز به دست می‌آوردند. در Midnight Season 2 با اضافه شدن Labyrinths که محدودیت تعداد ورود ندارند، امکان تبدیل نامحدود کلیدها به [[item:Ascendant Venomstone]] فراهم شده است.",
+   {
+    "t": "ul",
+    "xs": [
+     "در هر روز ۴ عدد Bountiful Delves در دسترس است که اجازه تبدیل ۴ کلید از طریق صندوق پایانی در Tier 11 را می‌دهد.",
+     "پیدا کردن Dundun یک‌بار در هفته درون دلوا، آن را به حالت Abundant درمی‌آورد و یک صندوق اضافه به همراه امکان تبدیل یک کلید بیشتر اعطا می‌کند.",
+     "ورود به Labyrinth of Kindo'jan محدودیتی ندارد و پاک‌سازی کامل آن ۳ صندوق می‌دهد که امکان مصرف ۳ کلید برای دریافت ۳ عدد [[item:Ascendant Venomstone]] را مهیا می‌سازد."
+    ]
+   },
    {
     "t": "note",
-    "x": "اجرای کامل Labyrinth of Kindo'jan به تعداد دفعات نامحدود مجاز است و در هر پاکسازی ۳ صندوق پاداش می‌دهد تا ۳ کلید به ۳ سنگ تبدیل شوند. در بحث‌های Patch 12.1.5 بازیکنان به مواردی مثل نیاز به ۱۰ سنگ، ماکروهای هدف‌گیری در نظرات ۱۲ و ۱۳ روز پیش میان ۱۵ دیدگاه، و اخبار جانبی نظیر Patch 12.1.7 و جوایز ۱۸ ساعته اشاره کرده‌اند.",
+    "x": "اگر در پیدا کردن Dundun داخل دانجن با مشکل مواجه شدید، می‌توانید از دستور تارگت ماکرو برای صحبت با او کمک بگیرید.",
     "kind": "tip"
-   }
+   },
+   "اگر تعداد زیادی [[item:Restored Coffer Key]] انبار کرده‌اید، پاک‌سازی پیاپی Labyrinths یکی از سریع‌ترین راه‌ها برای تبدیل آن‌ها به [[item:Ascendant Venomstone]] خواهد بود."
   ],
   "tags_fa": [
-   "دلوا",
-   "کلیدها",
+   "Delves",
    "Midnight",
-   "تیونینگ کلاس‌ها"
+   "راهنما"
   ]
  }
 }
