@@ -4,6 +4,7 @@
 # and workflow_run triggers fired unreliably and a site report sat in the
 # inbox unseen for hours. This comment also re-triggers a run via the
 # workflow's push path filter.
+# Re-trigger 19 Dec 2026: collect Mohammad's test report now.
 """Discord news bot — wowfarsi.ir (WoW Forever فارسی)
 
 کاری که می‌کند:
