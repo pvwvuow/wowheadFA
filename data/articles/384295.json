@@ -115,7 +115,7 @@
   ],
   "chars": 887
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384295/1.png",
@@ -125,5 +125,42 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384295/1.png",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. * Quota exceeded for metric: generativelanguage.goog)",
  "hold_count": 1,
- "hold_at": "2026-12-19T02:16:31Z"
+ "hold_at": "2026-12-19T02:16:31Z",
+ "article_fa": {
+  "title_fa": "کشف آیتم‌های جدید از رید Barrow Deeps",
+  "lead_fa": "آیتم‌های تازه‌ای از رید Barrow Deeps کشف شده است که شامل افکت‌های منحصر‌به‌فردی مانند دوبرابر شدن قدرت هیل بعد از بی‌حرکت ماندن می‌شود.",
+  "body_fa": [
+   "مجموعه‌ای از آیتم‌های جدید از ریدها به دست آمده است. این آیتم‌ها برای ثبت شدن توسط ابزارها، باید حداقل یک بار روی سرورهای لایو دراپ شوند؛ به همین دلیل با دریافت لوت‌های بیشتر توسط بازیکنان از رید Barrow Deeps، ممکن است آیتم‌های دیگری نیز در ادامه مشخص شوند.",
+   {
+    "t": "h",
+    "x": "افکت‌های منحصر‌به‌فرد"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "یک آیتم مخصوص هیلر که در ازای کاهش Spirit، مقادیر Crit، Haste و مقدار زیادی Healing Power اعطا می‌کند.",
+     "نسخهٔ ارتقایافته‌ای از Sonya's Darkened Glaive.",
+     "دوبرابر شدن قدرت هیل بعد از بی‌حرکت ماندن به مدت ۵ ثانیه.",
+     "قابلیت غیرفعال Hit Rating به همراه دمیج بسیار بالا به شیاطین."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "فهرست آیتم‌های تازه‌کشف‌شده"
+   },
+   "آیتم‌های تازه ثبت‌شده شامل اسلحه و تجهیزاتی همچون [[item:Drazhuul, Harvester of Empires]] و [[item:Quel'Shalla, the Perfect Darkness]] هستند.",
+   "همچنین موارد دیگری نظیر [[item:Left Tusk of Umbrinoth]]، [[item:Right Tusk of Umbrinoth]] و [[item:Drape of the Black March]] گزارش شده‌اند.",
+   "سایر زره‌های کشف‌شده عبارتند از [[item:Legwraps of Gathering Flame]]، [[item:Legion Commander Mantle]]، [[item:Mooncrusher Handguards]] و در نهایت [[item:Skullforged Pauldrons]]."
+  ],
+  "tags_fa": [
+   "رید Barrow Deeps",
+   "آیتم‌های جدید",
+   "لوت رید"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-19T09:45:36Z"
+ }
 }

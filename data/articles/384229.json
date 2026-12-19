@@ -87,12 +87,53 @@
   ],
   "chars": 837
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384229/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384229/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384229/1.jpg",
+ "article_fa": {
+  "title_fa": "گزینه شخصی‌سازی چشم قرمز برای Blood Elf در پچ 12.2",
+  "lead_fa": "در پچ 12.2 یک خط کوئست جدید به Blood Elfها امکان می‌دهد بدون نیاز به ظاهر Dark Ranger، به رنگ چشم قرمز دسترسی پیدا کنند.",
+  "body_fa": [
+   "در حال حاضر تنها راه استفاده از چشم‌های قرمز برای بازیکنان، ظاهر Dark Ranger است که در پچ 9.2.5 به بازی اضافه شد. با این حال در پچ 12.2 گزینه‌های شخصی‌سازی چشم قرمز جدیدی برای نژاد Blood Elf در دسترس قرار می‌گیرد که به Dark Ranger وابسته نیستند.",
+   {
+    "t": "h",
+    "x": "مراحل و پیش‌نیازهای زنجیره کوئست"
+   },
+   "این شخصی‌سازی از طریق خط کوئست جدید Astalor به دست می‌آید. این زنجیره از Silvermoon آغاز می‌شود و به اتمام رساندن آن مدت‌زمان قابل‌توجهی طول می‌کشد.",
+   {
+    "t": "ul",
+    "xs": [
+     "انجام کوئست‌های جدید Campaign پچ 12.2",
+     "تکمیل رویدادهای جدید Radiant Scream",
+     "شرکت در فعالیت‌های بخش جدید Agony Mode"
+    ]
+   },
+   {
+    "t": "h",
+    "x": "جوایز نهایی"
+   },
+   "متن آخرین مرحله به‌گونه‌ای است که نشان می‌دهد این کوئست فقط مخصوص Blood Elfها است. به پایان رساندن این خط علاوه بر شخصی‌سازی چشم قرمز، یک Glyph جدید به نام [[item:Glyph of Arcane Anguish]] نیز به همراه دارد.",
+   {
+    "t": "note",
+    "x": "گلیف [[item:Glyph of Arcane Anguish]] ظاهر توانایی Arcane Torrent را تغییر داده و رنگ آن را به قرمز تبدیل می‌کند.",
+    "kind": "info"
+   }
+  ],
+  "tags_fa": [
+   "پچ 12.2",
+   "شخصی‌سازی",
+   "Blood Elf",
+   "PTR"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-19T09:38:36Z"
+ }
 }

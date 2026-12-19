@@ -1,12 +1,7 @@
 {
  "day": "2026-12-19",
- "published_today": 0,
+ "published_today": 5,
  "held": {
-  "384253": {
-   "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. * Quota exceeded for metric: generativelanguage.goog)",
-   "at": "2026-12-19T06:14:11Z",
-   "at_ts": 1797660851.263922
-  },
   "383712": {
    "reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. * Quota exceeded for metric: generativelanguage.goog)",
    "at": "2026-12-19T06:29:02Z",
@@ -56,60 +51,10 @@
   "383519": 1,
   "383518": 1
  },
- "updated_at": "2026-12-19T08:22:34Z",
+ "updated_at": "2026-12-19T09:45:36Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "384011",
-    "ts": "2026-12-18T20:26:17Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 22.4,
-    "attempts": 1
-   },
-   {
-    "id": "383986",
-    "ts": "2026-12-18T20:26:20Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 3.3,
-    "attempts": 1
-   },
-   {
-    "id": "383978",
-    "ts": "2026-12-18T20:27:52Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 92.5,
-    "attempts": 1
-   },
-   {
-    "id": "383968",
-    "ts": "2026-12-18T20:28:15Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 22.1,
-    "attempts": 1
-   },
-   {
-    "id": "383967",
-    "ts": "2026-12-18T20:28:40Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 25.9,
-    "attempts": 1
-   },
    {
     "id": "383954",
     "ts": "2026-12-18T20:29:11Z",
@@ -4059,6 +4004,56 @@
     "warns": 0,
     "sec": 60.1,
     "attempts": 0
+   },
+   {
+    "id": "384308",
+    "ts": "2026-12-19T09:28:14Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 116.0,
+    "attempts": 1
+   },
+   {
+    "id": "384307",
+    "ts": "2026-12-19T09:33:13Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 299.3,
+    "attempts": 2
+   },
+   {
+    "id": "384306",
+    "ts": "2026-12-19T09:35:23Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 130.0,
+    "attempts": 1
+   },
+   {
+    "id": "384229",
+    "ts": "2026-12-19T09:38:36Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 192.8,
+    "attempts": 1
+   },
+   {
+    "id": "384295",
+    "ts": "2026-12-19T09:45:36Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 420.3,
+    "attempts": 2
    }
   ]
  }
