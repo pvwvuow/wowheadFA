@@ -36,6 +36,7 @@
    "all",
    "also",
    "always",
+   "am",
    "among",
    "amount",
    "an",
@@ -306,6 +307,7 @@
    "polished",
    "portals",
    "post",
+   "posted",
    "potion",
    "pretty",
    "published",
@@ -361,6 +363,7 @@
    "speed",
    "spent",
    "spread",
+   "squishei",
    "st",
    "st-",
    "st-anniversary-celebration",
@@ -478,9 +481,9 @@
    "you're",
    "your"
   ],
-  "chars": 5413
+  "chars": 5455
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/383903/1.png",
@@ -530,5 +533,113 @@
    "Timewarped Badges",
    "ترانسماگ"
   ]
+ },
+ "article_fa": {
+  "title_fa": "آغاز جشن بیست‌ودومین سالگرد World of Warcraft همراه با بوف تجربه و اعتبارات",
+  "lead_fa": "بلیزارد جزئیات جشن بیست‌ودومین سالگرد بازی World of Warcraft را با فعالیت‌های گوناگون و امکان دریافت بوف ۲۰ درصدی تجربه و Reputation اعلام کرد.",
+  "body_fa": [
+   "جشن بیست‌ودومین سالگرد World of Warcraft فعالیت‌ها و روش‌های متعددی را برای کسب ارزها و خرید آیتم‌های مختلف فراهم کرده است. بازیکنان می‌توانند کوئست مربوطه را از Holiday Celebrants دریافت کرده و از طریق پورتال‌های مستقر در Orgrimmar و Stormwind راهی Caverns of Time شوند.",
+   {
+    "t": "h",
+    "x": "بوف‌های تجربه و Reputation"
+   },
+   "در طول این رویداد، بازیکنان به‌صورت خودکار یک بوف ۱۰ درصدی Experience و Reputation دریافت می‌کنند. با انجام روزانه کوئست تکرارشونده Celebrate Good Fun! از Yllana در Tanaris، میزان ۱۰٪ دیگر به این مقدار افزوده می‌شود تا در مجموع به ۲۰٪ برسد.",
+   {
+    "t": "ul",
+    "xs": [
+     "۲۰٪ بوف XP و Reputation از رویداد سالگرد",
+     "۲۵٪ بوف XP از اچیومنت Five Warband Mentors: Midnight",
+     "۱۰٪ بوف از معجون Draught of Ten Lands برای شخصیت‌های لول ۴۹ و پایین‌تر"
+    ]
+   },
+   {
+    "t": "h",
+    "x": "پاداش‌ها، ست ترانسموگ و پیشرفت Warband"
+   },
+   "در میان جوایز رویداد سالگرد ۲۲، قطعات ست ترانسموگ Loyal Watchman شامل Helm، Gauntlets، Trousers، Cuirass، Spaulders، Belt و Boots در دسترس قرار دارد. انجام کوئست‌ها و فعالیت‌ها در سطح Warband ثبت می‌شود و روی هر شخصیتی قابل تکمیل است و برای سقف هفتگی Warband Transferable Tokens محاسبه می‌شود.",
+   {
+    "t": "h",
+    "x": "فروشندگان و ارزهای رویداد"
+   },
+   "فروشندگان مختلفی در محل رویداد حضور دارند که پاداش‌های متفاوتی را در ازای ارزهای مشخص ارائه می‌دهند:",
+   {
+    "t": "ul",
+    "xs": [
+     "فروشنده Traeya: ارائه‌دهنده زره‌های Tier 2 در ازای Timewarped Badges",
+     "فروشنده Time-Displaced Thanthaldis Snowgleam: تسلیحات و زره‌های اسکیل‌شونده PvP در ازای Marks of Honor و Timewarped Badges",
+     "فروشنده Time-Displaced Jorek Ironside: زره‌ها و سلاح‌های تم PvP در ازای Marks of Honor و Timewarped Badges",
+     "فروشنده Historian Ma'di: جوایز سالگرد در ازای Timewarped Badges",
+     "فروشنده Notary Grably: عناوین Bronze Celebration"
+    ]
+   },
+   {
+    "t": "table",
+    "head": [
+     "ارز رویداد",
+     "نحوه دریافت یا کاربرد"
+    ],
+    "rows": [
+     [
+      "Timewarped Badges",
+      "دریافت از طریق رویدادهای Timewalking"
+     ],
+     [
+      "Marks of Honor",
+      "تبادل برای سلاح‌ها و زره‌های قدیمی نزد فروشندگان PvP"
+     ],
+     [
+      "Ancient Mana",
+      "جادوی متمرکز از خطوط Leyline باستانی زیر Suramar"
+     ],
+     [
+      "Polished Pet Charms",
+      "قابل استفاده نزد مربیان Battle Pet"
+     ]
+    ]
+   },
+   {
+    "t": "note",
+    "x": "تاریخ انتشار این اطلاعیه در منبع ۱۷ نوامبر بوده و در پیشینه سالگردهای بازی از سالگردهای ۲۱ تا سال‌های گذشته نظیر ۱۱، ۱۲، ۱۳، ۱۵، ۱۶، ۱۸ و ۱۹ یاد می‌شود؛ همچنین هزینه ۱۵ دلار در نظرات پیرامون رویداد مطرح شده است.",
+    "kind": "info"
+   }
+  ],
+  "tags_fa": [
+   "سالگرد World of Warcraft",
+   "رویدادهای درون بازی",
+   "بلیزارد",
+   "اخبار وارکرفت"
+  ]
+ },
+ "items": [
+  {
+   "item": {
+    "name": "Anniversary Currency",
+    "rows": [
+     [
+      "Timewarped Badges",
+      "Earned from Timewalking events."
+     ],
+     [
+      "Marks of Honor",
+      "Exchanged for legacy weapons and armor at PvP Vendors."
+     ],
+     [
+      "Ancient Mana",
+      "Concentrated magic from the ancient leylines beneath Suramar."
+     ],
+     [
+      "Polished Pet Charms",
+      "Redeemable at battle pet masters."
+     ]
+    ],
+    "spec": [],
+    "quality": ""
+   }
+  }
+ ],
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-19T15:29:50Z"
  }
 }
