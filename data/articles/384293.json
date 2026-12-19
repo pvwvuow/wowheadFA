@@ -124,6 +124,7 @@
    "gear",
    "generate",
    "generating",
+   "generating.farseerfarseer",
    "generous",
    "get",
    "gives",
@@ -211,6 +212,7 @@
    "our",
    "out",
    "passive",
+   "passive.all",
    "patch",
    "per-hero",
    "perspective",
@@ -238,6 +240,7 @@
    "reasonably",
    "recharge",
    "regard",
+   "regard.the",
    "rehash",
    "remade",
    "reminder",
@@ -275,6 +278,8 @@
    "stated",
    "still",
    "stormbringer",
+   "stormbringerwhen",
+   "stormkeeper-empowered",
    "strongly",
    "supposed",
    "surface",
@@ -296,6 +301,7 @@
    "tier",
    "tighter",
    "timings",
+   "timings.in",
    "to",
    "total",
    "tree",
@@ -310,6 +316,7 @@
    "upcoming",
    "usually",
    "verdict",
+   "verdicti",
    "very",
    "visually",
    "void",
@@ -334,7 +341,7 @@
   ],
   "chars": 4572
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384293/1.jpg",
@@ -344,5 +351,52 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384293/1.jpg",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. * Quota exceeded for metric: generativelanguage.goog)",
  "hold_count": 1,
- "hold_at": "2026-12-18T23:30:18Z"
+ "hold_at": "2026-12-18T23:30:18Z",
+ "article_fa": {
+  "title_fa": "بررسی ست تیر Elemental Shaman در پچ 12.2: ضعیف و تکراری",
+  "lead_fa": "بررسی ست تیر سیزن جدید Elemental Shaman در PTR پچ 12.2 نشان می‌دهد این ست هم از نظر مکانیک و هم از نظر بازده عددی عملکرد بسیار ضعیفی ارائه می‌دهد.",
+  "body_fa": [
+   "با آغاز تست‌های سرور PTR پچ 12.2، تحلیل ست‌های تیر آخرین پچ محتوایی بزرگ افزونهٔ Midnight منتشر شده است. به ارزیابی HawkCorrigan، متخصص کلاس Elemental Shaman، سومین ست تیر این اکسپنشن از نظر مکانیکی بی‌اثر، از لحاظ عددی بسیار ضعیف و به نوعی تکرار بدتری از ست سیزن اول به حساب می‌آید.",
+   {
+    "t": "h",
+    "x": "عملکرد بونوس‌های ۲ و ۴ تکه"
+   },
+   "بونوس ۲ تکه به این صورت طراحی شده که توانایی Lava Surge یک پرامپت یا پرواک اضافه ایجاد می‌کند؛ ۲ شارژ برای Lava Burst در اختیارتان می‌گذارد و دو کست بعدی آن به شکل Instant درمی‌آیند. همچنین روی هر کدام از این کست‌ها یک دمیج پروک جزئی اعمال می‌شود. بونوس ۴ تکه نیز اثرات این دمیج پروک‌ها را به اسپل‌های تقویت‌شده با Stormkeeper بسط می‌دهد و یک باف دمیج کوچک نیز به ازای هر کدام ارائه می‌کند.",
+   {
+    "t": "h",
+    "x": "تأثیر بر هیرو تری‌های Stormbringer و Farseer"
+   },
+   "از دید بازیکن عادی، تداخل این بونوس‌ها با مکانیزم‌های فعلی باعث هدررفت منابع می‌شود:",
+   {
+    "t": "ul",
+    "xs": [
+     "در شاخهٔ Stormbringer، با فعال شدن Void Surge، تمام پیشرفت شارژ بعدی Lava Burst صفر شده و ۲ شارژ دریافت می‌کنید. پس از ۸ ثانیه شارژ سومی آزاد می‌شود که باید فوراً استفاده شود؛ زیرا پس از حدود ۱۰ ثانیه پروک بعدی Void Surge سر می‌رسد و استک قبلی به همراه پیشرفت در حال ساخت را حذف می‌کند.",
+     "در شاخهٔ Farseer که امکان ذخیره ۳ شارژ Lava Burst وجود دارد، بازیکن باید بلافاصله شارژ باف‌شده را خالی کرده و بین آن از Spenderها یا Lightning Bolt استفاده کند تا بتواند سومین Lava Burst که نیازمند هاردکست است را پیش از پروک مجدد Void Surge اجرا نماید."
+    ]
+   },
+   {
+    "t": "note",
+    "x": "تمامی این مکانیزم‌ها به شدت به شانس و RNG وابسته‌اند و حتی با چرخش دقیق توانایی‌ها، در زمان‌بندی‌های نامناسب ممکن است منابع بازیکن به هدر برود.",
+    "kind": "warn"
+   },
+   {
+    "t": "h",
+    "x": "افت پیچیدگی چرخش و اعداد ضعیف"
+   },
+   "بلیزارد پیش‌تر هدف طراحی خود را «پیچیدگی بیشتر نسبت به سیزن ۲» اعلام کرده بود، اما ست فعلی پیچیدگی روتیشن را از بین می‌برد و شباهت زیادی به ست سیزن ۱ و اثراتی مانند باف Unlimited Power دارد که کاملاً غیرفعال و بدون تأثیر حسی بودند.",
+   "از دید عددی نیز بر اساس تیونینگ فعلی، کل این ست تیر تنها در حدود 5% افزایش DPS ارائه می‌کند. این رقم به معنای آن است که تعویض ست قبلی تا زمان دریافت ست کامل Mythic هیچ توجیهی نخواهد داشت و در اولویت دریافت لوت، این تخصص در پایین‌ترین رده قرار می‌گیرد.",
+   "در پایان ارزیابی اشاره شده که حتی با فرض افزایش اعداد و قوی‌تر شدن تیونینگ، چرخهٔ گیم‌پلی فعلی این ست به تصمیم‌گیری یا مهارت بازیکن کمکی نمی‌کند و تنها راهکار مناسب، حذف کامل و بازطراحی دوبارهٔ آن خواهد بود."
+  ],
+  "tags_fa": [
+   "PTR",
+   "پچ 12.2",
+   "تیونینگ کلاس‌ها",
+   "شمن"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-19T10:45:19Z"
+ }
 }
