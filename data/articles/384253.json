@@ -252,18 +252,21 @@
    "damage",
    "dance",
    "dancing",
+   "danother",
    "daring",
    "data",
    "datamined",
    "date",
    "days",
    "dblizzard",
+   "dcampfire",
    "december",
    "deeps",
    "def",
    "default",
    "definitely",
    "definition",
+   "delder",
    "department",
    "deployed",
    "description",
@@ -273,6 +276,7 @@
    "destiny",
    "devastation",
    "development",
+   "deverything",
    "deviates",
    "device",
    "devices",
@@ -295,6 +299,8 @@
    "dislike",
    "dissapointment",
    "distinct",
+   "dlatest",
+   "dmagnitude",
    "dmassive",
    "dmore",
    "dnew",
@@ -311,6 +317,7 @@
    "down",
    "downgrade",
    "downvoted",
+   "dpaladin",
    "dragonflight",
    "drop",
    "drops",
@@ -1129,7 +1136,7 @@
    "zephras",
    "zero"
   ],
-  "chars": 15134
+  "chars": 15203
  },
  "status": "new",
  "images": [
@@ -1140,26 +1147,34 @@
  ],
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384253/1.jpg",
  "last_rejected": {
-  "title_fa": "نمایش مدل‌های SD برای نژاد Skyborne و فرم‌های Druid در Forever PTR",
-  "lead_fa": "با در دسترس قرار گرفتن Forever PTR، مدل‌های SD مربوط به نژاد Skyborne و فرم‌های کلاسی Druid آنها مشخص شد.",
+  "title_fa": "مدل‌های SD نژاد Skyborne و فرم‌های دروید در PTR سرور Forever رونمایی شد",
+  "lead_fa": "سرور تست Forever PTR در دسترس قرار گرفته و در کنار آن مدل‌های با وضوح استاندارد (SD) نژاد Skyborne و فرم‌های گوناگون Druid فاش شده است.",
   "body_fa": [
-   "سرور آزمایشی Forever PTR هم‌اکنون فعال شده است و در جریان بررسی داده‌های آن، مدل‌های دارای گرافیک استاندارد (SD) برای نژاد Skyborne و همچنین فرم‌های مختلف Druid این نژاد به نمایش درآمده‌اند.",
+   "با در دسترس قرار گرفتن سرور Forever PTR، استخراج داده‌ها اطلاعات تازه‌ای از مدل‌های بازی به همراه داشته است. بر اساس این داده‌ها، مدل‌های گرافیکی با وضوح استاندارد (SD) برای نژاد Skyborne به همراه فرم‌های کلس Druid به بازی افزوده شده و در سرور تست قابل مشاهده هستند.",
    {
     "t": "h",
-    "x": "مدل‌های SD نژاد Skyborne و فرم‌های دروید"
+    "x": "جزئیات مدل‌ها و فرم‌های Druid در آزمون‌های سرور"
    },
-   "طبق اطلاعات به‌دست‌آمده، علاوه بر حضور مدل‌های SD خود نژاد Skyborne در بازی، مدل‌های استخراج‌شده برای فرم‌های Druid این نژاد نیز با سبک گرافیکی قدیمی در دسترس قرار گرفته‌اند.",
+   "مدل‌های استخراج‌شده شامل حالت‌های گوناگون Skyborne و فرم‌های تغییر شکل Druid به سبک مدل‌های کلاسیک و قدیمی است که برای حفظ سازگاری بصری در اختیار بازیکنان قرار می‌گیرد.",
+   {
+    "t": "ul",
+    "xs": [
+     "افزوده شدن مدل‌های SD نژاد Skyborne به بازی",
+     "فاش شدن فرم‌های تغییر شکل SD برای کلس Druid در داده‌های استخراج‌شده",
+     "دسترسی هم‌زمان به این تغییرات گرافیکی روی Forever PTR"
+    ]
+   },
    {
     "t": "note",
-    "x": "این مدل‌ها فرم‌های کلاسیک را برای بازیکنانی که ظاهر سنتی را ترجیح می‌دهند فراهم می‌سازد. شناسه خبر در منبع 384253 و حدود زمانی ۲۰ سال پیش برای مدل‌های قدیمی در بازخوردها مطرح شده است.",
+    "x": "این دارایی‌های گرافیکی جدید به‌صورت فایل‌های استخراج‌شده از کلاینت Forever PTR به دست آمده‌اند.",
     "kind": "info"
    }
   ],
   "tags_fa": [
-   "مدل‌های SD",
    "Forever PTR",
    "Skyborne",
-   "Druid"
+   "Druid",
+   "دیتاماین"
   ]
  },
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 401 UNAUTHENTICATED: The bound service account is deleted or disabled. The service account bound to the API key must be active.)",
