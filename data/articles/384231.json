@@ -186,12 +186,60 @@
   ],
   "chars": 1662
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384231/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384231/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384231/1.jpg",
+ "article_fa": {
+  "title_fa": "افزوده شدن چهار Endeavor تازه با تم‌های Naga، Titan و Kirin Tor در پچ 12.2",
+  "lead_fa": "در پچ 12.2 چهار Endeavor جدید با تم‌های Kirin Tor، Naga و Earthen به چرخهٔ Neighborhood اضافه می‌شوند.",
+  "body_fa": [
+   "چرخهٔ محله‌ها در پچ 12.2 میزبان چهار رویداد Endeavor جدید با تم‌های متنوع خواهد بود که آیتم‌های تزیینی متفاوتی را در اختیار بازیکنان قرار می‌دهند.",
+   {
+    "t": "h",
+    "x": "چهار Endeavor جدید در پچ 12.2"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "رویداد Relic Replication: اعضای Expedition برای آموزش Archaeology به اهالی آمده‌اند و برای ثبت اسناد داخل Mantle Vault به کمک نیاز دارند، زیرا رفتن به آنجا برای خودشان خطرناک است.",
+     "رویداد Riders of the Storm: یگان تازه‌تاسیسی از Stormriders نمایشی هوایی ترتیب می‌دهد تا ساکنان را با شکوه stormrookها به وجد بیاورد.",
+     "رویداد Study Abroad: فرقهٔ Kirin Tor پس از پراکنده شدن و از دست دادن پایگاه مرکزی، به دنبال فرصت‌هایی برای گردهمایی و به‌اشتراک‌گذاری تحقیقات است.",
+     "رویداد Community Pool: برای آموزش شنا به ساکنان در شرایط اضطراری، اهالی Nazjatar به محله آمده‌اند."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "جوایز و تزیینات احتمالی"
+   },
+   "در سرور PTR رویداد Relic Replication در برخی محله‌ها فعال بود. بازیکنان حین این رویداد دکورهایی با تم Titan پیدا می‌کنند و حتی می‌توانند در کنار کودکی از Zandalari به نام Raj'an برای یافتن عتیقه‌ها کندوکاو کنند. بر اساس داده‌کاوی‌ها، آیتم‌های احتمالی مرتبط با Community Coupon برای این رویدادها شامل موارد زیر است:",
+   {
+    "t": "ul",
+    "xs": [
+     "دکور [[item:Fractalite Pentagonal Boulder]]",
+     "تزیین [[item:Titanic Power Generator]]",
+     "گیاه تزیینی [[item:Leybriar Bush]]",
+     "پرچم [[item:Historic Kirin Tor Banner]]",
+     "ستون [[item:Nazjatar Framing Post]]",
+     "چراغ تزیینی [[item:Azsh'ari Lamp Post]]",
+     "سکوی معلق [[item:Hanging Earthen Platform]]"
+    ]
+   }
+  ],
+  "tags_fa": [
+   "پچ 12.2",
+   "پی‌تی‌آر",
+   "Endeavor",
+   "هاوزینگ"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-20T06:28:28Z"
+ }
 }
