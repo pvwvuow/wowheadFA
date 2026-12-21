@@ -71,7 +71,7 @@
   ],
   "chars": 576
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384225/1.png",
@@ -81,5 +81,40 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384225/1.png",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 401 UNAUTHENTICATED: The bound service account is deleted or disabled. The service account bound to the API key must be active.)",
  "hold_count": 1,
- "hold_at": "2026-12-21T05:22:56Z"
+ "hold_at": "2026-12-21T05:22:56Z",
+ "article_fa": {
+  "title_fa": "دستورالعمل‌های حرفه‌ای تازه در پچ 12.2 با معجون سلامت قوی‌تر و وسایل تزیینی",
+  "lead_fa": "به‌روزرسانی 12.2 مجموعه‌ای از دستورهای ساخت تازه را برای معجون سلامت، Vantus Rune، قرارداد و وسایل تزیینی به مشاغل اضافه می‌کند.",
+  "body_fa": [
+   "در پچ 12.2 دستورالعمل‌های جدیدی برای ساخت معجون‌های سلامت، Vantus Runes و وسایل دکور در دسترس قرار گرفته است.",
+   {
+    "t": "h",
+    "x": "معجون سلامت جدید و قراردادها"
+   },
+   "معجون سلامت جدید با نام [[item:Transcendent Silvermoon Health Potion]] میزان 660k سلامت فراهم می‌کند که بیش از 50% بیشتر از معجون فعلی [[item:Concentrated Silvermoon Health Potion]] است.",
+   "همان‌طور که در آغاز هر پچ جدید اتفاق می‌افتد، یک قرارداد تازه نیز برای فرکشن The Radiant Core اضافه شده است.",
+   {
+    "t": "h",
+    "x": "سایر دستاوردهای مشاغل در این به‌روزرسانی"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "یک ران تازه با عنوان Vantus Rune برای تایر جدید ریدها",
+     "دستور آشپزی جدید که امکان ساخت Rock Candy را به بازیکنان می‌دهد",
+     "وسایل تزیینی جدید (decor) در مشاغل که همگی به Thalassian Lumber نیاز دارند"
+    ]
+   }
+  ],
+  "tags_fa": [
+   "پچ 12.2",
+   "مشاغل",
+   "PTR"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-21T10:52:45Z"
+ }
 }
