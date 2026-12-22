@@ -1,8 +1,58 @@
 {
- "generated": "2026-12-22T22:52:18Z",
+ "generated": "2026-12-22T22:55:04Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
+  {
+   "id": 384328,
+   "slug": "arcanum-of-rapidity-enchant-buffed-for-casters-in-wow-forever-hotfix",
+   "title_fa": "تقویت افسون Arcanum of Rapidity برای کسترها در هاتفیکس جدید WoW: Forever",
+   "lead_fa": "در جدیدترین هاتفیکس‌های بازی WoW: Forever، افسون Arcanum of Rapidity سرانجام علاوه بر سرعت اتک، به کسترها نیز ۱٪ Spell Haste می‌دهد.",
+   "body_fa": [
+    "در تازه‌ترین هاتفیکس‌ها، انچنت [[item:Arcanum of Rapidity]] برای کسترها تقویت شده است. این افسون مخصوص قطعات Helm و Leg است و از طریق تکمیل [[item:Libram of Rapidity]] که نیازمند خود آیتم [[item:Libram of Rapidity]] است، به دست می‌آید.",
+    "پیش از این با وجود این‌که در متن Tooltip ذکر شده بود این آیتم ۱٪ Haste می‌دهد، در WoW: Classic و WoW: Forever تنها به Ranged Attack Speed و Melee Attack Speed اضافه می‌کرد و هیچ اثری روی Spell Haste نداشت. همچنین زمانی که آیتمی را با این آرکانوم انچنت می‌کردید، متن آن به شکل Attack Speed +1% نمایش داده می‌شد.",
+    {
+     "t": "h",
+     "x": "جزئیات تغییرات و افکت‌های جدید"
+    },
+    "در هاتفیکس‌های اخیر WoW: Forever این مسئله اصلاح شده و این افسون اکنون ۱٪ Spell Haste نیز ارائه می‌دهد. علاوه بر این، متن این افسون تغییر یافته و اکنون عبارت Haste +1% روی آن درج شده است.",
+    {
+     "t": "ul",
+     "xs": [
+      "افکت اول: اعمال Apply Aura: Ranged and Mod Melee Attack Speed 1%",
+      "افکت دوم: اعمال Apply Aura: Mod Ranged Attack Speed - %Spell Speed 1%",
+      "متن افسون: تغییر از Attack Speed +1% به Haste +1%"
+     ]
+    },
+    {
+     "t": "note",
+     "x": "این تغییر ممکن است این افسون را به یکی از بهترین گزینه‌ها، یا حتی بهترین انچنت برای کسترها تبدیل کرده باشد.",
+     "kind": "tip"
+    },
+    "به‌روزرسانی‌های تکمیلی برای راهنماهای کلاس‌ها به زودی توسط نویسندگان راهنماها منتشر خواهد شد."
+   ],
+   "tags_fa": [
+    "هاتفیکس",
+    "WoW Forever",
+    "افسون",
+    "کسترها"
+   ],
+   "items": [],
+   "title_en": "Arcanum of Rapidity Enchant Buffed for Casters in WoW: Forever Hotfix",
+   "source_url": "https://www.wowhead.com/news=384328",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384328-arcanum-of-rapidity-enchant-buffed-for-casters-in-wow-forever-hotfix.html",
+   "published_at": "2026-12-22T19:20:00Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384328/1.png",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384328/1.png",
+     "cap": ""
+    }
+   ]
+  },
   {
    "id": 384325,
    "slug": "complete-stratholme-and-scholomance-for-this-week-s-gold-quest-in-wow",
@@ -3463,64 +3513,6 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384234,
-   "slug": "will-it-be-memorable-or-boring-brewmaster-monk-tier-set-review-for-pat",
-   "title_fa": "بررسی ست تی‌یر Brewmaster Monk در پچ 12.2؛ جذاب یا کسل‌کننده؟",
-   "lead_fa": "با آغاز به کار سرور آزمایشی پچ 12.2، جزئیات و عملکرد ست تی‌یر Burden of the Ox's Chosen برای تانک‌های Brewmaster مورد نقد و بررسی قرار گرفت.",
-   "body_fa": [
-    "در سرور آزمایشی پچ 12.2 که آخرین به‌روزرسانی محتوایی بزرگ افزونهٔ Midnight محسوب می‌شود، جزئیات ست‌های جدید کلاس‌ها در دسترس قرار گرفته است. ستی که برای کلاس Brewmaster Monk در فصل ۳ در نظر گرفته شده Burden of the Ox's Chosen نام دارد.",
-    {
-     "t": "h",
-     "x": "ویژگی‌های بونوس ست Burden of the Ox's Chosen"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "بونوس ۲ تکه: توانایی Blackout Kick به قدرت Void آغشته می‌شود و اثر Void Brand را روی اهداف می‌گذارد که به مرور زمان آسیب از نوع Shadow وارد می‌کند.",
-      "بونوس ۴ تکه: استفاده از Tiger Palm شانس ریست کردن کول‌داون Blackout Kick را دارد. همچنین باعث انفجار اثرات فعال Void Brand شده و تمام آسیب باقیمانده را بلافاصله به هدف اصلی و با اثربخشی کمتر به اهداف نزدیک وارد می‌کند."
-     ]
-    },
-    {
-     "t": "h",
-     "x": "نحوه پیاده‌سازی و چرخه گیم‌پلی"
-    },
-    "این بونوس‌ها تا حد زیادی غیرفعال (Passive) هستند و نیازی به اعمال تغییر اساسی در روند بازی Brewmaster ندارند. در حال حاضر، هر بار استفاده از Blackout Kick اثری ۸ ثانیه‌ای به نام Void Brand اعمال می‌کند که هر ۱ ثانیه به میزان یک‌دهم ضربهٔ اولیه آسیب وارد می‌کند. وابسته بودن میزان آسیب به قدرت Blackout Kick ارزش تلنت‌هایی مثل Improved Blackout Kick و Shadowboxing Treads را افزایش می‌دهد.",
-    "در صورت داشتن بونوس ۴ تکه، نیازی به استک کردن طولانی اثرات نیست؛ زیرا یک بار اجرای Tiger Palm بلافاصله همه اثرات Void Brand فعال را منفجر می‌کند، حتی اگر این اسپل روی هدفی بدون این اثر اجرا شود.",
-    {
-     "t": "note",
-     "x": "شانس ریست شدن کول‌داون اسپل Blackout Kick هنگام زدن Tiger Palm نامشخص عنوان شده، اما در حال حاضر حدود ۲۵٪ به نظر می‌رسد که عملاً ۱ تا ۲ بار اجرای اضافی در دقیقه ایجاد می‌کند.",
-     "kind": "info"
-    },
-    {
-     "t": "h",
-     "x": "بازخورد و نقد عملکرد ست"
-    },
-    "اگرچه اعلام شده بود هدف طراحی این ست‌ها پیچیده‌تر شدن نسبت به فصل ۲ است، اما این چرخه اعمال و منفجر کردن Void Brand تا حدی ساده ارزیابی شده است. از سوی دیگر، تأثیر دفاعی این مجموعه برای یک تانک بسیار محدود بوده و بیشتر به اندکی آپ‌تایم اضافی برای Shuffle و استک‌های Mastery: Elusive Brawler ناشی از ریست‌های تصادفی Blackout Kick ختم می‌شود.",
-    "در نهایت اشاره شده که شاید کاهش کول‌داون Exploding Keg از طریق انفجار این اثرات گزینه بهتری نسبت به شرایط کنونی می‌بود، هرچند ممکن است همین روند کاملاً غیرفعال بدون تغییر اساسی و صرفاً با تنظیمات عددی در آسیب وارد بازی نهایی شود."
-   ],
-   "tags_fa": [
-    "پچ 12.2",
-    "Brewmaster Monk",
-    "PTR",
-    "Midnight"
-   ],
-   "items": [],
-   "title_en": "Will It Be Memorable or Boring? Brewmaster Monk Tier Set Review for Patch 12.2",
-   "source_url": "https://www.wowhead.com/news=384234",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384234-will-it-be-memorable-or-boring-brewmaster-monk-tier-set-review-for-pat.html",
-   "published_at": "2026-12-15T16:00:00Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384234/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384234/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
@@ -3551,13 +3543,6 @@
    "url": "https://www.wowhead.com/news=384331",
    "category": "PTR",
    "published_at": "2026-12-22T19:51:21Z"
-  },
-  {
-   "id": 384328,
-   "title_en": "Arcanum of Rapidity Enchant Buffed for Casters in WoW: Forever Hotfix",
-   "url": "https://www.wowhead.com/news=384328",
-   "category": "Forever",
-   "published_at": "2026-12-22T19:20:00Z"
   },
   {
    "id": 384327,
@@ -3803,6 +3788,13 @@
    "url": "https://www.wowhead.com/news=383907",
    "category": "Live",
    "published_at": "2026-11-17T18:01:45Z"
+  },
+  {
+   "id": 383897,
+   "title_en": "Forever 101: Blizzard Releases New Player Overview Video for WoW: Forever",
+   "url": "https://www.wowhead.com/news=383897",
+   "category": "Forever",
+   "published_at": "2026-11-16T18:10:00Z"
   }
  ]
 }
