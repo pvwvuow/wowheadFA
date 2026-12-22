@@ -97,12 +97,49 @@
   ],
   "chars": 856
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384325/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384325/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384325/1.jpg",
+ "article_fa": {
+  "title_fa": "ماموریت هفتگی گلد این هفته در WoW: Forever شامل دانجن‌های Stratholme و Scholomance است",
+  "lead_fa": "برای نخستین بار در WoW: Forever، ماموریت هفتگی کسب طلا بازیکنان را راهی دانجن‌های Stratholme و Scholomance می‌کند.",
+  "body_fa": [
+   "با توجه به این‌که بازیکنان در WoW: Forever همواره به دنبال کسب طلا هستند، ماموریت هفتگی گلد گزینه‌ای است که بسیاری برای سنجش ارزش صرف زمان آن را بررسی می‌کنند. این هفته، کوئست مورد نظر با نام In Demand - Plague Records در دسترس قرار گرفته است.",
+   {
+    "t": "h",
+    "x": "باس‌های مورد نیاز برای تکمیل کوئست"
+   },
+   "برای به پایان رساندن ماموریت این هفته، بازیکنان باید باس‌های زیر را شکست دهند:",
+   {
+    "t": "ul",
+    "xs": [
+     "باس Balnazzar در Live Stratholme",
+     "باس Baron Rivendare در Undead Stratholme",
+     "باس Darkmaster Gandling در Scholomance"
+    ]
+   },
+   "این دانجن‌ها نسبت به ماموریت هفته گذشته بیشتر اجرا می‌شوند؛ علاوه بر این، دو مورد از آن‌ها قطعات ست Tier 0 را برای زنجیره کوئست 0.5 دراپ می‌کنند که همچنان تجهیزات بسیار مناسبی به شمار می‌رود.",
+   {
+    "t": "note",
+    "x": "قطعه Helm از ست Tier 0 توسط Darkmaster Gandling و قطعه Pants توسط Baron Rivendare دراپ می‌شود.",
+    "kind": "tip"
+   },
+   "اگر به دنبال کسب مقداری طلا و به دست آوردن شانسی برای ارتقای تجهیزات هستید، تکمیل این ماموریت هفتگی می‌تواند گزینه مناسبی باشد."
+  ],
+  "tags_fa": [
+   "WoW Forever",
+   "ماموریت هفتگی",
+   "دانجن"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-22T18:41:38Z"
+ }
 }

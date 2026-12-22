@@ -1,12 +1,7 @@
 {
  "day": "2026-12-22",
- "published_today": 2,
+ "published_today": 7,
  "held": {
-  "384321": {
-   "reason": "خطای مدل در بازنویسی: Gemini request failed: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-   "at": "2026-12-22T15:19:48Z",
-   "at_ts": 1797952788.931276
-  },
   "384036": {
    "reason": "متن منبع در ۵ اجرا در دسترس نبود (پادکست/ویدیو/بدون متن؟)",
    "at": "2026-12-22T17:16:41Z",
@@ -60,60 +55,10 @@
   "383519": 2,
   "384044": 1
  },
- "updated_at": "2026-12-22T17:36:37Z",
+ "updated_at": "2026-12-22T18:54:05Z",
  "stats": {
   "since": "2026-10-25T19:13:08Z",
   "items": [
-   {
-    "id": "383986",
-    "ts": "2026-12-21T22:25:52Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 0.0,
-    "attempts": 0
-   },
-   {
-    "id": "383978",
-    "ts": "2026-12-21T22:25:52Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 0.0,
-    "attempts": 0
-   },
-   {
-    "id": "383967",
-    "ts": "2026-12-21T22:25:52Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 0.0,
-    "attempts": 0
-   },
-   {
-    "id": "383954",
-    "ts": "2026-12-21T22:25:52Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 0.0,
-    "attempts": 0
-   },
-   {
-    "id": "383940",
-    "ts": "2026-12-21T22:25:52Z",
-    "path": "primary",
-    "result": "skip",
-    "blocks": 0,
-    "warns": 0,
-    "sec": 0.0,
-    "attempts": 0
-   },
    {
     "id": "383907",
     "ts": "2026-12-21T22:25:52Z",
@@ -4062,6 +4007,56 @@
     "blocks": 0,
     "warns": 0,
     "sec": 437.3,
+    "attempts": 2
+   },
+   {
+    "id": "384325",
+    "ts": "2026-12-22T18:41:38Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 28.0,
+    "attempts": 1
+   },
+   {
+    "id": "384324",
+    "ts": "2026-12-22T18:42:03Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 24.9,
+    "attempts": 1
+   },
+   {
+    "id": "384296",
+    "ts": "2026-12-22T18:45:15Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 191.9,
+    "attempts": 2
+   },
+   {
+    "id": "384322",
+    "ts": "2026-12-22T18:49:16Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 241.5,
+    "attempts": 1
+   },
+   {
+    "id": "384321",
+    "ts": "2026-12-22T18:54:05Z",
+    "path": "primary",
+    "result": "published",
+    "blocks": 0,
+    "warns": 0,
+    "sec": 288.7,
     "attempts": 2
    }
   ]
