@@ -96,12 +96,50 @@
   ],
   "chars": 979
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384328/1.png",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384328/1.png"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384328/1.png",
+ "article_fa": {
+  "title_fa": "تقویت افسون Arcanum of Rapidity برای کسترها در هاتفیکس جدید WoW: Forever",
+  "lead_fa": "در جدیدترین هاتفیکس‌های بازی WoW: Forever، افسون Arcanum of Rapidity سرانجام علاوه بر سرعت اتک، به کسترها نیز ۱٪ Spell Haste می‌دهد.",
+  "body_fa": [
+   "در تازه‌ترین هاتفیکس‌ها، انچنت [[item:Arcanum of Rapidity]] برای کسترها تقویت شده است. این افسون مخصوص قطعات Helm و Leg است و از طریق تکمیل [[item:Libram of Rapidity]] که نیازمند خود آیتم [[item:Libram of Rapidity]] است، به دست می‌آید.",
+   "پیش از این با وجود این‌که در متن Tooltip ذکر شده بود این آیتم ۱٪ Haste می‌دهد، در WoW: Classic و WoW: Forever تنها به Ranged Attack Speed و Melee Attack Speed اضافه می‌کرد و هیچ اثری روی Spell Haste نداشت. همچنین زمانی که آیتمی را با این آرکانوم انچنت می‌کردید، متن آن به شکل Attack Speed +1% نمایش داده می‌شد.",
+   {
+    "t": "h",
+    "x": "جزئیات تغییرات و افکت‌های جدید"
+   },
+   "در هاتفیکس‌های اخیر WoW: Forever این مسئله اصلاح شده و این افسون اکنون ۱٪ Spell Haste نیز ارائه می‌دهد. علاوه بر این، متن این افسون تغییر یافته و اکنون عبارت Haste +1% روی آن درج شده است.",
+   {
+    "t": "ul",
+    "xs": [
+     "افکت اول: اعمال Apply Aura: Ranged and Mod Melee Attack Speed 1%",
+     "افکت دوم: اعمال Apply Aura: Mod Ranged Attack Speed - %Spell Speed 1%",
+     "متن افسون: تغییر از Attack Speed +1% به Haste +1%"
+    ]
+   },
+   {
+    "t": "note",
+    "x": "این تغییر ممکن است این افسون را به یکی از بهترین گزینه‌ها، یا حتی بهترین انچنت برای کسترها تبدیل کرده باشد.",
+    "kind": "tip"
+   },
+   "به‌روزرسانی‌های تکمیلی برای راهنماهای کلاس‌ها به زودی توسط نویسندگان راهنماها منتشر خواهد شد."
+  ],
+  "tags_fa": [
+   "هاتفیکس",
+   "WoW Forever",
+   "افسون",
+   "کسترها"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-22T22:14:24Z"
+ }
 }
