@@ -1,8 +1,68 @@
 {
- "generated": "2026-12-22T00:01:05Z",
+ "generated": "2026-12-22T01:09:53Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
+  {
+   "id": 384317,
+   "slug": "mage-buffs-coming-tomorrow-with-weekly-reset-in-wow-forever",
+   "title_fa": "افزایش Damage تخصص‌های Fire و Arcane کلاس Mage در ریست هفتگی فردا",
+   "lead_fa": "شرکت Blizzard اعلام کرد که با انجام عملیات نگهداری هفتگی در فردا، توانایی‌های تخصص‌های Fire و Arcane کلاس Mage تقویت می‌شوند.",
+   "body_fa": [
+    "شرکت Blizzard اعلام کرده است که با زمان‌بندی عملیات نگهداری هفتگی در هر منطقه، تغییراتی را برای افزایش Damage کلاس Mage در چندین توانایی Fire و Arcane بر اساس داده‌های اولیه اعمال خواهد کرد.",
+    {
+     "t": "h",
+     "x": "تغییرات تخصص Fire"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "میزان impact damage غیرپریودیک توانایی Pyroblast به اندازه ۱۱٪ افزایش می‌یابد.",
+      "مقدار base damage توانایی Fire Blast به میزان ۹٪ بیشتر می‌شود.",
+      "میزان impact damage غیرپریودیک توانایی Fireball به اندازه ۱۳٪ افزایش می‌یابد.",
+      "مقدار Damage توانایی Scorch به میزان ۱۲٪ تقویت می‌شود."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "تغییرات تخصص Arcane"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "میزان Damage توانایی Arcane Missiles به اندازه ۱۳٪ افزایش پیدا می‌کند.",
+      "مقدار Damage توانایی Arcane Blast به میزان ۱۴٪ بیشتر می‌شود.",
+      "میزان Damage توانایی Arcane Wrath به اندازه ۱۹٪ افزایش می‌یابد."
+     ]
+    },
+    {
+     "t": "quote",
+     "x": "ما به نظارت بر عملکرد کلاس‌ها ادامه خواهیم داد و انتظار داریم بر اساس آنچه پس از این تنظیمات مشاهده می‌کنیم، در ژانویه تغییرات کلاسی بیشتری اعمال کنیم.",
+     "by": "Blizzard"
+    },
+    "توسعه‌دهندگان اعلام کرده‌اند که پس از اعمال این تغییرات در ریست هفتگی فردا، عملکرد کلاس‌ها همچنان بررسی خواهد شد تا در صورت نیاز تغییرات بیشتری در ماه ژانویه در نظر گرفته شود."
+   ],
+   "tags_fa": [
+    "کلاس Mage",
+    "تیونینگ کلاس‌ها",
+    "هاتفیکس"
+   ],
+   "items": [],
+   "title_en": "Mage Buffs Coming Tomorrow with Weekly Reset in WoW: Forever",
+   "source_url": "https://www.wowhead.com/news=384317",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384317-mage-buffs-coming-tomorrow-with-weekly-reset-in-wow-forever.html",
+   "published_at": "2026-12-21T18:59:46Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384317/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384317/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
   {
    "id": 384225,
    "slug": "new-health-potions-and-vantus-rune-profession-recipes-in-patch-12-2",
@@ -3602,64 +3662,6 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384218,
-   "slug": "duplicates-for-days-augmentation-evoker-patch-12-2-tier-set-review",
-   "title_fa": "بررسی ست تیر Augmentation Evoker در پچ 12.2 بازی Midnight",
-   "lead_fa": "بررسی اولیه ست تیر فصل سوم Augmentation Evoker در سرور آزمایشی پچ 12.2 نشان‌دهنده بازگشت تمرکز بر دمیج فردی و تکثیر Duplicateها با تم Void است.",
-   "body_fa": [
-    "در سرور آزمایشی پچ 12.2، ست تیر مربوط به سیزن سوم Midnight با نام Visage of the Dread Aspect مورد بررسی قرار گرفته است. این آخرین پچ محتوایی اصلی افزونه به شمار می‌رود و رویکرد ست جدید، برخلاف ست معطوف به باف در سیزن دوم، بیشتر شبیه به سبک بازی سیزن اول با تمرکز بر دمیج شخصی و زنده نگه داشتن Duplicate است.",
-    {
-     "t": "h",
-     "x": "عملکرد بونوس‌های ۲ تکه و ۴ تکه"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "بونوس ۲ تکه: کست اسپل‌های Duplicate شما معادل ۱۰۰٪ دمیج بیشتری وارد می‌کنند.",
-      "بونوس ۴ تکه: توانایی Azure Strike را ارتقا می‌دهد تا دمیج اضافه وارد کند و مدت‌زمان Duplicate را تمدید نماید."
-     ]
-    },
-    "افکت بونوس ۴ تکه اولین اثری محسوب می‌شود که بدون تمدید Ebon Might، مدت Duplicate را طولانی‌تر می‌کند. نرخ وقوع این افکت حدود ۴ بار در دقیقه است که با استیت Haste یا تعداد بیشتر Duplicate اسکیل نمی‌شود.",
-    {
-     "t": "h",
-     "x": "حس گیم‌پلی و تجربه بازی"
-    },
-    "چرخش اصلی توانایی‌های Augmentation سرراست باقی مانده و افزودن یک پرواک تازه برای واکنش نشان دادن، بدون ایجاد اختلال در جریان اصلی بازی حس تازه‌ای می‌دهد؛ به‌ویژه در بیلد Chronowarden که معمولاً خارج از شرایط جابه‌جایی نیازی به زدن Azure Strike نبود. با کنار رفتن ست سیزن قبل، کاهش کول‌داون ۱۰ ثانیه‌ای توانایی Upheaval از دست می‌رود، هرچند این فقدان در عمل چندان به چشم نمی‌آید.",
-    {
-     "t": "h",
-     "x": "بازخوردها و چالش‌های نسخه آزمایشی"
-    },
-    "پچ هنوز در دست توسعه فعال است. در حال حاضر پرواک ارتقایافته ۴ تکه آیکون جداگانه یا جلوه بصری اختصاصی ندارد، تعامل عجیبی با Global Cooldown نشان می‌دهد و با تلنت‌هایی نظیر Protracted Talons و Echoing Strike تعامل درستی برقرار نمی‌کند.",
-    {
-     "t": "note",
-     "x": "در صورت امکان کست متوالی، بازیکنان روی PTR می‌توانند Duplicateها را تا سقف احضار موجودات به مدت ۵ دقیقه افزایش دهند؛ اما هرگونه وقفه به دلیل مکانیک رید یا جابه‌جایی در Mythic+ به افت ناگهانی و شدید دمیج منجر می‌شود.",
-     "kind": "warn"
-    },
-    "باید دید آیا بلیزارد در طول هفته‌های آتی سرور آزمایشی راه‌حلی برای برطرف کردن مشکل افت شدید دمیج بر اثر وقفه در کست پیدا خواهد کرد یا خیر."
-   ],
-   "tags_fa": [
-    "پچ 12.2",
-    "سرور آزمایشی",
-    "تیر ست",
-    "کلاس Evoker"
-   ],
-   "items": [],
-   "title_en": "Duplicates for Days: Augmentation Evoker Patch 12.2 Tier Set Review",
-   "source_url": "https://www.wowhead.com/news=384218",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384218-duplicates-for-days-augmentation-evoker-patch-12-2-tier-set-review.html",
-   "published_at": "2026-12-14T15:00:00Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384218/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384218/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
@@ -3669,13 +3671,6 @@
    "url": "https://www.wowhead.com/news=384318",
    "category": "Forever",
    "published_at": "2026-12-21T22:40:30Z"
-  },
-  {
-   "id": 384317,
-   "title_en": "Mage Buffs Coming Tomorrow with Weekly Reset in WoW: Forever",
-   "url": "https://www.wowhead.com/news=384317",
-   "category": "Forever",
-   "published_at": "2026-12-21T18:59:46Z"
   },
   {
    "id": 384316,
@@ -3942,6 +3937,13 @@
    "url": "https://www.wowhead.com/news=383843",
    "category": "Forever",
    "published_at": "2026-11-11T19:42:15Z"
+  },
+  {
+   "id": 383824,
+   "title_en": "Enhancement Shaman Class Weapon Hotfixed on WoW: Forever",
+   "url": "https://www.wowhead.com/news=383824",
+   "category": "Forever",
+   "published_at": "2026-11-10T19:12:35Z"
   }
  ]
 }
