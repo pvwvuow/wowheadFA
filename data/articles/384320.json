@@ -120,7 +120,7 @@
   ],
   "chars": 1067
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384320/1.jpg",
@@ -130,5 +130,51 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384320/1.jpg",
  "hold_reason": "خطای مدل در بازنویسی: Gemini request failed: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
  "hold_count": 2,
- "hold_at": "2026-12-22T13:20:00Z"
+ "hold_at": "2026-12-22T13:20:00Z",
+ "article_fa": {
+  "title_fa": "هاتفیکس‌های ۲۱ دسامبر ۲۰۲۶ برای مسکن، آیتم‌ها و Talebound",
+  "lead_fa": "بلیزارد مجموعه‌ای از هاتفیکس‌های تازه را برای مواردی چون سیستم مسکن، آیتم‌های Traveling Raven و بخش Talebound اعمال کرده است.",
+  "body_fa": [
+   "بلیزارد در به‌روزرسانی‌های هات‌فیکس مورخ ۲۱ دسامبر ۲۰۲۶، اصلاحاتی را برای بخش‌های مختلف بازی از جمله رفع ایراد رول‌های امتیازی در Talebound هنگام ریست هفتگی منتشر کرد.",
+   {
+    "t": "h",
+    "x": "مسکن (Housing)"
+   },
+   "مشکلی که در مواردی باعث چرخش ناخواستهٔ دکوراسیون هنگام ذخیره‌سازی می‌شد برطرف شده است.",
+   {
+    "t": "h",
+    "x": "آیتم‌ها"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "صندوق‌های Nebulous Voidcaches تهیه‌شده از Traveling Raven اکنون حتی در صورت رسیدن به سقف هفتگی Nebulous Voidcore قابل لوت کردن هستند.",
+     "بازیکنانی که قبلاً چنین صندوقی را باز کرده‌اند، یک صندوق جدید Warbound حاوی Nebulous Voidcore بدون سقف دریافت خواهند کرد؛ این پاداش پس از ریست هفتگی به اولین شخصیتی که وارد بازی شود میل می‌شود.",
+     "تمام صندوق‌هایی که هم‌اکنون در کوله بازیکنان است پس از ریست هفتگی دیگر جزو سقف هفتگی به حساب نمی‌آیند.",
+     "ایرادی که مانع تبدیل تجهیزات حاصل از جعبه‌های خریداری‌شده از Traveling Raven در Matrix Catalyst می‌شد حل شده و امکان تبدیل آیتم‌های قبلی نیز فراهم است."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "محتوای Talebound"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "مشکل عدم همخوانی تعداد فهرست‌شدهٔ Ducat مورد نیاز برخی آیتم‌های Traveling Raven با مقدار اچیومنت رفع شد.",
+     "معجون‌ها (Potions) از این پس به جای زمان خروج بازیکنان از داستان، پس از شکست دادن Storyteller به Alkahest تبدیل خواهند شد."
+    ]
+   }
+  ],
+  "tags_fa": [
+   "هاتفیکس",
+   "بلیزارد",
+   "Talebound"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-22T20:12:04Z"
+ }
 }
