@@ -154,7 +154,7 @@
   ],
   "chars": 1364
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384318/1.png",
@@ -164,5 +164,40 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384318/1.png",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. * Quota exceeded for metric: generativelanguage.goog)",
  "hold_count": 1,
- "hold_at": "2026-12-22T05:14:50Z"
+ "hold_at": "2026-12-22T05:14:50Z",
+ "article_fa": {
+  "title_fa": "کاهش سختی هشتمین باس رید Barrow Deeps در سرورهای زنده",
+  "lead_fa": "هشتمین باس رید Barrow Deeps با اعمال یک هاتفیکس جدید روی سرورهای زنده تضعیف شد تا فشار فاز پایانی آن کاهش یابد.",
+  "body_fa": [
+   "در ادامهٔ تضعیف‌های رید که اخیراً شامل موارد گسترده‌ای در Hyjal Summit و Barrow Deeps شده بود، هاتفیکس ناگهانی تازه‌ای امروز هشتمین باس رید Barrow Deeps را هدف قرار داد.",
+   "مبارزه با Sonya Darkhallow در کنار Umbrinoth نسبت به سایر انکانترهای این تیر دشوارتر بود و بخش اصلی این سختی به فاز ۲۵٪ سلامت باس برمی‌گردد. در ۲۵٪ سلامت، او یک فاز Darkness دیگر اجرا می‌کند و پس از پایان آن، یک add احضار خواهد شد.",
+   "این add آسیب جادویی خالص وارد می‌کند که مدیریت آن را برای تانک‌ها سخت می‌سازد، و به‌طور متناوب کلون‌های غیرقابل‌انتخابی می‌سازد که به نزدیک‌ترین هدف Shadow Sphere می‌زنند. در اواخر فاز ممکن است حدود ۶ تا ۱۰ کلون هم‌زمان روی رید کست کنند که باعث می‌شد گروه‌ها استراتژی نابودی سریع add قبل از خارج‌شدن دمیج از کنترل و مصرف گستردهٔ Consumableها را در پیش بگیرند.",
+   {
+    "t": "h",
+    "x": "جزئیات تغییرات هاتفیکس"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "کاهش ۲۵٪ آسیب توانایی Shadow Sphere",
+     "کاهش فشار دمیج دریافتی رید در فاز نهایی برای گروه‌هایی با DPS پایین‌تر"
+    ]
+   },
+   {
+    "t": "note",
+    "x": "با وجود کاهش دمیج، استفاده از Shadow Resistance و آیتم‌های مصرفی همچنان در این فاز کمک بسیار زیادی خواهد کرد.",
+    "kind": "tip"
+   }
+  ],
+  "tags_fa": [
+   "هاتفیکس",
+   "Barrow Deeps",
+   "رید"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-22T13:29:30Z"
+ }
 }
