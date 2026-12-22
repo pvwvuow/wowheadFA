@@ -125,7 +125,7 @@
   ],
   "chars": 1128
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384321/1.jpg",
@@ -135,5 +135,34 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384321/1.jpg",
  "hold_reason": "خطای مدل در بازنویسی: Gemini request failed: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
  "hold_count": 1,
- "hold_at": "2026-12-22T15:19:48Z"
+ "hold_at": "2026-12-22T15:19:48Z",
+ "article_fa": {
+  "title_fa": "پایان فارم گلد Shaper's Terrace برای Mage در WoW: Forever",
+  "lead_fa": "پس از برطرف شدن فارم Krol'dok Stronghold در هفتهٔ گذشته، روش محبوب فارم طلای کلاس Mage در دانجن Shaper's Terrace نیز با هاتفیکس جدید تضعیف شد.",
+  "body_fa": [
+   "مدت کوتاهی پس از اعمال تغییرات هفتهٔ گذشته روی Krol'dok Stronghold، هاتفیکس جدیدی برای فارم طلای کلاس Mage در دانجن Shaper's Terrace در WoW: Forever منتشر شده است. بلیزارد در هفتهٔ گذشته با اضافه کردن یک حملهٔ دوربرد به برخی از موجودات، مانع سولو زدن بخشی از دانجن Krol'dok Stronghold توسط بازیکنان Mage برای کسب طلای فراوان در هر ساعت شده بود.",
+   "اگرچه روش فارم دیگری در Krol'dok Stronghold پیدا شد، اما بسیاری از بازیکنان Mage به سراغ مکان بعدی یعنی Shaper's Terrace رفتند. مانند بسیاری از روش‌های سولو، در Shaper's Terrace نیز از عوارض محیطی به نفع بازیکن استفاده می‌شد؛ با پریدن از روی یک ساختار کریستالی سبز در نزدیکی محل اسپاون باس آخر، ماب‌ها مجبور می‌شدند کل ساختار کریستالی را دور بزنند.",
+   {
+    "t": "note",
+    "x": "بازیکنان Mage با جمع‌آوری بخش بزرگی از دانجن و تکیه بر ترفند پرش، از کشته شدن جلوگیری می‌کردند و حدود ۱۵۰ تا +۱۸۰ طلا در هر ساعت به دست می‌آوردند.",
+    "kind": "info"
+   },
+   {
+    "t": "h",
+    "x": "جزئیات تغییرات هاتفیکس"
+   },
+   "با هاتفیکس‌های اخیر، فارم Shaper's Terrace به شکلی مشابه با Krol'dok Stronghold نرف شده است. موجودات Lasher اکنون توانایی Poison Bolt را به دست آورده‌اند و گزارش‌هایی نیز از اضافه شدن توانایی‌های دوربرد به سایر ماب‌ها منتشر شده است."
+  ],
+  "tags_fa": [
+   "هاتفیکس",
+   "WoW Forever",
+   "Mage",
+   "فارم گلد"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-22T18:54:05Z"
+ }
 }

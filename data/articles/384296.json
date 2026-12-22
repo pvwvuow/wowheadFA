@@ -76,12 +76,36 @@
   ],
   "chars": 596
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384296/1.png",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384296/1.png"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384296/1.png",
+ "article_fa": {
+  "title_fa": "تغییر نام مانت کمیاب باس نهایی رید Hyjal Summit",
+  "lead_fa": "مانت نادری که از آخرین باس رید Hyjal Summit به دست می‌آید، پس از تضعیف‌های اخیر این رید تغییر نام پیدا کرده است.",
+  "body_fa": [
+   "با اعمال تضعیف‌های اخیر روی رید Hyjal Summit، گیلدهای بیشتری موفق به شکست باس نهایی یعنی The Wild King شده‌اند. در این میان، چند گروه رید خوش‌شانس توانسته‌اند یک مانت کمیاب را از این باس دریافت کنند.",
+   "این مانت در ابتدا با نام [[item:Gray Druid Moose Mount]] شناخته می‌شد؛ نامی که از نظر بازیکنان موقتی و جانشین به نظر می‌رسید.",
+   "بررسی‌های جدید نشان می‌دهد که این حدس بازیکنان درست بوده است، زیرا این مانت اکنون به‌روزرسانی شده و به [[item:Mossmane Groverunner]] تغییر نام یافته است.",
+   {
+    "t": "note",
+    "x": "این مانت به عنوان یک دراپ کمیاب از باس The Wild King در رید Hyjal Summit به دست می‌آید.",
+    "kind": "info"
+   }
+  ],
+  "tags_fa": [
+   "مانت",
+   "Hyjal Summit",
+   "تغییرات آیتم"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-22T18:45:15Z"
+ }
 }
