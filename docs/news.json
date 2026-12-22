@@ -1,8 +1,55 @@
 {
- "generated": "2026-12-22T14:18:49Z",
+ "generated": "2026-12-22T14:21:57Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
+  {
+   "id": 384318,
+   "slug": "eighth-boss-of-barrow-deeps-nerfed-in-wow-forever",
+   "title_fa": "کاهش سختی هشتمین باس رید Barrow Deeps در سرورهای زنده",
+   "lead_fa": "هشتمین باس رید Barrow Deeps با اعمال یک هاتفیکس جدید روی سرورهای زنده تضعیف شد تا فشار فاز پایانی آن کاهش یابد.",
+   "body_fa": [
+    "در ادامهٔ تضعیف‌های رید که اخیراً شامل موارد گسترده‌ای در Hyjal Summit و Barrow Deeps شده بود، هاتفیکس ناگهانی تازه‌ای امروز هشتمین باس رید Barrow Deeps را هدف قرار داد.",
+    "مبارزه با Sonya Darkhallow در کنار Umbrinoth نسبت به سایر انکانترهای این تیر دشوارتر بود و بخش اصلی این سختی به فاز ۲۵٪ سلامت باس برمی‌گردد. در ۲۵٪ سلامت، او یک فاز Darkness دیگر اجرا می‌کند و پس از پایان آن، یک add احضار خواهد شد.",
+    "این add آسیب جادویی خالص وارد می‌کند که مدیریت آن را برای تانک‌ها سخت می‌سازد، و به‌طور متناوب کلون‌های غیرقابل‌انتخابی می‌سازد که به نزدیک‌ترین هدف Shadow Sphere می‌زنند. در اواخر فاز ممکن است حدود ۶ تا ۱۰ کلون هم‌زمان روی رید کست کنند که باعث می‌شد گروه‌ها استراتژی نابودی سریع add قبل از خارج‌شدن دمیج از کنترل و مصرف گستردهٔ Consumableها را در پیش بگیرند.",
+    {
+     "t": "h",
+     "x": "جزئیات تغییرات هاتفیکس"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "کاهش ۲۵٪ آسیب توانایی Shadow Sphere",
+      "کاهش فشار دمیج دریافتی رید در فاز نهایی برای گروه‌هایی با DPS پایین‌تر"
+     ]
+    },
+    {
+     "t": "note",
+     "x": "با وجود کاهش دمیج، استفاده از Shadow Resistance و آیتم‌های مصرفی همچنان در این فاز کمک بسیار زیادی خواهد کرد.",
+     "kind": "tip"
+    }
+   ],
+   "tags_fa": [
+    "هاتفیکس",
+    "Barrow Deeps",
+    "رید"
+   ],
+   "items": [],
+   "title_en": "Eighth Boss of Barrow Deeps Nerfed in WoW: Forever",
+   "source_url": "https://www.wowhead.com/news=384318",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384318-eighth-boss-of-barrow-deeps-nerfed-in-wow-forever.html",
+   "published_at": "2026-12-21T22:40:30Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384318/1.png",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384318/1.png",
+     "cap": ""
+    }
+   ]
+  },
   {
    "id": 384317,
    "slug": "mage-buffs-coming-tomorrow-with-weekly-reset-in-wow-forever",
@@ -3611,57 +3658,6 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384222,
-   "slug": "midnight-patch-12-2-delayed-to-ensure-polished-experience-breaking-eig",
-   "title_fa": "به تعویق افتادن پچ 12.2 اکسپنشن Midnight برای پولیش بیشتر بازی",
-   "lead_fa": "بلیزارد اعلام کرد پچ 12.2 با نام Eclipse با دو هفته تاخیر و حوالی ۱۶ یا ۱۷ فوریه منتشر می‌شود تا کیفیت نهایی محتوا تضمین شود.",
-   "body_fa": [
-    "شرکت Blizzard اعلام کرد که به‌روزرسانی Midnight Patch 12.2 با حدود دو هفته تاخیر منتشر خواهد شد تا کیفیت و پولیش لازم برای تجربه بازی فراهم شود. دو هفته پیش اعلام شده بود که Ion Hazzikostas به جای Holly Longdale جایگاه Executive Producer عنوان World of Warcraft را بر عهده گرفته است و او اکنون در بیانیه‌ای به بررسی کیفیت پچ‌های اخیر نسخه Retail پرداخته است.",
-    {
-     "t": "h",
-     "x": "تغییر در زمان‌بندی پچ و چرخه هشت‌هفته‌ای"
-    },
-    "طبق برنامه اولیه، قرار بود پچ Eclipse (12.2) در پایان ژانویه و هشت هفته پس از 12.1.7 عرضه شود، اما تاریخ تخمینی انتشار آن به اواسط فوریه (احتمالاً ۱۶ یا ۱۷ فوریه، با احتمال تغییر) موکول شده است. به گفته تیم سازنده، این زمان اضافی برای افزودن محتوای جدید نیست، بلکه صرفاً به منظور ارائه یک تجربه پولیش‌شده اختصاص خواهد یافت.",
-    {
-     "t": "quote",
-     "x": "از سال ۲۰۲۳ تیم سازنده متعهد شد تا آپدیت‌های سریع‌تری ارائه دهد تا وقفه‌های طولانی محتوایی گذشته تکرار نشود. این ریتم هر هشت هفته بازی را پر از محتوا نگه داشت، اما کمیت و تعداد آپدیت‌ها در صورتی که کیفیت افت کند معنایی ندارد. برنامه اولیه عرضه Eclipse (12.2) در پایان ژانویه و هشت هفته بعد از 12.1.7 بود، اما اکنون زمان انتشار را اواسط فوریه (احتمالاً ۱۷ فوریه) هدف قرار داده‌ایم تا تجربه پولیش‌شده‌ای تحویل دهیم.",
-     "by": "Blizzard — Ion Hazzikostas"
-    },
-    {
-     "t": "note",
-     "x": "این تاخیر نشان‌دهنده ارزیابی دوباره ریتم سخت‌گیرانه عرضه پچ‌ها در تیم توسعه بازی است تا انعطاف بیشتری برای بازبینی ایده‌ها ایجاد شود.",
-     "kind": "info"
-    },
-    {
-     "t": "h",
-     "x": "برنامه‌های آینده و رونمایی‌های سال 2026"
-    },
-    "در متن این بیانیه به رویدادهای سال 2026 از جمله سالگرد Burning Crusade، عرضه Midnight در ابتدای سال، اولین آپدیت بزرگ محتوایی در تابستان، برگزاری BlizzCon و عرضه WoW Forever در ماه گذشته اشاره شده است. همچنین اعلام شد پس از پچ Eclipse و اتمام داستان Midnight، طبق وعده داده‌شده در BlizzCon 2026 رونمایی کامل از The Last Titan و بررسی دقیق آپدیت بزرگ WoW Forever انجام خواهد شد.",
-    "تیم توسعه اعلام کرده است که در ادامه شیوه زمان‌بندی آپدیت‌ها و محتوای آن‌ها را بازبینی خواهد کرد تا از محدودیت‌های ناشی از یک جدول زمانی بسیار سخت‌گیرانه جلوگیری شود و در عین حال بازی به دوران خشکسالی طولانی محتوا بازنگردد."
-   ],
-   "tags_fa": [
-    "پچ 12.2",
-    "Midnight",
-    "اخبار بلیزارد",
-    "World of Warcraft"
-   ],
-   "items": [],
-   "title_en": "Midnight Patch 12.2 Delayed to Ensure Polished Experience, Breaking Eight Week Patch Cadence",
-   "source_url": "https://www.wowhead.com/news=384222",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384222-midnight-patch-12-2-delayed-to-ensure-polished-experience-breaking-eig.html",
-   "published_at": "2026-12-14T18:02:00Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384222/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384222/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
@@ -3685,13 +3681,6 @@
    "url": "https://www.wowhead.com/news=384320",
    "category": "Live",
    "published_at": "2026-12-22T01:19:52Z"
-  },
-  {
-   "id": 384318,
-   "title_en": "Eighth Boss of Barrow Deeps Nerfed in WoW: Forever",
-   "url": "https://www.wowhead.com/news=384318",
-   "category": "Forever",
-   "published_at": "2026-12-21T22:40:30Z"
   },
   {
    "id": 384316,
@@ -3944,6 +3933,13 @@
    "url": "https://www.wowhead.com/news=383869",
    "category": "WoW",
    "published_at": "2026-11-13T18:12:25Z"
+  },
+  {
+   "id": 383853,
+   "title_en": "The WoW: Forever Podcast Episode 7 Now Available - Lore Episode",
+   "url": "https://www.wowhead.com/news=383853",
+   "category": "Forever",
+   "published_at": "2026-11-12T17:37:38Z"
   }
  ]
 }
