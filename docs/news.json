@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T21:01:07Z",
+ "generated": "2026-12-22T21:04:15Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -245,6 +245,64 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384321/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384320,
+   "slug": "bonus-rolls-from-talebound-fix-patch-12-1-7-hotfixes-for-december-21st",
+   "title_fa": "هاتفیکس‌های ۲۱ دسامبر ۲۰۲۶ برای مسکن، آیتم‌ها و Talebound",
+   "lead_fa": "بلیزارد مجموعه‌ای از هاتفیکس‌های تازه را برای مواردی چون سیستم مسکن، آیتم‌های Traveling Raven و بخش Talebound اعمال کرده است.",
+   "body_fa": [
+    "بلیزارد در به‌روزرسانی‌های هات‌فیکس مورخ ۲۱ دسامبر ۲۰۲۶، اصلاحاتی را برای بخش‌های مختلف بازی از جمله رفع ایراد رول‌های امتیازی در Talebound هنگام ریست هفتگی منتشر کرد.",
+    {
+     "t": "h",
+     "x": "مسکن (Housing)"
+    },
+    "مشکلی که در مواردی باعث چرخش ناخواستهٔ دکوراسیون هنگام ذخیره‌سازی می‌شد برطرف شده است.",
+    {
+     "t": "h",
+     "x": "آیتم‌ها"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "صندوق‌های Nebulous Voidcaches تهیه‌شده از Traveling Raven اکنون حتی در صورت رسیدن به سقف هفتگی Nebulous Voidcore قابل لوت کردن هستند.",
+      "بازیکنانی که قبلاً چنین صندوقی را باز کرده‌اند، یک صندوق جدید Warbound حاوی Nebulous Voidcore بدون سقف دریافت خواهند کرد؛ این پاداش پس از ریست هفتگی به اولین شخصیتی که وارد بازی شود میل می‌شود.",
+      "تمام صندوق‌هایی که هم‌اکنون در کوله بازیکنان است پس از ریست هفتگی دیگر جزو سقف هفتگی به حساب نمی‌آیند.",
+      "ایرادی که مانع تبدیل تجهیزات حاصل از جعبه‌های خریداری‌شده از Traveling Raven در Matrix Catalyst می‌شد حل شده و امکان تبدیل آیتم‌های قبلی نیز فراهم است."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "محتوای Talebound"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "مشکل عدم همخوانی تعداد فهرست‌شدهٔ Ducat مورد نیاز برخی آیتم‌های Traveling Raven با مقدار اچیومنت رفع شد.",
+      "معجون‌ها (Potions) از این پس به جای زمان خروج بازیکنان از داستان، پس از شکست دادن Storyteller به Alkahest تبدیل خواهند شد."
+     ]
+    }
+   ],
+   "tags_fa": [
+    "هاتفیکس",
+    "بلیزارد",
+    "Talebound"
+   ],
+   "items": [],
+   "title_en": "Bonus Rolls from Talebound Fix - Patch 12.1.7 Hotfixes for December 21st",
+   "source_url": "https://www.wowhead.com/news=384320",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384320-bonus-rolls-from-talebound-fix-patch-12-1-7-hotfixes-for-december-21st.html",
+   "published_at": "2026-12-22T01:19:52Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384320/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384320/1.jpg",
      "cap": ""
     }
    ]
@@ -3463,78 +3521,43 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384233,
-   "slug": "the-shadow-priest-tier-set-is-in-a-great-spot-for-patch-12-2",
-   "title_fa": "بررسی ست تیر شادو پریست در پچ 12.2: بازگشت به چرخه پرسرعت مایند بلست",
-   "lead_fa": "بررسی اولیه ست تیر فصل سوم Midnight در سرور PTR پچ 12.2 از تغییرات مثبت در گیم‌پلی شادو پریست و تمرکز چشمگیر بر توانایی Mind Blast خبر می‌دهد.",
-   "body_fa": [
-    "با آغاز تست‌های سرور PTR پچ 12.2، جزئیات و عملکرد ست تیر Wings of Dawn مربوط به شادو پریست در آخرین پچ محتوایی بزرگ Midnight مورد بررسی قرار گرفته است. این ست متمرکز بر تقویت و تغییر در ریتم استفاده از Mind Blast طراحی شده است.",
-    {
-     "t": "h",
-     "x": "عملکرد و ویژگی‌های بونوس ست"
-    },
-    "بونوس‌های این ست تیر با کاهش کول‌داون Mind Blast، احضار Void Apparition و ایجاد افکت Void Tear همراه است. افکت Void Tear به مدت ۳ ثانیه دمیج Shadow وارد کرده و میزان دمیج Shadow دریافتی هدف را ۶٪ افزایش می‌دهد. این سازوکار به شکل عمیقی به سمت دمیج مستقیم گرایش دارد و حس کلی بازی با Shadow Priest را دگرگون می‌کند.",
-    {
-     "t": "h",
-     "x": "استعدادهای هماهنگ و تغییر در گیم‌پلی"
-    },
-    "کاهش ۱.۵ ثانیه‌ای کول‌داون Mind Blast (به‌ویژه در ترکیب با تلنت شارژ دوم)، ارزش انتخاب استعدادهای مرتبط با این اسپل را بسیار بیشتر می‌کند. از جمله این تلنت‌ها می‌توان به موارد زیر اشاره کرد:",
-    {
-     "t": "ul",
-     "xs": [
-      "Dark Thoughts",
-      "Shadowy Insight",
-      "Thought Harvester",
-      "Mind Devourer",
-      "Empowered Surges بازطراحی‌شده"
-     ]
-    },
-    "افزایش مکرر استفاده از Mind Blast، کست‌های Shadow Word: Madness و پرک‌های Surge of Insanity را به همراه دارد و باعث ایجاد برست دمیج فوق‌العاده بالا در 12.2 می‌شود. این تغییر ریتم شباهت‌هایی به حس گیم‌پلی ابتدای اکسپنشن Legion و نسخه اولیه Mangaza's Madness دارد که دو شارژ اضافی برای Mind Blast فراهم می‌کرد، بدون آن‌که کنترل منابع یا چرخه اسپل‌ها برای بازیکن بیش از حد سنگین شود.",
-    {
-     "t": "note",
-     "x": "این بونوس تأثیر چندان زیادی روی موقعیت‌های AoE ندارد؛ افزایش دمیج و تعداد بالای Mind Blast تنها به مقدار اندکی Psychic Link را تقویت می‌کند.",
-     "kind": "info"
-    }
-   ],
-   "tags_fa": [
-    "تیر ست",
-    "شادو پریست",
-    "پچ 12.2",
-    "Midnight"
-   ],
-   "items": [],
-   "title_en": "The Shadow Priest Tier Set is in a Great Spot for Patch 12.2",
-   "source_url": "https://www.wowhead.com/news=384233",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384233-the-shadow-priest-tier-set-is-in-a-great-spot-for-patch-12-2.html",
-   "published_at": "2026-12-15T14:00:00Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384233/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384233/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
+  {
+   "id": 384329,
+   "title_en": "Nerfs to Dragonbreath Chili and Oil Consumables in WoW: Forever",
+   "url": "https://www.wowhead.com/news=384329",
+   "category": "Forever",
+   "published_at": "2026-12-22T20:31:02Z"
+  },
+  {
+   "id": 384333,
+   "title_en": "More Class Tuning and Profession Changes - Patch 12.2 PTR Development Notes",
+   "url": "https://www.wowhead.com/news=384333",
+   "category": "PTR",
+   "published_at": "2026-12-22T20:07:44Z"
+  },
+  {
+   "id": 384331,
+   "title_en": "All Mythic+ Season 3 Dungeons Available for Testing - Weekly Tuning Changes",
+   "url": "https://www.wowhead.com/news=384331",
+   "category": "PTR",
+   "published_at": "2026-12-22T19:51:21Z"
+  },
+  {
+   "id": 384328,
+   "title_en": "Arcanum of Rapidity Enchant Buffed for Casters in WoW: Forever Hotfix",
+   "url": "https://www.wowhead.com/news=384328",
+   "category": "Forever",
+   "published_at": "2026-12-22T19:20:00Z"
+  },
   {
    "id": 384327,
    "title_en": "Another Solo Farm Bites the Dust - Rogue DMT Nerfed",
    "url": "https://www.wowhead.com/news=384327",
    "category": "Forever",
    "published_at": "2026-12-22T18:40:03Z"
-  },
-  {
-   "id": 384320,
-   "title_en": "Bonus Rolls from Talebound Fix - Patch 12.1.7 Hotfixes for December 21st",
-   "url": "https://www.wowhead.com/news=384320",
-   "category": "Live",
-   "published_at": "2026-12-22T01:19:52Z"
   },
   {
    "id": 384316,
@@ -3780,27 +3803,6 @@
    "url": "https://www.wowhead.com/news=383897",
    "category": "Forever",
    "published_at": "2026-11-16T18:10:00Z"
-  },
-  {
-   "id": 383869,
-   "title_en": "The WoW: Forever Podcast, a New Short Story, This Week’s Videos, and More! — WoW Weekly",
-   "url": "https://www.wowhead.com/news=383869",
-   "category": "WoW",
-   "published_at": "2026-11-13T18:12:25Z"
-  },
-  {
-   "id": 383853,
-   "title_en": "The WoW: Forever Podcast Episode 7 Now Available - Lore Episode",
-   "url": "https://www.wowhead.com/news=383853",
-   "category": "Forever",
-   "published_at": "2026-11-12T17:37:38Z"
-  },
-  {
-   "id": 383843,
-   "title_en": "Jokerd Talks Secrets and Plans Behind World First 60: The PULL 10 Podcast Featuring Tips Out",
-   "url": "https://www.wowhead.com/news=383843",
-   "category": "Forever",
-   "published_at": "2026-11-11T19:42:15Z"
   }
  ]
 }
