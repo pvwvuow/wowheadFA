@@ -86,6 +86,7 @@
    "lucky",
    "mage",
    "maul",
+   "name",
    "nature",
    "need",
    "new",
@@ -110,6 +111,7 @@
    "required",
    "requires",
    "rogue",
+   "rows",
    "sentinel",
    "set",
    "shaman",
@@ -117,6 +119,7 @@
    "six",
    "slotdropquestdungeon",
    "somewhat",
+   "spec",
    "stoneshaper's",
    "summit",
    "summitheart",
@@ -164,80 +167,76 @@
  ],
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384297/1.png",
  "last_rejected": {
-  "title_fa": "راهنمای توکن‌های ست Tier 1 در سرور WoW: Forever",
-  "lead_fa": "بازیکنان برای به‌دست‌آوردن ست کامل Tier 1 در سرور WoW: Forever باید هر سه رید بازی را پشت سر بگذارند و برای دریافت قطعات، دانجن‌های مرتبط را تکمیل کنند.",
+  "title_fa": "راهنمای کامل توکن‌های Tier 1 در WoW: Forever؛ باس‌ها و دانجن‌های موردنیاز",
+  "lead_fa": "بازیکنان در WoW: Forever برای تکمیل ست Tier 1 باید در هر سه رید شرکت کنند و پس از دریافت توکن، کوئست دانجن مربوطه را به پایان برسانند.",
   "body_fa": [
-   "در سرور WoW: Forever شش Tier Token در میان سه رید مختلف در دسترس قرار دارند و بازیکنان برای دستیابی به یک ست کامل، تشویق می‌شوند تا هر سه رید را تجربه کنند.",
-   {
-    "t": "h",
-    "x": "دسته‌بندی کلاس‌ها برای توکن‌ها"
-   },
-   "توکن‌های ست در این نسخه بر اساس کلاس‌های بازی گروه‌بندی شده‌اند:",
+   "در سرور WoW: Forever تعداد شش توکن Tier میان سه رید مختلف تقسیم شده است و کسانی که خواهان ست کامل هستند، باید به هر سه رید بروند. توکن‌های ست Tier 1 بر پایه کلاس‌های بازی به سه دسته تقسیم می‌شوند:",
    {
     "t": "ul",
     "xs": [
-     "گروه Harbinger شامل سه کلاس Warrior و Shaman و Warlock",
-     "گروه Sentinel شامل سه کلاس Paladin و Rogue و Priest",
-     "گروه Warden شامل سه کلاس Hunter و Mage و Druid"
+     "دسته Harbinger برای Warrior، Shaman و Warlock",
+     "دسته Sentinel برای Paladin، Rogue و Priest",
+     "دسته Warden برای Hunter، Mage و Druid"
     ]
    },
    {
     "t": "h",
-    "x": "نحوه دریافت قطعات ست"
+    "x": "نحوه تبدیل توکن و کوئست دانجن‌ها"
    },
-   "در صورت به‌دست‌آوردن توکن، امکان تبادل فوری آن با قطعه مورد نظر وجود ندارد. بازیکنان ابتدا باید Loren Ravenlock را در مختصات /way #2482 68.6 47.8 پیدا کنند. با صحبت با او کوئستی دریافت می‌شود که نیاز به انجام یک دانجن دارد و با تکمیل آن، قطعه تحویل داده می‌شود.",
+   "با به‌دست آوردن هر توکن نمی‌توانید آن را بلافاصله تحویل بگیرید. ابتدا باید نزد Loren Ravenlock در مختصات 68.6 47.8 در منطقه 2482 بروید. با صحبت با او کوئستی دریافت می‌کنید که نیازمند کامل کردن یک دانجن است و با پایان آن، قطعه زره را دریافت خواهید کرد.",
    {
     "t": "table",
     "head": [
-     "بخش زره",
-     "باس و رید",
+     "اسلات",
+     "محل و باس دراپ",
      "نام کوئست",
-     "دانجن مورد نیاز"
+     "دانجن موردنیاز"
     ],
     "rows": [
      [
       "Shoulders",
-      "Kathris, Hyjal Summit",
+      "Kathris در Hyjal Summit",
       "The Weight of the World",
       "Stratholme"
      ],
      [
       "Chest",
-      "The Wild King, Hyjal Summit",
+      "The Wild King در Hyjal Summit",
       "Heart of Flesh, Heart of Stone",
       "Shaper's Terrace"
      ],
      [
       "Gloves",
-      "Ravus and Darlissa, Barrow Deeps",
+      "Ravus and Darlissa در Barrow Deeps",
       "Blood Pact",
       "Dire Maul: West"
      ],
      [
       "Legs",
-      "Sonya Darkhallow, Barrow Deeps",
+      "Sonya Darkhallow در Barrow Deeps",
       "A Kingly Tribute",
       "Dire Maul Tribute"
      ],
      [
       "Boots",
-      "Tracker Chillwind, Hyjal Summit",
+      "Tracker Chillwind در Hyjal Summit",
       "The Path of Frost",
       "Scholomance"
      ]
     ]
    },
-   "همچنین اگر بازیکنان توکن Tier Helm را به دست آورند، پس از اتمام دانجن UBRS برای کوئست ورود به Onyxia's Lair، باید یک بار دیگر UBRS را به پایان برسانند.",
    {
     "t": "note",
-    "x": "با وجود اینکه Blackmaw's Hold یک دانجن جدید است و تا حدی به ویژگی طبیعت Druid در Hyjal Summit ارتباط دارد، دریافت هیچ‌یک از این قطعات نیازمند این دانجن نیست.",
+    "x": "اگر توکن Tier Helm را دریافت کنید، پس از انجام دانجن UBRS برای پیش‌نیاز Onyxia's Lair، بار دیگر باید UBRS را به پایان برسانید.",
     "kind": "info"
-   }
+   },
+   "نکته جالب این است که هیچ‌کدام از این قطعات نیازمند دانجن Blackmaw's Hold نیستند، با وجود اینکه دانجنی تازه محسوب می‌شود و تا حدودی با طبیعت دروئیدی Hyjal Summit در پیوند است."
   ],
   "tags_fa": [
    "WoW Forever",
-   "راهنمای Tier 1",
-   "توکن ست"
+   "راهنمای رید",
+   "Tier 1",
+   "دانجن"
   ]
  },
  "hold_reason": "خطای مدل در بازنویسی: Gemini request failed: HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
