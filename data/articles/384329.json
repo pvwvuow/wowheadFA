@@ -28,6 +28,7 @@
    "blessing",
    "bloodfang",
    "bolt",
+   "bonuses",
    "but",
    "chain",
    "changes",
@@ -48,6 +49,7 @@
    "following",
    "for",
    "forever",
+   "from",
    "frost",
    "frostbolt",
    "gem",
@@ -56,6 +58,7 @@
    "hunters",
    "in",
    "infused",
+   "items",
    "lightning",
    "main",
    "meant",
@@ -63,6 +66,8 @@
    "more",
    "much",
    "nerfs",
+   "not",
+   "note",
    "of",
    "off",
    "oil",
@@ -70,21 +75,26 @@
    "or",
    "other",
    "others",
+   "paladin",
    "paladins",
+   "player",
    "players",
    "poison",
    "potent",
    "power",
+   "protection",
    "ranged",
    "removed",
    "retribution",
    "scaled",
    "serpent's",
+   "set",
    "shadow",
    "shahram",
    "shaman",
    "shield",
    "shot",
+   "skills",
    "slice",
    "some",
    "specs",
@@ -101,6 +111,7 @@
    "trigger",
    "use",
    "used",
+   "various",
    "venomhide",
    "was",
    "weapon",
@@ -112,9 +123,9 @@
    "wow",
    "zulian"
   ],
-  "chars": 1436
+  "chars": 1539
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384329/1.png",
@@ -124,5 +135,58 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384329/1.png",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 401 UNAUTHENTICATED: The bound service account is deleted or disabled. The service account bound to the API key must be active.)",
  "hold_count": 1,
- "hold_at": "2026-12-22T22:12:29Z"
+ "hold_at": "2026-12-22T22:12:29Z",
+ "article_fa": {
+  "title_fa": "کاهش قدرت Dragonbreath Chili و روغن‌های مصرفی در WoW: Forever",
+  "lead_fa": "تغییراتی در WoW: Forever ضریب Spell Power برخی آیتم‌های مصرفی مانند Dragonbreath Chili و روغن‌ها و همچنین چند افکت تجهیزات را حذف کرد.",
+  "body_fa": [
+   "در سرورهای WoW: Forever تغییراتی برای تضعیف [[item:Dragonbreath Chili]] و روغن‌های مصرفی اعمال شده است. به نظر می‌رسد این تغییرات کلاس‌هایی را هدف قرار داده که با سلاح Melee حمله می‌کنند اما از Spell Power نیز بهره می‌برند؛ مانند Enhancement Shaman، Protection Paladin و Retribution Paladin.",
+   "افکت‌های مربوط به این آیتم‌ها با آسیب Melee (یا شلیک Ranged در Hunterها) فعال می‌شدند، اما مقیاس‌پذیری آن‌ها با Spell Power باعث می‌شد کارایی بسیار بیشتری برای برخی Specها نسبت به سایرین داشته باشند. همچنین برخی بازیکنان حتی بدون اینکه کلاس اصلی آن‌ها به Spell Power وابسته باشد، از آیتم‌های مصرفی Spell Power برای افزایش آسیب این افکت‌ها استفاده می‌کردند.",
+   {
+    "t": "h",
+    "x": "تغییرات آیتم‌های مصرفی"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "آیتم Shadow Oil: ضریب Spell Power افکت Shadow Bolt حذف شد (قبلاً 0.56 بود).",
+     "آیتم Dragonbreath Chili: ضریب Spell Power افکت Dragonbreath Chili حذف شد (قبلاً 1 بود).",
+     "آیتم Frost Oil: ضریب Spell Power افکت Frostbolt حذف شد (قبلاً 0.269 بود).",
+     "آیتم Arcane Infused Gem: ضریب Spell Power افکت Arcane Detonation حذف شد (قبلاً 1 بود)."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "سایر افکت‌های آیتم‌ها و ست‌ها"
+   },
+   {
+    "t": "note",
+    "x": "این موارد مهارت‌های خود بازیکنان نیستند، بلکه افکت‌های برگرفته از آیتم‌های مختلف و ست‌بونوس‌ها هستند.",
+    "kind": "info"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "افکت Venomhide Poison: ضریب Spell Power حذف شد (قبلاً 0.25 بود).",
+     "افکت Lightning Shield: ضریب Spell Power حذف شد (قبلاً 0.267 بود).",
+     "افکت Zulian Slice: ضریب Spell Power حذف شد (قبلاً 1 بود).",
+     "افکت Bloodfang و Bloodfang: ضریب Spell Power حذف شد (قبلاً 1 بود).",
+     "افکت Serpent's Hiss: ضریب Spell Power حذف شد (قبلاً 1 بود).",
+     "افکت Fireball: ضریب Spell Power حذف شد (قبلاً 1 بود).",
+     "افکت Blessing of Shahram و Blessing of Shahram: ضریب Spell Power حذف شد (قبلاً 1 بود).",
+     "افکت Chain Lightning: ضریب Spell Power حذف شد (قبلاً 1 بود)."
+    ]
+   }
+  ],
+  "tags_fa": [
+   "نرف",
+   "WoW Forever",
+   "آیتم‌های مصرفی"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-23T08:23:50Z"
+ }
 }

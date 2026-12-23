@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T07:22:04Z",
+ "generated": "2026-12-23T08:47:37Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -84,6 +84,71 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384337/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384329,
+   "slug": "nerfs-to-dragonbreath-chili-and-oil-consumables-in-wow-forever",
+   "title_fa": "کاهش قدرت Dragonbreath Chili و روغن‌های مصرفی در WoW: Forever",
+   "lead_fa": "تغییراتی در WoW: Forever ضریب Spell Power برخی آیتم‌های مصرفی مانند Dragonbreath Chili و روغن‌ها و همچنین چند افکت تجهیزات را حذف کرد.",
+   "body_fa": [
+    "در سرورهای WoW: Forever تغییراتی برای تضعیف [[item:Dragonbreath Chili]] و روغن‌های مصرفی اعمال شده است. به نظر می‌رسد این تغییرات کلاس‌هایی را هدف قرار داده که با سلاح Melee حمله می‌کنند اما از Spell Power نیز بهره می‌برند؛ مانند Enhancement Shaman، Protection Paladin و Retribution Paladin.",
+    "افکت‌های مربوط به این آیتم‌ها با آسیب Melee (یا شلیک Ranged در Hunterها) فعال می‌شدند، اما مقیاس‌پذیری آن‌ها با Spell Power باعث می‌شد کارایی بسیار بیشتری برای برخی Specها نسبت به سایرین داشته باشند. همچنین برخی بازیکنان حتی بدون اینکه کلاس اصلی آن‌ها به Spell Power وابسته باشد، از آیتم‌های مصرفی Spell Power برای افزایش آسیب این افکت‌ها استفاده می‌کردند.",
+    {
+     "t": "h",
+     "x": "تغییرات آیتم‌های مصرفی"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "آیتم Shadow Oil: ضریب Spell Power افکت Shadow Bolt حذف شد (قبلاً 0.56 بود).",
+      "آیتم Dragonbreath Chili: ضریب Spell Power افکت Dragonbreath Chili حذف شد (قبلاً 1 بود).",
+      "آیتم Frost Oil: ضریب Spell Power افکت Frostbolt حذف شد (قبلاً 0.269 بود).",
+      "آیتم Arcane Infused Gem: ضریب Spell Power افکت Arcane Detonation حذف شد (قبلاً 1 بود)."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "سایر افکت‌های آیتم‌ها و ست‌ها"
+    },
+    {
+     "t": "note",
+     "x": "این موارد مهارت‌های خود بازیکنان نیستند، بلکه افکت‌های برگرفته از آیتم‌های مختلف و ست‌بونوس‌ها هستند.",
+     "kind": "info"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "افکت Venomhide Poison: ضریب Spell Power حذف شد (قبلاً 0.25 بود).",
+      "افکت Lightning Shield: ضریب Spell Power حذف شد (قبلاً 0.267 بود).",
+      "افکت Zulian Slice: ضریب Spell Power حذف شد (قبلاً 1 بود).",
+      "افکت Bloodfang و Bloodfang: ضریب Spell Power حذف شد (قبلاً 1 بود).",
+      "افکت Serpent's Hiss: ضریب Spell Power حذف شد (قبلاً 1 بود).",
+      "افکت Fireball: ضریب Spell Power حذف شد (قبلاً 1 بود).",
+      "افکت Blessing of Shahram و Blessing of Shahram: ضریب Spell Power حذف شد (قبلاً 1 بود).",
+      "افکت Chain Lightning: ضریب Spell Power حذف شد (قبلاً 1 بود)."
+     ]
+    }
+   ],
+   "tags_fa": [
+    "نرف",
+    "WoW Forever",
+    "آیتم‌های مصرفی"
+   ],
+   "items": [],
+   "title_en": "Nerfs to Dragonbreath Chili and Oil Consumables in WoW: Forever",
+   "source_url": "https://www.wowhead.com/news=384329",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384329-nerfs-to-dragonbreath-chili-and-oil-consumables-in-wow-forever.html",
+   "published_at": "2026-12-22T20:31:02Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384329/1.png",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384329/1.png",
      "cap": ""
     }
    ]
@@ -3454,63 +3519,9 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384242,
-   "slug": "backpedal-as-fast-as-a-mount-with-new-trinket-initial-items-from-final",
-   "title_fa": "آیتم‌های جدید باس‌های پایانی Barrow Deeps و ترینکتی با سرعت حرکت به عقب",
-   "lead_fa": "با در دسترس قرار گرفتن باس‌های پایانی رید Barrow Deeps، لوت‌های جدیدی از جمله یک ترینکت با قابلیت افزایش سرعت حرکت به عقب مشخص شده است.",
-   "body_fa": [
-    "با باز شدن مسیر دسترسی به باس‌های پایانی Barrow Deeps، آیتم‌های جدیدی در دسترس قرار گرفته است. در حال حاضر روند بررسی لوت‌ها در مراحل ابتدایی قرار دارد، زیرا باس‌ها در حالت 10 نفره تنها ۱ آیتم به ازای هر باس دراپ می‌کنند.",
-    {
-     "t": "h",
-     "x": "ترینکت جدید و افزایش سرعت Backpedal"
-    },
-    "این ترینکت جدید سرعت اتک و کست اسپل‌ها را ۱٫۵٪ افزایش می‌دهد، اما افکت ویژه و منحصر‌به‌فردی دارد که سرعت حرکت به عقب (Backpedaling) را بیشتر می‌کند.",
-    "بازیکنان به‌صورت عادی با سرعتی در حدود ۶۴٪ به سمت عقب حرکت می‌کنند. بنابراین افزایش ۲۰۰٪ سرعت حرکت، این مقدار را به ۱۹۲٪ سرعت حرکت می‌رساند که تقریباً دو برابر سرعت دویدن معمولی و نزدیک به سرعت یک Epic Mount است.",
-    {
-     "t": "note",
-     "x": "این افکت تنها ۱۲ ثانیه فعال می‌ماند و کول‌داون آن ۵ دقیقه است، اما برای فرار در شرایط بحرانی یا فارم سریع‌تر کاربرد دارد.",
-     "kind": "info"
-    },
-    {
-     "t": "h",
-     "x": "سایر آیتم‌ها و Idol جدید برای Feral Druid"
-    },
-    "طبق راهنمای BiS برای Feral Druid، بازیکنان برای داشتن بهترین Cat DPS Idol باید حرفهٔ Enchanting را انتخاب می‌کردند، چرا که سایر گزینه‌ها به آن اندازه خوب نبودند؛ اما اکنون یک Idol جدید مخصوص Cat DPS به بازی اضافه شده است.",
-    "علاوه بر این موارد، لوت‌های دیگری شامل انواع سلاح‌ها، آرمورها و جواهرات نیز در میان این آیتم‌ها دیده می‌شود."
-   ],
-   "tags_fa": [
-    "Barrow Deeps",
-    "آیتم‌ها",
-    "رید",
-    "ترینکت"
-   ],
-   "items": [],
-   "title_en": "Backpedal as Fast as a Mount with New Trinket - Initial Items from Final Bosses of Barrow Deeps Raid",
-   "source_url": "https://www.wowhead.com/news=384242",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384242-backpedal-as-fast-as-a-mount-with-new-trinket-initial-items-from-final.html",
-   "published_at": "2026-12-15T17:59:55Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384242/1.png",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384242/1.png",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
-  {
-   "id": 384329,
-   "title_en": "Nerfs to Dragonbreath Chili and Oil Consumables in WoW: Forever",
-   "url": "https://www.wowhead.com/news=384329",
-   "category": "Forever",
-   "published_at": "2026-12-22T20:31:02Z"
-  },
   {
    "id": 384333,
    "title_en": "More Class Tuning and Profession Changes - Patch 12.2 PTR Development Notes",
@@ -3783,6 +3794,13 @@
    "url": "https://www.wowhead.com/news=383853",
    "category": "Forever",
    "published_at": "2026-11-12T17:37:38Z"
+  },
+  {
+   "id": 383843,
+   "title_en": "Jokerd Talks Secrets and Plans Behind World First 60: The PULL 10 Podcast Featuring Tips Out",
+   "url": "https://www.wowhead.com/news=383843",
+   "category": "Forever",
+   "published_at": "2026-11-11T19:42:15Z"
   }
  ]
 }
