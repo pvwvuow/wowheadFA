@@ -782,7 +782,7 @@
   ],
   "chars": 14634
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384333/1.jpg",
@@ -792,5 +792,77 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384333/1.jpg",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 429 RESOURCE_EXHAUSTED: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. * Quota exceeded for metric: generativelanguage.goog)",
  "hold_count": 2,
- "hold_at": "2026-12-23T01:47:19Z"
+ "hold_at": "2026-12-23T01:47:19Z",
+ "article_fa": {
+  "title_fa": "تغییرات بالانس کلاس‌ها و سیستم حرفه‌ها در پچ 12.2 سرور PTR",
+  "lead_fa": "بلیزارد یادداشت‌های توسعه پچ 12.2 سرور آزمایشی را منتشر کرد که شامل بالانس کلاس‌ها، معرفی سیستم آیتم‌های Fabled و تغییرات اساسی در کسب Knowledge حرفه‌ها می‌شود.",
+  "body_fa": [
+   "در جدیدترین به‌روزرسانی سرور آزمایشی Eclipse برای پچ 12.2، تست سیاه‌چاله‌های Midnight Season 3 آغاز شده و همراه با آن، تغییرات گسترده‌ای روی توانایی‌ها و ست‌بونوس‌های کلاس‌ها اعمال گردیده است.",
+   {
+    "t": "h",
+    "x": "معرفی آیتم‌های Fabled"
+   },
+   "در Midnight Season 3 دسته جدیدی از آیتم‌های قدرتمند معرفی می‌شوند. بازیکنان از طریق باس‌های رید Mythic و سیاه‌چاله‌های کی‌استون سطح 16+ آیتم Fabled Embers به دست می‌آورند که با ترکیب آن‌ها در Catalyst، آیتم‌هایی با خصوصیات جدید ساخته می‌شود. بازیکنان می‌توانند در طول فصل ۴ عدد از این آیتم‌ها را دریافت کنند.",
+   {
+    "t": "ul",
+    "xs": [
+     "ویژگی Chronosurge: شانس افزایش Haste برای ۶ ثانیه هنگام اجرای اسپل‌ها و توانایی‌ها.",
+     "ویژگی Critical Overpower: شانس تکرار آسیب یا هیل کریتیکال به میزان 50% بیشتر.",
+     "ویژگی Readiness: بازیابی سریع‌تر کول‌داون توانایی‌های اصلی و تریتکت‌ها.",
+     "ویژگی Reaping: اعمال اکوی آسیب یا هیل روی اهداف با سلامت زیر 35%.",
+     "ویژگی Grit: کاهش آسیب دریافتی هنگامی که سلامت زیر 35% باشد.",
+     "ویژگی Spirit: بازیابی سلامت و مانای اضافه هر ۵ ثانیه.",
+     "ویژگی Vigilance: بازیابی سریع‌تر کول‌داون دفاعی اصلی.",
+     "ویژگی Warding: ایجاد شیلد جذب آسیب با آسیب و هیل کریتیکال به مدت 10 ثانیه، حداکثر تا سقف 25% سلامت کل."
+    ]
+   },
+   "همچنین باس‌های Mythic شانس بسیار کمی برای دراپ Resplendent Fabled Ember به صورت Personal Loot دارند و باس Xal’atath به صورت تضمینی یک Fabled Titan Framework روی درجه Mythic دراپ می‌کند. اثرات آسیب و هیل بسیاری از تریتکت‌های سیزن ۳ نیز به میزان 44% افزایش یافته است.",
+   {
+    "t": "h",
+    "x": "مهم‌ترین تغییرات کلاس‌ها"
+   },
+   "در بخش بالانس کلاس‌ها، توانایی‌ها و ست‌بونوس‌های متعددی در نقش‌های تانک، هیلر و DPS تنظیم شده‌اند:",
+   {
+    "t": "ul",
+    "xs": [
+     "کلاس Death Knight: ست‌بونوس ۴ تکه Blood کاهش کول‌داون Dancing Rune Weapon را به ۱ ثانیه رسانده (قبلاً ۲ ثانیه بود). در تخصص Unholy آسیب Soul Reaper’s Scar در ست ۴ تکه 50% کاهش یافت.",
+     "کلاس Druid: آسیب تمام اسپل‌های Balance به میزان 3% افزایش یافت و مدت Solstice حداکثر 30 ثانیه شد. در Guardian، دمیج مستقیم Thrash به میزان 30% کاهش یافت اما Maul و Raze و Ravage به میزان 30% باف شدند و ست ۴ تکه دمیج Dark Shard را 50% افزایش داد.",
+     "کلاس Evoker: دمیج Devastation به میزان 8% افزایش یافت.",
+     "کلاس Hunter: در Marksmanship بونوس دمیج Kill Shot در ست ۴ تکه به 20% رسید (قبلاً 30% بود). در Survival دمیج Twilight Rot به میزان 100% افزایش یافت و بونوس دمیج Kill Command به 50% رسید.",
+     "کلاس Mage: آسیب Arcane به میزان 4% بالا رفت و Arcane Orb در Splintering Orbs به 40% کاهش یافت. در Frost دمیج‌های Glacial Spike و Frostbolt و Ice Lance به میزان 15% افزایش، Frozen Orb به میزان 10% کاهش، Frostbite به میزان 42% کاهش و ست‌بونوس Comet به میزان 25% کاهش یافت.",
+     "کلاس Monk: آسیب دوره‌ای Breath of Fire در تخصص Brewmaster به میزان 200% افزایش یافت و آسیب Void Brand در بونوس ۲ تکه به 120% دمیج Blackout Kick رسید.",
+     "کلاس Rogue: آسیب کلی توانایی‌ها و ضربات خودکار Assassination به میزان 3% و Outlaw به میزان 5% افزایش یافت. در Subtlety آسیب کلی 3% و دمیج Black Powder و Shuriken Storm هر کدام 8% کاهش یافت.",
+     "کلاس Shaman: در Enhancement دمیج Chain Lightning به میزان 15%، دمیج Doom Winds به میزان 18%، دمیج Primordial Storm به میزان 20% و دمیج اولیه Crash Lightning به میزان 22% افزایش یافت. دمیج Lava Lash به میزان 15% کاهش پیدا کرد. در Restoration هیل و دمیج ست ۲ تکه 33% کاهش یافت.",
+     "کلاس Warlock: آسیب Chaos Bolt در Destruction به میزان 5% و آسیب دمیج تک‌هدف Echo of Sargeras به میزان 25% افزایش یافت.",
+     "کلاس Warrior: در تخصص Fury آسیب بخش AOE در Void Blast به میزان 50% بیشتر شد. در Protection آسیب Ravager به میزان 200% و Tough as Nails به میزان 100% باف شدند، ولی Void Explosion در ست ۲ تکه 10% کاهش یافت."
+    ]
+   },
+   {
+    "t": "h",
+    "x": "سیستم مسکن (Housing)"
+   },
+   "قابلیت‌های چندانتخابی، گروه‌بندی، مقیاس‌گذاری و کپی و پیست آیتم‌های دکور با رفع باگ‌های هسته‌ای همراه شد. همچنین فیلتر Direct Purchase تصحیح شده و دسترسی به API برای جابه‌جایی خودکار دکورها محدود گردیده است. قابلیت Guestbook در Cornerstone موقتاً غیرفعال شده و در بیلد بعد از تعطیلات بازمی‌گردد.",
+   {
+    "t": "h",
+    "x": "تغییرات حرفه‌ها و Patron Orders"
+   },
+   {
+    "t": "quote",
+    "x": "ما Patron Orders را بر اساس بازخوردهای PTR تنظیم کرده‌ایم تا ارزش فعالیت طولانی‌مدت بیشتر شده و نیاز به ثبت سفارش‌های متعدد در هر هفته برای حفظ روند Knowledge کمتر شود.",
+    "by": "Blizzard"
+   },
+   "میزان پاداش Glimmer of Midnight به 6 امتیاز Knowledge (قبلاً ۲) و Flicker of Midnight به 3 امتیاز Knowledge (قبلاً ۱) ارتقا یافته است. کوئست‌های هفتگی Enchanting اکنون 10 امتیاز (قبلاً ۳) اعطا می‌کنند و نرخ دریافت هفتگی Knowledge در شغل‌های Enchanting، Herbalism، Mining و Skinning افزایش پیدا کرده است."
+  ],
+  "tags_fa": [
+   "پچ 12.2",
+   "سرور PTR",
+   "بالانس کلاس‌ها",
+   "حرفه‌ها"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-23T11:49:39Z"
+ }
 }
