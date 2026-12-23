@@ -100,7 +100,7 @@
   ],
   "chars": 742
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384326/1.jpg",
@@ -110,5 +110,29 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384326/1.jpg",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 401 UNAUTHENTICATED: The bound service account is deleted or disabled. The service account bound to the API key must be active.)",
  "hold_count": 1,
- "hold_at": "2026-12-23T05:26:06Z"
+ "hold_at": "2026-12-23T05:26:06Z",
+ "article_fa": {
+  "title_fa": "باف رید Venomous Abyss در سیزن دوم Midnight به سقف نهایی رسید",
+  "lead_fa": "باف افزایشی رید Venomous Abyss در فصل دوم Midnight پس از گذشت ۱۴ هفته سرانجام به سقف نهایی ۱۵ درصدی خود دست پیدا کرد.",
+  "body_fa": [
+   "باف رید Venomous Abyss در Midnight Season 2 به سقف ۱۵٪ افزایش Damage و Healing رسید. این باف در تاریخ ۱۵ سپتامبر ۲۰۲۶ فعال شد و بازیکنان هر هفته ۱٪ باف انباشته‌شونده برای دمیج و هیل دریافت می‌کردند.",
+   "اکنون با گذشت ۱۴ هفته، باف Fury of the Dead به حداکثر میزان خود یعنی ۱۵٪ رسیده است. از این مقطع تا پایان سیزن، بعید به نظر می‌رسد که تغییرات دیگری اعمال شود.",
+   {
+    "t": "note",
+    "x": "در Season 1، با عرضه Patch 12.0.7 شاهد آخرین مجموعه نرف‌های Mythic L'ura بودیم. برای گیلدهایی که در مرحله فارم هستند، رید از این به بعد آسان‌تر نخواهد شد. با این حال، بازیکنانی که همچنان در حال پروگرس روی Mythic Venomous Abyss هستند، هفته‌های بیشتری برای اتمام این تایر پیش از آغاز Season 3 در اختیار دارند.",
+    "kind": "info"
+   }
+  ],
+  "tags_fa": [
+   "Midnight",
+   "Venomous Abyss",
+   "رید",
+   "Season 2"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-23T07:05:42Z"
+ }
 }
