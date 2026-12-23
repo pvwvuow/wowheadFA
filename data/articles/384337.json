@@ -109,7 +109,7 @@
   ],
   "chars": 1085
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384337/1.jpg",
@@ -119,5 +119,42 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384337/1.jpg",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 401 UNAUTHENTICATED: The bound service account is deleted or disabled. The service account bound to the API key must be active.)",
  "hold_count": 1,
- "hold_at": "2026-12-22T23:50:46Z"
+ "hold_at": "2026-12-22T23:50:46Z",
+ "article_fa": {
+  "title_fa": "درجهٔ ارتقای Myth 9/6 برای آیتم‌های Very Rare در رید Worldcore",
+  "lead_fa": "در سرور آزمایشی پچ 12.2، آیتم‌های فوق‌العاده نادر در رید Mythic Worldcore فراتر از دو باس پایانی با درجهٔ ارتقای Myth 9/6 و Item Level معادل ۳۸۹ لوت می‌شوند.",
+  "body_fa": [
+   "در سرور آزمایشی پچ 12.2 (PTR)، درجهٔ ارتقای Myth 9/6 دیگر فقط به دو باس پایانی رید Mythic Worldcore محدود نمی‌شود و شامل آیتم‌های Very Rare باس‌های دیگر نیز شده است.",
+   {
+    "t": "h",
+    "x": "تغییرات لوت در باس‌های میانی رید"
+   },
+   "طبق اطلاعات ثبت‌شده در Dungeon Journal، آیتم‌های فوق‌العاده نادر از باس‌های سوم و ششم با درجهٔ کیفی Myth 9/6 و Item Level برابر با ۳۸۹ در دسترس قرار گرفته‌اند:",
+   {
+    "t": "ul",
+    "xs": [
+     "[[item:Val'denar, Hand of the Forgewatcher]] از باس Forgewatcher Eccutus (باس سوم)",
+     "[[item:Shattered Graft of the Host]] از باس The Oracle (باس ششم)"
+    ]
+   },
+   "دو باس پایانی درجهٔ سختی Mythic همچنان تمام آیتم‌های خود را در ردهٔ Myth 9/6 دراپ می‌کنند. با این حال، تغییر جدید شانس اندکی برای دریافت یک سلاح Myth 9/6 زودهنگام در طول پیشروی فراهم می‌سازد.",
+   {
+    "t": "note",
+    "x": "با توجه به نبود Bonus Roll در اوایل فصل، دریافت این لوت‌ها تنها به شانس بازیکنان در زمان شکست دادن باس وابسته است.",
+    "kind": "info"
+   },
+   "در درجهٔ سختی Heroic، این آیتم‌های Very Rare هیچ آیتم‌لول اضافه‌ای دریافت نمی‌کنند و با همان سطح بقیهٔ لوت‌های این درجه دراپ خواهند شد."
+  ],
+  "tags_fa": [
+   "رید Worldcore",
+   "پچ 12.2",
+   "PTR",
+   "لوت Mythic"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-23T04:22:09Z"
+ }
 }
