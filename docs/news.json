@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T19:57:54Z",
+ "generated": "2026-12-23T20:01:03Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -119,6 +119,59 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384336/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384338,
+   "slug": "less-reliable-aoe-more-waiting-for-fun-arcane-mage-tier-set-review-for",
+   "title_fa": "بررسی ست تیر Arcane Mage در پچ 12.2: آسیب محیطی نامطمئن‌تر و افت ریتم چرخش",
+   "lead_fa": "با آغاز به کار PTR پچ 12.2 برای آخرین به‌روزرسانی محتوایی بزرگ Midnight، بونوس‌های ست Fury of the Flights برای تخصص Arcane Mage مورد نقد و ارزیابی اولیه قرار گرفت.",
+   "body_fa": [
+    "در سرورهای PTR پچ 12.2، بونوس‌های مربوط به ست تیر فصل سوم با نام Fury of the Flights برای Arcane Mage مشخص شده است و کارشناس این کلاس، Porom، به تحلیل ساختار و تأثیر آن روی گیم‌پلی پرداخته است.",
+    {
+     "t": "h",
+     "x": "بونوس‌های ست Fury of the Flights"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "بونوس ۲ تکه: قابلیت Arcane Salvo می‌تواند ۵ استک بیشتر جمع‌آوری کند. آسیب Arcane Missiles به میزان 10% و آسیب Arcane Pulse نیز 10% افزایش می‌یابد.",
+      "بونوس ۴ تکه: هنگام مصرف حداکثر میزان Arcane Salvo، تعداد ۵ شارژ Void Focus دریافت می‌کنید که هر کدام ۲٪ شانس Critical Strike داده و آسیب Arcane Barrage را ۲٪ زیاد می‌کنند؛ هر ۵ ثانیه یک استک از آن حذف می‌شود."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "عملکرد ست و علت نارضایتی از آن"
+    },
+    "افزایش ۵ استک به Arcane Salvo و ایجاد انگیزه برای مصرف آن صرفاً در حداکثر استک، تعداد دفعات کست Arcane Barrage را در چرخش کاهش می‌دهد. این مسئله پیامدهای بعدی نیز دارد، زیرا کست کمتر Barrage به معنای شانس‌های کمتر برای فعال‌سازی تلنت Prismatic Bolt خواهد بود.",
+    "مکانیک Salvo که پس از دوران Shadowlands (زمانی که Arcane Harmony نام داشت) همواره عنصری نامحبوب تلقی می‌شده، اکنون بدون تعامل سابق خود با Radiant Spark جذابیت گذشته را ندارد. بازیکنان مجبورند به جای مشاهده انیمیشن‌های مناسب، مدام به عناصر UI چشم بدوزند تا وضعیت استک‌ها را بررسی کنند.",
+    {
+     "t": "note",
+     "x": "کاهش سرعت چرخش و نیاز به انتظار برای تولید رندوم، در کنار حذف تلنت Aether Attunement، آسیب AoE را بسیار غیرقابل اتکا کرده است.",
+     "kind": "warn"
+    },
+    "به نظر می‌رسد محاسبات عددی پشت این ست به قدری ضعیف بوده که برای جبران آن، آسیب پایه‌ی سایر اسپل‌ها را نرف کرده و در بونوس ست گنجانده‌اند. تقویت آسیب Barrage و Resonance نیز نتوانسته حس از دست رفتن پویایی چرخش را جبران کند و این ست کلیت گیم‌پلی را بیش از پیش کند و وابسته به پرواک‌های تصادفی کرده است."
+   ],
+   "tags_fa": [
+    "پچ 12.2",
+    "کلاس Mage",
+    "تیر ست",
+    "بررسی PTR"
+   ],
+   "items": [],
+   "title_en": "Less Reliable AoE, More Waiting for Fun: Arcane Mage Tier Set Review for Patch 12.2",
+   "source_url": "https://www.wowhead.com/news=384338",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384338-less-reliable-aoe-more-waiting-for-fun-arcane-mage-tier-set-review-for.html",
+   "published_at": "2026-12-23T14:00:00Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384338/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384338/1.jpg",
      "cap": ""
     }
    ]
@@ -269,6 +322,86 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384329/1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384333,
+   "slug": "more-class-tuning-and-profession-changes-patch-12-2-ptr-development-no",
+   "title_fa": "یادداشت‌های توسعه پچ 12.2 در سرور PTR: تیونینگ کلاس‌ها و تغییرات مشاغل",
+   "lead_fa": "بلیزارد در تازه‌ترین به‌روزرسانی سرور تست پچ 12.2 تغییرات گسترده‌ای روی توانایی کلاس‌ها، ست‌های Midnight Season 3، سیستم مشاغل و آیتم‌های Fabled اعمال کرد.",
+   "body_fa": [
+    "سرور Eclipse PTR با انتشار یادداشت‌های توسعه پچ 12.2 به‌روزرسانی شد. این بیلد شامل تنظیمات عددی کلاس‌ها، تست دانجن‌های Midnight Season 3 در تاریخ 22 دسامبر و بازنگری در ساختار دریافت Knowledge مشاغل است.",
+    {
+     "t": "h",
+     "x": "تغییرات کلاس‌ها و ست‌های تیر"
+    },
+    "در بخش Death Knight، کاهش کول‌داون Dancing Rune Weapon از ست چهار تکه بلاد به ۱ ثانیه رسید که قبلاً ۲ ثانیه بود، و آسیب Soul Reaper’s Scar در ست چهار تکه آنهولی ۵۰٪ کاهش یافت. برای کلاس Druid، تمام اسپل دمیج Balance به میزان ۳٪ افزایش یافت. ماکزیمم مدت‌زمان Solstice به ۳۰ ثانیه رسید و در شروع انکانترهای رید و دانجن‌های Mythic+ حذف می‌شود. در Guardian، آسیب مستقیم Thrash به میزان ۳۰٪ کاهش یافت، در حالی که Maul و Raze و Ravage هرکدام ۳۰٪ آسیب بیشتر می‌زنند. ست دو تکه گاردین دمیج این سه اسپل را ۳۰٪ افزایش می‌دهد و به Wild Guardian روحیه حمله با کارایی ۲۰۰٪ می‌دهد. ست چهار تکه گاردین نیز آسیب Dark Shard را ۵۰٪ بالا برده است. کلاس Evoker شاهد درخشش Source of Magic روی اکشن‌بار در زمان حضور هیلر واجد شرایط در گروه است و تخصص Devastation نیز ۸٪ افزایش دمیج کلی دریافت کرد. در تخصص Marksmanship کلاس Hunter، بونوس دمیج Kill Shot در ست چهار تکه از ۳۰٪ به ۲۰٪ رسید. در تخصص Survival، دمیج Twilight Rot در ست فصلی ۱۰۰٪ افزایش یافت و اگر Boomstick یا Takedown به هدف آلوده برخورد کنند، مدت آن را ۱۶ ثانیه تا سقف ۳۵ ثانیه تمدید خواهند کرد. بونوس دمیج Kill Command در ست چهار تکه نیز از ۳۰٪ به ۵۰٪ ارتقا یافت.",
+    "برای Mage، تمام دمیج تخصص Arcane به میزان ۴٪ بالا رفت، در حالی که آسیب محیطی Prismatic Bolt کاهش ۱۰٪ داشت. بونوس Arcane Orb از طریق Splintering Orbs به ۴۰٪ تقلیل یافت (قبلاً ۵۰٪ بود). در Fire، انباشت Void Corrosion در ست دو تکه از ۲۰٪ به ۲۵٪ رسید. برای Frost، دمیج اسپل‌های Glacial Spike و Frostbolt و Ice Lance هرکدام ۱۵٪ افزایش یافت، اما Frozen Orb به میزان ۱۰٪ و Frostbite به میزان ۴۲٪ کاهش دمیج داشتند؛ ست دو تکه فراست دمیج Void Bolt را ۲۵٪ بیشتر کرد و ست چهار تکه Comet را ۲۵٪ کاهش داد.",
+    "در کلاس Monk، تخصص Brewmaster شاهد افزایش ۲۰۰٪ در دمیج در طول زمان Breath of Fire است. Void Brand در ست دو تکه معادل ۱۲۰٪ دمیج Blackout Kick آسیب می‌زند (قبلاً ۸۰٪ بود) و انفجار ست چهار تکه با کارایی ۱۵٪ (قبلاً ۱۰٪) به اهداف نزدیک سرایت می‌کند.",
+    "روگ‌های Assassination افزایش دمیج ۳٪ و Outlaw افزایش دمیج ۵٪ روی تمام ابیلیتی‌ها و اتو اتک‌های میلی دریافت کردند. در سوی مقابل، تمام دمیج Subtlety به میزان ۳٪ کاهش یافت و اسپل‌های Black Powder و Shuriken Storm هر دو افت ۸٪ ثبت کردند.",
+    "برای Shaman تخصص Enhancement، اسپل Chain Lightning به میزان ۱۵٪، دمیج Doom Winds به میزان ۱۸٪، اسپل Primordial Storm به میزان ۲۰٪، اسپل Sundering به میزان ۱۰٪ و ضربه اولیه Crash Lightning به میزان ۲۲٪ باف شدند. افکت ست دو تکه Void Flames اکنون به ۷ دشمن اصابت می‌کند (قبلاً ۴). آسیب افکت Crash Lightning به میزان ۳۵٪ کاهش یافت و Ride the Lightning با ۸۵٪ کارایی اجرا می‌شود (قبلاً ۱۰۰٪). Lava Lash افت ۱۵٪ داشت و Hot Hand دمیج آن را ۱۵٪/۳۰٪ افزایش می‌دهد (قبلاً ۲۰٪/۴۰٪). در Restoration، دمیج و هیل ست دو تکه ۳۳٪ کاهش یافت؛ شارژ هیل ست چهار تکه تا سقف ۱۲۰٪ مکس هلث تجمع می‌یابد (قبلاً ۱۵۰٪) و ۳۰۰٪ هیل ست دو تکه را جمع‌آوری می‌کند (قبلاً ۴۰۰٪).",
+    "در کلاس Warlock، دمیج Chaos Bolt تخصص Destruction به میزان ۵٪ و آسیب Echo of Sargeras به تارگت اصلی ۲۵٪ افزایش یافت. در تخصص‌های Warrior، آسیب Void Detonation در ست دو تکه Arms به میزان ۷۵٪ کم شد اما خود تارگت منبع را می‌زند. ست دو تکه Fury آسیب Void Blast را در محیط ۵۰٪ بالا برد. در Protection، ست دو تکه Void Explosion افت ۱۰٪ داشت، اما Ravager به میزان ۲۰۰٪ و Tough as Nails به میزان ۱۰۰٪ تقویت شدند.",
+    {
+     "t": "h",
+     "x": "سیستم مسکن و آیتم‌های Fabled"
+    },
+    "در بخش Housing امکاناتی چون چندانتخابی، گروه‌بندی و کپی-پیست Decor بهبود یافت و دسترسی به API جابه‌جایی خودکار به دلیل جلوگیری از اتوماسیون محدود شد. بخش Guestbook روی Cornerstone موقتاً در دسترس نیست.",
+    "آیتم‌های رده Fabled با آمارهای اختصاصی نظیر Chronosurge و Critical Overpower و Readiness و Reaping و Grit و Spirit و Vigilance و Warding فعال شدند که نیازمند Fabled Embers از باس‌های متیک رید یا دانجن‌های Mythic Keystone سطح +16 است. افکت دمیج و هیل بسیاری از تریلکت‌های سیزن ۳ نیز ۴۴٪ افزایش یافته است.",
+    {
+     "t": "h",
+     "x": "تغییرات کسب Knowledge در مشاغل"
+    },
+    {
+     "t": "table",
+     "head": [
+      "منبع Knowledge",
+      "مقدار جدید",
+      "مقدار قبلی"
+     ],
+     "rows": [
+      [
+       "Glimmer of Midnight Profession Knowledge",
+       "6",
+       "2"
+      ],
+      [
+       "Flicker of Midnight Profession Knowledge",
+       "3",
+       "1"
+      ],
+      [
+       "کوئست‌های هفتگی Enchanting",
+       "10",
+       "3"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "x": "سرعت کسب امتیازات هفتگی در مشاغل جمع‌آوری Herbalism و Mining و Skinning نیز در این بیلد افزایش یافته است.",
+     "kind": "info"
+    }
+   ],
+   "tags_fa": [
+    "پچ 12.2",
+    "سرور PTR",
+    "تیونینگ کلاس‌ها",
+    "مشاغل"
+   ],
+   "items": [],
+   "title_en": "More Class Tuning and Profession Changes - Patch 12.2 PTR Development Notes",
+   "source_url": "https://www.wowhead.com/news=384333",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384333-more-class-tuning-and-profession-changes-patch-12-2-ptr-development-no.html",
+   "published_at": "2026-12-22T20:07:44Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384333/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384333/1.jpg",
      "cap": ""
     }
    ]
@@ -774,6 +907,73 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384317/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384316,
+   "slug": "blizzard-once-again-confirms-no-plans-for-wow-token-or-boost-in-foreve",
+   "title_fa": "تأکید دوباره Blizzard: خبری از WoW Token یا Boost در Forever نخواهد بود",
+   "lead_fa": "شرکت Blizzard در پی انتشار شایعات اخیر، بار دیگر تأکید کرد که هیچ برنامه‌ای برای افزودن WoW Token یا امکان بوست به بازی Forever ندارد.",
+   "body_fa": [
+    "پس از پخش شایعاتی در شبکه‌های اجتماعی درباره اضافه شدن WoW Token به بازی Forever، شرکت Blizzard مجدداً اعلام کرد که برنامه‌ای برای در دسترس قرار دادن این توکن در بازی وجود ندارد. پیش‌تر در BlizzCon مشخص شده بود که تمرکز Forever روی مسیر بازی و تجربه بازیکنان است و در همان زمان نیز گفته شد که برنامه‌ای برای معرفی بوست یا توکن وجود ندارد.",
+    "با وجود این توضیحات، اخیراً برخی بازیکنان در شبکه X و پلتفرم‌های دیگر ادعا کردند وجود داده‌های مربوط به WoW Token در فایل‌های کلاینت بازی نشان‌دهنده تغییر تصمیم Blizzard است. در واکنش به این موج، طراح ارشد بازی، Johnny Cash، با انتشار پیامی تأکید کرد که هنوز هیچ برنامه‌ای برای ارائه توکن در دست اجرا نیست.",
+    {
+     "t": "h",
+     "x": "دلیل هم‌پوشانی فایل‌ها میان کلاینت‌های مختلف"
+    },
+    "بازی World of Warcraft ساختار بسیار پیچیده‌ای با نسخه‌ها، کلاینت‌ها و ریجن‌های مختلف دارد و چون هسته اصلی تمامی نسخه‌ها یکی است، تداخل یا حضور فایل‌های مشترک در کلاینت‌های گوناگون امری طبیعی محسوب می‌شود. صرف حضور داده‌ها یا یک آیتم در فایل‌های نصبی به این معنا نیست که برای همان نسخه خاص در نظر گرفته شده باشد؛ کمااینکه در گذشته نیز فایل‌های بصری در بتای Forever کشف شده بودند که برای این نسخه طراحی نشده بودند.",
+    {
+     "t": "note",
+     "x": "استخراج داده‌ها از فایل‌های بازی (Datamining) لزوماً ورود آن قابلیت‌ها به سرورهای زنده را اثبات نمی‌کند؛ بسیاری از رشته‌کدها یا آیتم‌ها هرگز به نسخه لایو نمی‌رسند.",
+     "kind": "info"
+    },
+    {
+     "t": "h",
+     "x": "بررسی نسخه‌های ثبت‌شده در پایگاه داده"
+    },
+    "هر دوی این ورودی‌ها از همان بیلد نخست، یعنی 1.60.1.69876، وارد پایگاه داده شده بودند و در بیلدهای بعدی موردی اضافه نشده است.",
+    {
+     "t": "table",
+     "head": [
+      "محیط بازی",
+      "شماره بیلد"
+     ],
+     "rows": [
+      [
+       "نخستین بیلد پایگاه داده",
+       "1.60.1.69876"
+      ],
+      [
+       "سرور زنده (Live)",
+       "1.60.1.71542"
+      ],
+      [
+       "سرور آزمایشی (PTR)",
+       "1.60.2.71567"
+      ]
+     ]
+    },
+    "این موضوع و عدم برنامه برای افزودن توکن توسط Associate Production Director بازی، یعنی Clay Stone، نیز مورد تأیید قرار گرفته است."
+   ],
+   "tags_fa": [
+    "Forever",
+    "بلیزارد",
+    "WoW Token"
+   ],
+   "items": [],
+   "title_en": "Blizzard Once Again Confirms No Plans for WoW Token or Boost in Forever",
+   "source_url": "https://www.wowhead.com/news=384316",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384316-blizzard-once-again-confirms-no-plans-for-wow-token-or-boost-in-foreve.html",
+   "published_at": "2026-12-21T18:18:59Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384316/1.png",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384316/1.png",
      "cap": ""
     }
    ]
@@ -3365,185 +3565,6 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384247,
-   "slug": "hidden-ninth-boss-discovered-in-barrow-deeps-raid-wow-forever",
-   "title_fa": "کشف نهمین باس مخفی رید Barrow Deeps در WoW: Forever",
-   "lead_fa": "بازیکنان پس از شکست Sonya Darkhollow موفق به کشف نهمین باس مخفی در رید Barrow Deeps شده‌اند که چالش جدیدی پیش روی آن‌ها می‌گذارد.",
-   "body_fa": [
-    "با این‌که اچیومنت Legacy Point برای رید Barrow Deeps تنها هشت باس را فهرست کرده است، یک باس نهم مخفی برای بازیکنانی که به دنبال چالش بیشتر هستند در دسترس قرار دارد.",
-    {
-     "t": "h",
-     "x": "نحوه احضار و آخرین وضعیت پیشروی"
-    },
-    "طبق اطلاعات ارائه‌شده توسط R37r0، این باس با زنده کردن Sonya Darkhollow پس از شکست دادنش در مبارزه احضار می‌شود. او پس از احیا شدن، باس نهایی و واقعی رید به نام Umbrinoth را فعال می‌کند.",
-    "گیلد Ice Bear نخستین گروهی بود که موفق به پاکسازی ۸/۸ این رید شد، اما با کشف باس نهم مخفی، برای پاکسازی کامل رید هنوز یک باس دیگر باقی مانده است. در حال حاضر استریمی از این مبارزه دیده نمی‌شود، ولی گزارش مبارزه آن ثبت شده و Warcraft Logs نیز این باس نهم را به صفحه رتبه‌بندی خود اضافه کرده است.",
-    {
-     "t": "h",
-     "x": "توانایی‌های باس و ادها"
-    },
-    "در لاگ ثبت‌شده، باس Umbranoth در زمان 8:34 با استفاده از Berserk دچار وضعیت انریج شد و توانایی‌های جدید متعددی را به کار می‌برد:",
-    {
-     "t": "ul",
-     "xs": [
-      "توانایی‌های باس: Infernal Slash، Mark of Chaos، Mark of Doom، Marks of the Legion، Rain of Chaos و Nether Tear",
-      "موجودات Imp توانایی‌های Fel Blast و Phase Explosion را کست می‌کنند",
-      "موجودات Infernal توانایی Hellfire را کست می‌کنند",
-      "موجود Enraged Felguard توانایی Stun را کست می‌کند"
-     ]
-    },
-    {
-     "t": "note",
-     "x": "این نبرد برای استانداردهای Classic بسیار طولانی است، اما گیلد Ice Bear در حال نزدیک شدن به شکست آن است و در زمان نگارش این گزارش، باس را در لحظه انریج به ۲۳٪ رسانده بود.",
-     "kind": "info"
-    }
-   ],
-   "tags_fa": [
-    "رید Barrow Deeps",
-    "باس مخفی",
-    "WoW Forever",
-    "پیشروی رید"
-   ],
-   "items": [],
-   "title_en": "Hidden Ninth Boss Discovered in Barrow Deeps Raid - WoW: Forever",
-   "source_url": "https://www.wowhead.com/news=384247",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384247-hidden-ninth-boss-discovered-in-barrow-deeps-raid-wow-forever.html",
-   "published_at": "2026-12-15T20:48:21Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384247/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384247/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384168,
-   "slug": "how-to-open-the-locked-doors-in-barrow-deeps-to-fight-final-raid-bosse",
-   "title_fa": "نحوه باز کردن درهای قفل‌شده Barrow Deeps و دسترسی به باس‌های پایانی",
-   "lead_fa": "برای رویارویی با باس‌های نهایی رید Barrow Deeps، حداقل یک بازیکن در گروه باید آیتم Brooch of the Wardens را به دست آورد.",
-   "body_fa": [
-    "برای باز کردن درهای قفل‌شده در رید Barrow Deeps، حضور حداقل یک بازیکن با آیتم [[item:Brooch of the Wardens]] الزامی است. با توجه به شرایط مورد نیاز برای کسب اعتبار (Reputation)، ساخت این آیتم برای یک رید کاملاً تازه حداقل به ۲ هفته زمان نیاز دارد.",
-    {
-     "t": "h",
-     "x": "مراحل ساخت کلید"
-    },
-    "جهت ساخت [[item:Brooch of the Wardens]]، ابتدا باید قطعات مربوطه را از سایر باس‌های رید جمع‌آوری کنید:",
-    {
-     "t": "ul",
-     "xs": [
-      "[[item:Corrupted Chillhowl Shard]]",
-      "[[item:Corrupted Dreadspinner Shard]]",
-      "[[item:Corrupted Tangleclaw Shard]]",
-      "دو عدد [[item:Corrupted Amethrax Shard]]"
-     ]
-    },
-    "پس از جمع‌آوری هر پنج قطعه، می‌توانید آن‌ها را ترکیب کرده و [[item:Corrupted Gemstone]] را بسازید تا مأموریت Secret of the Barrow Deeps را دریافت کنید.",
-    {
-     "t": "h",
-     "x": "شرایط و متریال‌های کوئست"
-    },
-    "با تحویل مرحله قبل، کوئست ادامه‌دار Secret of the Barrow Deeps در دسترس قرار می‌گیرد که به متریال‌های زیر نیاز دارد:",
-    {
-     "t": "ul",
-     "xs": [
-      "۲ عدد [[item:Arcanite Bar]]",
-      "۱ عدد [[item:Greater Eternal Essence]]",
-      "۱ عدد [[item:Intricate Filigree]]"
-     ]
-    },
-    "برای خرید [[item:Intricate Filigree]]، بازیکنان باید به سطح Honored با فرکشن The Watchers برسند و آن را از Nelanna Keeneye در مختصات 52.8 40.4 خریداری کنند.",
-    {
-     "t": "h",
-     "x": "روش‌های کسب اعتبار فرکشن The Watchers"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "کشتن ترش‌های رید (Trash Farming): تا سقف سطح Friendly",
-      "شکست باس‌ها: ۷۵۰ اعتبار به ازای هر باس",
-      "تحویل آیتم [[item:Unsullied Owl Statuette]]: ۱,۵۰۰ اعتبار"
-     ]
-    },
-    {
-     "t": "note",
-     "x": "جهت بهینه‌سازی روند فارم اعتبار، پیشنهاد می‌شود پیش از کشتن هر باسی، ابتدا با زدن ترش‌های داخل رید به سطح Friendly برسید؛ با این کار پس از شکست باس‌ها مستقیماً وارد محدوده Honored خواهید شد.",
-     "kind": "tip"
-    },
-    "در نهایت با تحویل مأموریت Secret of the Barrow Deeps، آیتم [[item:Brooch of the Wardens]] به شما داده می‌شود و مسیر ورود به باس‌های پایانی رید باز خواهد شد."
-   ],
-   "tags_fa": [
-    "راهنمای رید",
-    "Barrow Deeps",
-    "کوئست"
-   ],
-   "items": [],
-   "title_en": "How to Open the Locked Doors in Barrow Deeps to Fight Final Raid Bosses",
-   "source_url": "https://www.wowhead.com/news=384168",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384168-how-to-open-the-locked-doors-in-barrow-deeps-to-fight-final-raid-bosse.html",
-   "published_at": "2026-12-15T20:41:40Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384168/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384168/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384245,
-   "slug": "new-season-3-dungeon-testing-starts-today-in-12-2-ptr",
-   "title_fa": "آغاز تست دانجن جدید Thraegar's Stand در سرور آزمایشی پچ 12.2",
-   "lead_fa": "تست دانجن جدید پچ 12.2 با نام Thraegar's Stand در سرور آزمایشی PTR آغاز شد و بازیکنان می‌توانند درجه‌های مختلف آن را ارزیابی کنند.",
-   "body_fa": [
-    "شرکت Blizzard تست دانجن جدید پچ 12.2 تحت عنوان Thraegar's Stand را اعلام کرد. این دانجن که همراه با Midnight: Eclipse به بازی اضافه می‌شود، در قالب تست‌های دانجن Midnight Season 3 از روز سه‌شنبه ۱۵ دسامبر در دسترس قرار گرفته است.",
-    {
-     "t": "h",
-     "x": "نحوه دسترسی و جزییات تست"
-    },
-    "در طول این دوره آزمایشی، بازیکنان می‌توانند با مراجعه به Keystone Vendor مستقر در شهرهای Stormwind، Orgrimmar یا Silvermoon اقدام به دریافت و شخصی‌سازی Mythic Keystones کنند.",
-    {
-     "t": "ul",
-     "xs": [
-      "حضور NPC ویژه تلپورت دانجن در کنار فروشنده برای انتقال سریع به محوطه دانجن",
-      "امکان بازگشت به پایتخت از طریق همان NPC در ابتدای دانجن روی درجه سختی Mythic",
-      "بررسی و اعمال بازخورد بازیکنان در طول روند تست‌های سرور PTR"
-     ]
-    },
-    {
-     "t": "note",
-     "x": "چنانچه میانگین تجهیزات شخصیت شما حداقل ۲۲۶ باشد، سطح آیتم‌ها به شکل خودکار برای سازگاری با شرایط تست دانجن تغییر مقیاس خواهد داد.",
-     "kind": "info"
-    }
-   ],
-   "tags_fa": [
-    "سرور آزمایشی",
-    "پچ 12.2",
-    "دانجن",
-    "Midnight"
-   ],
-   "items": [],
-   "title_en": "New Season 3 Dungeon Testing Starts Today in 12.2 PTR",
-   "source_url": "https://www.wowhead.com/news=384245",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384245-new-season-3-dungeon-testing-starts-today-in-12-2-ptr.html",
-   "published_at": "2026-12-15T19:10:59Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384245/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384245/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
@@ -3555,32 +3576,11 @@
    "published_at": "2026-12-23T19:17:47Z"
   },
   {
-   "id": 384338,
-   "title_en": "Less Reliable AoE, More Waiting for Fun: Arcane Mage Tier Set Review for Patch 12.2",
-   "url": "https://www.wowhead.com/news=384338",
-   "category": "PTR",
-   "published_at": "2026-12-23T14:00:00Z"
-  },
-  {
-   "id": 384333,
-   "title_en": "More Class Tuning and Profession Changes - Patch 12.2 PTR Development Notes",
-   "url": "https://www.wowhead.com/news=384333",
-   "category": "PTR",
-   "published_at": "2026-12-22T20:07:44Z"
-  },
-  {
    "id": 384331,
    "title_en": "All Mythic+ Season 3 Dungeons Available for Testing - Weekly Tuning Changes",
    "url": "https://www.wowhead.com/news=384331",
    "category": "PTR",
    "published_at": "2026-12-22T19:51:21Z"
-  },
-  {
-   "id": 384316,
-   "title_en": "Blizzard Once Again Confirms No Plans for WoW Token or Boost in Forever",
-   "url": "https://www.wowhead.com/news=384316",
-   "category": "Forever",
-   "published_at": "2026-12-21T18:18:59Z"
   },
   {
    "id": 384297,
@@ -3826,6 +3826,27 @@
    "url": "https://www.wowhead.com/news=383869",
    "category": "WoW",
    "published_at": "2026-11-13T18:12:25Z"
+  },
+  {
+   "id": 383853,
+   "title_en": "The WoW: Forever Podcast Episode 7 Now Available - Lore Episode",
+   "url": "https://www.wowhead.com/news=383853",
+   "category": "Forever",
+   "published_at": "2026-11-12T17:37:38Z"
+  },
+  {
+   "id": 383843,
+   "title_en": "Jokerd Talks Secrets and Plans Behind World First 60: The PULL 10 Podcast Featuring Tips Out",
+   "url": "https://www.wowhead.com/news=383843",
+   "category": "Forever",
+   "published_at": "2026-11-11T19:42:15Z"
+  },
+  {
+   "id": 383824,
+   "title_en": "Enhancement Shaman Class Weapon Hotfixed on WoW: Forever",
+   "url": "https://www.wowhead.com/news=383824",
+   "category": "Forever",
+   "published_at": "2026-11-10T19:12:35Z"
   }
  ]
 }
