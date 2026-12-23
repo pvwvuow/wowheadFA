@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T14:03:37Z",
+ "generated": "2026-12-23T14:05:52Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -149,156 +149,6 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384329/1.png",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384333,
-   "slug": "more-class-tuning-and-profession-changes-patch-12-2-ptr-development-no",
-   "title_fa": "تغییرات بالانس کلاس‌ها و سیستم حرفه‌ها در پچ 12.2 سرور PTR",
-   "lead_fa": "بلیزارد یادداشت‌های توسعه پچ 12.2 سرور آزمایشی را منتشر کرد که شامل بالانس کلاس‌ها، معرفی سیستم آیتم‌های Fabled و تغییرات اساسی در کسب Knowledge حرفه‌ها می‌شود.",
-   "body_fa": [
-    "در جدیدترین به‌روزرسانی سرور آزمایشی Eclipse برای پچ 12.2، تست سیاه‌چاله‌های Midnight Season 3 آغاز شده و همراه با آن، تغییرات گسترده‌ای روی توانایی‌ها و ست‌بونوس‌های کلاس‌ها اعمال گردیده است.",
-    {
-     "t": "h",
-     "x": "معرفی آیتم‌های Fabled"
-    },
-    "در Midnight Season 3 دسته جدیدی از آیتم‌های قدرتمند معرفی می‌شوند. بازیکنان از طریق باس‌های رید Mythic و سیاه‌چاله‌های کی‌استون سطح 16+ آیتم Fabled Embers به دست می‌آورند که با ترکیب آن‌ها در Catalyst، آیتم‌هایی با خصوصیات جدید ساخته می‌شود. بازیکنان می‌توانند در طول فصل ۴ عدد از این آیتم‌ها را دریافت کنند.",
-    {
-     "t": "ul",
-     "xs": [
-      "ویژگی Chronosurge: شانس افزایش Haste برای ۶ ثانیه هنگام اجرای اسپل‌ها و توانایی‌ها.",
-      "ویژگی Critical Overpower: شانس تکرار آسیب یا هیل کریتیکال به میزان 50% بیشتر.",
-      "ویژگی Readiness: بازیابی سریع‌تر کول‌داون توانایی‌های اصلی و تریتکت‌ها.",
-      "ویژگی Reaping: اعمال اکوی آسیب یا هیل روی اهداف با سلامت زیر 35%.",
-      "ویژگی Grit: کاهش آسیب دریافتی هنگامی که سلامت زیر 35% باشد.",
-      "ویژگی Spirit: بازیابی سلامت و مانای اضافه هر ۵ ثانیه.",
-      "ویژگی Vigilance: بازیابی سریع‌تر کول‌داون دفاعی اصلی.",
-      "ویژگی Warding: ایجاد شیلد جذب آسیب با آسیب و هیل کریتیکال به مدت 10 ثانیه، حداکثر تا سقف 25% سلامت کل."
-     ]
-    },
-    "همچنین باس‌های Mythic شانس بسیار کمی برای دراپ Resplendent Fabled Ember به صورت Personal Loot دارند و باس Xal’atath به صورت تضمینی یک Fabled Titan Framework روی درجه Mythic دراپ می‌کند. اثرات آسیب و هیل بسیاری از تریتکت‌های سیزن ۳ نیز به میزان 44% افزایش یافته است.",
-    {
-     "t": "h",
-     "x": "مهم‌ترین تغییرات کلاس‌ها"
-    },
-    "در بخش بالانس کلاس‌ها، توانایی‌ها و ست‌بونوس‌های متعددی در نقش‌های تانک، هیلر و DPS تنظیم شده‌اند:",
-    {
-     "t": "ul",
-     "xs": [
-      "کلاس Death Knight: ست‌بونوس ۴ تکه Blood کاهش کول‌داون Dancing Rune Weapon را به ۱ ثانیه رسانده (قبلاً ۲ ثانیه بود). در تخصص Unholy آسیب Soul Reaper’s Scar در ست ۴ تکه 50% کاهش یافت.",
-      "کلاس Druid: آسیب تمام اسپل‌های Balance به میزان 3% افزایش یافت و مدت Solstice حداکثر 30 ثانیه شد. در Guardian، دمیج مستقیم Thrash به میزان 30% کاهش یافت اما Maul و Raze و Ravage به میزان 30% باف شدند و ست ۴ تکه دمیج Dark Shard را 50% افزایش داد.",
-      "کلاس Evoker: دمیج Devastation به میزان 8% افزایش یافت.",
-      "کلاس Hunter: در Marksmanship بونوس دمیج Kill Shot در ست ۴ تکه به 20% رسید (قبلاً 30% بود). در Survival دمیج Twilight Rot به میزان 100% افزایش یافت و بونوس دمیج Kill Command به 50% رسید.",
-      "کلاس Mage: آسیب Arcane به میزان 4% بالا رفت و Arcane Orb در Splintering Orbs به 40% کاهش یافت. در Frost دمیج‌های Glacial Spike و Frostbolt و Ice Lance به میزان 15% افزایش، Frozen Orb به میزان 10% کاهش، Frostbite به میزان 42% کاهش و ست‌بونوس Comet به میزان 25% کاهش یافت.",
-      "کلاس Monk: آسیب دوره‌ای Breath of Fire در تخصص Brewmaster به میزان 200% افزایش یافت و آسیب Void Brand در بونوس ۲ تکه به 120% دمیج Blackout Kick رسید.",
-      "کلاس Rogue: آسیب کلی توانایی‌ها و ضربات خودکار Assassination به میزان 3% و Outlaw به میزان 5% افزایش یافت. در Subtlety آسیب کلی 3% و دمیج Black Powder و Shuriken Storm هر کدام 8% کاهش یافت.",
-      "کلاس Shaman: در Enhancement دمیج Chain Lightning به میزان 15%، دمیج Doom Winds به میزان 18%، دمیج Primordial Storm به میزان 20% و دمیج اولیه Crash Lightning به میزان 22% افزایش یافت. دمیج Lava Lash به میزان 15% کاهش پیدا کرد. در Restoration هیل و دمیج ست ۲ تکه 33% کاهش یافت.",
-      "کلاس Warlock: آسیب Chaos Bolt در Destruction به میزان 5% و آسیب دمیج تک‌هدف Echo of Sargeras به میزان 25% افزایش یافت.",
-      "کلاس Warrior: در تخصص Fury آسیب بخش AOE در Void Blast به میزان 50% بیشتر شد. در Protection آسیب Ravager به میزان 200% و Tough as Nails به میزان 100% باف شدند، ولی Void Explosion در ست ۲ تکه 10% کاهش یافت."
-     ]
-    },
-    {
-     "t": "h",
-     "x": "سیستم مسکن (Housing)"
-    },
-    "قابلیت‌های چندانتخابی، گروه‌بندی، مقیاس‌گذاری و کپی و پیست آیتم‌های دکور با رفع باگ‌های هسته‌ای همراه شد. همچنین فیلتر Direct Purchase تصحیح شده و دسترسی به API برای جابه‌جایی خودکار دکورها محدود گردیده است. قابلیت Guestbook در Cornerstone موقتاً غیرفعال شده و در بیلد بعد از تعطیلات بازمی‌گردد.",
-    {
-     "t": "h",
-     "x": "تغییرات حرفه‌ها و Patron Orders"
-    },
-    {
-     "t": "quote",
-     "x": "ما Patron Orders را بر اساس بازخوردهای PTR تنظیم کرده‌ایم تا ارزش فعالیت طولانی‌مدت بیشتر شده و نیاز به ثبت سفارش‌های متعدد در هر هفته برای حفظ روند Knowledge کمتر شود.",
-     "by": "Blizzard"
-    },
-    "میزان پاداش Glimmer of Midnight به 6 امتیاز Knowledge (قبلاً ۲) و Flicker of Midnight به 3 امتیاز Knowledge (قبلاً ۱) ارتقا یافته است. کوئست‌های هفتگی Enchanting اکنون 10 امتیاز (قبلاً ۳) اعطا می‌کنند و نرخ دریافت هفتگی Knowledge در شغل‌های Enchanting، Herbalism، Mining و Skinning افزایش پیدا کرده است."
-   ],
-   "tags_fa": [
-    "پچ 12.2",
-    "سرور PTR",
-    "بالانس کلاس‌ها",
-    "حرفه‌ها"
-   ],
-   "items": [],
-   "title_en": "More Class Tuning and Profession Changes - Patch 12.2 PTR Development Notes",
-   "source_url": "https://www.wowhead.com/news=384333",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384333-more-class-tuning-and-profession-changes-patch-12-2-ptr-development-no.html",
-   "published_at": "2026-12-22T20:07:44Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384333/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384333/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
-  {
-   "id": 384331,
-   "slug": "all-mythic-season-3-dungeons-available-for-testing-weekly-tuning-chang",
-   "title_fa": "آغاز تست تمام دانجن‌های فصل سوم Mythic+ و تغییرات بالانس هفتگی",
-   "lead_fa": "بلیزارد تمام ۸ دانجن فصل سوم Midnight را برای تست در دسترس قرار داد و تغییرات متعددی روی باس‌ها و ترش‌های این سیاه‌چاله‌ها اعمال کرد.",
-   "body_fa": [
-    "تست دانجن‌های فصل سوم Midnight از روز سه‌شنبه ۲۲ دسامبر از سر گرفته می‌شود و هر هشت دانجن فصل برای ارزیابی بازیکنان فعال خواهند شد.",
-    {
-     "t": "h",
-     "x": "دانجن‌های در دسترس برای تست"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "Magisters’ Terrace",
-      "Maisara Caverns",
-      "Thraegar’s Stand",
-      "Iron Docks",
-      "Sanguine Depths",
-      "The Stonecore",
-      "The Underrot",
-      "Uldaman: Legacy of Tyr"
-     ]
-    },
-    "در طول این دوره، بازیکنان می‌توانند با مراجعه به Keystone Vendor در شهرهای Stormwind، Orgrimmar یا Silvermoon کلیدهای Mythic خود را دریافت کرده و شخصی‌سازی کنند. در کنار آن‌ها، ان‌پی‌سی Dungeon Teleports برای جابه‌جایی به ورودی سیاه‌چاله‌ها حضور دارد و همین شخصیت در ابتدای هر دانجن روی درجه سختی Mythic نیز مستقر است تا در صورت لزوم بازیکنان را به پایتخت برگرداند. در صورتی که میانگین سطح تجهیزات (Item Level) حداقل ۲۲۶ باشد، تجهیزات برای تست دانجن‌ها به شکل خودکار ارتقا پیدا می‌کنند.",
-    {
-     "t": "h",
-     "x": "تغییرات دانجن‌های Iron Docks و Thraegar’s Stand"
-    },
-    "در دانجن Iron Docks مدت زمان Bombsquads از Grimrail Enforcers از ۱۰ ثانیه به ۸ ثانیه کاهش یافت. برای باس Oshir مشکل خارج نشدن از کامبت پس از ورود به محوطه Skulloc برطرف شد. در مبارزه با Skulloc هماهنگ شدن چند بمب در یک شلیک Focused Fire و همچنین عدم ثبت اتمام مبارزه پس از شکست باس‌ها اصلاح شد و آسیب دوره‌ای Focused Fire نیز ۲۵٪ کمتر شد. توانایی Bomb Toss از Explosive Technician اکنون یک اسپل Cast فوری است که دو بمب به سمت موقعیت بازیکنان پرتاب می‌کند. مشکل چرخش مداوم Bladestorm پس از اینتراپت در Savage Battlemaster رفع شد و در Fervent Shaman توانایی Earth Shock حذف و با Earthen Bulwark جایگزین شد؛ چنلی که آسیب دریافتی تمام متحدان درگیر در مبارزه را ۳۰٪ کاهش می‌دهد و قابلیت Stack شدن دارد.",
-    "در دانجن Thraegar’s Stand مدت زمان Lustrous Strength برای باس Cragcleaver از ۲۵ ثانیه به ۹۰ ثانیه افزایش یافت. بافل Unsupervised از ۲۰٪ افزایش آسیب به ازای هر استک به ۱۰٪ و ۳۰٪ کاهش آسیب کلی رسید و سرعت اولیه با Shiny is Miney به میزان ۲۰٪ کاهش یافت. اسپل Stone Quake از Foreman Sullk نیز آسیب هر استک را از ۲۰٪ به ۱۰٪ رساند و آسیب کلی ۱۷٪ کم شد. زمان‌بندی قابلیت‌های Monokk کندتر شد؛ مدت Rupture Spires از ۷۰ به ۸۰ ثانیه رسید، منبع آسیب Resonating Echo به خود باس متصل شد و مقاومت Azerite Bastion از ۵۰٪ به ۸۰٪ رسید. در انکاونتر Stenvarg، باگ‌های مربوط به حمله مجدد Igneos پس از پایان مبارزه، از دست رفتن دیالوگ تلپورت و لغزش او با Venerating Reprisal برطرف شد. نرخ تیک Lobbin’ Stones از Flingin’ Mole از ۱ ثانیه به ۱.۵ ثانیه تغییر کرد و کولدان آن پس از پایان چنل فعال می‌شود. Cowardly Prospector اکنون در ۲۵٪ سلامت (به جای ۳۵٪) فرار می‌کند، برد Melee برای Azerite Hulk افزایش یافته و کولدان Crystal Mending از Crystal Gorger نیز به پایان چنل موکول شد.",
-    {
-     "t": "h",
-     "x": "تنظیمات The Stonecore و The Underrot"
-    },
-    "در The Stonecore یک پک دوعددی از Avatar of Shadowflame با ترکیب Avatar of Shadowflame، Sadistic Mindbender و Twilight Rift Conjurer جایگزین شد. نوع دمیج Rock Blast در Corborus به فیزیکی اصلاح شد، مدت Rupture در Slabhide از ۵ به ۷ ثانیه رسید و برای Ozruk شعاع Petrifying Aura از ۴ به ۶ یارد افزایش و Shattering Slam از ۱۵ به ۱۰ یارد کاهش یافت. خون ترش Twilight Fanatic در باس High Priestess Azil به میزان ۱۰۰٪ افزایش یافت و پس از مرگ Burning Essence به جا می‌گذارد؛ جذب Twilight Barrier نیز ۹۰٪ کمتر شد. دمیج Raging Slam در Unbound Earth Rager به میزان ۵۰٪ افزایش یافت، هیلینگ Reform از ۱۰٪ به ۶٪ حداکثر خون رسید و کولدان Mass Purge از Zealous Terrabreaker کاهش یافت. باگ زره کمتر از حد انتظار برای Millhouse Manastorm و Avatar of Shadowflame برطرف شد، میزان جذب هیل Enveloping Shadowflame به میزان ۳۳٪ کاهش یافت و باف Fanatical Devotion از Devout Follower کاهش آسیب برای آواتار را از ۲٪ به ۴٪ به ازای هر استک افزایش داد.",
-    "در دانجن The Underrot سلامت باس Elder Leaxa به میزان ۱۳٪، اهداف Taint of G’huun از ۳ به ۲ و دمیج Tainted Explosion به میزان ۲۵٪ کاهش پیدا کرد. سلامت Blood Effigy معادل ۲۵٪ و سلامت Unbound Abomination به میزان ۹٪ کمتر شد؛ البته دمیج Wave of Decay در این باس ۵۰٪ افزایش یافت. در اسپل Vile Expulsion اسلایم‌های Lingering Corruption اکنون در بخش جلویی باس ظاهر می‌شوند و کاهش انرژی Rotting Spores هنگام رسیدن به Titan Keeper Hezrel از ۲۰ به ۵ رسید. همچنین دمیج Larva Burst در Cragmaw the Infested به میزان ۲۵٪ کاهش یافت و اثر Putrid Blood دیگر به عنوان Disease قابل دیسپل نیست.",
-    {
-     "t": "h",
-     "x": "تغییرات Uldaman: Legacy of Tyr و Sanguine Depths"
-    },
-    "در دانجن Uldaman برای Bromach باگ ماندگاری Grounding Brand پس از مبارزه و در Leaping Ambusher باگ تارگت کردن تانک برطرف شد. قابلیت Unstable Power در Sentinel Talondras و Refti Custodian به Unstable Dynamo تغییر نام داد، افزایش دمیج کلی آن حذف شد و اکنون باعث اعمال Rising Instability روی پالس‌های بعدی Sanitizing Pulse می‌شود. کست تایم این قابلیت از ۴ به ۵ ثانیه رسید و زمان بیشتری برای مدیریت آن به بازیکنان داده شد. اورب‌های Resonating Orbs نیز با منطقه Titanic Residue جایگزین شدند و اهداف Radiant Ejection از ۳ به ۲ کاهش یافت؛ دمیج Knockback اسپل Crushing Stomp نیز ۲۰٪ کمتر شد. در مبارزه با Chrono-Lord Deios آسیب پارتی از Eternity Orbs به میزان ۵۰٪ و آسیب دوره‌ای Eternity Zones معادل ۲۵٪ افزایش یافت، اما دمیج Buffeted Sand به میزان ۳۳٪ کاهش یافت و Time Sink دمیج پریودیک خفیفی تا زمان برطرف شدن جذب هیل وارد می‌کند. شعاع Seismic Fissures از Seismic Runegolem از ۶ به ۸ یارد رسید، دمیج Ground Slam از Hulking Berserker به میزان ۱۰٪ کم شد و اسپل Calcifying Gaze دیگر روت نکرده و فقط Slow فزاینده اعمال می‌کند.",
-    "در Sanguine Depths تغییراتی روی باس‌ها انجام شد: دمیج Sintouched Anima در Executor Tarvold به میزان ۲۵٪ کاهش یافت، مدت آن از ۵ به ۶ ثانیه رسید و به جای استان، بازیکن را Silence و Pacify می‌کند. در Grand Proctor Beryllia یک نوبت کست Agonize حذف شد، دمیج Anguished Cries معادل ۳۳٪، اثر کاهش آسیب آن از ۵۰٪ به ۲۵٪ و مدت آن از ۲۰ به ۱۵ ثانیه کاهش یافت. ترش Gluttonous Tick شاهد کاهش ۱۱٪ خون، کاهش ۴۱٪ دمیج و بازطراحی Engorge بود تا به جای افزایش دمیج، خود را هیل کند. در ترش Noble Skirmisher دمیج Animated Weapon معادل ۹٪ کاهش یافت، کلون‌های Echoing Thrust در Regal Mistdancer از ۶ به ۳ تقلیل پیدا کرد، و در ترش Head Custodian Javlin دمیج فیزیکی ۲۵٪ و دمیج گروهی ۱۳٪ افزایش یافت. در Research Scribe دمیج دوره‌ای Paper Cuts به میزان ۱۰۰٪ افزایش اما مدت آن از ۸ به ۶ ثانیه کاهش یافت و برد جذب Anima Cages نیز از ۱۲ به ۱۸ یارد رسید."
-   ],
-   "tags_fa": [
-    "میتیک پلاس",
-    "تست دانجن",
-    "تغییرات کلاس‌ها و دانجن",
-    "PTR"
-   ],
-   "items": [],
-   "title_en": "All Mythic+ Season 3 Dungeons Available for Testing - Weekly Tuning Changes",
-   "source_url": "https://www.wowhead.com/news=384331",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384331-all-mythic-season-3-dungeons-available-for-testing-weekly-tuning-chang.html",
-   "published_at": "2026-12-22T19:51:21Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384331/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384331/1.jpg",
      "cap": ""
     }
    ]
@@ -3574,6 +3424,101 @@
      "cap": ""
     }
    ]
+  },
+  {
+   "id": 384244,
+   "slug": "ice-bear-claims-world-first-22-22-raid-tier-completion-in-wow-forever",
+   "title_fa": "ثبت نخستین پاک‌سازی کامل ۲۲/۲۲ رید در WoW: Forever توسط گیلد Ice Bear",
+   "lead_fa": "گیلد Ice Bear موفق شد با ثبت رکورد پاک‌سازی کامل ۲۲/۲۲ باس در رید تیر اول WoW: Forever، عنوان World First را از آن خود کند.",
+   "body_fa": [
+    "بر اساس اطلاعات ثبت‌شده در Warcraft Logs، گیلد Ice Bear تقریباً ۲.۵ ساعت پس از ریست هفتگی منطقه NA موفق شد عنوان World First پاک‌سازی Barrow Deeps را به نام خود ثبت کند.",
+    "این گیلد که پیش‌تر ریدهای Hyjal Summit و Onyxia را نیز به پایان رسانده بود، اکنون نخستین گیلدی است که موفق به اتمام تیر اول با رکورد ۲۲/۲۲ باس می‌شود.",
+    {
+     "t": "note",
+     "x": "سه باس پایانی رید طی هفته گذشته به دلیل نیاز به Reputation قفل بودند، اما با انجام ریست هفتگی، امکان کسب اعتبار کافی برای باز کردن در ورودی فراهم شده است.",
+     "kind": "info"
+    },
+    "در حال حاضر هیچ ویدیویی از لحظه شکست این باس‌ها در دسترس نیست، اما با پیشروی گیلدهای بیشتر در این رید، به‌زودی ویدیوهای مرتبط منتشر خواهد شد."
+   ],
+   "tags_fa": [
+    "WoW Forever",
+    "World First",
+    "رید",
+    "Barrow Deeps"
+   ],
+   "items": [],
+   "title_en": "Ice Bear Claims World First 22/22 Raid Tier Completion in WoW: Forever",
+   "source_url": "https://www.wowhead.com/news=384244",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384244-ice-bear-claims-world-first-22-22-raid-tier-completion-in-wow-forever.html",
+   "published_at": "2026-12-15T18:51:15Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384244/1.png",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384244/1.png",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384243,
+   "slug": "final-boss-nerfed-barrow-deeps-and-hyjal-summit-raid-nerfs-in-wow-fore",
+   "title_fa": "تضعیف باس‌های رید در WoW: Forever؛ کاهش آسیب در Hyjal Summit و Barrow Deeps",
+   "lead_fa": "با ریست هفتگی اخیر، تغییراتی برای کاهش آسیب و نیازمندی‌های هیل در ریدهای Hyjal Summit و Barrow Deeps اعمال شده است.",
+   "body_fa": [
+    "با ریست هفتگی، تضعیف‌هایی در ریدهای جدید WoW: Forever اعمال شده که شامل باس نهایی Hyjal Summit و همچنین کاهش Health در این رید است. این تغییرات برای پایین آوردن فشار Healing اعمال شده‌اند؛ زیرا با وجود تغییرات هفته گذشته، هیلرها به دلیل تیونینگ بالای آسیب دریافتی ناچار به استفاده مکرر از Dark Rune و Mana Potion برای پیشروی بودند.",
+    {
+     "t": "h",
+     "x": "تغییرات رید Hyjal Summit"
+    },
+    "اگرچه تغییری برای Council of Thorns اعمال نشده، اما این به‌روزرسانی فشار وارده در باس‌های سنگین رید Hyjal Summit را کاهش می‌دهد. باس اول به دلیل Thorns Aura فشار شدیدی به بازیکنان Melee وارد می‌کرد و اکنون دوباره ضعیف شده است.",
+    {
+     "t": "ul",
+     "xs": [
+      "کاهش ۱۵٪ دیگر در میزان Damage توانایی Thorns Aura",
+      "کاهش ۱۰٪ در Damage توانایی Collapsing Star",
+      "کاهش دوباره تعداد اهداف Collapsing Star به ۴ هدف (قبلاً ۵ بود)",
+      "کاهش ۱۰٪ در Damage توانایی Umbral Collapse",
+      "کاهش ۱۵٪ در Damage توانایی Dreamfall"
+     ]
+    },
+    {
+     "t": "h",
+     "x": "تغییرات رید Barrow Deeps"
+    },
+    "رید Barrow Deeps نیز تضعیف‌های بیشتری در بخش آسیب ورودی دریافت کرده است. باس Broodweaver Arrax در نبود Poison dispel فشار بالایی به تیم وارد می‌کرد که تغییرات جدید کار هیلرها را راحت‌تر می‌کند. علاوه بر این، تضعیف توتم آتش در Elder Tangleclaw باعث می‌شود شکست دادن یک توتم دیگر در اولویت ساده‌تر شود.",
+    {
+     "t": "ul",
+     "xs": [
+      "کاهش ۲۰٪ در Damage توانایی Stalagmite Upheaval",
+      "کاهش ۲۰٪ در Periodic Damage توانایی Ruinous Blight",
+      "کاهش ۹٪ در Damage توانایی Flame Nova"
+     ]
+    }
+   ],
+   "tags_fa": [
+    "WoW Forever",
+    "نرف",
+    "رید",
+    "هاتفیکس"
+   ],
+   "items": [],
+   "title_en": "Final Boss Nerfed - Barrow Deeps and Hyjal Summit Raid Nerfs in WoW: Forever",
+   "source_url": "https://www.wowhead.com/news=384243",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384243-final-boss-nerfed-barrow-deeps-and-hyjal-summit-raid-nerfs-in-wow-fore.html",
+   "published_at": "2026-12-15T18:45:28Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384243/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384243/1.jpg",
+     "cap": ""
+    }
+   ]
   }
  ],
  "queue": [
@@ -3583,6 +3528,20 @@
    "url": "https://www.wowhead.com/news=384338",
    "category": "PTR",
    "published_at": "2026-12-23T14:00:00Z"
+  },
+  {
+   "id": 384333,
+   "title_en": "More Class Tuning and Profession Changes - Patch 12.2 PTR Development Notes",
+   "url": "https://www.wowhead.com/news=384333",
+   "category": "PTR",
+   "published_at": "2026-12-22T20:07:44Z"
+  },
+  {
+   "id": 384331,
+   "title_en": "All Mythic+ Season 3 Dungeons Available for Testing - Weekly Tuning Changes",
+   "url": "https://www.wowhead.com/news=384331",
+   "category": "PTR",
+   "published_at": "2026-12-22T19:51:21Z"
   },
   {
    "id": 384316,
@@ -3842,20 +3801,6 @@
    "url": "https://www.wowhead.com/news=383853",
    "category": "Forever",
    "published_at": "2026-11-12T17:37:38Z"
-  },
-  {
-   "id": 383843,
-   "title_en": "Jokerd Talks Secrets and Plans Behind World First 60: The PULL 10 Podcast Featuring Tips Out",
-   "url": "https://www.wowhead.com/news=383843",
-   "category": "Forever",
-   "published_at": "2026-11-11T19:42:15Z"
-  },
-  {
-   "id": 383824,
-   "title_en": "Enhancement Shaman Class Weapon Hotfixed on WoW: Forever",
-   "url": "https://www.wowhead.com/news=383824",
-   "category": "Forever",
-   "published_at": "2026-11-10T19:12:35Z"
   }
  ]
 }
