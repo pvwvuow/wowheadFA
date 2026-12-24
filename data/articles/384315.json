@@ -179,7 +179,7 @@
   ],
   "chars": 1803
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384315/1.jpg",
@@ -189,5 +189,55 @@
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384315/1.jpg",
  "hold_reason": "خطای مدل در بازنویسی: Gemini: هیچ کلید قابل‌استفاده‌ای نماند (HTTP 401 UNAUTHENTICATED: The bound service account is deleted or disabled. The service account bound to the API key must be active.)",
  "hold_count": 1,
- "hold_at": "2026-12-23T21:06:51Z"
+ "hold_at": "2026-12-23T21:06:51Z",
+ "article_fa": {
+  "title_fa": "اسباب‌بازی‌های جدید پچ 12.2 و آیتم تبدیل به Azerite Elemental",
+  "lead_fa": "در پچ 12.2 اسباب‌بازی‌های متعددی با قابلیت‌های خاص به بازی اضافه می‌شوند که از جمله آن‌ها می‌توان به امکان تبدیل‌شدن به یک Azerite Elemental اشاره کرد.",
+  "body_fa": [
+   "در پچ 12.2 اسباب‌بازی‌های گوناگونی با افکت‌های ویژه در دسترس قرار می‌گیرند که یکی از آن‌ها به بازیکنان اجازه می‌دهد ظاهر خود را به یک Azerite Elemental تبدیل کنند.",
+   {
+    "t": "h",
+    "x": "اسباب‌بازی‌های تعاملی و مأموریت‌های Prey"
+   },
+   "اسباب‌بازی [[item:Rocky's Secret Handshake]] همراه با Achievement مربوط به آن، ارجاعی مستقیم به داستان Project Hail Mary است. به نظر می‌رسد استفاده از این اسباب‌بازی به همکاری بازیکن دوم نیاز دارد، چرا که برای انجام حرکت مشت‌زدن (fist bump) حضور دو نفر لازم است.",
+   "در سیستم Preystalker Journey، اسباب‌بازی [[item:Astalor's Personal Crystal]] با رسیدن به Rank 3 به دست می‌آید.",
+   {
+    "t": "h",
+    "x": "باس Nemesis و جوایز Delves"
+   },
+   "برای Season 3، اسباب‌بازی [[item:Anguish Incarnate]] به عنوان غنیمت از Nemesis Boss فهرست شده است. از سوی دیگر، اسباب‌بازی [[item:Anguished Victory]] با تکمیل اچیومنت Delves: My Violent Heart به دست می‌آید که این مورد نیز به شکست‌دادن Nemesis boss وابسته است. این اسباب‌بازی به صورت دوره‌ای تصاویری از Astalor را در اطراف شما احضار می‌کند، اما با حرکت کردن بازیکن ناپدید می‌شوند.",
+   "همچنین دو اسباب‌بازی از مسیر پیشرفت Season 3 در Delve در رنک‌های Rank 3 و Rank 7 در دسترس هستند. یکی از این موارد ظاهراً قابلیتی شبیه به Hearthstone به مقصد Silvermoon City با کول‌داون ۲ ساعته در اختیار می‌گذارد.",
+   {
+    "t": "h",
+    "x": "جوایز منطقه Mantle Vault و تم Azerite"
+   },
+   "سه اسباب‌بازی از فعالیت‌های گوناگون در Mantle Vault به دست می‌آیند:",
+   {
+    "t": "ul",
+    "xs": [
+     "اسباب‌بازی [[item:Resonant Azerite Matrix]] از رنک Renown 13 با فکشن جدید The Radiant Core",
+     "اسباب‌بازی [[item:Reusable Azerite Geode]] از طریق باز کردن Treasures",
+     "اسباب‌بازی [[item:Azerite Embracer]] از طریق یک کوئست"
+    ]
+   },
+   "آیتم [[item:Azerite Embracer]] در حال حاضر افکتی ندارد، اما داده‌کاوی‌ها نشان می‌دهند که مدل بازیکن را به Azerite Elemental تبدیل خواهد کرد.",
+   "اسباب‌بازی [[item:Peculiar Pocket Portal]] نیز با لوت کردن یک Treasure در منطقه Mantle Vault به دست می‌آید. این آیتم یک Peculiar Void Rift روی زمین قرار می‌دهد که بازیکنان می‌توانند با کلیک روی آن آیتم لوت کنند. به نظر می‌رسد این شکاف فقط آیتم‌های خاکستری با متن‌های توصیفی جالب مانند [[item:Whispers of a Forgotten Sky]] می‌دهد.",
+   {
+    "t": "h",
+    "x": "پاداش PvP"
+   },
+   "یک toy pennant جدید نیز اضافه شده است که به احتمال زیاد پاداش PvP خواهد بود و به نظر می‌رسد خرید آن نیازمند Honor است."
+  ],
+  "tags_fa": [
+   "پچ 12.2",
+   "اسباب‌بازی‌ها",
+   "داده‌کاوی",
+   "پی‌تی‌آر"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-24T01:13:04Z"
+ }
 }
