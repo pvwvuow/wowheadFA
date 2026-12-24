@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T07:54:46Z",
+ "generated": "2026-12-24T09:00:38Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
@@ -181,6 +181,59 @@
    "images": [
     {
      "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384336/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
+  {
+   "id": 384338,
+   "slug": "less-reliable-aoe-more-waiting-for-fun-arcane-mage-tier-set-review-for",
+   "title_fa": "بررسی ست تیر Arcane Mage در پچ 12.2 سرور PTR",
+   "lead_fa": "با آغاز سرور آزمایشی پچ 12.2، جزئیات و ساختار ست تیر جدید Arcane Mage با نام Fury of the Flights مورد بررسی و ارزیابی قرار گرفت.",
+   "body_fa": [
+    "در سرور PTR پچ 12.2 که آخرین پچ محتوایی اصلی Midnight به شمار می‌رود، پاداش‌های ست تیر کلاس Arcane Mage در Season 3 مشخص شده است. Porom، کارشناس این کلاس، ویژگی‌ها و نحوه طراحی این ست جدید را ارزیابی کرده است.",
+    {
+     "t": "h",
+     "x": "پاداش‌های ست Fury of the Flights"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "پاداش ۲ تکه: قابلیت Arcane Salvo می‌تواند ۵ بار دیگر استک شود. همچنین Damage توانایی‌های Arcane Missiles و Arcane Pulse هر کدام ۱۰٪ افزایش می‌یابد.",
+      "پاداش ۴ تکه: هنگام مصرف حداکثر میزان Arcane Salvo، تعداد ۵ شارژ Void Focus دریافت می‌کنید که ۲٪ شانس Critical Strike داده و Damage توانایی Arcane Barrage را ۲٪ افزایش می‌دهد. هر ۵ ثانیه یک استک از آن حذف می‌شود."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "تأثیر بر چرخه و بازخورد بازیکنان"
+    },
+    "افزایش ۵ استک به Arcane Salvo و الزام مصرف آن در حداکثر استک باعث می‌شود تعداد دفعات استفاده از Arcane Barrage در روتِیشن به‌شدت کاهش یابد. این روند همچنین شانس‌های فعال شدن تلنت Prismatic Bolt را کمتر می‌کند و تغییرات اعمال‌شده در Damage اسپل‌ها اثر خنثی دارد، زیرا تنها جبران‌کننده نرف‌ها است.",
+    "طراحی مرتبط با Salvo که پیش‌تر در Shadowlands با نام Arcane Harmony شناخته می‌شد، از محبوبیت پایینی برخوردار است. بدون توانایی Radiant Spark، تعامل این بخش با Barrage جذابیت گذشته را ندارد و روتِیشن وابسته به شانس تصادفی می‌شود.",
+    {
+     "t": "note",
+     "x": "کندی چرخه در کنار حذف تلنت محبوب Aether Attunement باعث کاهش پایداری AoE و وقفه بیشتر در گیم‌پلی شده است؛ در حالی که باف‌های Barrage و Resonance برای بازگرداندن قدرت این قابلیت بدون حضور Radiant Spark کافی دانسته نشده است.",
+     "kind": "warn"
+    },
+    "در نهایت، این ست به‌عنوان مجموعه‌ای کسل‌کننده توصیف شده است که تأثیر مثبتی بر چرخه کلاس ندارد و تنها به دلیل ارقام Damage انتخاب خواهد شد؛ به همین دلیل پیشنهاد شده است که طراحی آن برای رسیدن به اهداف اعلام‌شده پیرامون جذاب بودن ست‌های Season 3 بازنگری شود."
+   ],
+   "tags_fa": [
+    "پچ 12.2",
+    "مگ",
+    "تیر ست",
+    "PTR"
+   ],
+   "items": [],
+   "title_en": "Less Reliable AoE, More Waiting for Fun: Arcane Mage Tier Set Review for Patch 12.2",
+   "source_url": "https://www.wowhead.com/news=384338",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384338-less-reliable-aoe-more-waiting-for-fun-arcane-mage-tier-set-review-for.html",
+   "published_at": "2026-12-23T14:00:00Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384338/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384338/1.jpg",
      "cap": ""
     }
    ]
@@ -3505,72 +3558,9 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384250,
-   "slug": "new-class-tuning-new-gathering-reagents-patch-12-2-ptr-development-not",
-   "title_fa": "یادداشت‌های توسعه PTR پچ 12.2: تغییرات کلاس‌ها، هوزینگ و مواد اولیه جدید",
-   "lead_fa": "بلیزارد در جدیدترین به‌روزرسانی PTR پچ 12.2 قابلیت‌های تازه سیستم هوزینگ، مواد اولیه جمع‌آوری جدید و بالانس کلاس‌ها را در دسترس قرار داد.",
-   "body_fa": [
-    "در جدیدترین به‌روزرسانی سرور آزمایشی Midnight: Eclipse، تغییرات متعددی برای کلاس‌ها، سیستم مسکن و حرفه‌ها منتشر شده است. همچنین رویداد بازی Radiant Screams با اعضای تیم World of Warcraft برای فردا ۱۶ دسامبر برنامه‌ریزی شده و سیاه‌چال Thraegar’s Stand نیز در این هفته وارد فاز تست می‌شود.",
-    {
-     "t": "h",
-     "x": "قابلیت‌های تازه سیستم هوزینگ"
-    },
-    "بخش Housing حالت جدیدی با نام Showcase دریافت کرده است که به بازیکنان اجازه می‌دهد خانه‌های برگزیده را از داشبورد هوزینگ مرور یا خانه‌های خود را برای نمایش ارسال کنند. هنگام ارسال خانه، یک تصویر لحظه‌ای ثبت می‌شود و بازیکنان می‌توانند در کنار تزئین مداوم، یک Visitor Code بسازند. علاوه بر این، ابزارهای Copy-paste و Multi-select به رابط کاربری اضافه شده‌اند و بازیکنانی که حداقل یک نسخه از دکور را دارند، می‌توانند نسخه‌های بعدی را مستقیماً داخل خانه بخرند.",
-    {
-     "t": "h",
-     "x": "تغییرات Druid و Monk"
-    },
-    "در Guardian Druid، ارواح Wild Guardian در صورتی که روح جدیدی احضار شود، مدت‌زمان فعال قبلی را تمدید می‌کنند. برای Monk، در شاخه Mistweaver سقف Vitality از ۱۰۰٪ به ۳۰۰٪ حداکثر سلامتی افزایش یافته است. در Brewmaster، اثربخشی جادویی Stagger در توانایی Celestial Brew از ۱۰۰٪ به ۸۰٪ کاهش یافته و هایلایت دکمه برای ریست کول‌داون Blackout Kick از طریق بونوس ست فصل ۳ اضافه شده است.",
-    {
-     "t": "h",
-     "x": "تغییرات Priest و Warlock"
-    },
-    "در Holy Priest، بونوس دو تکه فصل ۳ هیلینگ Discordant Note را ۳۰۰٪ بیشتر می‌کند و بونوس چهار تکه با اجرای Benediction تعداد ۵ عدد Discordant Note می‌سازد.",
-    {
-     "t": "quote",
-     "x": "خروجی بونوس ست هولی با ارزش مورد نظر همخوانی نداشت، بنابراین خروجی آن را افزایش دادیم تا با بونوس ست سایر هیلرها هم‌تراز شود.",
-     "by": "Blizzard"
-    },
-    "برای Affliction Warlock، استعداد Shatter Soul بازطراحی شده و دمیج اولیه Haunt را ۳۰٪ افزایش داده و کول‌داون آن را ۵ ثانیه کاهش می‌دهد. در Demonology نیز بونوس چهار تکه بازطراحی شده و با رسیدن Doom به ۳ استک، با اثربخشی ۲۰۰٪ فوراً منفجر می‌شود.",
-    {
-     "t": "h",
-     "x": "مواد اولیه جدید جمع‌آوری"
-    },
-    "ماینرها و هربالیست‌ها می‌توانند ۵ ماده اولیه جدید را در Mantle Vault جمع‌آوری کنند. این مواد در کمپ Deepskar نزد Laro Jann با سایر متریال‌های Midnight و جوایز ویژه قابل تعویض هستند."
-   ],
-   "tags_fa": [
-    "پچ 12.2",
-    "تیونینگ کلاس‌ها",
-    "سیستم هوزینگ",
-    "Midnight"
-   ],
-   "items": [],
-   "title_en": "New Class Tuning & New Gathering Reagents - Patch 12.2 PTR Development Notes",
-   "source_url": "https://www.wowhead.com/news=384250",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384250-new-class-tuning-new-gathering-reagents-patch-12-2-ptr-development-not.html",
-   "published_at": "2026-12-15T22:35:00Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384250/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384250/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
-  {
-   "id": 384338,
-   "title_en": "Less Reliable AoE, More Waiting for Fun: Arcane Mage Tier Set Review for Patch 12.2",
-   "url": "https://www.wowhead.com/news=384338",
-   "category": "PTR",
-   "published_at": "2026-12-23T14:00:00Z"
-  },
   {
    "id": 384297,
    "title_en": "Everything About Tier 1 Tokens in WoW: Forever - Boss Drops and Required Dungeons",
@@ -3843,6 +3833,13 @@
    "url": "https://www.wowhead.com/news=383741",
    "category": "Forever",
    "published_at": "2026-11-04T19:38:53Z"
+  },
+  {
+   "id": 383725,
+   "title_en": "Did Blizzard Tease Future WoW: Forever Class and Race Combinations?",
+   "url": "https://www.wowhead.com/news=383725",
+   "category": "Forever",
+   "published_at": "2026-11-04T17:00:00Z"
   }
  ]
 }
