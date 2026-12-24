@@ -1,8 +1,65 @@
 {
- "generated": "2026-12-24T15:16:06Z",
+ "generated": "2026-12-24T16:25:44Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
+  {
+   "id": 384345,
+   "slug": "set-bonuses-add-nothing-defensively-for-a-tank-guardian-druid-tier-set",
+   "title_fa": "بررسی ست تایر گاردین دروید در پچ 12.2: فقدان ارزش دفاعی برای تانک",
+   "lead_fa": "بررسی‌های اولیه پچ 12.2 در سرور PTR نشان می‌دهد که بونوس‌های ست تایر Guardian Druid هیچ فایده دفاعی قابل‌توجهی برای این تانک ارائه نمی‌دهند.",
+   "body_fa": [
+    "با آغاز تست‌های سرور PTR پچ 12.2 برای آخرین آپدیت بزرگ اکسپنشن Midnight، عملکرد ست تایر Raiment of Elune's Chosen متعلق به تانک Guardian Druid توسط تحلیل‌گر تخصصی این کلاس یعنی Pumps مورد بررسی قرار گرفته است.",
+    {
+     "t": "h",
+     "x": "بونوس‌های ست تایر Guardian Druid در سیزن ۳"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "بخش ۲ تکه: توانایی‌های Raze / Maul و Ravage به میزان 20% دمیج اضافه وارد می‌کنند و Mangle نیز ۲ واحد Rage اضافه تولید می‌کند.",
+      "بخش ۴ تکه: با مصرف هر 40 واحد Rage یک Dark Shard تشکیل می‌شود. با جمع‌آوری ۵ شارد، حرکت بعدی و Ravage آن‌ها را رها کرده تا ۲۰۰٪ از Attack Power به هدف و ۱۰۰٪ از آن به دشمنان اطراف دمیج Shadow وارد کند (کاهش دمیج برای اهداف بالای ۵ عدد)."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "اشکالات عملکردی و نبود جنبه دفاعی"
+    },
+    "به عقیده Pumps، سومین تایر این بسته الحاقی برای دروید تانک بسیار ضعیف طراحی شده است. تولید ۲ واحد ریج بیشتر از طریق Mangle در طول یک مبارزه ۸ تا 10 دقیقه‌ای تنها حدود ۳۰۰ ریج تولید می‌کند که حتی به ۸ عدد Ironfur هم نمی‌رسد (تقریباً ۱ عدد در هر دقیقه). از طرفی افزایش دمیج روی Raze / Maul به دلیل دمیج پایه بسیار کم آن‌ها بی‌اثر است، زیرا این اسپل‌ها معمولاً تنها هر ۲ تا ۳ دقیقه یک‌بار پس از اجرای Incarnation: Guardian of Ursoc برای فعال‌سازی تلنت Wild Guardian استفاده می‌شوند.",
+    {
+     "t": "note",
+     "x": "هیچ‌کدام از این دو بونوس فایده دفاعی واقعی برای یک تانک به همراه ندارند و حتی اثر ۴ تکه شما را وادار به فشردن اسپل‌هایی می‌کند که به خودی خود باعث افت DPS هستند.",
+     "kind": "warn"
+    },
+    {
+     "t": "h",
+     "x": "معضل چرخش و مصرف Rage"
+    },
+    "مصرف ریج در این اسنک همواره بین دو حالت متغیر بوده است: یا هیچ مصرف‌کننده‌ای جز Ironfur استفاده نمی‌شود، یا بازیکن مجبور است تا حد امکان استفاده از Ironfur را کاهش دهد تا ریج را صرف Maul / Raze کند. حالت دوم باعث افت شدید بقا در مقایسه با سایر تانک‌ها می‌شود و حالت اول نیز گیم‌پلی را تکراری می‌کند تا جایی که برخی بازیکنان Ironfur را روی چند اسپل ماکرو کرده و حضورش را نادیده می‌گیرند.",
+    "پیشنهاد شده است که یک کول‌داون کوچک 10 تا 20 ثانیه‌ای برای Maul / Raze در نظر گرفته شود و در ازای آن اثرات تقویتی مانند دریافت ۲ تا ۴ استک Ironfur، هیل شدن به میزان 20 تا 40 درصد از حداکثر جان و افزایش ۵۰ درصدی تولید ریج برای مدت 10 ثانیه به آن‌ها اضافه گردد تا ارزش استفاده پیدا کنند."
+   ],
+   "tags_fa": [
+    "پچ 12.2",
+    "گاردین دروید",
+    "تایر ست",
+    "پی تی ار"
+   ],
+   "items": [],
+   "title_en": "Set Bonuses Add Nothing Defensively for a Tank: Guardian Druid Tier Set Review for Patch 12.2",
+   "source_url": "https://www.wowhead.com/news=384345",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384345-set-bonuses-add-nothing-defensively-for-a-tank-guardian-druid-tier-set.html",
+   "published_at": "2026-12-24T15:00:00Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384345/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384345/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
   {
    "id": 384315,
    "slug": "all-new-toys-in-patch-12-2-new-azerite-elemental-transform-toy",
@@ -3498,76 +3555,9 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384251,
-   "slug": "play-radiant-screams-with-the-world-of-warcraft-team-tomorrow-on-12-2",
-   "title_fa": "برگزاری رویداد Play with the Blues برای تست Radiant Screams در PTR پچ 12.2",
-   "lead_fa": "بلیزارد از برگزاری رویداد Play with the Blues خبر داد که طی آن بازیکنان می‌توانند فردا در PTR پچ 12.2 همراه با تیم سازنده World of Warcraft به تجربه محتوای جدید Radiant Screams بپردازند.",
-   "body_fa": [
-    "تیم World of Warcraft قصد دارد فردا رویدادی تحت عنوان Play with the Blues برگزار کند تا بازیکنان در سرور 12.2 PTR همراه با توسعه‌دهندگان، قابلیت جدید Radiant Screams را که در به‌روزرسانی Midnight: Eclipse اضافه می‌شود تست کنند.",
-    {
-     "t": "h",
-     "x": "جزئیات و نحوه عملکرد Radiant Screams"
-    },
-    "محتوای Radiant Screams در واقع تجسم زخم‌های Azeroth است که قهرمانان باید پیش از هجوم بردن آن‌ها به Mantle Vault این شکاف‌ها را مسدود کنند. این Radiant Woundها در سراسر منطقه ظاهر شده و خاطرات متلاشی‌شده Worldsoul را احضار می‌کنند تا بازیکنان با آن‌ها روبه‌رو شوند. پس از مهر و موم شدن تعداد کافی از زخم‌ها، دسته‌هایی از آن‌ها در محوطه اطراف The Archaedas Gate فوران خواهند کرد که باید برای پایان دادن به درد Azeroth در سریع‌ترین زمان ممکن بسته شوند.",
-    {
-     "t": "h",
-     "x": "زمان‌بندی و دسترسی به رویداد"
-    },
-    "آزمایش Play with the Blues در تاریخ ۱۶ دسامبر در ساعت ۱۱:۰۰ PST (ساعت ۱۴:۰۰ EST و ۲۰:۰۰ CET) آغاز می‌شود؛ با این حال فعالیت‌ها به صورت بدون توقف در Mantle Vault در دسترس خواهند بود و بازیکنان می‌توانند در هر زمان وارد شوند.",
-    {
-     "t": "h",
-     "x": "مراحل آماده‌سازی برای شرکت در آزمایش"
-    },
-    {
-     "t": "ol",
-     "xs": [
-      "برنامه Battle.net را باز کرده و صفحه بازی WoW را انتخاب کنید.",
-      "از منوی کشویی نسخه بازی، گزینه Public Test Realm (Midnight 12.2.0) را انتخاب و نصب کنید.",
-      "یک ریلم از فهرست ریلم‌های PTR برگزینید.",
-      "در صفحه انتخاب شخصیت، گزینه Copy Character را بزنید تا با یک نسخه از کاراکترهای ریلم اصلی بازی کنید.",
-      "بخش Ch. 1 از کمپین Midnight: Eclipse را به پایان برسانید.",
-      "با Questzertauren در Coreway Landing صحبت کنید تا همه فعالیت‌های منطقه و World Questها باز شوند."
-     ]
-    },
-    {
-     "t": "note",
-     "x": "پس از اتمام این مراحل، این بخش و رویداد باز می‌شوند و کافی است برای مشاهده آیکون‌های Radiant Screams نقشه خود را بررسی کنید.",
-     "kind": "tip"
-    }
-   ],
-   "tags_fa": [
-    "PTR",
-    "تست بازی",
-    "World of Warcraft",
-    "اخبار بلیزارد"
-   ],
-   "items": [],
-   "title_en": "Play Radiant Screams with the World of Warcraft Team Tomorrow on 12.2 PTR",
-   "source_url": "https://www.wowhead.com/news=384251",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384251-play-radiant-screams-with-the-world-of-warcraft-team-tomorrow-on-12-2.html",
-   "published_at": "2026-12-15T22:44:39Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384251/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384251/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
-  {
-   "id": 384345,
-   "title_en": "Set Bonuses Add Nothing Defensively for a Tank: Guardian Druid Tier Set Review for Patch 12.2",
-   "url": "https://www.wowhead.com/news=384345",
-   "category": "PTR",
-   "published_at": "2026-12-24T15:00:00Z"
-  },
   {
    "id": 384297,
    "title_en": "Everything About Tier 1 Tokens in WoW: Forever - Boss Drops and Required Dungeons",
@@ -3840,6 +3830,13 @@
    "url": "https://www.wowhead.com/news=383741",
    "category": "Forever",
    "published_at": "2026-11-04T19:38:53Z"
+  },
+  {
+   "id": 383725,
+   "title_en": "Did Blizzard Tease Future WoW: Forever Class and Race Combinations?",
+   "url": "https://www.wowhead.com/news=383725",
+   "category": "Forever",
+   "published_at": "2026-11-04T17:00:00Z"
   }
  ]
 }
