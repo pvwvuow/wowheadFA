@@ -1,8 +1,60 @@
 {
- "generated": "2026-12-24T20:19:05Z",
+ "generated": "2026-12-24T20:47:09Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
+  {
+   "id": 384346,
+   "slug": "prot-paladins-tier-is-simple-but-strong-in-patch-12-2",
+   "title_fa": "بررسی ست تیر Protection Paladin در پچ 12.2",
+   "lead_fa": "تیر ست جدید Protection Paladin در پچ 12.2 با وجود طراحی ساده، قدرت آسیبرسانی بالایی را به این تانک ارائه میدهد.",
+   "body_fa": [
+    "با در دسترس قرار گرفتن PTR پچ 12.2، جزئیات تیر ست‌های آخرین پچ محتوایی بزرگ Midnight مورد بررسی قرار گرفته است. کارشناس Protection Paladin به بررسی طراحی و عملکرد ست Stand of the Wrathful Judicator برای Season 3 پرداخته است.",
+    {
+     "t": "h",
+     "x": "بونس‌های ست تیر Protection Paladin"
+    },
+    {
+     "t": "ul",
+     "xs": [
+      "ست دو تکه: آسیب Avenger's Shield معادل ۱۰٪ افزایش می‌یابد و مسیر آن توسط پرتابه‌ای از جنس Void دنبال می‌شود که به ازای هر هدف آسیب Shadow معادل (300% of Attack Power) وارد می‌کند.",
+      "ست چهار تکه: هنگامی که Vanguard را دریافت می‌کنید، کول‌داون باقی‌مانده Avenger's Shield ریست می‌شود و پرتابه بعدی Void شما ۵۰٪ آسیب بیشتری وارد می‌کند."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "تحلیل عملکرد و تغییرات گیم‌پلی"
+    },
+    "تیر ست جدید این تخصص ساختار بسیار ساده و تا حدی خسته‌کننده دارد، اما به راحتی قابل استفاده است و DPS بسیار مناسبی به همراه می‌آورد. بانس دو تکه با اضافه کردن پرتابه پرقدرت Void آسیب Avenger's Shield را تا حد زیادی بالا می‌برد و بانس چهار تکه با اضافه کردن ریست کول‌داون و ۵۰٪ آسیب بیشتر از طریق Vanguard این قدرت را تقویت می‌کند.",
+    "این قابلیت‌ها به Protection Paladin اجازه می‌دهد یکی از بهترین برست‌های AoE را در بازی در میان تانک‌ها در اختیار داشته باشد. هماهنگ کردن استفاده از Avenger's Shield برای اصابت به بیشترین تعداد هدف و تلاش برای دریافت ۱ تا ۲ پرواک Vanguard پیش از پنجره‌های برست، در هر دو محتوای Raids و Mythic+ تأثیر فوق‌العاده‌ای خواهد داشت. از آنجا که استفاده از این اسپل روی تک‌هدف نیز مرسوم بود، روتیشن تغییری نمی‌کند و ست عملاً اثری بر شیوه گیم‌پلی تخصص ندارد.",
+    {
+     "t": "note",
+     "x": "در مقایسه با سایر تیر ست‌های تانک‌ها، این ست پتانسیل DPS بالایی به همراه دارد و پیچیدگی اضافه‌ای به تخصص تحمیل نمی‌کند، هرچند تمرکز آن بیشتر روی آسیب بوده تا جنبه‌های دفاعی یا کیفی.",
+     "kind": "info"
+    }
+   ],
+   "tags_fa": [
+    "Protection Paladin",
+    "پچ 12.2",
+    "تیر ست",
+    "PTR"
+   ],
+   "items": [],
+   "title_en": "Prot Paladins' Tier is Simple but Strong in Patch 12.2",
+   "source_url": "https://www.wowhead.com/news=384346",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384346-prot-paladins-tier-is-simple-but-strong-in-patch-12-2.html",
+   "published_at": "2026-12-24T20:00:00Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384346/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384346/1.jpg",
+     "cap": ""
+    }
+   ]
+  },
   {
    "id": 384345,
    "slug": "set-bonuses-add-nothing-defensively-for-a-tank-guardian-druid-tier-set",
@@ -3496,76 +3548,9 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384252,
-   "slug": "extra-potions-on-extra-life-in-talebound-patch-12-1-7-hotfixes-for-dec",
-   "title_fa": "هاتفیکس‌های ۱۵ دسامبر پچ 12.1.7: معجون‌های بیشتر در Talebound و تغییرات آیتم‌ها",
-   "lead_fa": "بلیزارد در قالب هاتفیکس‌های جدید، امکان سوار شدن بر مانت در فضاهای داخلی را غیرفعال کرده و معجون‌های بیشتری پس از مصرف Extra Life در Talebound در اختیار بازیکنان قرار می‌دهد.",
-   "body_fa": [
-    "هاتفیکس‌های جدیدی در تاریخ ۱۵ دسامبر ۲۰۲۶ برای پچ 12.1.7 منتشر شده است که شامل تغییراتی برای Talebound، آیتم‌ها، سیاه‌چال‌ها و رویدادهای بازی می‌شود.",
-    {
-     "t": "h",
-     "x": "تغییرات آیتم‌ها و توضیحات سازندگان"
-    },
-    "مانت Shadowbound Storybook دیگر در فضاهای بسته و سرپوشیده قابل سوار شدن نیست. همچنین تغییرات چشمگیری روی [[item:Omnium Folio]] اعمال شده است: مقدار مربوط به Damage و Healing رون‌ها ۲۰۰٪ افزایش یافته و اثر Rune of Empowerment نیز به ۵۰٪ (به‌جای ۲۰٪) ارتقا پیدا کرده است.",
-    {
-     "t": "quote",
-     "x": "با توجه به جهش بزرگ‌تر Item Level از فصل اول به فصل دوم، مقادیر پایه‌ای Omnium Folio قدرت نسبی مدنظر ما را در 12.1.7 حفظ نکرده بود. ما در حال تنظیم قدرت پایه هستیم که Rune of Critical Mass جدید را نیز ارتقا می‌دهد. رون‌های مرتبط با Stat در 12.1 در مقایسه با رون‌های Damage کمی قوی‌تر از هدف اولیه ما بودند، بنابراین Rune of Empowerment روی درصد پایین‌تری در 12.1.7 تنظیم شد. با این افزایش Damage، Rune of Empowerment را نیز ارتقا می‌دهیم اما به میزانی کوچک‌تر.",
-     "by": "Blizzard — Developers’ Notes"
-    },
-    {
-     "t": "h",
-     "x": "سیستم اعتبار و بخش Talebound"
-    },
-    "مشکلی که باعث ریست شدن اعتبار Nightfallen می‌شد برطرف شد؛ اعتبار شخصیت‌های تحت تأثیر مجدداً به Exalted بازگردانده شده است. علاوه بر این، شخصیت‌های تازه ساخته‌شدهٔ Nightborne در تمام مدت رویداد Echoes of the Worldcore به‌صورت خودکار اعتبار Exalted نزد Nightfallen خواهند داشت.",
-    "در بخش Talebound نیز از این پس با هر بار مصرف شدن یک Extra Life، بازیکن زنده‌شده چهار معجون اضافی دریافت خواهد کرد.",
-    {
-     "t": "h",
-     "x": "اصلاحات سیاه‌چال‌ها و Winter Veil"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "در Darkhaven مشکلی که در آن کشتن بیش از حد سریع کشیش‌ها حین فاز Hymn of the Undying مربوط به Konrad مانع از خروج او از فاز می‌شد حل شد.",
-      "در Greenthistle Wood برای باس Mobog یک نشانهٔ بصری برای نقاط امن حین اجرای توانایی Mobog Smash! افزوده شد.",
-      "در Grove of the Night Court برای Maernok رد نوری از Light Eaters هنگام اعطای مصونیت به Nightmare King اضافه شد.",
-      "برای Tilywth جلوه‌های بصری و هایلایت UI برای کست Discordant Fire از سوی Puck، اسپل Awaken از سوی Fairy Courtier و Queen’s Awakening اضافه شد.",
-      "در رویداد Feast of Winter Veil رین‌دیر Festive Reindeer دیگر در ارتفاعات دست‌نیافتنی نمی‌خوابد و به زمین بازگشته است."
-     ]
-    }
-   ],
-   "tags_fa": [
-    "هاتفیکس",
-    "پچ 12.1.7",
-    "Talebound",
-    "تغییرات آیتم‌ها"
-   ],
-   "items": [],
-   "title_en": "Extra Potions on Extra Life in Talebound - Patch 12.1.7 Hotfixes for December 15",
-   "source_url": "https://www.wowhead.com/news=384252",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384252-extra-potions-on-extra-life-in-talebound-patch-12-1-7-hotfixes-for-dec.html",
-   "published_at": "2026-12-15T23:05:33Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384252/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384252/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
-  {
-   "id": 384346,
-   "title_en": "Prot Paladins' Tier is Simple but Strong in Patch 12.2",
-   "url": "https://www.wowhead.com/news=384346",
-   "category": "PTR",
-   "published_at": "2026-12-24T20:00:00Z"
-  },
   {
    "id": 384297,
    "title_en": "Everything About Tier 1 Tokens in WoW: Forever - Boss Drops and Required Dungeons",
@@ -3838,6 +3823,13 @@
    "url": "https://www.wowhead.com/news=383741",
    "category": "Forever",
    "published_at": "2026-11-04T19:38:53Z"
+  },
+  {
+   "id": 383725,
+   "title_en": "Did Blizzard Tease Future WoW: Forever Class and Race Combinations?",
+   "url": "https://www.wowhead.com/news=383725",
+   "category": "Forever",
+   "published_at": "2026-11-04T17:00:00Z"
   }
  ]
 }
