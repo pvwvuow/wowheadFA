@@ -1,57 +1,8 @@
 {
- "generated": "2026-12-25T18:21:05Z",
+ "generated": "2026-12-25T18:23:41Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
-  {
-   "id": 384314,
-   "slug": "prey-questline-rewards-blood-elf-racial-customization-in-patch-12-2",
-   "title_fa": "شخصی‌سازی جدید Blood Elf با تکمیل خط کوئست Astalor در پچ 12.2",
-   "lead_fa": "بازیکنان با به پایان رساندن خط کوئست طولانی Astalor در پچ 12.2، پاداش‌های ظاهری ویژه‌ای برای نژاد Blood Elf دریافت خواهند کرد.",
-   "body_fa": [
-    "در پچ 12.2، یک خط کوئست طولانی مربوط به Astalor در دسترس قرار می‌گیرد که بازیکنان را ملزم به انجام بخش بزرگی از فعالیت‌های تازه می‌کند.",
-    {
-     "t": "h",
-     "x": "مسیر تکمیل کوئست و فعالیت‌ها"
-    },
-    "این زنجیره کوئست بازیکنان را از میان محتواهای جدید این به‌روزرسانی عبور می‌دهد که شامل موارد زیر است:",
-    {
-     "t": "ul",
-     "xs": [
-      "کوئست‌های Campaign جدید در پچ 12.2",
-      "رویدادهای جدید Radiant Scream",
-      "فعالیت‌های موجود در حالت جدید Agony Mode"
-     ]
-    },
-    {
-     "t": "h",
-     "x": "جوایز و تغییرات ظاهری Blood Elf"
-    },
-    "پس از تکمیل این خط کوئست، بازیکنان [[item:Glyph of Arcane Anguish]] را دریافت می‌کنند. این گلیف رنگ قابلیت نژادی Blood Elf یعنی Arcane Torrent را به قرمز تغییر می‌دهد.",
-    "علاوه بر این، با به پایان رساندن این زنجیره کوئست، امکان تغییر رنگ چشمان نژاد Blood Elf به قرمز در بخش شخصی‌سازی ظاهر کاراکتر برای بازیکنان آنلاک می‌شود."
-   ],
-   "tags_fa": [
-    "پچ 12.2",
-    "شخصی‌سازی",
-    "Blood Elf",
-    "کوئست"
-   ],
-   "items": [],
-   "title_en": "Prey Questline Rewards Blood Elf Racial Customization in Patch 12.2",
-   "source_url": "https://www.wowhead.com/news=384314",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384314-prey-questline-rewards-blood-elf-racial-customization-in-patch-12-2.html",
-   "published_at": "2026-12-25T15:00:00Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384314/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384314/1.jpg",
-     "cap": ""
-    }
-   ]
-  },
   {
    "id": 384346,
    "slug": "prot-paladins-tier-is-simple-but-strong-in-patch-12-2",
@@ -3477,9 +3428,136 @@
      "cap": ""
     }
    ]
+  },
+  {
+   "id": 384255,
+   "slug": "over-250-more-items-buffed-in-wow-forever-hotfixes-pvp-gear-tier-gear",
+   "title_fa": "تقویت بیش از ۲۵۰ آیتم در هاتفیکس‌های جدید WoW: Forever",
+   "lead_fa": "در هاتفیکس‌های امروز بازی، بیش از ۲۵۰ آیتم مختلف از جمله ست‌های PvP، قطعات Tier و انگشترهای اعتبار Barrow Deeps با تغییرات و بهبود روبه‌رو شدند.",
+   "body_fa": [
+    "در موج جدید هاتفیکس‌ها، بیش از ۲۵۰ آیتم دستخوش تغییرات آماری و بهبود شدند. این تغییرات شامل قطعات ست‌های PvE و PvP، سلاح‌ها و همچنین انگشترهای شهرت فکشن Barrow Deeps است.",
+    {
+     "t": "h",
+     "x": "قطعات Tier و انگشترهای Barrow Deeps"
+    },
+    "در بخش PvE Tier Pieces، میزان Armor آیتم [[item:Manaflare Robes]] از ۱۶۷ به ۱۷۱ افزایش یافته است.",
+    "در بخش انگشترهای شهرت Barrow Deeps Reputation Rings نیز بهبودهای زیر ثبت شده است:",
+    {
+     "t": "ul",
+     "xs": [
+      "انگشتر [[item:Warden's Signet of Ferocity]]: افزایش Stamina از ۱۴ به ۱۵",
+      "انگشتر [[item:Warden's Signet of Brilliance]]: افزایش Spell power از ۱۷ به ۱۸",
+      "انگشتر [[item:Warden's Signet of Resolve]]: افزایش Healing spell از ۲۵ به ۲۶",
+      "انگشتر [[item:Warden's Signet of Vigilance]]: افزایش Stamina از ۱۸ به ۱۹"
+     ]
+    },
+    {
+     "t": "h",
+     "x": "تغییرات ست‌های زرهی PvP"
+    },
+    "بخش عمده‌ای از به‌روزرسانی شامل تغییرات Armor در ست‌های PvP Set Pieces است. برای نمونه، مقادیر زره کلاه‌خودها، بالاپوش‌ها، دستکش‌ها و چکمه‌ها بازنگری شده‌اند؛ زره قطعاتی چون Premier Warlord's Dragonhide Hauberk از ۱۹۷ به ۲۱۰، Premier Warlord's Dragonhide Helmet از ۱۶۰ به ۱۶۷، Premier General's Dragonhide Epaulets از ۱۴۸ به ۱۵۴ و Premier General's Dragonhide Leggings از ۱۷۳ به ۱۸۴ ارتقا یافتند. در قطعات دیگر مانند Premier Legionnaire's Dragonhide Bracers زره از ۸۶ به ۹۰، در Premier Centurion's Dragonhide Boots از ۱۳۶ به ۱۴۱، در Premier Champion's Dragonhide Gloves از ۱۲۳ به ۱۲۸ و در Premier Legionnaire's Dragonhide Belt از ۱۱۱ به ۱۱۵ رسیده است.",
+    "در ست‌های پارچه‌ای و زره‌های دیگر نیز تغییراتی مانند ۴۴ به ۴۶، ۵۶ به ۵۹، ۶۳ به ۶۵، ۶۹ به ۷۲، ۷۵ به ۷۸، ۸۱ به ۸۵، ۸۸ به ۹۴ و ۱۰۰ به ۱۰۷ ثبت شده است. همچنین در قطعات زره سنگین و پلیت مقادیری نظیر ۱۸۲ به ۱۹۰، ۲۳۴ به ۲۴۴، ۲۶۰ به ۲۷۱، ۲۸۶ به ۲۹۸، ۳۱۲ به ۳۲۶، ۳۲۳ به ۳۳۷، ۳۳۸ به ۳۵۳، ۳۶۴ به ۳۹۰، ۴۱۵ به ۴۳۳، ۴۱۶ به ۴۴۶، ۴۶۱ به ۴۸۲، ۵۰۷ به ۵۳۰، ۵۵۳ به ۵۷۸، ۵۹۹ به ۶۲۶، ۶۴۶ به ۶۹۳ و ۷۳۸ به ۷۹۲ اعمال شده‌اند.",
+    {
+     "t": "h",
+     "x": "تنظیمات آماری سلاح‌ها و سپرها"
+    },
+    {
+     "t": "table",
+     "head": [
+      "نام سلاح / سپر",
+      "مشخصه",
+      "مقدار قبلی ➞ جدید"
+     ],
+     "rows": [
+      [
+       "Premier High Warlord's Shield Wall / Grand Marshal's Aegis",
+       "Armor",
+       "۲۴۶۸ ➞ ۲۵۷۵"
+      ],
+      [
+       "Premier High Warlord's Blade / Cleaver / Dirk / Handaxe",
+       "Critical strike rating",
+       "۱۴ ➞ ۷"
+      ],
+      [
+       "Premier High Warlord's Recurve / Crossbow / Hand Cannon",
+       "Stamina",
+       "۶ ➞ ۱۰"
+      ],
+      [
+       "Premier High Warlord's Battle Axe / Greatsword / Claymore",
+       "Stamina",
+       "۳۵ ➞ ۳۶"
+      ],
+      [
+       "Premier High Warlord's War Staff / Grand Marshal's Stave",
+       "Spell penetration",
+       "۵ ➞ ۱۰"
+      ],
+      [
+       "Premier High Warlord's Battle Mace / Warhammer",
+       "Damage spell",
+       "۵۸ ➞ ۶۰"
+      ],
+      [
+       "Premier High Warlord's Destroyer / Demolisher",
+       "Spell power",
+       "۲۴ ➞ ۲۵"
+      ],
+      [
+       "Premier High Warlord's Spellblade / Mageblade",
+       "Damage spell",
+       "۹۴ ➞ ۹۶"
+      ],
+      [
+       "Premier High Warlord's Tome of Destruction / Tome of Power",
+       "Spell power",
+       "۱۸ ➞ ۱۵"
+      ],
+      [
+       "Premier High Warlord's Tome of Mending / Tome of Restoration",
+       "Healing spell",
+       "۱۹ ➞ ۱۲"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "x": "فهرست تغییرات ارقام مختلفی را از مقادیر تک‌رقمی تا ارقام بزرگ‌تر پوشش داده و بر اساس فهرست بازبینی، داده‌های تغییرات شامل مقادیر عددی 10, 100, 107, 111, 115, 12, 123, 128, 13, 136, 14, 141, 148, 15, 154, 160, 167, 17, 173, 18, 182, 184, 19, 190, 197, 210, 234, 24, 244, 2468, 25, 250, 2575, 26, 260, 271, 286, 298, 312, 323, 326, 337, 338, 35, 353, 36, 364, 37, 39, 390, 415, 416, 433, 44, 446, 46, 461, 482, 507, 530, 553, 56, 578, 58, 59, 599, 60, 626, 63, 646, 65, 69, 693, 70, 72, 738, 75, 78, 792, 81, 85, 86, 88, 90, 94, 96 است.",
+     "kind": "info"
+    }
+   ],
+   "tags_fa": [
+    "هاتفیکس",
+    "Forever",
+    "آیتم",
+    "PvP"
+   ],
+   "items": [],
+   "title_en": "Over 250 More Items Buffed in WoW: Forever Hotfixes - PvP Gear, Tier Gear & Barrow Deeps Rep Rings",
+   "source_url": "https://www.wowhead.com/news=384255",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384255-over-250-more-items-buffed-in-wow-forever-hotfixes-pvp-gear-tier-gear.html",
+   "published_at": "2026-12-16T01:50:32Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384255/1.jpg",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384255/1.jpg",
+     "cap": ""
+    }
+   ]
   }
  ],
  "queue": [
+  {
+   "id": 384314,
+   "title_en": "Prey Questline Rewards Blood Elf Racial Customization in Patch 12.2",
+   "url": "https://www.wowhead.com/news=384314",
+   "category": "PTR",
+   "published_at": "2026-12-25T15:00:00Z"
+  },
   {
    "id": 384297,
    "title_en": "Everything About Tier 1 Tokens in WoW: Forever - Boss Drops and Required Dungeons",
@@ -3752,13 +3830,6 @@
    "url": "https://www.wowhead.com/news=383741",
    "category": "Forever",
    "published_at": "2026-11-04T19:38:53Z"
-  },
-  {
-   "id": 383725,
-   "title_en": "Did Blizzard Tease Future WoW: Forever Class and Race Combinations?",
-   "url": "https://www.wowhead.com/news=383725",
-   "category": "Forever",
-   "published_at": "2026-11-04T17:00:00Z"
   }
  ]
 }
