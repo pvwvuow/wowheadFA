@@ -73,12 +73,49 @@
   ],
   "chars": 674
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384314/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384314/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384314/1.jpg",
+ "article_fa": {
+  "title_fa": "شخصی‌سازی جدید Blood Elf با تکمیل خط کوئست Astalor در پچ 12.2",
+  "lead_fa": "بازیکنان با به پایان رساندن خط کوئست طولانی Astalor در پچ 12.2، پاداش‌های ظاهری ویژه‌ای برای نژاد Blood Elf دریافت خواهند کرد.",
+  "body_fa": [
+   "در پچ 12.2، یک خط کوئست طولانی مربوط به Astalor در دسترس قرار می‌گیرد که بازیکنان را ملزم به انجام بخش بزرگی از فعالیت‌های تازه می‌کند.",
+   {
+    "t": "h",
+    "x": "مسیر تکمیل کوئست و فعالیت‌ها"
+   },
+   "این زنجیره کوئست بازیکنان را از میان محتواهای جدید این به‌روزرسانی عبور می‌دهد که شامل موارد زیر است:",
+   {
+    "t": "ul",
+    "xs": [
+     "کوئست‌های Campaign جدید در پچ 12.2",
+     "رویدادهای جدید Radiant Scream",
+     "فعالیت‌های موجود در حالت جدید Agony Mode"
+    ]
+   },
+   {
+    "t": "h",
+    "x": "جوایز و تغییرات ظاهری Blood Elf"
+   },
+   "پس از تکمیل این خط کوئست، بازیکنان [[item:Glyph of Arcane Anguish]] را دریافت می‌کنند. این گلیف رنگ قابلیت نژادی Blood Elf یعنی Arcane Torrent را به قرمز تغییر می‌دهد.",
+   "علاوه بر این، با به پایان رساندن این زنجیره کوئست، امکان تغییر رنگ چشمان نژاد Blood Elf به قرمز در بخش شخصی‌سازی ظاهر کاراکتر برای بازیکنان آنلاک می‌شود."
+  ],
+  "tags_fa": [
+   "پچ 12.2",
+   "شخصی‌سازی",
+   "Blood Elf",
+   "کوئست"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-25T17:00:36Z"
+ }
 }
