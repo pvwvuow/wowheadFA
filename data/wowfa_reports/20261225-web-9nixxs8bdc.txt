@@ -1,0 +1,13 @@
+source: wowfarsi.ir/report
+at: 2026-12-25T19:51:23Z
+
+[Bug] 1.2.2.1162-beta WoWFA 1.2.2.1162-beta b71619 misses=2 errors=0 ;; say :: You
+
+**Type:** Bug
+
+### Status line
+```
+WoWFA 1.2.2.1162-beta b71619 misses=2 errors=0 ;; say :: You are dismissed, Corbul. :: Marshal McBride :: x1 ;; say :: You are dismissed, Zeknall. :: Marshal McBride :: x1 ;; combat :: chat2.font :: Fonts\ARIALN.TTF > Interface\AddOns\WoWFA\Fonts\WoWFAChat.ttf :: x1 ;; combatskip :: scan :: x2 ;; trace :: t=30627 :: fight-start :: restr= mods=quests:warn,dungeons:warn,npc:warn,spellbook:warn,talents:warn,tracker:warn,auras:warn ;; trace :: t=30627 :: restrict :: restr=Combat=1 mods=quests:warn,dungeons:warn,npc:warn,spellbook:warn,talents:warn,tracker:warn,auras:warn ;; trace :: t=30636 :: restrict :: restr= mods=quests:warn,dungeons:warn,npc:warn,spellbook:warn,talents:warn,tracker:warn,auras:warn ;; trace :: t=30636 :: fight-end :: restr= mods=quests:warn,dungeons:warn,npc:warn,spellbook:warn,talents:warn,tracker:warn,auras:warn ;; trace :: t=30665 :: fight-start :: restr= mods=quests:warn,dungeons:warn,npc:warn,spellbook:warn,talents:warn,tracker:warn,auras:warn ;; trace :: t=30665 :: restrict :: restr=Combat=1 mods=quests:warn,dungeons:warn,npc:warn,spellbook:warn,talents:warn,tracker:warn,auras:warn ;; trace :: t=30675 :: restrict :: restr= mods=quests:warn,dungeons:warn,npc:warn,spellbook:warn,talents:warn,tracker:warn,auras:warn ;; trace :: t=30675 :: fight-end :: restr= mods=quests:warn,dungeons:warn,npc:warn,spellbook:warn,talents:warn,tracker:warn,auras:warn ;; perf :: up=30868s ;; perf :: wrap :: spellbook :: n=59 ms=30 ;; perf :: wrap :: npc :: n=88 ms=5 ;; perf :: wrap :: auras :: n=275 ms=3 ;; perf :: wrap :: quests :: n=10 ms=3 ;; perf :: wrap :: tracker :: n=14 ms=0 ;; perf :: event :: PLAYER_LOGIN :: n=1 ms=7 ;; perf :: event :: CHAT_MSG_ADDON :: n=1600 ms=3 ;; perf :: event :: QUEST_PROGRESS :: n=1 ms=3 ;; perf :: event :: GOSSIP_SHOW :: n=1 ms=3 ;; perf :: event :: ADDON_LOADED :: n=13 ms=1 ;; perf :: mem :: 16239 KB ;; perf :: data :: names.boss :: n=31 est=3 KB ;; perf :: data :: names.zone :: n=1616 est=201 KB ;; perf :: data :: names.tree :: n=30 est=3 KB ;; perf :: data :: names.class :: n=19 est=2 KB ;; perf :: data :: names.npc :: n=10897 est=1382 KB ;; perf :: data :: names.spell :: n=1504 est=179 KB ;; perf :: data :: quests :: n=5604 est=4160 KB ;; perf :: data :: qobj :: n=8511 est=1543 KB ;; perf :: data :: tpl :: n=3798 est=1314 KB ;; perf :: data :: ui :: n=25 est=2 KB ;; perf :: data :: saved: settings and logs :: n=157 est=13 KB ;; perf :: data :: total est=8806 KB ;; perf :: lua heap of the whole game :: 377956 KB
+```
+
+_Sent from wowfarsi.ir/report_
