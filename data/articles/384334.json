@@ -9,6 +9,7 @@
  "source_mode": "full",
  "qa_facts": {
   "numbers": [
+   "12.1",
    "12.2"
   ],
   "entities": [
@@ -16,6 +17,7 @@
    "achievement",
    "achievements",
    "all",
+   "already",
    "and",
    "arcane",
    "are",
@@ -27,11 +29,14 @@
    "breathdiggyadopted",
    "burrowerworldblood",
    "cataclysm",
+   "catalysm",
+   "change",
    "coming",
    "continues",
    "corecrawlerinfused",
    "crushazerite",
    "currently",
+   "datamined",
    "drake",
    "dropletcragmoreazerite",
    "encrypted",
@@ -42,6 +47,7 @@
    "fragmentradiant",
    "from",
    "frost",
+   "future",
    "gearhold",
    "geodevoidglass",
    "glimmerwing",
@@ -51,6 +57,7 @@
    "in",
    "is",
    "lair",
+   "likely",
    "listed",
    "mantle",
    "miniaturized",
@@ -71,6 +78,7 @@
    "promotion",
    "raid",
    "ramolithscreaming",
+   "reward",
    "rewards",
    "rockborerlost",
    "rockborerworldsoul",
@@ -79,6 +87,7 @@
    "rockflayerruby",
    "shalebatazerockyvoidglass",
    "shalecrawler",
+   "so",
    "source",
    "squisherke-ai",
    "swooperemerald",
@@ -86,21 +95,56 @@
    "the",
    "there",
    "these",
+   "this",
    "trend",
    "two",
    "unfortunately",
    "v",
    "vault",
+   "will",
    "with"
   ],
-  "chars": 932
+  "chars": 1056
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384334/1.png",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384334/1.png"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384334/1.png",
+ "article_fa": {
+  "title_fa": "پت‌های جدید در پچ 12.2 مشخص شدند",
+  "lead_fa": "فهرست Battle Petهای جدید پچ 12.2 به همراه پاداش‌های اچیومنت و یک پت رمزگذاری‌شده مشخص شد.",
+  "body_fa": [
+   "در پچ 12.2 پت‌های جدیدی اضافه می‌شوند، هرچند روند پت‌های غیرقابل‌مبارزه (non-battle) همچنان ادامه دارد و تنها جوایز اچیومنت‌های Family Battler و چند مورد دیگر از این قاعده مستثنا هستند.",
+   {
+    "t": "h",
+    "x": "پت‌های مربوط به اچیومنت"
+   },
+   "دو پت از طریق اچیومنت‌های مربوط به Family Battler به دست می‌آیند که شامل Family Battler of Cataclysm و Family Battler of Pandaria می‌شوند.",
+   {
+    "t": "note",
+    "x": "اچیومنت Family Battler of Cataclysm مربوط به پچ 12.1 است و در حال حاضر پاداش دارد، بنابراین احتمال تغییر آن در آینده وجود دارد.",
+    "kind": "info"
+   },
+   {
+    "t": "h",
+    "x": "پت رمزگذاری‌شده"
+   },
+   "یک پت دیگر نیز وجود دارد که مدل آن در حال حاضر به صورت Encrypted قرار دارد. منبع مربوط به Frost Drake Pet در حال حاضر با عنوان Promotion ثبت شده است."
+  ],
+  "tags_fa": [
+   "پت",
+   "دی‌تا‌ماین",
+   "پچ 12.2",
+   "اچیومنت"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-29T20:02:32Z"
+ }
 }

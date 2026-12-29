@@ -1,8 +1,53 @@
 {
- "generated": "2026-12-29T19:07:58Z",
+ "generated": "2026-12-29T20:05:42Z",
  "base_url": "https://pvwvuow.github.io/wowheadFA",
  "site": "wowheadFA",
  "published": [
+  {
+   "id": 384334,
+   "slug": "all-new-battle-pets-in-patch-12-2-eclipse",
+   "title_fa": "پت‌های جدید در پچ 12.2 مشخص شدند",
+   "lead_fa": "فهرست Battle Petهای جدید پچ 12.2 به همراه پاداش‌های اچیومنت و یک پت رمزگذاری‌شده مشخص شد.",
+   "body_fa": [
+    "در پچ 12.2 پت‌های جدیدی اضافه می‌شوند، هرچند روند پت‌های غیرقابل‌مبارزه (non-battle) همچنان ادامه دارد و تنها جوایز اچیومنت‌های Family Battler و چند مورد دیگر از این قاعده مستثنا هستند.",
+    {
+     "t": "h",
+     "x": "پت‌های مربوط به اچیومنت"
+    },
+    "دو پت از طریق اچیومنت‌های مربوط به Family Battler به دست می‌آیند که شامل Family Battler of Cataclysm و Family Battler of Pandaria می‌شوند.",
+    {
+     "t": "note",
+     "x": "اچیومنت Family Battler of Cataclysm مربوط به پچ 12.1 است و در حال حاضر پاداش دارد، بنابراین احتمال تغییر آن در آینده وجود دارد.",
+     "kind": "info"
+    },
+    {
+     "t": "h",
+     "x": "پت رمزگذاری‌شده"
+    },
+    "یک پت دیگر نیز وجود دارد که مدل آن در حال حاضر به صورت Encrypted قرار دارد. منبع مربوط به Frost Drake Pet در حال حاضر با عنوان Promotion ثبت شده است."
+   ],
+   "tags_fa": [
+    "پت",
+    "دی‌تا‌ماین",
+    "پچ 12.2",
+    "اچیومنت"
+   ],
+   "items": [],
+   "title_en": "All New Battle Pets in Patch 12.2: Eclipse",
+   "source_url": "https://www.wowhead.com/news=384334",
+   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384334-all-new-battle-pets-in-patch-12-2-eclipse.html",
+   "published_at": "2026-12-29T18:35:11Z",
+   "model": "gemini-flash-latest",
+   "via": "auto-gemini",
+   "reviewer": "",
+   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384334/1.png",
+   "images": [
+    {
+     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384334/1.png",
+     "cap": ""
+    }
+   ]
+  },
   {
    "id": 384332,
    "slug": "new-patch-12-2-item-teases-possible-delve-set-bonus",
@@ -3431,75 +3476,9 @@
      "cap": ""
     }
    ]
-  },
-  {
-   "id": 384257,
-   "slug": "not-much-to-say-about-vengeance-s-2-set-but-the-4-set-is-interesting-i",
-   "title_fa": "بررسی ست تایر Vengeance Demon Hunter در پچ 12.2؛ بونوس ۴ تکه جذاب و باگ‌های موجود",
-   "lead_fa": "بررسی بونوس‌های ست تایر تخصص Vengeance Demon Hunter در سرور آزمایشی پچ 12.2 نشان می‌دهد که بخش ۴ تکه این ست تعاملات جالب و قدرتمندی با تلنت‌ها دارد.",
-   "body_fa": [
-    "با آغاز پچ 12.2 در سرور آزمایشی (PTR)، جزئیات ست‌های تایر فصل آخر Midnight مشخص شده است. تحلیل بونوس‌های مربوط به ست تایر Dance of the Shivarra برای تخصص Vengeance Demon Hunter نشان می‌دهد که بونوس ۲ تکه اثر چندان هیجان‌انگیزی ندارد، اما بونوس ۴ تکه مکانیک‌های متفاوتی را ارائه می‌دهد.",
-    {
-     "t": "h",
-     "x": "عملکرد بونوس ۲ تکه و ۴ تکه"
-    },
-    "بونوس ۲ تکه صرفاً یک مقدار آسیب Shadow اضافه وارد می‌کند که تقریباً معادل دمیج Sigil of Flame یا دمیج Spirit Bomb با ۲ سول است و هیچ تعامل خاص دیگری ایجاد نمی‌کند. در مقابل، بونوس ۴ تکه یک نسخه دوم از Immolation Aura با دمیج Shadow ظاهر می‌کند که نه‌تنها آسیب این توانایی را دوبرابر می‌سازد، بلکه بخش افزایش دمیج Frailty را ۴٪ بهبود می‌دهد.",
-    "میزان افزایش Frailty در حالت پایه ۴٪ است که با داشتن ۲ امتیاز در Vulnerability به ۱۰٪ و با فعال بودن Soulcrush به ۱۶٪ دمیج اضافه می‌رسد. همچنین نسخه فرعی Immolation Aura نحوه عملکرد متفاوتی در برابر تلنت‌ها دارد.",
-    {
-     "t": "h",
-     "x": "تعامل با تلنت‌ها"
-    },
-    {
-     "t": "ul",
-     "xs": [
-      "Infernal Armor: اثر افزایش آرمور و دمیج به مهاجمان فعال می‌شود ولی استک نمی‌شود و تنها مدت باف را ۱ ثانیه تمدید می‌کند.",
-      "Agonizing Flames: بونوس سرعت حرکت فقط ۱ ثانیه تمدید می‌شود، اما افزایش مدت‌زمان به‌طور کامل اعمال می‌گردد.",
-      "Fel Flame Fortification: باف آن استک نمی‌شود و در عمل مدت اثر را ۱ ثانیه افزایش می‌دهد.",
-      "Aura of Pain: مقدار Critical اضافه به‌صورت کامل اعمال می‌شود.",
-      "Volatile Flameblood: افزایش کریتیکال و تولید Fury فعال می‌شوند و کولی‌دان آن مستقل از نسخه اصلی عمل می‌کند.",
-      "Fallout: با فعال شدن نسخه دوم، سول‌های بسیار بیشتری تولید می‌شوند.",
-      "Charred Flesh: مدت Sigil of Flame و بخش هجومی Fiery Brand را تمدید کرده و ارزش هر کست را عملاً دوبرابر می‌کند.",
-      "Burning Blood و Fiery Demise: با وجود ورود دمیج Shadow به‌جای Fire، بونوس دمیج آن‌ها به‌طور کامل اعمال می‌شود."
-     ]
-    },
-    {
-     "t": "h",
-     "x": "تاثیر بر گیم‌پلی و وضعیت باگ‌ها"
-    },
-    "این بونوس‌ها تغییری در روتیشن ایجاد نمی‌کنند اما قدرت هجومی بالایی دارند. با این حال، به دلیل یک باگ در Charred Flesh که اثر باف دفاعی کاهش دمیج را تمدید نمی‌کند، در نبردهای تک‌هدف ارزش دفاعی تقریباً ناچیزی حاصل می‌شود مگر اینکه اددهای جدیدی وارد مبارزه شوند.",
-    "علاوه بر این، تولید سول‌های اضافی از طریق Fallout بازی با هیروتلنت Aldrachi Reaver را به خاطر افزایش سرعت Reaver's Glaive لذت‌بخش‌تر می‌کند؛ گرچه در وضعیت‌های چندهدفی بدون تغییر در تیونینگ همچنان عقب‌تر از Annihilator قرار دارد."
-   ],
-   "tags_fa": [
-    "دیلد تایر",
-    "Demon Hunter",
-    "پچ 12.2",
-    "PTR"
-   ],
-   "items": [],
-   "title_en": "Not Much to Say About Vengeance's 2-Set, but the 4-Set is Interesting in Patch 12.2",
-   "source_url": "https://www.wowhead.com/news=384257",
-   "page_url": "https://pvwvuow.github.io/wowheadFA/article/384257-not-much-to-say-about-vengeance-s-2-set-but-the-4-set-is-interesting-i.html",
-   "published_at": "2026-12-16T14:00:00Z",
-   "model": "gemini-flash-latest",
-   "via": "auto-gemini",
-   "reviewer": "",
-   "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384257/1.jpg",
-   "images": [
-    {
-     "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384257/1.jpg",
-     "cap": ""
-    }
-   ]
   }
  ],
  "queue": [
-  {
-   "id": 384334,
-   "title_en": "All New Battle Pets in Patch 12.2: Eclipse",
-   "url": "https://www.wowhead.com/news=384334",
-   "category": "PTR",
-   "published_at": "2026-12-29T18:35:11Z"
-  },
   {
    "id": 384297,
    "title_en": "Everything About Tier 1 Tokens in WoW: Forever - Boss Drops and Required Dungeons",
@@ -3772,6 +3751,13 @@
    "url": "https://www.wowhead.com/news=383741",
    "category": "Forever",
    "published_at": "2026-11-04T19:38:53Z"
+  },
+  {
+   "id": 383725,
+   "title_en": "Did Blizzard Tease Future WoW: Forever Class and Race Combinations?",
+   "url": "https://www.wowhead.com/news=383725",
+   "category": "Forever",
+   "published_at": "2026-11-04T17:00:00Z"
   }
  ]
 }
