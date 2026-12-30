@@ -122,12 +122,98 @@
   ],
   "chars": 1491
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384361/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384361/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384361/1.jpg",
+ "article_fa": {
+  "title_fa": "سیستم PvP Journey Track در پچ 12.2 و جوایز آن مشخص شد",
+  "lead_fa": "بازیکنان در پچ 12.2 و فصل سوم با کسب Honor و Conquest در یک مسیر پیشرفت ۲۰ سطحی ارتقا پیدا می‌کنند و به جوایزی مانند ست‌های قدیمی Elite دسترسی خواهند داشت.",
+  "body_fa": [
+   "در پچ 12.2 و Season 3 یک سیستم جدید به نام PvP Journey track در دسترس قرار می‌گیرد که پیشرفت در آن بر اساس به دست آوردن Conquest و Honor انجام می‌شود. بازیکنان با پیشروی در ۲۰ رنک این مسیر می‌توانند جوایز مختلفی از جمله Transmog، مقادیر اضافه Conquest و ست‌های قدیمی Elite PvP Transmogs را به دست آورند.",
+   {
+    "t": "h",
+    "x": "توکن‌های مخصوص و نحوه خرید ست‌های Elite"
+   },
+   "برای خرید ست‌های ترنسموگ قدیمی Elite، بازیکنان باید توکن‌های دریافتی را مبادله کنند؛ آیتم Elite Gladiator's Crest برای خرید Ensemble، توکن Elite Gladiator's Sigil برای Arsenal و توکن Elite Gladiator's Seal برای شنل‌ها و تباردهای معتبر (Prestigious Cloaks and Tabards) مورد استفاده قرار می‌گیرند.",
+   "در مجموع پنج توکن در این مسیر ارائه می‌شود که سه عدد از آن‌ها به رنک‌های مختلف PvP وابسته هستند و دو عدد دیگر به شکل رایگان در رنک‌های ۱۸ و ۱۹ به دست می‌آیند.",
+   {
+    "t": "h",
+    "x": "فهرست برخی از سطوح و جوایز مسیر"
+   },
+   {
+    "t": "table",
+    "head": [
+     "رنک",
+     "جوایز مشخص‌شده"
+    ],
+    "rows": [
+     [
+      "1",
+      "Twilight Aspirant's Badge of Ferocity یا Twilight Aspirant's Emblem"
+     ],
+     [
+      "3",
+      "Gladiator's Weapon Token"
+     ],
+     [
+      "4",
+      "ظاهر Twilight Gladiator's Leg (و امکان خرید Twilight Gladiator's Bracers Appearance با Honor)"
+     ],
+     [
+      "7",
+      "Horde Battlefield Banner"
+     ],
+     [
+      "8",
+      "ظاهر Twilight Gladiator's Chest (و امکان خرید Twilight Gladiator's Belt Appearance با Honor)"
+     ],
+     [
+      "10",
+      "ظاهر Twilight Gladiator's Shoulders (و امکان خرید Twilight Gladiator's Helm Appearance با Honor)"
+     ],
+     [
+      "15",
+      "یک عدد Vicious Saddle برای خرید مانت‌های قدیمی PvP"
+     ],
+     [
+      "16",
+      "Twilight Gladiator's Tabard و امکان خرید Twilight Gladiator's Prestigious Cloak با Conquest"
+     ],
+     [
+      "18",
+      "Elite Gladiator's Crest"
+     ],
+     [
+      "19",
+      "Elite Gladiator's Sigil"
+     ],
+     [
+      "20",
+      "Vicious Geode Worm یا Vicious Geode Worm"
+     ]
+    ]
+   },
+   {
+    "t": "note",
+    "x": "در رنک ۱۵ آیتم Vicious Saddle اعطا می‌شود که امکان تهیه مانت‌های قدیمی PvP را فراهم می‌کند.",
+    "kind": "info"
+   }
+  ],
+  "tags_fa": [
+   "پچ 12.2",
+   "پی‌وی‌پی",
+   "ترنسموگ",
+   "PTR"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-30T19:54:04Z"
+ }
 }
