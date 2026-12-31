@@ -76,12 +76,45 @@
   ],
   "chars": 578
  },
- "status": "new",
+ "status": "published",
  "images": [
   {
    "src": "https://pvwvuow.github.io/wowheadFA/assets/news/384367/1.jpg",
    "cap": ""
   }
  ],
- "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384367/1.jpg"
+ "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384367/1.jpg",
+ "article_fa": {
+  "title_fa": "تزئینات جدید با تم رویداد Love is in the Air در پچ 12.2",
+  "lead_fa": "به نظر می‌رسد در پچ 12.2 مجموعه بزرگی از آیتم‌های تزئینی با تم رویداد Love is in the Air به بازی اضافه خواهد شد.",
+  "body_fa": [
+   "در پچ 12.2 به نظر می‌رسد رویداد Love is in the Air تزئینات متعددی از مبلمان گرفته تا پوشش گیاهی فضای باز دریافت می‌کند.",
+   "همانند روندی که در چند تعطیلات اخیر به یک سنت تبدیل شده است، این‌طور به نظر می‌رسد که تهیه این دکورها ترکیبی از خرید از فروشندگان Neighborhood و همچنین فروشندگان سنتی این رویداد خواهد بود.",
+   {
+    "t": "h",
+    "x": "آیتم‌ها و تزئینات فاش‌شده"
+   },
+   {
+    "t": "ul",
+    "xs": [
+     "آبنما: [[item:Lovely Opulent Fountain]]",
+     "گیاهان و گل‌ها: [[item:Lovely Floral Arch]] و [[item:Lovely Glass Vase of Roses]]",
+     "عطر و ادکلن: [[item:Lovely Cologne Bottle]] و [[item:Lovely Decadent Perfume Bottle]]",
+     "مبلمان تم‌دار: [[item:Lovely Opulent Chest]] و [[item:Lovely Plush Stool]]",
+     "سایر تزئینات متفرقه: [[item:Lovely Picnic Basket]]"
+    ]
+   },
+   "این موارد شامل گزینه‌های متنوعی از وسایل دکوری آبنما، مبلمان لوکس، بطری‌های عطر و ادکلن و سبد پیک‌نیک برای بازیکنان است."
+  ],
+  "tags_fa": [
+   "پچ 12.2",
+   "دکوراسیون",
+   "PTR"
+  ]
+ },
+ "generator": {
+  "model": "gemini-flash-latest",
+  "via": "auto-gemini",
+  "written_at": "2026-12-31T20:19:48Z"
+ }
 }
