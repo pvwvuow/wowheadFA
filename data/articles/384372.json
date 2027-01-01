@@ -137,111 +137,131 @@
  ],
  "thumb": "https://pvwvuow.github.io/wowheadFA/assets/news/384372/1.jpg",
  "last_rejected": {
-  "title_fa": "جوایز ماه January بخش Trading Post در سال ۲۰۲۷ با مانت‌های دایناسور و رپتور اسکلتی",
-  "lead_fa": "فهرست آیتم‌های جدید و بازگشتی برای ماه January سال ۲۰۲۷ در Trading Post شامل مانت، ست‌های ظاهری و سلاح منتشر شد.",
+  "title_fa": "فهرست پاداش‌های Trading Post برای ژانویه ۲۰۲۷ با مانت‌های دایناسور و رپتور اسکلتی",
+  "lead_fa": "با آغاز سال جدید میلادی، پاداش‌های Trading Post ژانویه ۲۰۲۷ شامل مجموعه‌ای از مانت‌ها، پت و آیتم‌های ترنسموگ در دسترس بازیکنان قرار گرفته است.",
   "body_fa": [
-   "سال ۲۰۲۷ میلادی با مجموعه‌ای جدید از جوایز در Trading Post بازی World of Warcraft آغاز می‌شود. در فهرست پاداش‌های این ماه، مانت‌های دایناسور و رپتور اسکلتی در کنار پت و وسایل ظاهری متنوع در دسترس قرار گرفته‌اند، هرچند در متن منبع به ژانویه ۲۰۲۶ نیز به عنوان سال این پاداش‌ها اشاره شده است.",
+   "سال ۲۰۲۷ با اقلام تازه در فروشگاه Trading Post آغاز شده است. فهرست ارائه‌شده برای پاداش‌های ژانویه ۲۰۲۶ در متن راهنما شامل جوایز جدید و بازگشتی برای علاقه‌مندان به جمع‌آوری ترنسموگ و مانت است.",
    {
     "t": "h",
-    "x": "آیتم‌های جدید این دوره"
+    "x": "آیتم‌های جدید و هزینه‌ها"
    },
-   "جوایز تازه شامل مجموعه‌ای از ست‌ها، مانت‌ها و تسلیحات متنوع به شرح زیر است:",
+   "در میان اقلام جدید این ماه، مانت‌های دایناسور و رپتور در کنار ترنسموگ‌های سلاح و زره دیده می‌شوند. مانت Rumbling Jungle Stegodon با قیمت ۵۲۵ تندر و مانت Reanimated Skeletal Raptor با هزینه ۵۰۰ تندر عرضه شده‌اند. همچنین پت Grump نیز با قیمت ۳۵۰ تندر قابل خریداری است.",
    {
     "t": "table",
     "head": [
-     "آیتم",
-     "نوع",
-     "هزینه"
+     "نام آیتم",
+     "هزینه",
+     "نوع"
     ],
     "rows": [
      [
       "[[item:Ensemble: Wastewander Hunter's Kit]]",
-      "Transmog Set",
-      "۷۰۰"
+      "۷۰۰",
+      "Transmog Set"
      ],
      [
       "[[item:Rumbling Jungle Stegodon]]",
-      "Mount",
-      "۵۲۵"
+      "۵۲۵",
+      "Mount"
      ],
      [
       "[[item:Reanimated Skeletal Raptor]]",
-      "Mount",
-      "۵۰۰"
+      "۵۰۰",
+      "Mount"
      ],
      [
       "[[item:Grump]]",
-      "Pet",
-      "۳۵۰"
+      "۳۵۰",
+      "Pet"
+     ],
+     [
+      "[[item:Bonestalker's Bone Crusher]]",
+      "۱۵۰",
+      "2H Mace"
+     ],
+     [
+      "[[item:Bonestalker's Bonesaw]]",
+      "۱۵۰",
+      "2H Sword"
+     ],
+     [
+      "[[item:Junglestalker's Primal Blade]]",
+      "۱۵۰",
+      "2H Sword"
+     ],
+     [
+      "[[item:Junglestalker's Skull Crusher]]",
+      "۱۵۰",
+      "2H Mace"
+     ],
+     [
+      "[[item:Primal Executioner]]",
+      "۱۵۰",
+      "2H Polearm"
      ],
      [
       "[[item:Ancient Predator's Sacrificial Blade]]",
-      "Dagger",
-      "۱۳۵"
+      "۱۳۵",
+      "Dagger"
      ],
      [
       "[[item:Bandit's Lively Highboot]]",
-      "Boots",
-      "۴۰"
+      "۴۰",
+      "Boots"
      ],
      [
       "[[item:Trapper's Tan Slippers]]",
-      "Boots",
-      "۴۰"
+      "۴۰",
+      "Boots"
      ]
     ]
    },
-   "همچنین تعدادی سلاح دوسویه با قیمت ۱۵۰ توکن موجود است که در متن اولیه به صورت 1502H قید شده بودند، از جمله:",
    {
-    "t": "ul",
-    "xs": [
-     "سلاح پتک دو دست: [[item:Bonestalker's Bone Crusher]] و [[item:Junglestalker's Skull Crusher]]",
-     "شمشیر دو دست: [[item:Bonestalker's Bonesaw]] و [[item:Junglestalker's Primal Blade]]",
-     "سلاح نیزه دو دست: [[item:Primal Executioner]]"
-    ]
+    "t": "note",
+    "x": "مجموعه ترنسموگ ست Ensemble: Wastewander Hunter's Kit با قیمت ۷۰۰ تندر گران‌ترین آیتم جدید این ماه است. سلاح‌های دوردست شامل Hunter's Primal Bow نیز جزو مدل‌های ارائه‌شده هستند. عدد متنی ۱502 که در چینش اولیه منبع در کنار نام سلاح‌های دو‌دستی به چشم می‌خورد در واقع نشان‌دهنده هزینه ۱۵۰ تندر برای آیتم‌های دو‌دستی 2H است.",
+    "kind": "info"
    },
    {
     "t": "h",
     "x": "آیتم‌های بازگشتی"
    },
-   "علاوه بر اقلام تازه، چند پاداش بازگشتی نیز به بخش Trading Post اضافه شده‌اند:",
+   "علاوه بر پاداش‌های جدید، برخی آیتم‌های پیشین نیز به Trading Post بازگشته‌اند که فرصت دوباره‌ای برای تهیه آن‌ها در اختیار بازیکنان قرار می‌دهد.",
    {
     "t": "table",
     "head": [
-     "آیتم",
-     "نوع",
-     "هزینه"
+     "نام آیتم",
+     "هزینه",
+     "نوع"
     ],
     "rows": [
      [
       "[[item:Savage Crimson Battle Turtle]]",
-      "Mount",
-      "۵۰۰"
+      "۵۰۰",
+      "Mount"
      ],
      [
       "[[item:Ensemble: Villager's City Attire]]",
-      "Ensemble",
-      "۴۴۰"
+      "۴۴۰",
+      "Ensemble"
      ],
      [
       "[[item:Ensemble: Villager's City Collection]]",
-      "Ensemble",
-      "۴۴۰"
+      "۴۴۰",
+      "Ensemble"
      ],
      [
       "[[item:Thalassian Recruit's Bow]]",
-      "Bow",
-      "۸۰"
+      "۸۰",
+      "Bow"
      ]
     ]
-   },
-   "این آیتم‌ها در طول این دوره برای علاقه‌مندان به جمع‌آوری پوسته‌های ظاهری و مانت‌ها در دسترس خواهند بود."
+   }
   ],
   "tags_fa": [
-   "Trading Post",
+   "پاداش‌های ماهانه",
+   "ترنسموگ",
    "مانت",
-   "پت",
-   "Transmog"
+   "پت"
   ]
  }
 }
